@@ -1372,5 +1372,12 @@
    "NHN テコラス社が管理するサーバー"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/b5644461699743b4f6cfd0c8f6bd6d89e5b0c045"
+ "newsUrl": "https://news.yahoo.co.jp/articles/b5644461699743b4f6cfd0c8f6bd6d89e5b0c045",
+ "approvedImages": [
+  "https://i.imgur.com/JaEBwIh.jpeg",
+  "https://i.imgur.com/njdcadT.jpeg",
+  "https://i.imgur.com/wXcRWjQ.jpg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261209-00000578-oric-000-10-view.jpg"
 }
