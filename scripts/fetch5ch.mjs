@@ -5,7 +5,7 @@ import path from 'node:path';
 
 const DATA = process.env.DATA_DIR || 'data';
 const BOARDS = JSON.parse(await fs.readFile(new URL('../config/boards.json', import.meta.url)));
-const FETCH_TOP = Number(process.env.FETCH_TOP || 20);
+const FETCH_TOP = Number(process.env.FETCH_TOP || 30);
 const MIN_RES = 80;
 const MIN_IKIOI = 20;
 // 転載禁止・実況・性的な話題・嫌儲・晒しは取得しない
@@ -83,7 +83,7 @@ const all = [];
 for (const b of BOARDS) {
   try {
     for (const t of parseSubback(await get(b.url + 'subback.html'), b)) {
-      if (t.cat === 'auto') { t.cat = classify(t.title); if (!t.cat) continue; }
+      if (t.cat === 'auto') t.cat = classify(t.title) || 'other';
       newSnap[t.id] = { res: t.res, at: nowSec };
       const prev = snap[t.id];
       const hours = prev ? Math.max((nowSec - prev.at) / 3600, 0.25) : null;
@@ -116,8 +116,8 @@ const tdir = path.join(DATA, 'threads');
 await fs.mkdir(tdir, { recursive: true });
 const fetched = [];
 // カテゴリごとに上位を選ぶ（ニュース板は勢いの桁が違うため）
-const CATS_ALL = ['anime', 'game', 'slot', 'baseball', 'news'];
-const PER_CAT = Number(process.env.PER_CAT || 4);
+const CATS_ALL = ['anime', 'game', 'slot', 'baseball', 'news', 'other'];
+const PER_CAT = Number(process.env.PER_CAT || 5);
 const toFetch = CATS_ALL.flatMap((c) => candidates.filter((t) => t.cat === c).slice(0, PER_CAT));
 for (const t of toFetch.slice(0, FETCH_TOP)) {
   await sleep(2000);

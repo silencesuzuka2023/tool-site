@@ -1,7 +1,7 @@
 name: fetch5ch
 on:
   schedule:
-    - cron: '7 * * * *'   # 毎時7分（UTC）
+    - cron: '7,37 * * * *'   # 30分おき（GitHub無料枠 月2,000分に収まる間隔）
   workflow_dispatch:
 permissions:
   contents: write
