@@ -3,18 +3,18 @@
  "key": "1796975922",
  "bbs": "news4vip",
  "title": "VIPでモンハンワイルズアセンダンスOBT",
- "res": 204,
- "ageHours": 59.6,
- "ikioi": 82,
+ "res": 205,
+ "ageHours": 60.6,
+ "ikioi": 81,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1796975922/",
  "cat": "game",
  "board": "ニュー速VIP",
- "growth": 0,
+ "growth": 1,
  "trend": null,
  "periodic": false,
  "score": 0,
  "images": 2,
- "fetchedAt": "2026-12-13T19:35:02.136Z",
+ "fetchedAt": "2026-12-13T20:34:55.333Z",
  "posts": [
   {
    "no": 1,
@@ -1443,6 +1443,13 @@
    "date": "2026/12/14(月) 03:22:17.681",
    "id": "PH76e3dw0",
    "text": "ちょっとまってキャラクリは製品版出たらワイルズの引き継げるよね？よね？"
+  },
+  {
+   "no": 205,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 05:05:05.198",
+   "id": "JUOj83oG0",
+   "text": "おじいちゃんいつも引き継げるでしょ？"
   }
  ]
 }

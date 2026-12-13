@@ -3,18 +3,18 @@
  "key": "1797189436",
  "bbs": "news4vip",
  "title": "\" Can't Let You Go \"",
- "res": 201,
- "ageHours": 0.3,
- "ikioi": 4824,
+ "res": 202,
+ "ageHours": 1.3,
+ "ikioi": 3789,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797189436/",
  "cat": "other",
  "board": "ニュー速VIP",
- "growth": null,
+ "growth": 1,
  "trend": null,
  "periodic": false,
  "score": 5,
  "images": 1,
- "fetchedAt": "2026-12-13T19:36:29.265Z",
+ "fetchedAt": "2026-12-13T20:36:19.477Z",
  "posts": [
   {
    "no": 1,
@@ -1422,6 +1422,13 @@
    "date": "2026/12/14(月) 04:24:18.276",
    "id": "c7qcnHjp0",
    "text": "もしかしたら相手にとっては、ただの暇つぶしの数分間だったのかもしれない。けれど私の中では、あの昼下がりの毎日が、モノクロだった世界をあざやかな色へと染め上げてくれた。"
+  },
+  {
+   "no": 202,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 05:24:25.854",
+   "id": "MOUZptA90",
+   "text": "自閉\nスペクトラム\n障害"
   }
  ]
 }
