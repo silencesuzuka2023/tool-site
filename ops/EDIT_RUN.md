@@ -30,7 +30,7 @@
   1. fetch-test に記事を push したあと `gh api -X POST repos/silencesuzuka2023/tool-site/actions/workflows/image-review.yml/dispatches -f ref=main -f 'inputs[branch]=fetch-test'` を実行
   2. 完了したら data ブランチの `review/sheet_*.jpg` を Read で目視し、`review/index.json` で番号とURLを対応させる
   3. 表示してよい画像を記事JSONの `approvedImages`、だめな画像を `rejectedImages` に入れる（だめな画像を含むレスは自動で非表示になる）
-  4. だめな画像：性的・扇情的なイラストや写真、漫画のページそのもの、実在の人物の写真（報道写真を含む）、グロ・事故、個人が特定できるもの
+  4. 外すのは**はっきりアウトなものだけ**：性器・乳首が見える／性行為の画像、子どもや子どもに見えるキャラクターの性的な画像、実在の人を性的に撮った・描いた画像、実際の死体や事故の写真、個人情報が写った画像。水着・胸元の強いファンアート、漫画のコマ、報道写真などは運営者の方針で表示する（編集者の好みで外さない）
   確認していない画像は表示されず「［画像］」リンクになる
 - `node scripts/build.mjs` でビルドし、エラーがないことを確認する。
 
