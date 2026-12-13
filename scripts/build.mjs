@@ -101,7 +101,7 @@ for (const a of arts) {
   }
   const more = arts.filter((x) => x.slug !== a.slug).slice(0, 8);
   await write(`a/${a.slug}`, layout({ title: `${a.title}｜${SITE.name}`, desc: a.lead || a.title, canonical: `/a/${a.slug}/`, active: a.cat,
-    body: `<article class="art${['ana', 'idol'].includes(a.cat) ? ' gal' : ''}">${main}</article>${more.length ? `<section class="list-sec"><h2 class="sec">次に読む</h2><ul class="list">${more.map(row).join('')}</ul></section>` : ''}` }));
+    body: `<article class="art${['ana', 'idol', 'athlete'].includes(a.cat) ? ' gal' : ''}">${main}</article>${more.length ? `<section class="list-sec"><h2 class="sec">次に読む</h2><ul class="list">${more.map(row).join('')}</ul></section>` : ''}` }));
 }
 
 // トップ
