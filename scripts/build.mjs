@@ -16,6 +16,22 @@ const linkify = (s) => esc(s)
   .replace(/\n/g, '<br>');
 const jst = (iso) => { const d = new Date(iso); const t = new Date(d.getTime() + 9 * 3600e3); return `${t.getUTCMonth() + 1}/${t.getUTCDate()} ${String(t.getUTCHours()).padStart(2, '0')}:${String(t.getUTCMinutes()).padStart(2, '0')}`; };
 const num = (n) => Number(n).toLocaleString('ja-JP');
+// 返信を相手のレスの直下に並べ替える（>>1 への返信はまとめない）
+function threadOrder(posts) {
+  const by = new Map(posts.map((p) => [p.no, p]));
+  const children = new Map();
+  const roots = [];
+  for (const p of posts) {
+    const anchors = (p.text.match(/>>(\d+)/g) || []).map((x) => Number(x.slice(2)));
+    const parent = anchors.find((n) => n !== 1 && n < p.no && by.has(n));
+    if (parent) { if (!children.has(parent)) children.set(parent, []); children.get(parent).push(p); } else roots.push(p);
+  }
+  const out = [];
+  const walk = (p, depth) => { out.push({ ...p, depth }); for (const c of children.get(p.no) || []) walk(c, depth + 1); };
+  for (const r of roots) walk(r, 0);
+  return out;
+}
+
 
 const files = (await fs.readdir('content/articles').catch(() => [])).filter((f) => f.endsWith('.json'));
 const arts = (await Promise.all(files.map(async (f) => JSON.parse(await fs.readFile(path.join('content/articles', f), 'utf8')))))
@@ -62,7 +78,7 @@ for (const a of arts) {
   if (a.type === 'thread') {
     const news = a.newsUrl ? `<p class="src">元記事：<a href="${a.newsUrl}" target="_blank" rel="noopener">${esc(a.newsUrl.replace(/^https?:\/\//, '').slice(0, 40))}…</a></p>` : '';
     const src = `<p class="src">引用元：<a href="${a.threadUrl}" target="_blank">${esc(a.title)}</a>（5ちゃんねる ${esc(a.board)}板）</p>`;
-    const posts = a.posts.map((p) => `<div class="res" id="r${p.no}"><div class="rh"><span class="no">${p.no}</span><span class="nm">${esc(p.name)}</span><span class="dt">${esc(p.date)}</span><span class="uid">ID:${esc(p.id)}</span></div><div class="rb${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div></div>`).join('\n');
+    const posts = threadOrder(a.posts).map((p) => `<div class="res${p.depth ? ' rep d' + Math.min(p.depth, 3) : ''}" id="r${p.no}"><div class="rh"><span class="no">${p.no}</span><span class="nm">${esc(p.name)}</span><span class="dt">${esc(p.date)}</span><span class="uid">ID:${esc(p.id)}</span></div><div class="rb${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div></div>`).join('\n');
     main = `${head}${src}${news}<div class="ad" data-slot="5ch-required">広告</div><div class="thread">${posts}</div>${src}`;
   } else {
     const body = a.sections.map((s) => `<h2>${esc(s.h)}</h2>${s.items ? `<ul>${s.items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : ''}${s.text ? `<p>${esc(s.text)}</p>` : ''}`).join('');
