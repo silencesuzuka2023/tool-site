@@ -240,48 +240,54 @@
 "name": "内田敦子",
 "images": 32,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "使える本人の画像が10枚未満（子どもが写った画像・別人の画像・レビューのスクショが中心）"
 },
 {
 "id": "volley_1769243964",
 "name": "JAぎふリオレーナ",
 "images": 156,
 "last": "2026/12/12",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "荒らし・政治スパム・車のナンバー等の個人情報が中心"
 },
 {
 "id": "skate_1474316123",
 "name": "浅田舞",
 "images": 130,
 "last": "2026/11/29",
-"status": "todo",
-"cat": "athlete"
+"status": "done",
+"cat": "athlete",
+"slug": "20261214-asada-mai"
 },
 {
 "id": "ana_1735219457",
 "name": "舩橋沙貴",
 "images": 312,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-funahashi-saki"
 },
 {
 "id": "volley_1510266196",
 "name": "仙台ベルフィーユ",
 "images": 153,
 "last": "2026/12/06",
-"status": "todo",
-"cat": "athlete"
+"status": "done",
+"cat": "athlete",
+"slug": "20261214-sendai-bellefille"
 },
 {
 "id": "skate_1519224731",
 "name": "浅田真央",
 "images": 219,
 "last": "2026/09/25",
-"status": "todo",
-"cat": "athlete"
+"status": "done",
+"cat": "athlete",
+"slug": "20261214-asada-mao"
 },
 {
 "id": "ana_1710979344",
