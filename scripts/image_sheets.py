@@ -8,7 +8,7 @@ for f in sorted(glob.glob(src+'/*.json')):
     a=json.load(open(f,encoding='utf-8'))
     done=set(a.get('approvedImages',[]))|set(a.get('rejectedImages',[]))
     for p in a.get('posts',[]):
-        for u in re.findall(r'https?://\S+?\.(?:jpe?g|png|gif|webp)',p['text']):
+        for u in [('h'+x if x.startswith('ttp') else x) for x in re.findall(r'h?ttps?://[^\s"<>]+',p['text']) if re.search(r'\.(jpe?g|png|gif|webp)(\?.*)?$',x,re.I)]:
             if u not in done and u not in urls: urls.append(u)
 # ニュース記事の代表画像（og:image）をサムネ候補にする
 thumbs={}

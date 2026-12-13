@@ -11,10 +11,13 @@ const OUT = 'public';
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const cat = (id) => CATS.find((c) => c.id === id);
 let APPROVED = new Set();
+// 5ch では「ttps://」と h を抜いて貼る人が多いので、h を補って扱う
+const fixUrl = (u) => (u.startsWith('ttp') ? 'h' + u : u);
+const IS_IMG = /\.(jpe?g|png|gif|webp)(\?.*)?$/i;
 const linkify = (s) => esc(s)
-  .replace(/https?:\/\/[^\s<]+/g, (u) => /\.(jpe?g|png|gif|webp)(\?.*)?$/i.test(u) && APPROVED.has(u)
+  .replace(/h?ttps?:\/\/[^\s<]+/g, (raw) => { const u = fixUrl(raw); return IS_IMG.test(u) && APPROVED.has(u)
     ? `<a class="img" href="${u}" target="_blank" rel="noopener ugc"><img src="${u}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('broken')"></a>`
-    : /\.(jpe?g|png|gif|webp)(\?.*)?$/i.test(u) ? `<a href="${u}" target="_blank" rel="noopener ugc">［画像］</a>` : `<a href="${u}" target="_blank" rel="noopener ugc">${u}</a>`)
+    : IS_IMG.test(u) ? `<a href="${u}" target="_blank" rel="noopener ugc">［画像］</a>` : `<a href="${u}" target="_blank" rel="noopener ugc">${raw}</a>`; })
   .replace(/&gt;&gt;(\d+)/g, '<a class="anc" href="#r$1">&gt;&gt;$1</a>')
   .replace(/\n/g, '<br>');
 const jst = (iso) => { const d = new Date(iso); const t = new Date(d.getTime() + 9 * 3600e3); return `${t.getUTCMonth() + 1}/${t.getUTCDate()} ${String(t.getUTCHours()).padStart(2, '0')}:${String(t.getUTCMinutes()).padStart(2, '0')}`; };

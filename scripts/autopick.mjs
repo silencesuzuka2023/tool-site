@@ -16,7 +16,7 @@ const NG = [
   /死ね|氏ね|殺す|ころす|キチガイ|ｷﾁｶﾞｲ|基地外|ガイジ|池沼|知恵遅れ|ブス|デブ|ハゲ/,
   /ブサヨ|パヨ|ネトウヨ|在日|チョン|シナ人|朝鮮人|支那|部落|エタ/,
   /セックス|ちんこ|まんこ|ちんぽ|勃起|射精|AV女優|風俗/,
-  /http(?!s?:\/\/(?:[a-z0-9-]+\.)?(?:5ch\.io|5ch\.net|i\.imgur\.com|news\.yahoo\.co\.jp))/i,
+  /http(?!s?:\/\/(?:[a-z0-9-]+\.)?(?:5ch\.io|5ch\.net|i\.imgur\.com|news\.yahoo\.co\.jp|x\.com|twitter\.com))/i,
   /ワッチョイ|IP:|晒し|住所|電話番号/,
 ];
 const replies = {};
@@ -27,9 +27,11 @@ const dropped = [];
 for (const p of t.posts) {
   if (FROM && p.no !== 1 && p.no < FROM) continue;
   if (isNews && p.no === 1) { dropped.push([p.no, 'ニュース記事の転載（元記事リンクにする）']); continue; }
-  const hit = NG.find((re) => re.test(p.text));
-  if (hit) { dropped.push([p.no, `NG: ${p.text.match(hit)[0]}`]); continue; }
-  if (p.text.length > 400) { dropped.push([p.no, '長すぎる（コピペの可能性）']); continue; }
+  // 画像のURL（どのサイトでも）は他サイト誘導・長さの判定から外す
+  const body = p.text.replace(/h?ttps?:\/\/[^\s"<>]+?\.(?:jpe?g|png|gif|webp)(?:\?[^\s"<>]*)?/gi, '');
+  const hit = NG.find((re) => re.test(body));
+  if (hit) { dropped.push([p.no, `NG: ${body.match(hit)[0]}`]); continue; }
+  if (body.length > 400) { dropped.push([p.no, '長すぎる（コピペの可能性）']); continue; }
   if (!p.text.trim()) { dropped.push([p.no, '空']); continue; }
   keep.push(p.no);
 }
@@ -43,7 +45,7 @@ if (keep.length > MAX) {
 // 反応＝画像レスにアンカーしたレス、または画像レスの直後3レス以内のアンカーなしの短いレス（60字以内）
 // 体・下着・性的な反応は載せない（実在の人のため）
 if (process.env.GALLERY) {
-  const IMG = /https?:\/\/[^\s"<>]+\.(?:jpe?g|png|gif|webp)/i;
+  const IMG = /h?ttps?:\/\/[^\s"<>]+\.(?:jpe?g|png|gif|webp)/i;
   const BODY = /巨乳|爆乳|おっぱい|乳|胸|谷間|尻|ケツ|脚|太もも|ふともも|股|下着|パンツ|パンチラ|透け|腋|脇|エロ|ｴﾛ|えろ|抜け|抜い|シコ|ｼｺ|勃|抱きたい|ヤりたい|やりたい|犯|孕|舐め|しゃぶ|ボディ|むちむち|ムチムチ|むっちり|エッチ|えっち|ｴｯﾁ/;
   const byNo = Object.fromEntries(t.posts.map((p) => [p.no, p]));
   const imgNos = new Set(picked.filter((no) => IMG.test(byNo[no].text)));
