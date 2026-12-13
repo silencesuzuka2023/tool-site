@@ -110,3 +110,4 @@ main{min-width:0}
 /* 女子アナ・アイドル：画像を前面に */
 .gal .rb a.img{display:block;margin:6px 0;max-width:min(100%,640px)}.gal .rb a.img img{display:block;width:100%;max-width:640px;max-height:none;height:auto;border-radius:6px}
 .th-word{display:flex;align-items:center;justify-content:center;background:var(--c);color:#fff;font-weight:900;font-size:.82rem;line-height:1.25;text-align:center;padding:6px;word-break:break-all}.th-word::after{content:attr(data-w)}
+.srcbox{background:#E9EAEC;border-left:5px solid #C5C8CE;border-radius:6px;padding:14px 16px;margin:6px 0 4px;font-size:1.02rem;font-weight:500;line-height:1.75;color:#333}.srcbox .st{font-weight:800;font-size:1.08rem;margin:0 0 10px}.srcbox p{margin:0 0 10px}.srcbox b{font-weight:800}.srcbox b.sr{color:#E8170C}.srcbox .sl{margin:0;word-break:break-all}.srcbox .sl a{color:#2F6FE4}
