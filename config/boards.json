@@ -43,5 +43,25 @@
   "cat": "news",
   "label": "ニュース",
   "url": "https://asahi.5ch.io/newsplus/"
+ },
+ {
+  "cat": "auto",
+  "label": "芸スポ速報+",
+  "url": "https://hayabusa9.5ch.io/mnewsplus/"
+ },
+ {
+  "cat": "auto",
+  "label": "ニュー速VIP",
+  "url": "https://mi.5ch.io/news4vip/"
+ },
+ {
+  "cat": "anime",
+  "label": "漫画",
+  "url": "https://fate.5ch.io/comic/"
+ },
+ {
+  "cat": "slot",
+  "label": "パチンコ機種",
+  "url": "https://medaka.5ch.io/pachik/"
  }
 ]
