@@ -68,5 +68,30 @@
   "cat": "ana",
   "label": "アナウンサー",
   "url": "https://medaka.5ch.io/ana/"
+ },
+ {
+  "cat": "idol",
+  "label": "アイドルニュース+",
+  "url": "https://asahi.5ch.io/idolplus/"
+ },
+ {
+  "cat": "idol",
+  "label": "女性アイドル",
+  "url": "https://fate.5ch.io/idol/"
+ },
+ {
+  "cat": "idol",
+  "label": "乃木坂46",
+  "url": "https://mevius.5ch.io/nogizaka/"
+ },
+ {
+  "cat": "idol",
+  "label": "欅坂46",
+  "url": "https://rio2016.5ch.io/keyakizaka46/"
+ },
+ {
+  "cat": "idol",
+  "label": "モ娘（狼）",
+  "url": "https://kizuna.5ch.io/morningcoffee/"
  }
 ]

@@ -108,3 +108,5 @@ main{min-width:0}
 .sources{margin-top:24px;font-size:.85rem}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}.tags a{font-size:.8rem;font-weight:700;color:#E64980;background:#FFF0F6;border-radius:3px;padding:2px 8px;text-decoration:none}
+/* 女子アナ・アイドル：画像を前面に */
+.gal .rb a.img{display:block;margin:6px 0;max-width:min(100%,640px)}.gal .rb a.img img{display:block;width:100%;max-width:640px;max-height:none;height:auto;border-radius:6px}

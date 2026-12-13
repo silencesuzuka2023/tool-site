@@ -87,7 +87,7 @@ for (const a of arts) {
   let main;
   if (a.type === 'thread') {
     const news = a.newsUrl ? `<p class="src">元記事：<a href="${a.newsUrl}" target="_blank" rel="noopener">${esc(a.newsUrl.replace(/^https?:\/\//, '').slice(0, 40))}…</a></p>` : '';
-    const src = `<p class="src">引用元：<a href="${a.threadUrl}" target="_blank">${esc(a.title)}</a>（5ちゃんねる ${esc(a.board)}板）</p>`;
+    const src = `<p class="src">引用元：<a href="${a.threadUrl}" target="_blank">${esc(a.threadTitle || a.title)}</a>（5ちゃんねる ${esc(a.board)}板）</p>`;
     const REJECTED = new Set(a.rejectedImages || []);
     const visible = a.posts.filter((p) => ![...REJECTED].some((u) => p.text.includes(u)));
     const posts = threadOrder(visible).map((p) => `<div class="res" id="r${p.no}"><div class="rh">${p.no}：<span class="nm">${esc(p.name)}</span> ：${esc(p.date)} ID:${esc(p.id)}</div><div class="rb${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div></div>`).join('\n');
@@ -98,7 +98,7 @@ for (const a of arts) {
   }
   const more = arts.filter((x) => x.slug !== a.slug).slice(0, 8);
   await write(`a/${a.slug}`, layout({ title: `${a.title}｜${SITE.name}`, desc: a.lead || a.title, canonical: `/a/${a.slug}/`, active: a.cat,
-    body: `<article class="art">${main}</article>${more.length ? `<section class="list-sec"><h2 class="sec">次に読む</h2><ul class="list">${more.map(row).join('')}</ul></section>` : ''}` }));
+    body: `<article class="art${['ana', 'idol'].includes(a.cat) ? ' gal' : ''}">${main}</article>${more.length ? `<section class="list-sec"><h2 class="sec">次に読む</h2><ul class="list">${more.map(row).join('')}</ul></section>` : ''}` }));
 }
 
 // トップ

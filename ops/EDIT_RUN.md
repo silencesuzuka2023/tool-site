@@ -17,7 +17,8 @@
 
 ## 記事にする
 - `content/articles/<YYYYMMDD>-<英数字の短い名前>.json` を作る。形式は既存の type: "thread" の記事と同じ。
-  - title：スレタイから末尾の `[◯◯★]` を取ったもの
+  - title：読みたくなる題名に付け直したもの（ops/SELECTION.md 3.7）。threadTitle：スレタイから末尾の `[◯◯★]` を取ったもの
+  - 女子アナ・アイドル（cat ana / idol）は ops/SELECTION.md 3.6 の作り方（画像10枚以上のスレだけ、`GALLERY=1` で画像と反応だけ、tags 必須）
   - lead：何の話か1文（画面には出さない。検索エンジン向けの説明文にだけ使う）
   - posts：まず `node scripts/autopick.mjs <スレのJSON>`（上限なし） で載せてよいレスを選び、さらに不適切なものを外す。元データの no, name, date, id, text を**そのまま**写し、中身を読んで核心・オチ・ツッコミ・名言に style を付け、最後に `node scripts/autostyle.mjs <記事JSON> 0.3` で全体の約3割まで補う（強調の種類は ops/SELECTION.md 5章）
   - ニュース板・芸スポ速報+ は >>1 を載せず、>>1 に書かれたニュースのURLを newsUrl に入れる

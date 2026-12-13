@@ -9,7 +9,7 @@ const FETCH_TOP = Number(process.env.FETCH_TOP || 30);
 const MIN_RES = 80;
 const MIN_IKIOI = 20;
 // 転載禁止・実況・性的な話題・嫌儲・晒しは取得しない
-const EXCLUDE = /転載禁止|実況|セックス|ちんこ|まんこ|AV女優|風俗|嫌儲|ワッチョイ|IPあり|晒し|盗撮|ロリ|JC|JK|小学生|中学生|女子高生|児童/i;
+const EXCLUDE = /転載禁止|実況|セックス|ちんこ|まんこ|AV女優|風俗|嫌儲|ワッチョイ|IPあり|晒し|盗撮|ロリ|JC|JK|小学生|中学生|女子高生|児童|[中小][1-6１-６]女子|[中小][1-6１-６]男子|女子中学|女子小学/i;
 // 実在の人の体・下着・露出を話題にするスレは拾わない（運営方針。アナウンサーの「かわいい」「好き」等は拾う）
 const REAL = /アナ|キャスター|予報士|アイドル|声優|女優|グラドル|モデル|タレント|乃木坂|欅坂|櫻坂|日向坂|AKB|NMB|SKE|HKT|=LOVE|ハロプロ/;
 const BODY = /巨乳|爆乳|おっぱい|胸元|横乳|乳揺れ|谷間|尻|ケツ|パンチラ|パンツ|下着|透け|腋|脇|ボディライン|エロ|ｴﾛ|えち|太もも|ふともも|股|むっちり|ムチムチ|ピチピチ|乳/;
@@ -112,7 +112,7 @@ const candidates = all
   .filter((t) => t.res < 1002 && !EXCLUDE.test(t.title) && !published.has(t.id))
   .filter((t) => !((t.cat === 'ana' || REAL.test(t.title)) && BODY.test(t.title)))
   // アナウンサー板は流れがゆっくりで、ほぼ全部が個人ごとの続きスレ。1時間に10レス以上伸びていれば候補にする
-  .filter((t) => t.bbs === 'ana' ? (t.res >= 50 && (t.growth ?? 0) >= 10) : (t.res >= MIN_RES && t.ikioi >= MIN_IKIOI && (!t.periodic || (t.growth ?? 0) >= 150)))
+  .filter((t) => ['ana', 'idol', 'nogizaka', 'keyakizaka46', 'morningcoffee', 'idolplus'].includes(t.bbs) ? (t.res >= 50 && (t.growth ?? 0) >= 10) : (t.res >= MIN_RES && t.ikioi >= MIN_IKIOI && (!t.periodic || (t.growth ?? 0) >= 150)))
   .map((t) => ({ ...t, score: score(t) }))
   .sort((a, b) => b.score - a.score || b.ikioi - a.ikioi);
 
@@ -121,14 +121,18 @@ const tdir = path.join(DATA, 'threads');
 await fs.mkdir(tdir, { recursive: true });
 const fetched = [];
 // カテゴリごとに上位を選ぶ（ニュース板は勢いの桁が違うため）
-const CATS_ALL = ['anime', 'game', 'slot', 'baseball', 'ana', 'news', 'other'];
+const CATS_ALL = ['anime', 'game', 'slot', 'baseball', 'ana', 'idol', 'news', 'other'];
+// 女子アナ・アイドルは「画像がたっぷり貼られたスレ」だけを記事にするので、本文を多めに取って画像の数を数える
+const PER_GAL = Number(process.env.PER_GAL || 10);
 const PER_CAT = Number(process.env.PER_CAT || 5);
-const toFetch = CATS_ALL.flatMap((c) => candidates.filter((t) => t.cat === c).slice(0, PER_CAT));
-for (const t of toFetch.slice(0, FETCH_TOP)) {
+const toFetch = CATS_ALL.flatMap((c) => candidates.filter((t) => t.cat === c).slice(0, ['ana', 'idol'].includes(c) ? PER_GAL : PER_CAT));
+for (const t of toFetch.slice(0, FETCH_TOP + PER_GAL * 2)) {
   await sleep(2000);
   try {
     const th = parseThread(await get(t.url));
     if (!th.posts.length) continue;
+    const IMG = /https?:\/\/[^\s"<>]+\.(?:jpe?g|png|gif|webp)/gi;
+    t.images = new Set(th.posts.flatMap((p) => p.text.match(IMG) || [])).size;
     await fs.writeFile(path.join(tdir, `${t.id}.json`), JSON.stringify({ ...t, fetchedAt: new Date().toISOString(), ...th }, null, 1));
     fetched.push(t.id);
   } catch (e) { console.log(`NG thread ${t.url}: ${e.message}`); }
