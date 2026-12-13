@@ -3,18 +3,18 @@
  "key": "1796817381",
  "bbs": "livebase",
  "title": "西武線",
- "res": 733,
- "ageHours": 106.6,
- "ikioi": 165,
+ "res": 736,
+ "ageHours": 107.6,
+ "ikioi": 164,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1796817381/",
  "cat": "baseball",
  "board": "野球",
- "growth": 2,
+ "growth": 3,
  "trend": null,
  "periodic": false,
  "score": 0,
  "images": 10,
- "fetchedAt": "2026-12-13T22:35:23.155Z",
+ "fetchedAt": "2026-12-13T23:35:09.845Z",
  "posts": [
   {
    "no": 1,
@@ -5146,6 +5146,27 @@
    "date": "2026/12/14(月) 07:26:12.26",
    "id": "pRiqI2ib0",
    "text": "ベイやんけ"
+  },
+  {
+   "no": 734,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/14(月) 07:36:50.16",
+   "id": "3BhWj6Fr0",
+   "text": "西武版の今年の漢字一字は？\n「流」？（個人情報、光成平良流出）\n「誇」？（PR1DE）\n\n楽天さんは「鳩」か\nハムさんは「鷹」か"
+  },
+  {
+   "no": 735,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/14(月) 08:09:29.79",
+   "id": "VeYIq1cpa",
+   "text": "西"
+  },
+  {
+   "no": 736,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/14(月) 08:22:06.33",
+   "id": "bbjrwcSj0",
+   "text": "鰤"
   }
  ]
 }
