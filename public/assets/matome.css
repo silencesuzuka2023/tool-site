@@ -106,3 +106,8 @@ main{min-width:0}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 .rank li a{counter-increment:r}.rank li a::before{content:counter(r);flex:none;width:22px;color:var(--heat);font-weight:900}
 .row a{padding:14px}
+/* 返信のつながり：相手のレスの直下に、少し右にずらして表示 */
+.res.rep{border-left:3px solid #C9D3F5;padding-left:10px;background:#FAFBFF}
+.res.d1{margin-left:10px}.res.d2{margin-left:20px}.res.d3{margin-left:30px}
+.res.rep .rb{padding-left:.6em}
+@media (min-width:700px){.res.d1{margin-left:22px}.res.d2{margin-left:44px}.res.d3{margin-left:66px}}
