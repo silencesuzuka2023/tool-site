@@ -6,70 +6,80 @@
 "name": "森香澄",
 "images": 130,
 "last": "2026/12/14",
-"status": "todo"
+"status": "skip",
+"reason": "下着の広告画像と性的なレスがほとんど"
 },
 {
 "id": "ana_1782744224",
 "name": "山本恵里伽",
 "images": 74,
 "last": "2026/12/14",
-"status": "todo"
+"status": "done",
+"slug": "20261214-yamamoto-erika"
 },
 {
 "id": "ana_1780575036",
 "name": "御手洗菜々",
 "images": 634,
 "last": "2026/12/14",
-"status": "todo"
+"status": "done",
+"slug": "20261214-mitarai-nana"
 },
 {
 "id": "ana_1796641188",
 "name": "山形純菜",
 "images": 46,
 "last": "2026/12/13",
-"status": "todo"
+"status": "done",
+"slug": "20261214-yamagata-junna"
 },
 {
 "id": "ana_1791573524",
 "name": "宮司愛海",
 "images": 114,
 "last": "2026/12/13",
-"status": "todo"
+"status": "skip",
+"reason": "使える画像が少ない（取得時点）"
 },
 {
 "id": "ana_1795087604",
 "name": "福戸あや",
 "images": 74,
 "last": "2026/12/13",
-"status": "todo"
+"status": "done",
+"slug": "20261214-fukudo-aya"
 },
 {
 "id": "ana_1795953461",
 "name": "内田敦子",
 "images": 32,
 "last": "2026/12/13",
-"status": "todo"
+"status": "skip",
+"reason": "確認後に使える画像が10枚未満"
 },
 {
 "id": "ana_1732844589",
 "name": "駒木結衣",
 "images": 72,
 "last": "2026/12/13",
-"status": "todo"
+"status": "done",
+"slug": "20261214-komaki-yui"
 },
 {
 "id": "ana_1788321398",
 "name": "田原萌々",
 "images": 890,
 "last": "2026/12/13",
-"status": "todo"
+"status": "done",
+"slug": "20261214-tahara-momo"
 },
 {
 "id": "ana_1791625216",
 "name": "篠原梨菜",
 "images": 168,
 "last": "2026/12/13",
-"status": "todo"
+"status": "done",
+"slug": "20261214-shinohara-rina"
 },
 {
 "id": "ana_1791738449",
@@ -146,7 +156,8 @@
 "name": "今井春花",
 "images": 252,
 "last": "2026/12/13",
-"status": "todo"
+"status": "done",
+"slug": "20261213-imai-haruka"
 },
 {
 "id": "ana_1735219457",
