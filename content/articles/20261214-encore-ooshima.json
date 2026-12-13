@@ -680,7 +680,9 @@
    "text": "テスト"
   }
  ],
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/x9ONbE0.jpeg"
+ ],
  "rejectedImages": [],
  "source": {
   "p1": {
@@ -698,5 +700,6 @@
    "大島由香里アナ、ライブに付きものの“儀式”に私見\n\n「これはアンコールなのかな？って感じるし…」\n\n元フジテレビでフリー"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/0382fb2f76c29ff6c882801fb041499be0f3dddb"
+ "newsUrl": "https://news.yahoo.co.jp/articles/0382fb2f76c29ff6c882801fb041499be0f3dddb",
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-12101241-sph-000-2-view.jpg"
 }
