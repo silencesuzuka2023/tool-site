@@ -46,14 +46,17 @@ if (keep.length > MAX) {
 // 体・下着・性的な反応は載せない（実在の人のため）
 if (process.env.GALLERY) {
   const IMG = /h?ttps?:\/\/[^\s"<>]+\.(?:jpe?g|png|gif|webp)/i;
-  const BODY = /巨乳|爆乳|おっぱい|乳|胸|谷間|尻|ケツ|脚|太もも|ふともも|股|下着|パンツ|パンチラ|透け|腋|脇|エロ|ｴﾛ|えろ|抜け|抜い|シコ|ｼｺ|勃|抱きたい|ヤりたい|やりたい|犯|孕|舐め|しゃぶ|ボディ|むちむち|ムチムチ|むっちり|エッチ|えっち|ｴｯﾁ|絶頂|艶顔|ベロ|ちゅー|チュー|キスしたい|嫁にしたい|結婚したい|揉|吸い|匂い|嗅/;
+  const BODY = /巨乳|爆乳|おっぱい|乳|胸|谷間|尻|ケツ|脚|太もも|ふともも|股|下着|パンツ|パンチラ|透け|腋|脇|エロ|ｴﾛ|えろ|抜け|抜い|シコ|ｼｺ|勃|抱きたい|ヤりたい|やりたい|犯|孕|舐め|しゃぶ|ボディ|むちむち|ムチムチ|むっちり|エッチ|えっち|ｴｯﾁ|絶頂|艶顔|ベロ|ちゅー|チュー|キスしたい|嫁にしたい|結婚したい|揉|吸い|匂い|嗅|膨らま|ふくらま|ぺったん|しぼん|デカ|でか過ぎ|たわわ|たまんね|やりて|出すぞ|ワルサー|伸縮|っぱい|かがんで|バイブ|女子校|アイコラ|ｱｲｺﾗ|AIの|コラ画像/;
   const byNo = Object.fromEntries(t.posts.map((p) => [p.no, p]));
-  const imgNos = new Set(picked.filter((no) => IMG.test(byNo[no].text)));
+  const noUrl = (x) => x.replace(/h?ttps?:\/\/\S+/g, '');
+  // 画像レス自体も、添えた文が体・性的なもの（「白いおっぱい」等）なら載せない
+  for (const no of picked) if (IMG.test(byNo[no].text) && BODY.test(noUrl(byNo[no].text))) dropped.push([no, '体・性的な画像レス']);
+  const imgNos = new Set(picked.filter((no) => IMG.test(byNo[no].text) && !BODY.test(noUrl(byNo[no].text))));
   const out = new Set(imgNos);
   for (const no of picked) {
     if (imgNos.has(no)) continue;
     const p = byNo[no];
-    if (BODY.test(p.text)) { dropped.push([no, '体・性的な反応']); continue; }
+    if (BODY.test(noUrl(p.text))) { dropped.push([no, '体・性的な反応']); continue; }
     const anchors = (p.text.match(/>>(\d+)/g) || []).map((x) => Number(x.slice(2)));
     if (anchors.some((a) => imgNos.has(a))) { out.add(no); continue; }
     if (!anchors.length && p.text.length <= 60 && [1, 2, 3].some((d) => imgNos.has(no - d))) out.add(no);
