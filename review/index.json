@@ -1,22 +1,52 @@
 [
  {
   "n": 0,
-  "url": "https://i.imgur.com/AsgWiwp.jpeg",
+  "url": "https://tk.ismcdn.jp/mwimgs/c/3/1200xm/img_c34d71312c15e1868f76158dc84c7132173440.jpg",
   "file": "review/img/0000"
  },
  {
   "n": 1,
-  "url": "https://i.imgur.com/uAd8dkc.jpeg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-42121989-nksports-000-2-view.jpg?exp=10800",
   "file": "review/img/0001"
  },
  {
   "n": 2,
-  "url": "https://i.imgur.com/VqHkDrC.png",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-00000001-mantan-000-1-view.jpg?exp=10800",
   "file": "review/img/0002"
  },
  {
   "n": 3,
-  "url": "https://i.imgur.com/Ou6qvGD.jpeg",
+  "url": "https://www.yomiuri.co.jp/media/2026/12/20261213-GYT1I00123-1.jpg?type=ogp",
   "file": "review/img/0003"
+ },
+ {
+  "n": 4,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000043-isd-000-3-view.jpg?exp=10800",
+  "file": "review/img/0004"
+ },
+ {
+  "n": 5,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-12121036-sph-000-7-view.jpg?exp=10800",
+  "file": "review/img/0005"
+ },
+ {
+  "n": 6,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261209-00000081-sanspo-000-6-view.jpg?exp=10800",
+  "file": "review/img/0006"
+ },
+ {
+  "n": 7,
+  "url": "https://s.yimg.jp/images/news-web/versions/20261211-37055a9/all/images/ogp_default.png",
+  "file": "review/img/0007"
+ },
+ {
+  "n": 8,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-00000013-spnannex-000-7-view.jpg?exp=10800",
+  "file": "review/img/0008"
+ },
+ {
+  "n": 9,
+  "url": "https://encount.press/wp-content/uploads/2026/12/13132419/27a8bf0c572791847e26a183f1715ab3.jpg",
+  "file": "review/img/0009"
  }
 ]
