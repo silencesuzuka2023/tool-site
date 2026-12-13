@@ -4,3 +4,4 @@
 - 2026-12-13: 独自ドメイン fukugyo-zeikin-lab.com を接続。canonical・sitemap.xml・robots.txt を追加。
 - 2026-12-13: A8.netのマネーフォワード・freeeの広告リンクを両ツールのPR枠に掲載。ページ上部に広告表示を追加。
 - 2026-12-13: Google Search Console（ドメインプロパティ）登録、sitemap.xml送信（5ページ検出）。もしもは会員登録のみ。
+- 2026-12-13: 税金ラボを終了し、レコ速（reco-soku.com）に切り替え。5ch使用許諾が下りるまでは近日オープンの表示のみ。

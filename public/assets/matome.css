@@ -16,3 +16,5 @@ h1{font-size:1.35rem;line-height:1.45;margin:.3em 0 .4em}
 .list{list-style:none;padding:0;margin:0}.list li a{display:flex;flex-wrap:wrap;align-items:center;gap:4px;padding:10px 4px;border-bottom:1px solid #eee;text-decoration:none;color:#222}
 .list .t{font-weight:700;flex:1 1 60%}.list .d{font-size:.75rem;color:#888}.empty{color:#999;padding:12px}
 .ft{font-size:.8rem;color:#777;padding:16px 0}.ft a{margin-right:12px}
+.soon{text-align:center;padding:48px 8px}.soon .big{font-size:1.6rem;font-weight:800;margin:0 0 12px}
+.doc h1{font-size:1.3rem}.doc h2{font-size:1.05rem;border-left:4px solid #1a1a1a;padding-left:8px;margin-top:1.6em}

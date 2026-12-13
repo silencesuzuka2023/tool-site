@@ -12,7 +12,7 @@ const linkify = (s) => esc(s)
   .replace(/\n/g, '<br>');
 const fmtDate = (iso) => iso.slice(0, 16).replace('T', ' ');
 
-const files = (await fs.readdir('content/articles')).filter((f) => f.endsWith('.json'));
+const files = (await fs.readdir('content/articles').catch(() => [])).filter((f) => f.endsWith('.json'));
 const arts = (await Promise.all(files.map(async (f) => JSON.parse(await fs.readFile(path.join('content/articles', f), 'utf8')))))
   .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 
@@ -40,7 +40,7 @@ for (const a of arts) {
 <div class="ad" data-slot="5ch-required">［5ちゃんねる指定広告枠］</div>
 <div class="thread">${posts}</div>${src}</article><h2 class="sec">新着記事</h2><ul class="list">${related}</ul>` }));
 }
-await write('', layout({ title: `${SITE.name}｜${SITE.tagline}`, desc: SITE.tagline, canonical: '/', body: `<h2 class="sec">新着記事</h2><ul class="list">${arts.slice(0, 50).map(card).join('')}</ul>` }));
+await write('', layout({ title: `${SITE.name}｜${SITE.tagline}`, desc: SITE.tagline, canonical: '/', body: arts.length ? `<h2 class="sec">新着記事</h2><ul class="list">${arts.slice(0, 50).map(card).join('')}</ul>` : `<div class="soon"><p class="big">レコ速 近日オープン</p><p>5ちゃんねるで盛り上がっているスレッドを、いちばん読みやすくまとめるサイトです。</p><p>アニメ・漫画／ゲーム／パチンコ・スロット／野球／ニュース・話題</p></div>` }));
 for (const c of CATS) {
   const list = arts.filter((a) => a.cat === c.id);
   await write(`c/${c.id}`, layout({ title: `${c.label}｜${SITE.name}`, desc: `${c.label}の記事一覧`, canonical: `/c/${c.id}/`, body: `<h2 class="sec">${esc(c.label)}</h2><ul class="list">${list.map(card).join('') || '<li class="empty">準備中</li>'}</ul>` }));

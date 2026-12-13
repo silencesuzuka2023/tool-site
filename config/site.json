@@ -3,10 +3,31 @@
  "tagline": "5ちゃんねるの盛り上がりスレを、いちばん読みやすく",
  "url": "https://reco-soku.com",
  "categories": [
-  {"id": "anime", "label": "アニメ・漫画", "color": "#d6336c"},
-  {"id": "game", "label": "ゲーム", "color": "#7048e8"},
-  {"id": "slot", "label": "パチンコ・スロット", "color": "#e67700"},
-  {"id": "baseball", "label": "野球", "color": "#2b8a3e"},
-  {"id": "news", "label": "ニュース・話題", "color": "#1971c2"}
- ]
+  {
+   "id": "anime",
+   "label": "アニメ・漫画",
+   "color": "#d6336c"
+  },
+  {
+   "id": "game",
+   "label": "ゲーム",
+   "color": "#7048e8"
+  },
+  {
+   "id": "slot",
+   "label": "パチンコ・スロット",
+   "color": "#e67700"
+  },
+  {
+   "id": "baseball",
+   "label": "野球",
+   "color": "#2b8a3e"
+  },
+  {
+   "id": "news",
+   "label": "ニュース・話題",
+   "color": "#1971c2"
+  }
+ ],
+ "contact": "お問い合わせフォーム（準備中）"
 }
