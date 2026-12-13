@@ -10,6 +10,11 @@
  "res": 552,
  "publishedAt": "2026-12-13T21:50:00+09:00",
  "newsUrl": "https://news.yahoo.co.jp/articles/a9dd1701ec94abc2affd5e787fb3fd0eb59357b7",
+ "approvedImages": [
+  "https://i.imgur.com/AsgWiwp.jpeg",
+  "https://i.imgur.com/uAd8dkc.jpeg"
+ ],
+ "rejectedImages": [],
  "posts": [
   {
    "no": 3,

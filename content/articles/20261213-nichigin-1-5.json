@@ -10,6 +10,11 @@
  "res": 909,
  "publishedAt": "2026-12-13T21:50:00+09:00",
  "newsUrl": "https://topics.smt.docomo.ne.jp/article/fnn/business/fnn-1170544",
+ "approvedImages": [
+  "https://i.imgur.com/VqHkDrC.png",
+  "https://i.imgur.com/Ou6qvGD.jpeg"
+ ],
+ "rejectedImages": [],
  "posts": [
   {
    "no": 2,
