@@ -50,3 +50,5 @@
 ## 禁止
 - レスの本文を変える、要約する、作る
 - 基準に届かないスレを、本数合わせで記事にする
+
+- 手で見つけた画像の多いスレは fetch5ch を `-f inputs[threads]=<URL> -f inputs[cat]=ana` で実行すると data ブランチの threads/ に入る

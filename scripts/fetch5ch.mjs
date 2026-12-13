@@ -66,6 +66,26 @@ function parseThread(html) {
   return { title, posts };
 }
 
+// 指定したスレだけを取る（THREADS="URL,URL" と CAT を渡す。手で見つけた画像の多いスレ用）
+if (process.env.THREADS) {
+  const tdir = path.join(DATA, 'threads');
+  await fs.mkdir(tdir, { recursive: true });
+  for (const url of process.env.THREADS.split(',').map((x) => x.trim()).filter(Boolean)) {
+    const m = url.match(/^(https:\/\/[^/]+)\/test\/read\.cgi\/([^/]+)\/(\d+)/);
+    if (!m) { console.log('NG url', url); continue; }
+    const [, host, bbs, key] = m;
+    const th = parseThread(await get(`${host}/test/read.cgi/${bbs}/${key}/`));
+    const IMG = /https?:\/\/[^\s"<>]+\.(?:jpe?g|png|gif|webp)/gi;
+    const board = (BOARDS.find((b) => b.url.includes(`/${bbs}/`)) || {}).label || bbs;
+    const t = { id: `${bbs}_${key}`, key, bbs, title: th.title, res: th.posts.length, url: `${host}/test/read.cgi/${bbs}/${key}/`, cat: process.env.CAT || 'other', board,
+      images: new Set(th.posts.flatMap((p) => p.text.match(IMG) || [])).size, fetchedAt: new Date().toISOString() };
+    await fs.writeFile(path.join(tdir, `${t.id}.json`), JSON.stringify({ ...t, ...th }, null, 1));
+    console.log('fetched', t.id, t.res, 'images', t.images);
+    await sleep(2000);
+  }
+  process.exit(0);
+}
+
 async function readJson(f, fallback) { try { return JSON.parse(await fs.readFile(f, 'utf8')); } catch { return fallback; } }
 
 // Googleトレンド（日本）の急上昇ワード
@@ -112,7 +132,7 @@ const candidates = all
   .filter((t) => t.res < 1002 && !EXCLUDE.test(t.title) && !published.has(t.id))
   .filter((t) => !((t.cat === 'ana' || REAL.test(t.title)) && BODY.test(t.title)))
   // アナウンサー板は流れがゆっくりで、ほぼ全部が個人ごとの続きスレ。1時間に10レス以上伸びていれば候補にする
-  .filter((t) => ['ana', 'idol', 'nogizaka', 'keyakizaka46', 'morningcoffee', 'idolplus'].includes(t.bbs) ? (t.res >= 50 && (t.growth ?? 0) >= 10) : (t.res >= MIN_RES && t.ikioi >= MIN_IKIOI && (!t.periodic || (t.growth ?? 0) >= 150)))
+  .filter((t) => ['ana', 'idol', 'nogizaka', 'keyakizaka46', 'morningcoffee', 'idolplus'].includes(t.bbs) ? (t.res >= 50 && (t.growth ?? 0) >= 3) : (t.res >= MIN_RES && t.ikioi >= MIN_IKIOI && (!t.periodic || (t.growth ?? 0) >= 150)))
   .map((t) => ({ ...t, score: score(t) }))
   .sort((a, b) => b.score - a.score || b.ikioi - a.ikioi);
 
