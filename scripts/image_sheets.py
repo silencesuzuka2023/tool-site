@@ -34,9 +34,10 @@ for i,u in enumerate(urls):
         index.append({'n':i,'url':u,'error':str(e)})
 json.dump(index,open(out+'/index.json','w'),indent=1)
 files=[x for x in index if 'file' in x]
-for s in range(0,len(files),16):
+PER=30  # 1枚のシートに30枚（6x5）
+for s in range(0,len(files),PER):
     args=['montage']
-    for x in files[s:s+16]: args+=['-label',str(x['n']),x['file']+'[0]']
-    args+=['-tile','4x4','-geometry','260x260+6+6','-pointsize','28',f"{out}/sheet_{s//16:02d}.jpg"]
+    for x in files[s:s+PER]: args+=['-label',str(x['n']),x['file']+'[0]']
+    args+=['-tile','6x5','-geometry','220x220+4+4','-pointsize','24',f"{out}/sheet_{s//PER:02d}.jpg"]
     subprocess.run(args,check=False)
 print(len(urls),'urls',len(files),'downloaded')

@@ -62,7 +62,16 @@ if (process.env.GALLERY) {
     if (!anchors.length && p.text.length <= 60 && [1, 2, 3].some((d) => imgNos.has(no - d))) out.add(no);
   }
   picked = [...out].sort((a, b) => a - b);
-  console.error(`画像レス ${imgNos.size} / 反応込み ${picked.length}`);
+  // 画像が多すぎるスレは、新しい方から MAX_IMAGES 枚（既定60）ぶんの画像レスまでにする
+  const MAXI = Number(process.env.MAX_IMAGES || 60);
+  let n = 0, from = 0;
+  for (const no of [...imgNos].sort((a, b) => b - a)) {
+    n += new Set(byNo[no].text.match(new RegExp(IMG.source, 'gi')) || []).size;
+    from = no;
+    if (n >= MAXI) break;
+  }
+  if (n >= MAXI) picked = picked.filter((no) => no >= from);
+  console.error(`画像レス ${imgNos.size} / 反応込み ${picked.length}（${from}番から）`);
 }
 // 返信が多いレスは強調の候補（編集者が中身を見て色を決める）
 const suggest = picked.filter((no) => (replies[no] || 0) >= 2);
