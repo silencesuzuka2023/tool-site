@@ -26,6 +26,18 @@
   - 芸能人などの容姿・体型・恋愛をあげつらうだけのスレは記事にしない
   - ikioi, res, threadUrl, board, cat は元データから
 - 載せないレス：ops/SELECTION.md の4章（実在の個人への中傷、差別、性的な内容、他サイトへの誘導など）
+- 画像の確認：記事に画像URL（jpg/png/gif/webp）があれば、
+  1. fetch-test に記事を push したあと `gh api -X POST repos/silencesuzuka2023/tool-site/actions/workflows/image-review.yml/dispatches -f ref=main -f 'inputs[branch]=fetch-test'` を実行
+  2. 完了したら data ブランチの `review/sheet_*.jpg` を Read で目視し、`review/index.json` で番号とURLを対応させる
+  3. 表示してよい画像を記事JSONの `approvedImages`、だめな画像を `rejectedImages` に入れる（だめな画像を含むレスは自動で非表示になる）
+  4. 外すのは**次のものだけ**（運営者の方針。これ以外は編集者の好みで外さない）：
+     - 性器・乳首が見える画像、性行為を描いた画像
+     - 18歳未満の人、または子どもに見えるキャラクターを性的に扱った画像
+     - 実在の人の盗撮、テレビ映像などから胸元・下着を切り取ったキャプチャ、流出した私的な画像（本人が公開した水着・グラビア写真は載せてよい）
+     - 死体の写真
+     - 個人情報（住所・電話番号・本名と顔の組み合わせなど）が写った画像
+  確認していない画像は表示されず「［画像］」リンクになる
+  5. サムネ：一覧の左の画像は記事JSONの `thumb`。確認済み画像の1枚目が自動で使われる。画像のないニュース記事は `review/thumbs.json` にあるニュースの代表画像（確認済みのもの）を `thumb` に入れる（Yahoo!の画像URLは末尾の `?exp=数字` を消す。Yahoo!ニュースのロゴだけの画像は使わない）
 - `node scripts/build.mjs` でビルドし、エラーがないことを確認する。
 
 ## 公開と記録

@@ -40,7 +40,10 @@ const files = (await fs.readdir('content/articles').catch(() => [])).filter((f) 
 const arts = (await Promise.all(files.map(async (f) => JSON.parse(await fs.readFile(path.join('content/articles', f), 'utf8')))))
   .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 const threads = arts.filter((a) => a.type === 'thread');
-const hot = [...threads].sort((a, b) => (b.ikioi || 0) - (a.ikioi || 0)).slice(0, 10);
+let views = {};
+try { views = JSON.parse(await fs.readFile('config/popular.json', 'utf8')).views || {}; } catch {}
+const hasViews = Object.keys(views).length > 0;
+const hot = [...threads].sort((a, b) => hasViews ? (views[`/a/${b.slug}/`] || 0) - (views[`/a/${a.slug}/`] || 0) : (b.ikioi || 0) - (a.ikioi || 0)).slice(0, 10);
 
 // 勢いメーター：1日あたりのレス数を5段階で表す
 const heatLevel = (n) => (n >= 3000 ? 5 : n >= 1000 ? 4 : n >= 300 ? 3 : n >= 50 ? 2 : 1);
@@ -49,7 +52,7 @@ const heat = (a) => a.type === 'thread'
   : `<span class="heat orig"><b>特集</b></span>`;
 const chip = (c) => `<a class="chip" href="/c/${c.id}/" style="--c:${c.color}">${esc(c.label)}</a>`;
 
-const thumb = (a) => { const img = (a.approvedImages || [])[0]; const c = cat(a.cat); return img ? `<span class="th"><img src="${img}" alt="" loading="lazy" referrerpolicy="no-referrer"></span>` : `<span class="th th-cat" style="--c:${c.color}">${esc(c.label.replace(/・.*/, ''))}</span>`; };
+const thumb = (a) => { const img = a.thumb || (a.approvedImages || [])[0]; const c = cat(a.cat); return img ? `<span class="th"><img src="${img}" alt="" loading="lazy" referrerpolicy="no-referrer"></span>` : `<span class="th th-cat" style="--c:${c.color}">${esc(c.label.replace(/・.*/, ''))}</span>`; };
 const row = (a) => `<li class="row"><a href="/a/${a.slug}/">${thumb(a)}<span class="rt"><span class="ttl">${esc(a.title)}</span><span class="meta">${jst(a.publishedAt)}<i style="--c:${cat(a.cat).color}">${esc(cat(a.cat).label)}</i></span></span></a></li>`;
 
 const sidebar = () => `<aside class="side">
@@ -97,10 +100,8 @@ for (const a of arts) {
 }
 
 // トップ
-const pick = arts[0];
 const topBody = arts.length
-  ? `<a class="pick" href="/a/${pick.slug}/" style="--c:${cat(pick.cat).color}"><span class="pick-cat">${esc(cat(pick.cat).label)}</span><span class="pick-ttl">${esc(pick.title)}</span></a>
-<section class="list-sec"><h2 class="sec">新着</h2><ul class="list">${arts.slice(1, 60).map(row).join('')}</ul></section>`
+  ? `<section class="list-sec"><h2 class="sec">新着</h2><ul class="list">${arts.slice(0, 80).map(row).join('')}</ul></section>`
   : `<div class="soon"><p class="big">近日オープン</p><p>5ちゃんねるで盛り上がっているスレッドを、いちばん読みやすくまとめるサイトです。</p></div>`;
 await write('', layout({ title: SITE.name, desc: SITE.tagline, canonical: '/', active: 'top', body: topBody }));
 
