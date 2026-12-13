@@ -3,18 +3,18 @@
  "key": "1796975922",
  "bbs": "news4vip",
  "title": "VIPでモンハンワイルズアセンダンスOBT",
- "res": 200,
- "ageHours": 55.6,
- "ikioi": 86,
+ "res": 202,
+ "ageHours": 57.6,
+ "ikioi": 84,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1796975922/",
  "cat": "game",
  "board": "ニュー速VIP",
- "growth": 2,
+ "growth": 1,
  "trend": null,
  "periodic": false,
  "score": 0,
  "images": 2,
- "fetchedAt": "2026-12-13T15:35:03.833Z",
+ "fetchedAt": "2026-12-13T17:34:42.652Z",
  "posts": [
   {
    "no": 1,
@@ -1415,6 +1415,20 @@
    "date": "2026/12/13(日) 23:59:06.299",
    "id": "ZOeO826t0",
    "text": "キャラクリ終わらん"
+  },
+  {
+   "no": 201,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 01:31:38.555",
+   "id": "8hjMC/bV0",
+   "text": "どうせアセダン発売されたらワイルズのキャラ引き継ぐし作る必要なくね？"
+  },
+  {
+   "no": 202,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 02:07:48.292",
+   "id": "bL6E9JUl0",
+   "text": "他の人のキャラ見るの楽しい"
   }
  ]
 }
