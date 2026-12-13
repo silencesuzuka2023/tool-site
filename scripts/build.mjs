@@ -57,7 +57,11 @@ const tagUrl = (t) => `/t/${encodeURIComponent(t)}/`;
 const tagLinks = (a) => (a.tags || []).length ? `<p class="tags">${a.tags.map((t) => `<a href="${tagUrl(t)}">#${esc(t)}</a>`).join('')}</p>` : '';
 const chip = (c) => `<a class="chip" href="/c/${c.id}/" style="--c:${c.color}">${esc(c.label)}</a>`;
 
-const thumb = (a) => { const img = a.thumb || (a.approvedImages || [])[0]; const c = cat(a.cat); return img ? `<span class="th"><img src="${img}" alt="" loading="lazy" referrerpolicy="no-referrer"></span>` : `<span class="th th-cat" style="--c:${c.color}">${esc(c.label.replace(/・.*/, ''))}</span>`; };
+// 一覧のサムネ：記事の写真。写真がない・読み込めないときは、記事の話題を表す短い言葉のタイル（カテゴリ名は出さない）
+const thumbWord = (a) => a.thumbText || (a.tags || [])[0] || a.title.replace(/【[^】]*】/g, '').split(/[、。「」！？!?→←\s　…]/).filter(Boolean)[0]?.slice(0, 10) || '';
+const thumb = (a) => { const img = a.thumb || (a.approvedImages || [])[0]; const c = cat(a.cat); const w = esc(thumbWord(a));
+  return img ? `<span class="th" style="--c:${c.color}" data-w="${w}"><img src="${img}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('th-word');this.remove()"></span>`
+    : `<span class="th th-word" style="--c:${c.color}" data-w="${w}"></span>`; };
 const row = (a) => `<li class="row"><a href="/a/${a.slug}/">${thumb(a)}<span class="rt"><span class="ttl">${esc(a.title)}</span><span class="meta">${jst(a.publishedAt)}<i style="--c:${cat(a.cat).color}">${esc(cat(a.cat).label)}</i></span></span></a></li>`;
 
 const sidebar = () => `<aside class="side">
