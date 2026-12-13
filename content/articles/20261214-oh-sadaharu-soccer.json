@@ -684,5 +684,11 @@
    "他競技の枠を超えて意見交換した初の試み"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/0cb8f8bbf6a2a4b0c06fa53e58da983d8496fcbd"
+ "newsUrl": "https://news.yahoo.co.jp/articles/0cb8f8bbf6a2a4b0c06fa53e58da983d8496fcbd",
+ "approvedImages": [
+  "https://i.imgur.com/e6fT3tl.png",
+  "https://livedoor.blogimg.jp/rock1963roll/imgs/1/9/1982bc18.jpg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-02056756-fullcount-000-1-view.jpg"
 }
