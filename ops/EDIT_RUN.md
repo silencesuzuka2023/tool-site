@@ -2,6 +2,12 @@
 
 定期タスクが1時間ごとにこの手順で動く。取得は GitHub Actions が30分おきに行っている。
 
+
+## 0. 最初にやること（毎回）
+- GitHub の定期実行（30分おきの取得）が動かないことがあるので、毎回まず取得を手動で起動し、終わるのを待ってから data ブランチを読む：
+  `gh api -X POST repos/silencesuzuka2023/tool-site/actions/workflows/fetch5ch.yml/dispatches -f ref=main`
+  `gh api -X POST repos/silencesuzuka2023/tool-site/actions/workflows/popular.yml/dispatches -f ref=main`
+
 ## 準備
 1. silencesuzuka2023/tool-site を push 権限で追加し、クローンする。
 2. `data` ブランチを別フォルダにクローンする（GitHub Actions が毎時更新している取得データ）。
