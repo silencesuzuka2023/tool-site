@@ -75,7 +75,7 @@ if (process.env.THREADS) {
     if (!m) { console.log('NG url', url); continue; }
     const [, host, bbs, key] = m;
     const th = parseThread(await get(`${host}/test/read.cgi/${bbs}/${key}/`));
-    const IMG = /https?:\/\/[^\s"<>]+\.(?:jpe?g|png|gif|webp)/gi;
+    const IMG = /h?ttps?:\/\/[^\s"<>]+\.(?:jpe?g|png|gif|webp)/gi;
     const board = (BOARDS.find((b) => b.url.includes(`/${bbs}/`)) || {}).label || bbs;
     const t = { id: `${bbs}_${key}`, key, bbs, title: th.title, res: th.posts.length, url: `${host}/test/read.cgi/${bbs}/${key}/`, cat: process.env.CAT || 'other', board,
       images: new Set(th.posts.flatMap((p) => p.text.match(IMG) || [])).size, fetchedAt: new Date().toISOString() };
@@ -151,7 +151,7 @@ for (const t of toFetch.slice(0, FETCH_TOP + PER_GAL * 2)) {
   try {
     const th = parseThread(await get(t.url));
     if (!th.posts.length) continue;
-    const IMG = /https?:\/\/[^\s"<>]+\.(?:jpe?g|png|gif|webp)/gi;
+    const IMG = /h?ttps?:\/\/[^\s"<>]+\.(?:jpe?g|png|gif|webp)/gi;
     t.images = new Set(th.posts.flatMap((p) => p.text.match(IMG) || [])).size;
     await fs.writeFile(path.join(tdir, `${t.id}.json`), JSON.stringify({ ...t, fetchedAt: new Date().toISOString(), ...th }, null, 1));
     fetched.push(t.id);
