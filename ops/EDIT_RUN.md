@@ -1,6 +1,6 @@
 # 記事づくりの定期実行手順（レコ速）
 
-定期タスクが3時間ごとにこの手順で動く。
+定期タスクが1時間ごとにこの手順で動く。取得は GitHub Actions が30分おきに行っている。
 
 ## 準備
 1. silencesuzuka2023/tool-site を push 権限で追加し、クローンする。
@@ -12,14 +12,14 @@
 ## 記事を選ぶ
 1. `data/data/candidates.json` を読む（カテゴリ別の候補、点数つき）。`fetched` に入っているスレだけ本文がある。
 2. すでに記事にしたスレ（`content/articles/*.json` の threadUrl、`data/data/published.json`）は除く。
-3. ops/SELECTION.md の基準で、点数の高い順に本文（`data/data/threads/<id>.json`）を読み、「読み物チェック」を通ったものを **最大2本** 選ぶ。通らなければ0本でよい。
+3. ops/SELECTION.md の基準で、点数の高い順に本文（`data/data/threads/<id>.json`）を読み、「読み物チェック」を通ったものは**すべて**記事にする（1回の実行で時間内に終わる目安は最大8本。残りは次の回へ）。通らなければ0本でよい。
    - 各レスに付いているアンカー数（そのレスへの返信の数）を数え、返信が多いレスとその周辺から読むと速い。
 
 ## 記事にする
 - `content/articles/<YYYYMMDD>-<英数字の短い名前>.json` を作る。形式は既存の type: "thread" の記事と同じ。
   - title：スレタイから末尾の `[◯◯★]` を取ったもの
   - lead：何の話か、1〜2文で自分の言葉で書く（スレの書き込みを写さない）
-  - posts：元データの no, name, date, id, text を**そのまま**写し、style（red / blue / green / bold / null）を付ける
+  - posts：まず `node scripts/autopick.mjs <スレのJSON> 150` で載せてよいレスを選び、さらに不適切なものを外す。元データの no, name, date, id, text を**そのまま**写し、要所だけに style（red / blue / green / bold）を付ける（ほかは null）
   - ニュース板は >>1 を載せず、>>1 に書かれたニュースのURLを newsUrl に入れる
   - ikioi, res, threadUrl, board, cat は元データから
 - 載せないレス：ops/SELECTION.md の4章（実在の個人への中傷、差別、性的な内容、他サイトへの誘導など）
@@ -33,5 +33,4 @@
 
 ## 禁止
 - レスの本文を変える、要約する、作る
-- 1回の実行で3本以上作る
 - 基準に届かないスレを、本数合わせで記事にする
