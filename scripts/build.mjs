@@ -10,10 +10,11 @@ const CATS = SITE.categories;
 const OUT = 'public';
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const cat = (id) => CATS.find((c) => c.id === id);
+let APPROVED = new Set();
 const linkify = (s) => esc(s)
-  .replace(/https?:\/\/[^\s<]+/g, (u) => /\.(jpe?g|png|gif|webp)(\?.*)?$/i.test(u)
+  .replace(/https?:\/\/[^\s<]+/g, (u) => /\.(jpe?g|png|gif|webp)(\?.*)?$/i.test(u) && APPROVED.has(u)
     ? `<a class="img" href="${u}" target="_blank" rel="noopener ugc"><img src="${u}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('broken')"></a>`
-    : `<a href="${u}" target="_blank" rel="noopener ugc">${u}</a>`)
+    : /\.(jpe?g|png|gif|webp)(\?.*)?$/i.test(u) ? `<a href="${u}" target="_blank" rel="noopener ugc">［画像］</a>` : `<a href="${u}" target="_blank" rel="noopener ugc">${u}</a>`)
   .replace(/&gt;&gt;(\d+)/g, '<a class="anc" href="#r$1">&gt;&gt;$1</a>')
   .replace(/\n/g, '<br>');
 const jst = (iso) => { const d = new Date(iso); const t = new Date(d.getTime() + 9 * 3600e3); return `${t.getUTCMonth() + 1}/${t.getUTCDate()} ${String(t.getUTCHours()).padStart(2, '0')}:${String(t.getUTCMinutes()).padStart(2, '0')}`; };
@@ -74,6 +75,7 @@ async function write(p, html) { const f = path.join(OUT, p, 'index.html'); await
 
 // 記事ページ
 for (const a of arts) {
+  APPROVED = new Set(a.approvedImages || []);
   const c = cat(a.cat);
   const head = `<div class="art-head"><p class="art-meta">${chip(c)}<time>${jst(a.publishedAt)}</time></p><h1>${esc(a.title)}</h1></div>`;
   let main;
