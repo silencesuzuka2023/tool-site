@@ -3191,5 +3191,11 @@
    "text": "死にましたとか死んだとかより死亡しましたじゃダメなのかな？"
   }
  ],
- "newsUrl": "https://news.yahoo.co.jp/articles/71e725b5c57561d3728a33d2148077e024afdd8e"
+ "newsUrl": "https://news.yahoo.co.jp/articles/71e725b5c57561d3728a33d2148077e024afdd8e",
+ "approvedImages": [
+  "https://i.imgur.com/TNEYf2s.jpeg",
+  "https://i.imgur.com/iZMBTct.jpeg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00000452-oric-000-17-view.jpg"
 }

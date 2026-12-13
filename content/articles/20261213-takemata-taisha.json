@@ -5710,5 +5710,15 @@
    "text": ">>817\n誰と勘違いしているの？"
   }
  ],
- "newsUrl": "https://news.yahoo.co.jp/articles/d9ab9ac0baf9f835cb71c36e1cfb8f646aa5494b"
+ "newsUrl": "https://news.yahoo.co.jp/articles/d9ab9ac0baf9f835cb71c36e1cfb8f646aa5494b",
+ "approvedImages": [
+  "https://i.imgur.com/giZj5ad.jpeg",
+  "https://i.imgur.com/RyWo8mn.jpeg",
+  "https://i.imgur.com/SzDMcL2.jpeg"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/VlS7eC6.jpeg",
+  "https://i.imgur.com/JyWdhXE.jpeg"
+ ],
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00000012-sanspo-000-1-view.jpg"
 }
