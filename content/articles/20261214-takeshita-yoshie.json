@@ -16,6 +16,21 @@
  "ikioi": 0,
  "res": 607,
  "publishedAt": "2026-12-14T07:50:00+09:00",
+ "approvedImages": [
+  "https://pbs.twimg.com/media/BfX-rquCEAAX5Zi.jpg",
+  "http://blog-imgs-58.fc2.com/e/n/t/entamesportss/topimg_38.jpg",
+  "http://stat.ameba.jp/user_images/20100708/00/suuuchong/60/44/j/t02200278_0340043010628722951.jpg",
+  "https://i.imgur.com/RRBQTg8.jpg",
+  "https://i.imgur.com/6MLUfMJ.jpg",
+  "https://i.imgur.com/9wBnnq2.jpg",
+  "https://i.imgur.com/ePKScYz.jpg",
+  "https://i.imgur.com/RjtxYDj.jpg",
+  "https://i.imgur.com/ltv8TyL.jpg",
+  "https://i.imgur.com/ggR6b2K.jpg",
+  "https://i.imgur.com/96xMDsh.jpg"
+ ],
+ "rejectedImages": [],
+ "thumb": "http://blog-imgs-58.fc2.com/e/n/t/entamesportss/topimg_38.jpg",
  "posts": [
   {
    "no": 344,
@@ -29,7 +44,8 @@
    "name": "名無し＠チャチャチャ",
    "date": "2014/02/02(日) 16:41:04.34",
    "id": "tBhLRvH8",
-   "text": "テンちゃんかわいい(^ ^)"
+   "text": "テンちゃんかわいい(^ ^)",
+   "style": "red"
   },
   {
    "no": 346,
@@ -47,26 +63,11 @@
    "text": "気合いで起きたかもね\n\n沖縄暖かいんだろうな・・・東京寒い"
   },
   {
-   "no": 403,
-   "name": "名無し＠チャチャチャ",
-   "date": "2015/04/29(水) 20:39:10.12",
-   "id": "CBu0EoAX",
-   "text": "YUKIに似てる\nhttp://i.ytimg.com/vi/Un0DdA4NGMk/hqdefault.jpg",
-   "style": "red"
-  },
-  {
    "no": 404,
    "name": "名無し＠チャチャチャ",
    "date": "2015/05/07(木) 21:37:49.45",
    "id": "gHQWrrFk",
    "text": "かわいい\nhttp://blog-imgs-58.fc2.com/e/n/t/entamesportss/topimg_38.jpg"
-  },
-  {
-   "no": 406,
-   "name": "名無し＠チャチャチャ",
-   "date": "2015/05/09(土) 11:27:23.78",
-   "id": "jOzKMRxQ",
-   "text": "かわいい\nhttp://www.kushiyoshi.net/blog/img/20110411_4da1fd718640a.jpg"
   },
   {
    "no": 407,
