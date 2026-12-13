@@ -15,7 +15,7 @@ let APPROVED = new Set();
 const fixUrl = (u) => (u.startsWith('ttp') ? 'h' + u : u);
 const IS_IMG = /\.(jpe?g|png|gif|webp)(\?.*)?$/i;
 const linkify = (s) => esc(s)
-  .replace(/h?ttps?:\/\/[^\s<]+/g, (raw) => { const u = fixUrl(raw); return IS_IMG.test(u) && APPROVED.has(u)
+  .replace(/h?ttps?:\/\/(?:(?!h?ttps?:\/\/)[^\s<])+/g, (raw) => { const u = fixUrl(raw); return IS_IMG.test(u) && APPROVED.has(u)
     ? `<a class="img" href="${u}" target="_blank" rel="noopener ugc"><img src="${u}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('broken')"></a>`
     : IS_IMG.test(u) ? `<a href="${u}" target="_blank" rel="noopener ugc">［画像］</a>` : `<a href="${u}" target="_blank" rel="noopener ugc">${raw}</a>`; })
   .replace(/&gt;&gt;(\d+)/g, '<a class="anc" href="#r$1">&gt;&gt;$1</a>')
