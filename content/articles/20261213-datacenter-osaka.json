@@ -2827,9 +2827,9 @@
    "style": null
   }
  ],
- "approvedImages": [],
- "rejectedImages": [
+ "approvedImages": [
   "https://i.imgur.com/Mt8UiX8.jpeg",
   "https://i.imgur.com/eAJlmxO.jpeg"
- ]
+ ],
+ "rejectedImages": []
 }

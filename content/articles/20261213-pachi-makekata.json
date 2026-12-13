@@ -7707,8 +7707,8 @@
  "type": "thread",
  "ikioi": 17,
  "res": 983,
- "approvedImages": [],
- "rejectedImages": [
+ "approvedImages": [
   "https://i.imgur.com/uMHwtF3.jpeg"
- ]
+ ],
+ "rejectedImages": []
 }
