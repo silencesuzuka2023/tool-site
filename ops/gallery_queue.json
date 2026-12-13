@@ -510,48 +510,54 @@
 "name": "上代真希",
 "images": 10,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "使える画像10枚未満（貼られた画像はイベント会場などで本人の写真なし）"
 },
 {
 "id": "sports_1340848381",
 "name": "緒方亜香里",
 "images": 36,
 "last": "2026/12/11",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "使える画像10枚未満（古い画像の多くが取得できず、残りは表やスパム）"
 },
 {
 "id": "skate_1577372933",
 "name": "アレクサンドラ・トゥルソワ",
 "images": 34,
 "last": "2026/11/29",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "画像が未成年当時（2019〜20年）のものばかり"
 },
 {
 "id": "ana_1791629418",
 "name": "井上清華",
 "images": 34,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "使える画像10枚未満（取れない画像・表・無関係な画像を除くと本人の写真6枚）"
 },
 {
 "id": "volley_1479181167",
 "name": "村永奈央",
 "images": 35,
 "last": "2026/11/18",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "使える画像10枚未満（高校時代の写真・荒らしの無関係な画像を除く）"
 },
 {
 "id": "volley_1359571838",
 "name": "竹下佳江",
 "images": 31,
 "last": "2026/10/22",
-"status": "todo",
-"cat": "athlete"
+"status": "done",
+"cat": "athlete",
+"slug": "20261214-takeshita-yoshie"
 },
 {
 "id": "ana_1788260675",
