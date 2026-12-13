@@ -11,11 +11,14 @@ if (!p1) { console.log('>>1 がない'); process.exit(0); }
 const lines = p1.text.replace(/\r/g, '').split('\n');
 const url = (p1.text.match(/https?:\/\/[^\s"<>]+/g) || []).filter((u) => !/\.(jpe?g|png|gif|webp)/i.test(u)).pop() || a.newsUrl || '';
 // 本文：URLや出典名の行を除き、段落を頭から 160〜300字ぶん。文の終わり（。）で切る
-const body = lines.filter((l) => !/https?:\/\//.test(l) && l.trim().length > 4).map((l) => l.trim().replace(/^　+/, ''));
+const body = lines.filter((l) => !/https?:\/\//.test(l) && l.trim().length > 4 && !/^[（(].*(ソース|全文|続き|関連|中略|前スレ).*[）)]$/.test(l.trim())).map((l) => l.trim().replace(/^　+/, ''));
 let text = '';
 for (const para of body) { if (text.length >= 160) break; text += (text ? '\n\n' : '') + para; }
 if (text.length > 300) { const cut = text.slice(0, 300); const k = cut.lastIndexOf('。'); text = k > 80 ? cut.slice(0, k + 1) : cut + '…'; }
-const by = lines.map((l) => l.trim()).filter((l) => l && !/https?:\/\//.test(l) && l.length <= 15).pop() || '';
+// 出典名：URLのすぐ上の短い行（「報知」「産経」など）だけ。かっこ・矢印・日時・「ソース」等を含む行は使わない
+const ui = lines.findIndex((l) => /https?:\/\//.test(l) && !/\.(jpe?g|png|gif|webp)/i.test(l));
+const cand = ui > 0 ? lines.slice(0, ui).map((l) => l.trim()).filter(Boolean).pop() || '' : '';
+const by = cand.length >= 2 && cand.length <= 12 && !/[（）()↓※…:：\/\d]|ソース|全文|続き|関連|中略|前スレ|記事/.test(cand) ? cand : '';
 const title = (a.threadTitle || t.title || '').replace(/\s*\[[^\]]*★\]\s*$/, '').trim();
 const red = (text.match(/「[^」]{4,40}」/) || [])[0];
 const bold = (text.split('。')[0] || '').slice(0, 60);
