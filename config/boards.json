@@ -93,5 +93,30 @@
   "cat": "idol",
   "label": "モ娘（狼）",
   "url": "https://kizuna.5ch.io/morningcoffee/"
+ },
+ {
+  "cat": "athlete",
+  "label": "バレーボール",
+  "url": "https://mao.5ch.io/volley/"
+ },
+ {
+  "cat": "athlete",
+  "label": "スケート",
+  "url": "https://mevius.5ch.io/skate/"
+ },
+ {
+  "cat": "athlete",
+  "label": "陸上競技",
+  "url": "https://medaka.5ch.io/athletics/"
+ },
+ {
+  "cat": "athlete",
+  "label": "体操・新体操",
+  "url": "https://mao.5ch.io/gymnastics/"
+ },
+ {
+  "cat": "athlete",
+  "label": "卓球",
+  "url": "https://mao.5ch.io/pingpong/"
  }
 ]

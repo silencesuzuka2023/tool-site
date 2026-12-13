@@ -39,6 +39,11 @@
    "color": "#F76707"
   },
   {
+   "id": "athlete",
+   "label": "スポーツ選手",
+   "color": "#0CA678"
+  },
+  {
    "id": "other",
    "label": "その他",
    "color": "#495057"
