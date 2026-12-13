@@ -9,6 +9,6 @@
 - 削除依頼が来たら、記事から外すのに加えて R2 の該当ファイルも消す
 
 # 見張りと定期実行（Cloudflare Worker `reco-soku-worker`）
-- GitHub の cron が動かないため、Worker（30分おき）が fetch5ch / image-store / popular / scan-gallery を起動する。コードは worker/index.js
+- GitHub の cron が動かないため、Worker（コードは worker/、main に push すると deploy-worker が自動で反映。必要な鍵：GitHub Secrets の CLOUDFLARE_WORKERS_TOKEN と WORKER_GH_TOKEN）（30分おき）が fetch5ch / image-store / popular / scan-gallery を起動する。コードは worker/index.js
 - 見張り：data ブランチが3時間、記事が4時間更新されない、Actions が続けて失敗 → GitHub に Issue（ラベル heartbeat）を立てる＝運営者にメール。直ると自動で閉じる
 - `https://reco-soku-worker.<アカウント>.workers.dev/check` で今の状態を確認できる

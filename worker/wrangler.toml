@@ -1,0 +1,7 @@
+name = "reco-soku-worker"
+main = "index.js"
+compatibility_date = "2026-12-01"
+
+[triggers]
+# 30分おき（7分と37分）。時刻ごとの仕事の振り分けは index.js
+crons = ["7,37 * * * *"]
