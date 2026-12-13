@@ -1,0 +1,22 @@
+// Cloudflare Web Analytics から過去7日の記事ごとの閲覧数を読み、config/popular.json に書く
+// 必要な環境変数：CF_API_TOKEN（閲覧数を読むだけの鍵）、CF_ACCOUNT_ID
+import fs from 'node:fs/promises';
+const { CF_API_TOKEN, CF_ACCOUNT_ID } = process.env;
+if (!CF_API_TOKEN) { console.log('CF_API_TOKEN がないので何もしない'); process.exit(0); }
+const since = new Date(Date.now() - 7 * 864e5).toISOString();
+const until = new Date().toISOString();
+const query = `query($acc:String!,$f:AccountRumPageloadEventsAdaptiveGroupsFilter_InputObject){viewer{accounts(filter:{accountTag:$acc}){
+  rumPageloadEventsAdaptiveGroups(limit:5000,filter:$f,orderBy:[count_DESC]){count dimensions{requestPath requestHost}}}}}`;
+const variables = { acc: CF_ACCOUNT_ID, f: { AND: [{ datetime_geq: since, datetime_leq: until }, { requestHost_in: ['reco-soku.com', 'www.reco-soku.com', 'fetch-test.fukugyo-zeikin-lab.pages.dev'] }] } };
+const r = await fetch('https://api.cloudflare.com/client/v4/graphql', { method: 'POST', headers: { Authorization: `Bearer ${CF_API_TOKEN}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ query, variables }) });
+const j = await r.json();
+if (j.errors?.length) { console.log(JSON.stringify(j.errors)); process.exit(1); }
+const views = {};
+for (const g of j.data.viewer.accounts[0]?.rumPageloadEventsAdaptiveGroups || []) {
+  const p = decodeURIComponent(g.dimensions.requestPath || '');
+  if (!p.startsWith('/a/')) continue;
+  const key = p.endsWith('/') ? p : p + '/';
+  views[key] = (views[key] || 0) + g.count;
+}
+await fs.writeFile('config/popular.json', JSON.stringify({ at: until, days: 7, views }, null, 1));
+console.log('pages', Object.keys(views).length);
