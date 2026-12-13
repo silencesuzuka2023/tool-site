@@ -3,9 +3,9 @@
  "key": "1796975922",
  "bbs": "news4vip",
  "title": "VIPでモンハンワイルズアセンダンスOBT",
- "res": 205,
- "ageHours": 60.6,
- "ikioi": 81,
+ "res": 206,
+ "ageHours": 61.6,
+ "ikioi": 80,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1796975922/",
  "cat": "game",
  "board": "ニュー速VIP",
@@ -14,7 +14,7 @@
  "periodic": false,
  "score": 0,
  "images": 2,
- "fetchedAt": "2026-12-13T20:34:55.333Z",
+ "fetchedAt": "2026-12-13T21:34:39.861Z",
  "posts": [
   {
    "no": 1,
@@ -1450,6 +1450,13 @@
    "date": "2026/12/14(月) 05:05:05.198",
    "id": "JUOj83oG0",
    "text": "おじいちゃんいつも引き継げるでしょ？"
+  },
+  {
+   "no": 206,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 06:04:06.331",
+   "id": "vlql/Q5c0",
+   "text": "ねむねむ"
   }
  ]
 }

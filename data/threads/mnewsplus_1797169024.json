@@ -3,9 +3,9 @@
  "key": "1797169024",
  "bbs": "mnewsplus",
  "title": "浜辺美波、『豊臣兄弟!』最終回を終え、吉岡里帆らとの集合ショット投稿「ご覧いただきありがとうございました」  [muffin★]",
- "res": 84,
- "ageHours": 6.9,
- "ikioi": 290,
+ "res": 85,
+ "ageHours": 7.9,
+ "ikioi": 257,
  "url": "https://hayabusa9.5ch.io/test/read.cgi/mnewsplus/1797169024/",
  "cat": "anime",
  "board": "芸スポ速報+",
@@ -14,7 +14,7 @@
  "periodic": false,
  "score": 0,
  "images": 31,
- "fetchedAt": "2026-12-13T20:34:41.253Z",
+ "fetchedAt": "2026-12-13T21:34:26.622Z",
  "posts": [
   {
    "no": 1,
@@ -603,6 +603,13 @@
    "date": "2026/12/14(月) 05:17:39.34",
    "id": "MiSCLb5E0",
    "text": "美波忙しいな"
+  },
+  {
+   "no": 85,
+   "name": "名無しさん＠恐縮です",
+   "date": "2026/12/14(月) 06:15:33.78",
+   "id": "yEGGqAnX0",
+   "text": "美しい"
   }
  ]
 }

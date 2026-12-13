@@ -3,18 +3,18 @@
  "key": "1797125438",
  "bbs": "newsplus",
  "title": "【防衛省】問われる私的訓練「黙認」姿勢　実態把握遅く・陸自隊員死亡事件  [蚤の市★]",
- "res": 616,
- "ageHours": 19.1,
- "ikioi": 776,
+ "res": 617,
+ "ageHours": 20.1,
+ "ikioi": 738,
  "url": "https://asahi.5ch.io/test/read.cgi/newsplus/1797125438/",
  "cat": "news",
  "board": "ニュース",
- "growth": 0,
+ "growth": 1,
  "trend": null,
  "periodic": false,
  "score": 2,
  "images": 8,
- "fetchedAt": "2026-12-13T20:36:14.811Z",
+ "fetchedAt": "2026-12-13T21:35:58.514Z",
  "posts": [
   {
    "no": 1,
@@ -4327,6 +4327,13 @@
    "date": "2026/12/14(月) 01:53:49.19",
    "id": "2Wqg0mrW0",
    "text": "自衛隊幹部「拷問死はVIVANTのせいではないか」\nhttps://greta.5ch.io/test/read.cgi/poverty/1797154322/"
+  },
+  {
+   "no": 617,
+   "name": "名無しどんぶらこ",
+   "date": "2026/12/14(月) 05:47:13.91",
+   "id": "t3kygWvP0",
+   "text": "衆院の外務委員会・安全保障委員会、参院の外交防衛委員会で\n\n徹底調査すべき重大事件だよ"
   }
  ]
 }
