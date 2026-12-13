@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { incomeTax, sideJobTax, judgeFiling, marginalRate } from '../assets/js/tax.js';
+import { incomeTax, sideJobTax, judgeFiling, marginalRate } from '../public/assets/js/tax.js';
 
 // 国税庁の速算表で手計算した値と照合
 test('所得税（復興税込み）', () => {
