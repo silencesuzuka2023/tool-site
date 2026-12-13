@@ -168,64 +168,72 @@
 "name": "群馬グリーンウイングス",
 "images": 270,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "スレが荒らされ、事件の容疑者の卒アル・車のナンバー・差別的な書き込みが中心で選手の画像がほとんどない"
 },
 {
 "id": "athletics_1789304980",
 "name": "不破聖衣来",
 "images": 90,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "貼られた画像がほぼすべてAIで作った画像"
 },
 {
 "id": "ana_1791720864",
 "name": "森香澄",
 "images": 130,
 "last": "2026/12/14",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-mori-kasumi"
 },
 {
 "id": "skate_1580477440",
 "name": "坂本花織",
 "images": 62,
 "last": "2026/12/06",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "確認後に使える画像が10枚未満（AI画像・取得できない画像を除くと8枚）"
 },
 {
 "id": "volley_1758298152",
 "name": "山田二千華",
 "images": 222,
 "last": "2026/11/12",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "画像（tadaup）がほぼ取得できず、使える画像が10枚未満"
 },
 {
 "id": "ana_1791573524",
 "name": "宮司愛海",
 "images": 114,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "画像10枚未満"
 },
 {
 "id": "skate_1551789035",
 "name": "紀平梨花",
 "images": 222,
 "last": "2026/11/29",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "貼られた画像の多くがジュニア（18歳未満）時代のもので、反応も容姿中心"
 },
 {
 "id": "sports_1354278722",
 "name": "オグシオ（小椋久美子・潮田玲子）",
 "images": 185,
 "last": "2026/09/16",
-"status": "todo",
-"cat": "athlete"
+"status": "done",
+"cat": "athlete",
+"slug": "20261214-ogushio"
 },
 {
 "id": "ana_1795953461",
