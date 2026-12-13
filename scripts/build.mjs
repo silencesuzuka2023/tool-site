@@ -30,10 +30,10 @@ const heat = (a) => a.type === 'thread'
   : `<span class="heat orig"><b>特集</b></span>`;
 const chip = (c) => `<a class="chip" href="/c/${c.id}/" style="--c:${c.color}">${esc(c.label)}</a>`;
 
-const row = (a) => `<li class="row"><a href="/a/${a.slug}/">${heat(a)}<span class="rt"><span class="ttl">${esc(a.title)}</span><span class="meta"><i style="--c:${cat(a.cat).color}">${esc(cat(a.cat).label)}</i>${jst(a.publishedAt)}${a.type === 'thread' ? `<span class="cnt">${num(a.posts.length)}レス抜粋</span>` : ''}</span></span></a></li>`;
+const row = (a) => `<li class="row"><a href="/a/${a.slug}/"><span class="rt"><span class="ttl">${esc(a.title)}</span><span class="meta"><i style="--c:${cat(a.cat).color}">${esc(cat(a.cat).label)}</i>${jst(a.publishedAt)}</span></span></a></li>`;
 
 const sidebar = () => `<aside class="side">
-<section class="box"><h2>勢いランキング</h2>${hot.length ? `<ol class="rank">${hot.map((a) => `<li><a href="/a/${a.slug}/"><span class="rk-heat">${num(a.ikioi || 0)}</span><span>${esc(a.title)}</span></a></li>`).join('')}</ol>` : '<p class="muted">まとめ記事の公開後に表示します。</p>'}</section>
+<section class="box"><h2>人気のスレ</h2>${hot.length ? `<ol class="rank">${hot.map((a) => `<li><a href="/a/${a.slug}/"><span>${esc(a.title)}</span></a></li>`).join('')}</ol>` : '<p class="muted">まとめ記事の公開後に表示します。</p>'}</section>
 <section class="box"><h2>カテゴリ</h2><ul class="cats">${CATS.map((c) => `<li><a href="/c/${c.id}/" style="--c:${c.color}">${esc(c.label)}<span>${arts.filter((a) => a.cat === c.id).length}</span></a></li>`).join('')}</ul></section>
 <section class="box"><h2>更新情報</h2><p class="muted">新着記事は <a href="/rss.xml">RSS</a> で受け取れます。</p></section>
 </aside>`;
@@ -57,13 +57,13 @@ async function write(p, html) { const f = path.join(OUT, p, 'index.html'); await
 // 記事ページ
 for (const a of arts) {
   const c = cat(a.cat);
-  const head = `<div class="art-head"><p class="art-meta">${chip(c)}<time>${jst(a.publishedAt)}</time></p><h1>${esc(a.title)}</h1>${a.lead ? `<p class="lead">${esc(a.lead)}</p>` : ''}</div>`;
+  const head = `<div class="art-head"><p class="art-meta">${chip(c)}<time>${jst(a.publishedAt)}</time></p><h1>${esc(a.title)}</h1></div>`;
   let main;
   if (a.type === 'thread') {
     const news = a.newsUrl ? `<p class="src">元記事：<a href="${a.newsUrl}" target="_blank" rel="noopener">${esc(a.newsUrl.replace(/^https?:\/\//, '').slice(0, 40))}…</a></p>` : '';
     const src = `<p class="src">引用元：<a href="${a.threadUrl}" target="_blank">${esc(a.title)}</a>（5ちゃんねる ${esc(a.board)}板）</p>`;
     const posts = a.posts.map((p) => `<div class="res" id="r${p.no}"><div class="rh"><span class="no">${p.no}</span><span class="nm">${esc(p.name)}</span><span class="dt">${esc(p.date)}</span><span class="uid">ID:${esc(p.id)}</span></div><div class="rb${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div></div>`).join('\n');
-    main = `${head}<div class="stat">${heat(a)}<span>このスレの勢い。元スレは${num(a.res || a.posts.length)}レスまで伸びた。</span></div>${src}${news}<div class="ad" data-slot="5ch-required">広告</div><div class="thread">${posts}</div>${src}`;
+    main = `${head}${src}${news}<div class="ad" data-slot="5ch-required">広告</div><div class="thread">${posts}</div>${src}`;
   } else {
     const body = a.sections.map((s) => `<h2>${esc(s.h)}</h2>${s.items ? `<ul>${s.items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : ''}${s.text ? `<p>${esc(s.text)}</p>` : ''}`).join('');
     main = `${head}<div class="orig-body">${body}<div class="sources"><h2>情報元</h2><ul>${a.sources.map((s) => `<li><a href="${s.url}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join('')}</ul></div></div>`;
@@ -76,7 +76,7 @@ for (const a of arts) {
 // トップ
 const pick = arts[0];
 const topBody = arts.length
-  ? `<a class="pick" href="/a/${pick.slug}/" style="--c:${cat(pick.cat).color}"><span class="pick-cat">${esc(cat(pick.cat).label)}</span><span class="pick-ttl">${esc(pick.title)}</span>${pick.lead ? `<span class="pick-lead">${esc(pick.lead)}</span>` : ''}</a>
+  ? `<a class="pick" href="/a/${pick.slug}/" style="--c:${cat(pick.cat).color}"><span class="pick-cat">${esc(cat(pick.cat).label)}</span><span class="pick-ttl">${esc(pick.title)}</span></a>
 <section class="list-sec"><h2 class="sec">新着</h2><ul class="list">${arts.slice(1, 60).map(row).join('')}</ul></section>`
   : `<div class="soon"><p class="big">近日オープン</p><p>5ちゃんねるで盛り上がっているスレッドを、いちばん読みやすくまとめるサイトです。</p></div>`;
 await write('', layout({ title: SITE.name, desc: SITE.tagline, canonical: '/', active: 'top', body: topBody }));

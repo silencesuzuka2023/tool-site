@@ -18,8 +18,8 @@
 ## 記事にする
 - `content/articles/<YYYYMMDD>-<英数字の短い名前>.json` を作る。形式は既存の type: "thread" の記事と同じ。
   - title：スレタイから末尾の `[◯◯★]` を取ったもの
-  - lead：何の話か、1〜2文で自分の言葉で書く（スレの書き込みを写さない）
-  - posts：まず `node scripts/autopick.mjs <スレのJSON> 150` で載せてよいレスを選び、さらに不適切なものを外す。元データの no, name, date, id, text を**そのまま**写し、要所だけに style（red / blue / green / bold）を付ける（ほかは null）
+  - lead：何の話か1文（画面には出さない。検索エンジン向けの説明文にだけ使う）
+  - posts：まず `node scripts/autopick.mjs <スレのJSON>`（上限なし） で載せてよいレスを選び、さらに不適切なものを外す。元データの no, name, date, id, text を**そのまま**写し、全体の15〜20%程度に style（red / blue / green / bold）を付ける（ほかは null）
   - ニュース板・芸スポ速報+ は >>1 を載せず、>>1 に書かれたニュースのURLを newsUrl に入れる
   - cat は自動分類をうのみにせず、スレの中身を見て正しいカテゴリに直す（当てはまらなければ other）
   - 歌詞や小説・漫画のセリフを長く書き写したレスは載せない（著作権）
