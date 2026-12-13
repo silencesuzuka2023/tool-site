@@ -5,12 +5,16 @@ import path from 'node:path';
 
 const DATA = process.env.DATA_DIR || 'data';
 const BOARDS = JSON.parse(await fs.readFile(new URL('../config/boards.json', import.meta.url)));
-const FETCH_TOP = Number(process.env.FETCH_TOP || 15);
+const FETCH_TOP = Number(process.env.FETCH_TOP || 20);
 const MIN_RES = 80;
 const MIN_IKIOI = 20;
 // 転載禁止・実況・性的な話題・嫌儲・晒しは取得しない
 const EXCLUDE = /転載禁止|実況|えち|エロ|ｴﾛ|性的|風俗|セックス|おっぱい|巨乳|パンツ|下着|嫌儲|ワッチョイ|IPあり|晒し|JC|JK|ロリ|AV|下半身|わいせつ|痴漢|盗撮|ハメ|ちんこ|まんこ/i;
-const PERIODIC = /総合|part\s*\d+|Part\s*\d+|★\s*\d+|\d+(台目|店目|人目|スレ目)|^\s*\d+\s*$/;
+const PERIODIC = /総合|part\s*\d+|★\s*\d+|\d+(台目|店目|人目|スレ目|杯目|号)|[\s　][0-9０-９]{1,4}\s*$|[＋+]\d+$|せん\b|せん$|アンチスレ|雑談|^\s*\d+\s*$/i;
+// 政治・国際の対立をあおりやすい話題は点を下げる
+const POLITICS = /中国|韓国|北朝鮮|南京|靖国|政権|首相|大統領|自民|立憲|維新|参政|与党|野党|移民|国籍|反日|左翼|右翼|ネトウヨ|パヨク|トランプ|バンス|ゼレンスキー|プーチン/;
+const KW = JSON.parse(await fs.readFile(new URL('../config/keywords.json', import.meta.url)));
+const classify = (title) => Object.keys(KW).find((c) => KW[c].some((k) => title.includes(k))) || null;
 const UA = 'Mozilla/5.0 (compatible; reco-soku-fetcher/1.0; +https://reco-soku.com/about/)';
 const sjis = new TextDecoder('shift_jis');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -79,6 +83,7 @@ const all = [];
 for (const b of BOARDS) {
   try {
     for (const t of parseSubback(await get(b.url + 'subback.html'), b)) {
+      if (t.cat === 'auto') { t.cat = classify(t.title); if (!t.cat) continue; }
       newSnap[t.id] = { res: t.res, at: nowSec };
       const prev = snap[t.id];
       const hours = prev ? Math.max((nowSec - prev.at) / 3600, 0.25) : null;
@@ -97,6 +102,7 @@ const score = (t) => {
   if (t.growth >= 150) s += 3; else if (t.growth >= 50) s += 2;
   if (t.trend) s += 3;
   if (t.ageHours <= 6) s += 1;
+  if (POLITICS.test(t.title)) s -= 3;
   return s;
 };
 const candidates = all
@@ -110,8 +116,9 @@ const tdir = path.join(DATA, 'threads');
 await fs.mkdir(tdir, { recursive: true });
 const fetched = [];
 // カテゴリごとに上位を選ぶ（ニュース板は勢いの桁が違うため）
-const PER_CAT = Number(process.env.PER_CAT || 3);
-const toFetch = [...new Set(BOARDS.map((b) => b.cat))].flatMap((c) => candidates.filter((t) => t.cat === c).slice(0, PER_CAT));
+const CATS_ALL = ['anime', 'game', 'slot', 'baseball', 'news'];
+const PER_CAT = Number(process.env.PER_CAT || 4);
+const toFetch = CATS_ALL.flatMap((c) => candidates.filter((t) => t.cat === c).slice(0, PER_CAT));
 for (const t of toFetch.slice(0, FETCH_TOP)) {
   await sleep(2000);
   try {
@@ -130,5 +137,5 @@ for (const f of await fs.readdir(tdir)) {
 
 await fs.writeFile(snapPath, JSON.stringify(newSnap));
 await fs.writeFile(path.join(DATA, 'trends.json'), JSON.stringify({ at: stamp, words: trends }, null, 1));
-await fs.writeFile(path.join(DATA, 'candidates.json'), JSON.stringify({ at: stamp, fetched, top: [...new Set(BOARDS.map((b) => b.cat))].flatMap((c) => candidates.filter((t) => t.cat === c).slice(0, 10)) }, null, 1));
+await fs.writeFile(path.join(DATA, 'candidates.json'), JSON.stringify({ at: stamp, fetched, top: CATS_ALL.flatMap((c) => candidates.filter((t) => t.cat === c).slice(0, 10)) }, null, 1));
 console.log(`boards ${BOARDS.length}, threads ${all.length}, candidates ${candidates.length}, fetched ${fetched.length}, trends ${trends.length}`);
