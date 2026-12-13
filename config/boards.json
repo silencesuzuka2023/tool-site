@@ -1,0 +1,11 @@
+[
+  {"cat": "anime",  "label": "アニメ・漫画", "url": "https://mao.5ch.io/comicnews/"},
+  {"cat": "anime",  "label": "アニメ",       "url": "https://pug.5ch.io/anime/"},
+  {"cat": "game",   "label": "ゲーム",       "url": "https://lavender.5ch.io/gamenews/"},
+  {"cat": "game",   "label": "家ゲー",       "url": "https://headline.5ch.io/bbygame2/"},
+  {"cat": "slot",   "label": "スロット",     "url": "https://medaka.5ch.io/slot/"},
+  {"cat": "slot",   "label": "パチンコ",     "url": "https://medaka.5ch.io/pachi/"},
+  {"cat": "baseball","label": "野球",        "url": "https://tanuki.5ch.io/livebase/"},
+  {"cat": "baseball","label": "なんJ",       "url": "https://eagle.5ch.io/livejupiter/"},
+  {"cat": "news",   "label": "ニュース",     "url": "https://asahi.5ch.io/newsplus/"}
+]
