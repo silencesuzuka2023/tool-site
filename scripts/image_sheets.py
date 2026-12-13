@@ -10,6 +10,20 @@ for f in sorted(glob.glob(src+'/*.json')):
     for p in a.get('posts',[]):
         for u in re.findall(r'https?://\S+?\.(?:jpe?g|png|gif|webp)',p['text']):
             if u not in done and u not in urls: urls.append(u)
+# ニュース記事の代表画像（og:image）をサムネ候補にする
+thumbs={}
+for f in sorted(glob.glob(src+'/*.json')):
+    a=json.load(open(f,encoding='utf-8'))
+    if a.get('thumb') or a.get('approvedImages') or not a.get('newsUrl'): continue
+    try:
+        req=urllib.request.Request(a['newsUrl'],headers={'User-Agent':'Mozilla/5.0'})
+        html=urllib.request.urlopen(req,timeout=20).read(800_000).decode('utf-8','ignore')
+        m=re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)',html) or re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image',html)
+        if m:
+            thumbs[a['slug']]=m.group(1)
+            if m.group(1) not in urls: urls.append(m.group(1))
+    except Exception as e: print('og NG',a['slug'],e)
+json.dump(thumbs,open(out+'/thumbs.json','w'),indent=1,ensure_ascii=False)
 index=[]
 for i,u in enumerate(urls):
     fn=f"{out}/img/{i:04d}"
