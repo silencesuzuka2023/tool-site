@@ -4,6 +4,7 @@
 
 
 ## 0. 最初にやること（毎回）
+- **すべての記事に一覧用のサムネ（thumb）を必ず入れる**（運営者の指示：一覧の左はカテゴリの色ブロックではなく記事を表す写真）。画像のないスレはニュース元の代表画像（review/thumbs.json）を使う。どちらもないときは、元記事の写真を Chrome 等で探さず、その記事の話題の公式画像（作品・商品の公式サイトの og:image）を image-review で確認してから使う
 - GitHub の定期実行（30分おきの取得）が動かないことがあるので、毎回まず取得を手動で起動し、終わるのを待ってから data ブランチを読む：
   `gh api -X POST repos/silencesuzuka2023/tool-site/actions/workflows/fetch5ch.yml/dispatches -f ref=main`
   `gh api -X POST repos/silencesuzuka2023/tool-site/actions/workflows/popular.yml/dispatches -f ref=main`
