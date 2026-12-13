@@ -3,18 +3,18 @@
  "key": "1797162191",
  "bbs": "comic",
  "title": "【南勝久】ザ・ファブル The Third Secret【ファブル3】65",
- "res": 197,
- "ageHours": 11.8,
+ "res": 198,
+ "ageHours": 11.9,
  "ikioi": 399,
  "url": "https://fate.5ch.io/test/read.cgi/comic/1797162191/",
  "cat": "anime",
  "board": "漫画",
- "growth": 17,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "score": 2,
  "images": 7,
- "fetchedAt": "2026-12-13T23:34:25.576Z",
+ "fetchedAt": "2026-12-13T23:38:21.015Z",
  "posts": [
   {
    "no": 1,
@@ -1394,6 +1394,13 @@
    "date": "2026/12/14(月) 08:32:52.46",
    "id": "Wx/Rays80",
    "text": "そういえば2部の時佐藤っておでこトントンしてたっけ？"
+  },
+  {
+   "no": 198,
+   "name": "名無しんぼ＠お腹いっぱい",
+   "date": "2026/12/14(月) 08:35:40.19",
+   "id": "qEqf4JgA0",
+   "text": "でもまぁ、不殺の縛りがなければサクが撃たれた時点でアキラの圧勝だったんだけどな"
   }
  ]
 }
