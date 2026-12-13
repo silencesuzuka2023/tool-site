@@ -1,0 +1,37 @@
+# 記事づくりの定期実行手順（レコ速）
+
+定期タスクが3時間ごとにこの手順で動く。
+
+## 準備
+1. silencesuzuka2023/tool-site を push 権限で追加し、クローンする。
+2. `data` ブランチを別フォルダにクローンする（GitHub Actions が毎時更新している取得データ）。
+3. 作業ブランチ `fetch-test`（非公開の試作サイト）に切り替える。
+   - 5ch使用許諾が下りるまでは、5ch記事は **fetch-test にだけ** 置く。main には入れない。
+   - 許諾後は ops/LOG.md に「許諾済み」と記録されるので、それ以降は main に入れる。
+
+## 記事を選ぶ
+1. `data/data/candidates.json` を読む（カテゴリ別の候補、点数つき）。`fetched` に入っているスレだけ本文がある。
+2. すでに記事にしたスレ（`content/articles/*.json` の threadUrl、`data/data/published.json`）は除く。
+3. ops/SELECTION.md の基準で、点数の高い順に本文（`data/data/threads/<id>.json`）を読み、「読み物チェック」を通ったものを **最大2本** 選ぶ。通らなければ0本でよい。
+   - 各レスに付いているアンカー数（そのレスへの返信の数）を数え、返信が多いレスとその周辺から読むと速い。
+
+## 記事にする
+- `content/articles/<YYYYMMDD>-<英数字の短い名前>.json` を作る。形式は既存の type: "thread" の記事と同じ。
+  - title：スレタイから末尾の `[◯◯★]` を取ったもの
+  - lead：何の話か、1〜2文で自分の言葉で書く（スレの書き込みを写さない）
+  - posts：元データの no, name, date, id, text を**そのまま**写し、style（red / blue / green / bold / null）を付ける
+  - ニュース板は >>1 を載せず、>>1 に書かれたニュースのURLを newsUrl に入れる
+  - ikioi, res, threadUrl, board, cat は元データから
+- 載せないレス：ops/SELECTION.md の4章（実在の個人への中傷、差別、性的な内容、他サイトへの誘導など）
+- `node scripts/build.mjs` でビルドし、エラーがないことを確認する。
+
+## 公開と記録
+1. fetch-test にコミットして push する（試作サイトに反映。Cloudflareのアクセス制限で運営者だけが見られる）。
+2. `data` ブランチの `data/published.json`（スレIDの配列）に、記事にしたスレIDを追記して push する。
+3. ops/LOG.md（main）に「日時・記事名・カテゴリ」を1行ずつ追記して push する。
+4. 運営者への報告は、1日1回（その日の最初の実行時、日本時間 9時前後）だけ。前日に作った記事の一覧と試作サイトのURLを短く送る。それ以外の回は報告しない。
+
+## 禁止
+- レスの本文を変える、要約する、作る
+- 1回の実行で3本以上作る
+- 基準に届かないスレを、本数合わせで記事にする
