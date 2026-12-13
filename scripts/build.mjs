@@ -49,7 +49,8 @@ const heat = (a) => a.type === 'thread'
   : `<span class="heat orig"><b>特集</b></span>`;
 const chip = (c) => `<a class="chip" href="/c/${c.id}/" style="--c:${c.color}">${esc(c.label)}</a>`;
 
-const row = (a) => `<li class="row"><a href="/a/${a.slug}/"><span class="rt"><span class="ttl">${esc(a.title)}</span><span class="meta"><i style="--c:${cat(a.cat).color}">${esc(cat(a.cat).label)}</i>${jst(a.publishedAt)}</span></span></a></li>`;
+const thumb = (a) => { const img = (a.approvedImages || [])[0]; const c = cat(a.cat); return img ? `<span class="th"><img src="${img}" alt="" loading="lazy" referrerpolicy="no-referrer"></span>` : `<span class="th th-cat" style="--c:${c.color}">${esc(c.label.replace(/・.*/, ''))}</span>`; };
+const row = (a) => `<li class="row"><a href="/a/${a.slug}/">${thumb(a)}<span class="rt"><span class="ttl">${esc(a.title)}</span><span class="meta">${jst(a.publishedAt)}<i style="--c:${cat(a.cat).color}">${esc(cat(a.cat).label)}</i></span></span></a></li>`;
 
 const sidebar = () => `<aside class="side">
 <section class="box"><h2>人気のスレ</h2>${hot.length ? `<ol class="rank">${hot.map((a) => `<li><a href="/a/${a.slug}/"><span>${esc(a.title)}</span></a></li>`).join('')}</ol>` : '<p class="muted">まとめ記事の公開後に表示します。</p>'}</section>
@@ -84,7 +85,7 @@ for (const a of arts) {
     const src = `<p class="src">引用元：<a href="${a.threadUrl}" target="_blank">${esc(a.title)}</a>（5ちゃんねる ${esc(a.board)}板）</p>`;
     const REJECTED = new Set(a.rejectedImages || []);
     const visible = a.posts.filter((p) => ![...REJECTED].some((u) => p.text.includes(u)));
-    const posts = threadOrder(visible).map((p) => `<div class="res${p.depth ? ' rep d' + Math.min(p.depth, 3) : ''}" id="r${p.no}"><div class="rh"><span class="no">${p.no}</span><span class="nm">${esc(p.name)}</span><span class="dt">${esc(p.date)}</span><span class="uid">ID:${esc(p.id)}</span></div><div class="rb${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div></div>`).join('\n');
+    const posts = threadOrder(visible).map((p) => `<div class="res" id="r${p.no}"><div class="rh">${p.no}：<span class="nm">${esc(p.name)}</span> ：${esc(p.date)} ID:${esc(p.id)}</div><div class="rb${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div></div>`).join('\n');
     main = `${head}${src}${news}<div class="ad" data-slot="5ch-required">広告</div><div class="thread">${posts}</div>${src}`;
   } else {
     const body = a.sections.map((s) => `<h2>${esc(s.h)}</h2>${s.items ? `<ul>${s.items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : ''}${s.text ? `<p>${esc(s.text)}</p>` : ''}`).join('');
