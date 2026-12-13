@@ -9,7 +9,7 @@ const FETCH_TOP = Number(process.env.FETCH_TOP || 15);
 const MIN_RES = 80;
 const MIN_IKIOI = 20;
 // 転載禁止・実況・性的な話題・嫌儲・晒しは取得しない
-const EXCLUDE = /転載禁止|実況|えち|エロ|ｴﾛ|性的|風俗|セックス|おっぱい|巨乳|パンツ|下着|嫌儲|ワッチョイ|IPあり|晒し|JC|JK|ロリ/i;
+const EXCLUDE = /転載禁止|実況|えち|エロ|ｴﾛ|性的|風俗|セックス|おっぱい|巨乳|パンツ|下着|嫌儲|ワッチョイ|IPあり|晒し|JC|JK|ロリ|AV|下半身|わいせつ|痴漢|盗撮|ハメ|ちんこ|まんこ/i;
 const PERIODIC = /総合|part\s*\d+|Part\s*\d+|★\s*\d+|\d+(台目|店目|人目|スレ目)|^\s*\d+\s*$/;
 const UA = 'Mozilla/5.0 (compatible; reco-soku-fetcher/1.0; +https://reco-soku.com/about/)';
 const sjis = new TextDecoder('shift_jis');
@@ -68,6 +68,8 @@ try {
   trends = [...xml.matchAll(/<item>[\s\S]*?<title>([\s\S]*?)<\/title>/g)].map((m) => decode(m[1].replace(/<!\[CDATA\[|\]\]>/g, ''))).filter(Boolean);
 } catch (e) { console.log(`NG trends: ${e.message}`); }
 
+// 急上昇ワードを語に分けて照合（例：「モンスターハンターワイルズ アセンダンス…」→「モンスターハンターワイルズ」）
+const trendWords = [...new Set(trends.flatMap((w) => w.split(/[\s　・]+/)).filter((w) => w.length >= 3 && !/^(対|vs|fc|sc|結果|ニュース)$/i.test(w)))];
 const snapPath = path.join(DATA, 'snapshot.json');
 const snap = await readJson(snapPath, {});
 const published = new Set(await readJson(path.join(DATA, 'published.json'), []));
@@ -81,7 +83,7 @@ for (const b of BOARDS) {
       const prev = snap[t.id];
       const hours = prev ? Math.max((nowSec - prev.at) / 3600, 0.25) : null;
       t.growth = prev ? Math.round((t.res - prev.res) / hours) : null; // 1時間あたりの増加
-      t.trend = trends.find((w) => w.length >= 2 && t.title.includes(w)) || null;
+      t.trend = trendWords.find((w) => t.title.includes(w)) || null;
       t.periodic = PERIODIC.test(t.title);
       all.push(t);
     }
@@ -107,7 +109,10 @@ const stamp = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 16).repla
 const tdir = path.join(DATA, 'threads');
 await fs.mkdir(tdir, { recursive: true });
 const fetched = [];
-for (const t of candidates.slice(0, FETCH_TOP)) {
+// カテゴリごとに上位を選ぶ（ニュース板は勢いの桁が違うため）
+const PER_CAT = Number(process.env.PER_CAT || 3);
+const toFetch = [...new Set(BOARDS.map((b) => b.cat))].flatMap((c) => candidates.filter((t) => t.cat === c).slice(0, PER_CAT));
+for (const t of toFetch.slice(0, FETCH_TOP)) {
   await sleep(2000);
   try {
     const th = parseThread(await get(t.url));
@@ -125,5 +130,5 @@ for (const f of await fs.readdir(tdir)) {
 
 await fs.writeFile(snapPath, JSON.stringify(newSnap));
 await fs.writeFile(path.join(DATA, 'trends.json'), JSON.stringify({ at: stamp, words: trends }, null, 1));
-await fs.writeFile(path.join(DATA, 'candidates.json'), JSON.stringify({ at: stamp, fetched, top: candidates.slice(0, 40) }, null, 1));
+await fs.writeFile(path.join(DATA, 'candidates.json'), JSON.stringify({ at: stamp, fetched, top: [...new Set(BOARDS.map((b) => b.cat))].flatMap((c) => candidates.filter((t) => t.cat === c).slice(0, 10)) }, null, 1));
 console.log(`boards ${BOARDS.length}, threads ${all.length}, candidates ${candidates.length}, fetched ${fetched.length}, trends ${trends.length}`);
