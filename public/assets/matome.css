@@ -66,10 +66,14 @@ main{min-width:0}
 .rh{display:flex;flex-wrap:wrap;gap:2px 8px;font-size:.76rem;color:#6D7383}
 .rh .no{font-weight:800;color:var(--ink)}.rh .nm{color:#2F7D32;font-weight:700}
 .rb{font-size:1.06rem;padding:6px 0 0 1.2em;word-break:break-word;line-height:1.8}
-.s-red{color:#E3001B;font-size:1.5rem;font-weight:900;line-height:1.5}
-.s-blue{color:#0047D6;font-weight:800;font-size:1.15rem}
-.s-green{color:#0A8A2A;font-weight:800;font-size:1.15rem}
-.s-bold{font-weight:900;font-size:1.15rem}
+.s-xl{color:#E3001B;font-size:2.05rem;font-weight:900;line-height:1.35;letter-spacing:-.01em}
+.s-red{color:#E3001B;font-size:1.5rem;font-weight:900;line-height:1.45}
+.s-orange{color:#F05A00;font-size:1.28rem;font-weight:900}
+.s-blue{color:#0047D6;font-size:1.18rem;font-weight:800}
+.s-green{color:#0A8A2A;font-size:1.14rem;font-weight:800}
+.s-purple{color:#7A1FC2;font-size:1.18rem;font-weight:800}
+.s-bold{font-size:1.2rem;font-weight:900}
+.s-small{font-size:.86rem;color:#7D8290}
 .anc{text-decoration:none}
 .orig-body h2{font-size:1.1rem;margin:1.6em 0 .5em;padding:6px 10px;background:#F3F4F7;border-left:5px solid var(--brand)}
 .orig-body ul{padding-left:1.3em;margin:.4em 0}

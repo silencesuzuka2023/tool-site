@@ -1,0 +1,58 @@
+// 記事JSONのレスに強調（色・大きさ）を自動で付ける。編集者が手で付けた style は残す。
+// 使い方: node scripts/autostyle.mjs content/articles/xxx.json [目標割合 0.3]
+// 強調の種類（ops/SELECTION.md 5章と同じ）
+//   xl     特大・赤   … スレ最大のオチ・核心（返信が非常に多い）
+//   red    大・赤     … 盛り上がりの中心（返信が多い）
+//   orange 中・橙     … 笑いどころ（草・w・笑で終わる、短いボケ）
+//   blue   中・青     … ツッコミ・反論（アンカー付きの返し）
+//   green  中・緑     … 名言・有益な情報・詳しい解説（長めの説明）
+//   purple 中・紫     … 意外な事実・豆知識・疑問の投げかけ
+//   bold   中・太字   … 目を止めたい一言
+//   small  小・灰     … 小声のぼやき・オチへの前振り（短い独り言）
+import fs from 'node:fs/promises';
+
+const [file, ratioArg] = process.argv.slice(2);
+const RATIO = Number(ratioArg || 0.3);
+const art = JSON.parse(await fs.readFile(file, 'utf8'));
+const posts = art.posts;
+const rep = {};
+for (const p of posts) for (const a of new Set((p.text.match(/>>(\d+)/g) || []).map((x) => Number(x.slice(2))))) rep[a] = (rep[a] || 0) + 1;
+
+const LAUGH = /(草|ｗ|w|笑|ワロ|わろ|ｸｿﾜﾛ|ンゴ|ﾝｺﾞ)\s*$/i;
+const QUESTION = /[?？]\s*$|って(何|なに|なんで)|なんで|なぜ|知らなかった|初めて知った|実は|豆知識/;
+const target = Math.round(posts.length * RATIO);
+let styled = posts.filter((p) => p.style).length;
+let xl = posts.filter((p) => p.style === 'xl').length;
+let red = posts.filter((p) => p.style === 'red').length;
+const XL_MAX = Math.max(2, Math.round(posts.length / 120));
+const RED_MAX = Math.max(5, Math.round(posts.length / 40));
+
+const decide = (p) => {
+  const r = rep[p.no] || 0;
+  const t = p.text.trim();
+  const len = [...t].length;
+  const anchored = />>\d+/.test(t);
+  if (r >= 6 && xl < XL_MAX) { xl++; return 'xl'; }
+  if (r >= 3 && red < RED_MAX) { red++; return 'red'; }
+  if (LAUGH.test(t) && len <= 60) return 'orange';
+  if (len >= 90) return 'green';
+  if (QUESTION.test(t)) return 'purple';
+  if (anchored && len <= 70) return 'blue';
+  if (len <= 14 && !anchored) return r ? 'bold' : 'small';
+  return 'bold';
+};
+
+// 優先順：返信が多い → 笑い・短いボケ → 解説 → そのほか
+const order = [...posts].sort((a, b) => (rep[b.no] || 0) - (rep[a.no] || 0)
+  || Number(LAUGH.test(b.text)) - Number(LAUGH.test(a.text))
+  || [...b.text].length - [...a.text].length);
+for (const p of order) {
+  if (styled >= target) break;
+  if (p.style || !p.text.trim() || /^https?:\/\/\S+$/.test(p.text.trim())) continue;
+  p.style = decide(p);
+  styled++;
+}
+await fs.writeFile(file, JSON.stringify(art, null, 1));
+const count = {};
+for (const p of posts) if (p.style) count[p.style] = (count[p.style] || 0) + 1;
+console.log(`${file}: ${posts.length}レス中 ${styled}（${Math.round((styled / posts.length) * 100)}%）`, JSON.stringify(count));
