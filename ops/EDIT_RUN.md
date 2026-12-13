@@ -7,7 +7,7 @@
 2. `data` ブランチを別フォルダにクローンする（GitHub Actions が毎時更新している取得データ）。
 3. 作業ブランチ `fetch-test`（非公開の試作サイト）に切り替える。
    - 5ch使用許諾が下りるまでは、5ch記事は **fetch-test にだけ** 置く。main には入れない。
-   - 許諾後は ops/LOG.md に「許諾済み」と記録されるので、それ以降は main に入れる。
+   - 許諾後は ops/LOG.md に「許諾済み」と記録されるので、それ以降は main に入れる。その最初の回で、main の type: "original" の記事4本を削除する。
 
 ## 記事を選ぶ
 1. `data/data/candidates.json` を読む（カテゴリ別の候補、点数つき）。`fetched` に入っているスレだけ本文がある。
