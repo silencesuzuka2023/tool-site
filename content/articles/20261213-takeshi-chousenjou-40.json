@@ -1372,6 +1372,14 @@
    "style": null
   },
   {
+   "no": 183,
+   "name": "社説＋で新規スレ立て人募集中",
+   "date": "2026/12/10(木) 13:06:48.16",
+   "id": "F4kOFkEc0",
+   "text": "愛\n人",
+   "style": null
+  },
+  {
    "no": 184,
    "name": "社説＋で新規スレ立て人募集中",
    "date": "2026/12/10(木) 13:07:02.79",
@@ -2828,5 +2836,15 @@
    "style": null
   }
  ],
- "threadTitle": "【ゲーム】『たけしの挑戦状』、発売から40周年　理不尽すぎる謎解きで伝説となったタレントゲーム"
+ "threadTitle": "【ゲーム】『たけしの挑戦状』、発売から40周年　理不尽すぎる謎解きで伝説となったタレントゲーム",
+ "approvedImages": [
+  "https://i.imgur.com/Byo8grv.jpeg",
+  "https://i.imgur.com/XunF9NB.jpg",
+  "https://i.imgur.com/T1fj8DJ.jpg",
+  "https://i.imgur.com/XLubWOX.jpeg",
+  "https://i.imgur.com/g47tOk3.jpeg",
+  "https://i.imgur.com/xZsTLpn.jpeg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00015000-famitsu-000-1-view.jpg"
 }
