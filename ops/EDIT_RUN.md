@@ -19,7 +19,7 @@
 - `content/articles/<YYYYMMDD>-<英数字の短い名前>.json` を作る。形式は既存の type: "thread" の記事と同じ。
   - title：スレタイから末尾の `[◯◯★]` を取ったもの
   - lead：何の話か1文（画面には出さない。検索エンジン向けの説明文にだけ使う）
-  - posts：まず `node scripts/autopick.mjs <スレのJSON>`（上限なし） で載せてよいレスを選び、さらに不適切なものを外す。元データの no, name, date, id, text を**そのまま**写し、全体の15〜20%程度に style（red / blue / green / bold）を付ける（ほかは null）
+  - posts：まず `node scripts/autopick.mjs <スレのJSON>`（上限なし） で載せてよいレスを選び、さらに不適切なものを外す。元データの no, name, date, id, text を**そのまま**写し、中身を読んで核心・オチ・ツッコミ・名言に style を付け、最後に `node scripts/autostyle.mjs <記事JSON> 0.3` で全体の約3割まで補う（強調の種類は ops/SELECTION.md 5章）
   - ニュース板・芸スポ速報+ は >>1 を載せず、>>1 に書かれたニュースのURLを newsUrl に入れる
   - cat は自動分類をうのみにせず、スレの中身を見て正しいカテゴリに直す（当てはまらなければ other）
   - 歌詞や小説・漫画のセリフを長く書き写したレスは載せない（著作権）
