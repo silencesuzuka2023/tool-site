@@ -46,7 +46,7 @@ const layout = ({ title, desc, canonical, body, active, wide }) => `<!DOCTYPE ht
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap&text=${encodeURIComponent('レコ速')}">
 <link rel="stylesheet" href="/assets/matome.css?v=${CSSV}"></head><body>
-<header class="hd"><div class="wrap hd-in"><a class="logo" href="/">レコ速</a><p class="tagline">${esc(SITE.tagline)}</p></div>
+<header class="hd"><div class="wrap hd-in"><a class="logo" href="/">レコ速</a></div>
 <nav class="gnav"><div class="wrap"><a href="/" class="${active === 'top' ? 'on' : ''}">新着</a>${CATS.map((c) => `<a href="/c/${c.id}/" style="--c:${c.color}" class="${active === c.id ? 'on' : ''}">${esc(c.label)}</a>`).join('')}</div></nav></header>
 <div class="wrap grid${wide ? ' wide' : ''}"><main>${body}</main>${sidebar()}</div>
 <footer class="ft"><div class="wrap"><a class="logo small" href="/">レコ速</a><nav><a href="/about/">運営者情報・削除依頼</a><a href="/privacy/">プライバシーポリシー</a><a href="/rss.xml">RSS</a></nav>
@@ -78,7 +78,7 @@ const topBody = arts.length
   ? `<a class="pick" href="/a/${pick.slug}/" style="--c:${cat(pick.cat).color}"><span class="pick-cat">${esc(cat(pick.cat).label)}</span><span class="pick-ttl">${esc(pick.title)}</span>${pick.lead ? `<span class="pick-lead">${esc(pick.lead)}</span>` : ''}</a>
 <section class="list-sec"><h2 class="sec">新着</h2><ul class="list">${arts.slice(1, 60).map(row).join('')}</ul></section>`
   : `<div class="soon"><p class="big">近日オープン</p><p>5ちゃんねるで盛り上がっているスレッドを、いちばん読みやすくまとめるサイトです。</p></div>`;
-await write('', layout({ title: `${SITE.name}｜${SITE.tagline}`, desc: SITE.tagline, canonical: '/', active: 'top', body: topBody }));
+await write('', layout({ title: SITE.name, desc: SITE.tagline, canonical: '/', active: 'top', body: topBody }));
 
 // カテゴリ
 for (const c of CATS) {
