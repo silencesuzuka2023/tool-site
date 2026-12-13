@@ -16,6 +16,7 @@ const NG = [
   /セックス|ちんこ|まんこ|ちんぽ|おっぱい|乳首|勃起|射精|エロ|AV女優|風俗|ヤリ/,
   /http(?!s?:\/\/(?:[a-z0-9-]+\.)?(?:5ch\.io|5ch\.net|i\.imgur\.com|news\.yahoo\.co\.jp))/i,
   /ワッチョイ|IP:|晒し|住所|電話番号/,
+  /閲覧注意|閲覧ちゅうい|グロ|ｸﾞﾛ|死体|事故画像|NSFW/i,
 ];
 const replies = {};
 for (const p of t.posts) for (const a of new Set((p.text.match(/>>(\d+)/g) || []).map((x) => Number(x.slice(2))))) replies[a] = (replies[a] || 0) + 1;
