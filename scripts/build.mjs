@@ -1,6 +1,8 @@
 // content/articles/*.json から静的サイトを public/ に生成する
 // type: "thread"（5chまとめ） / "original"（オリジナル記事）
 import fs from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+const CSSV = createHash('md5').update(await fs.readFile('public/assets/matome.css')).digest('hex').slice(0, 8);
 import path from 'node:path';
 
 const SITE = JSON.parse(await fs.readFile('config/site.json', 'utf8'));
@@ -43,7 +45,7 @@ const layout = ({ title, desc, canonical, body, active, wide }) => `<!DOCTYPE ht
 <link rel="alternate" type="application/rss+xml" title="${esc(SITE.name)}" href="${SITE.url}/rss.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap&text=${encodeURIComponent('レコ速')}">
-<link rel="stylesheet" href="/assets/matome.css"></head><body>
+<link rel="stylesheet" href="/assets/matome.css?v=${CSSV}"></head><body>
 <header class="hd"><div class="wrap hd-in"><a class="logo" href="/">レコ速</a><p class="tagline">${esc(SITE.tagline)}</p></div>
 <nav class="gnav"><div class="wrap"><a href="/" class="${active === 'top' ? 'on' : ''}">新着</a>${CATS.map((c) => `<a href="/c/${c.id}/" style="--c:${c.color}" class="${active === c.id ? 'on' : ''}">${esc(c.label)}</a>`).join('')}</div></nav></header>
 <div class="wrap grid${wide ? ' wide' : ''}"><main>${body}</main>${sidebar()}</div>
