@@ -168,64 +168,72 @@
 "name": "群馬グリーンウイングス",
 "images": 270,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "スレが政治・事件の荒らし投稿で埋まり、選手の画像がない"
 },
 {
 "id": "athletics_1789304980",
 "name": "不破聖衣来",
 "images": 90,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "画像レスが少ない"
 },
 {
 "id": "ana_1791720864",
 "name": "森香澄",
 "images": 130,
 "last": "2026/12/14",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-mori-kasumi"
 },
 {
 "id": "skate_1580477440",
 "name": "坂本花織",
 "images": 62,
 "last": "2026/12/06",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "表示できる画像が9枚（他は画像サイトで消えている）"
 },
 {
 "id": "volley_1758298152",
 "name": "山田二千華",
 "images": 222,
 "last": "2026/11/12",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "表示できる画像が2枚（他は画像サイトで消えている）"
 },
 {
 "id": "ana_1791573524",
 "name": "宮司愛海",
 "images": 114,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "画像10枚未満"
 },
 {
 "id": "skate_1551789035",
 "name": "紀平梨花",
 "images": 222,
 "last": "2026/11/29",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "未成年（ジュニア）時代の画像が中心"
 },
 {
 "id": "sports_1354278722",
 "name": "オグシオ（小椋久美子・潮田玲子）",
 "images": 185,
 "last": "2026/09/16",
-"status": "todo",
-"cat": "athlete"
+"status": "done",
+"cat": "athlete",
+"slug": "20261214-ogushio"
 },
 {
 "id": "ana_1795953461",

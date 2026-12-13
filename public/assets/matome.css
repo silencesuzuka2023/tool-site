@@ -78,8 +78,7 @@ main{min-width:0}
 /* レス内の画像 */
 .rb a.img{display:block;margin:8px 0;max-width:min(100%,520px)}
 .rb a.img img{display:block;max-width:100%;max-height:70vh;height:auto;border-radius:4px;background:#EEF0F4}
-.rb a.img.broken{display:inline-block}.rb a.img.broken img{display:none}
-.rb a.img.broken::after{content:"（画像は削除されています）";font-size:.8rem;color:#9AA0AE;font-weight:400}
+.rb a.img.broken{display:none}
 
 /* サイドバー */
 .side{display:flex;flex-direction:column;gap:12px}
