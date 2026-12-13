@@ -23,6 +23,8 @@ async function get(url) {
 }
 const IMG = /h?ttps?:\/\/[^\s"<>]+?\.(?:jpe?g|png|gif|webp)/gi;
 const MIN = Number(process.env.MIN_IMAGES || 10);
+let prev = [];
+try { prev = JSON.parse(await fs.readFile(path.join(DATA, 'gallery_backlog.json'), 'utf8')).threads || []; } catch {}
 const out = [];
 for (const b of BOARDS) {
   let sub;
@@ -39,8 +41,9 @@ for (const b of BOARDS) {
       const last = dates.length ? `${dates[dates.length - 1][1]} ${dates[dates.length - 1][2]}` : '';
       if (imgs.size >= MIN) out.push({ id: `${b.bbs}_${t.key}`, bbs: b.bbs, cat: b.cat, url: `${b.host}/test/read.cgi/${b.bbs}/${t.key}/`, title: t.title, res: t.res, images: imgs.size, lastPostAt: last, rank });
     } catch (e) { console.log('NG', t.key, e.message); }
-    await sleep(800);
+    await sleep(500);
   }
   console.log(b.bbs, list.length, '→', out.filter((x) => x.bbs === b.bbs).length);
+  prev = [...prev.filter((x) => x.bbs !== b.bbs), ...out.filter((x) => x.bbs === b.bbs)];
+  await fs.writeFile(path.join(DATA, 'gallery_backlog.json'), JSON.stringify({ at: new Date().toISOString(), min: MIN, threads: prev }, null, 1));
 }
-await fs.writeFile(path.join(DATA, 'gallery_backlog.json'), JSON.stringify({ at: new Date().toISOString(), min: MIN, threads: out }, null, 1));
