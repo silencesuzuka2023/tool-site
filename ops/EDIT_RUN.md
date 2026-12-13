@@ -60,7 +60,7 @@
   1. 対象スレを取得：`gh api -X POST repos/silencesuzuka2023/tool-site/actions/workflows/fetch5ch.yml/dispatches -f ref=main -f 'inputs[threads]=URL,URL,...' -f 'inputs[cat]=ana'`（URLは data ブランチ `data/gallery_backlog.json` の id から引く）
   2. `GALLERY=1 node scripts/autopick.mjs data/threads/<id>.json` → 新しい方から約60枚の画像レスと反応
   3. 反応レスを全部読み、体・性的なほのめかし、AI・合成画像とその反応を手で外す（ops/SELECTION.md 3.6）
-  4. 題名：`【画像】◯◯アナ、（スレ民の反応から一言）【過去画像あり】`。tags に人名・局名・番組名。cat は ana。thumb は本人がよく写った1枚
+  4. 題名：`【画像】◯◯アナ、（スレ民の反応から一言）【過去画像あり】`。tags に人名・局名・番組名。cat は ana。thumb は本人がよく写った1枚（グラフ・商品・スクショは不可）
   5. image-review → シートを見て、体や胸元・下着を狙ったキャプチャ、下着姿、AI・合成画像を rejectedImages に。残りを approvedImages に
   6. 画像確認で外した・取れなかった画像しかない画像レスは記事から消す。残った画像が10枚未満なら記事にしない（skip）
   7. 作ったら queue の status を done（slug も記録）。男性だった、画像がほぼ体を狙ったものだった等で作らないときは skip と reason
