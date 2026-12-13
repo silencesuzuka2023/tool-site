@@ -456,48 +456,54 @@
 "name": "東留伽",
 "images": 24,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "画像10枚未満（取得できたのは8枚）"
 },
 {
 "id": "skate_1223543354",
 "name": "佐藤有香",
 "images": 46,
 "last": "2026/11/29",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "古い画像のリンク切れが多く、荒らしのスパム画像を除くと使える画像10枚未満"
 },
 {
 "id": "volley_1353578594",
 "name": "フォレストリーヴズ熊本",
 "images": 42,
 "last": "2026/11/15",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "同じ画像の重複と古いリンクばかりで使える画像10枚未満"
 },
 {
 "id": "ana_1791621077",
 "name": "江藤愛",
 "images": 88,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-eto-ai"
 },
 {
 "id": "skate_1601167030",
 "name": "アリサ・リウ",
 "images": 36,
 "last": "2026/11/29",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "貼られた画像が15〜16歳当時（2020〜21年）のものばかり"
 },
 {
 "id": "volley_1439834708",
 "name": "吉原知子",
 "images": 36,
 "last": "2026/10/16",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "本人の画像10枚未満（中田久美監督の画像と荒らしのスパム画像が中心）"
 },
 {
 "id": "ana_1794950012",
