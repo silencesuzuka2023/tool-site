@@ -3,18 +3,18 @@
  "key": "1796684564",
  "bbs": "news4vip",
  "title": "VIPで原神 -GENSHIN INPACTO-",
- "res": 559,
- "ageHours": 139.5,
+ "res": 560,
+ "ageHours": 140.5,
  "ikioi": 96,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1796684564/",
  "cat": "game",
  "board": "ニュー速VIP",
- "growth": 2,
+ "growth": 1,
  "trend": null,
  "periodic": false,
  "score": 0,
  "images": 133,
- "fetchedAt": "2026-12-13T18:34:44.210Z",
+ "fetchedAt": "2026-12-13T19:34:59.972Z",
  "posts": [
   {
    "no": 1,
@@ -3928,6 +3928,13 @@
    "date": "2026/12/14(月) 03:25:50.877",
    "id": "/22uuD5c0",
    "text": "https://i.imgur.com/r8ciOKP.jpeg"
+  },
+  {
+   "no": 560,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 03:52:00.004",
+   "id": "mCo5G+iw0",
+   "text": "鶴おばの悲しき無精卵メルカリに出した\nいいね3"
   }
  ]
 }

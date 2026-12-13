@@ -3,18 +3,18 @@
  "key": "1797157225",
  "bbs": "news4vip",
  "title": "VIPでウマ娘",
- "res": 209,
- "ageHours": 8.2,
- "ikioi": 610,
+ "res": 213,
+ "ageHours": 9.2,
+ "ikioi": 554,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797157225/",
  "cat": "game",
  "board": "ニュー速VIP",
- "growth": 1,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "score": 2,
  "images": 28,
- "fetchedAt": "2026-12-13T18:34:41.762Z",
+ "fetchedAt": "2026-12-13T19:34:57.604Z",
  "posts": [
   {
    "no": 1,
@@ -1478,6 +1478,34 @@
    "date": "2026/12/14(月) 03:15:34.631",
    "id": "vRdwuk4e0",
    "text": "おきた\nシコって寝る"
+  },
+  {
+   "no": 210,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 04:09:10.431",
+   "id": "AhIYeUdz0",
+   "text": "トレーナーちゃん起きて…"
+  },
+  {
+   "no": 211,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 04:23:00.511",
+   "id": "dIfsOlfI0",
+   "text": "ぬるぽ"
+  },
+  {
+   "no": 212,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 04:24:58.621",
+   "id": "6gvtiPtm0",
+   "text": "ｶﾞｯ"
+  },
+  {
+   "no": 213,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 04:29:42.750",
+   "id": "vNYSt6l50",
+   "text": "朝うんちでた"
   }
  ]
 }
