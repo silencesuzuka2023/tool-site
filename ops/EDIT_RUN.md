@@ -7,7 +7,7 @@
 2. `data` ブランチを別フォルダにクローンする（GitHub Actions が毎時更新している取得データ）。
 3. 作業ブランチ `fetch-test`（非公開の試作サイト）に切り替える。
    - 5ch使用許諾が下りるまでは、5ch記事は **fetch-test にだけ** 置く。main には入れない。
-   - 許諾後は ops/LOG.md に「許諾済み」と記録されるので、それ以降は main に入れる。
+   - 許諾後は ops/LOG.md に「許諾済み」と記録されるので、それ以降は main に入れる。その最初の回で、main の type: "original" の記事4本を削除する。
 
 ## 記事を選ぶ
 1. `data/data/candidates.json` を読む（カテゴリ別の候補、点数つき）。`fetched` に入っているスレだけ本文がある。
@@ -18,9 +18,12 @@
 ## 記事にする
 - `content/articles/<YYYYMMDD>-<英数字の短い名前>.json` を作る。形式は既存の type: "thread" の記事と同じ。
   - title：スレタイから末尾の `[◯◯★]` を取ったもの
-  - lead：何の話か、1〜2文で自分の言葉で書く（スレの書き込みを写さない）
-  - posts：まず `node scripts/autopick.mjs <スレのJSON> 150` で載せてよいレスを選び、さらに不適切なものを外す。元データの no, name, date, id, text を**そのまま**写し、要所だけに style（red / blue / green / bold）を付ける（ほかは null）
-  - ニュース板は >>1 を載せず、>>1 に書かれたニュースのURLを newsUrl に入れる
+  - lead：何の話か1文（画面には出さない。検索エンジン向けの説明文にだけ使う）
+  - posts：まず `node scripts/autopick.mjs <スレのJSON>`（上限なし） で載せてよいレスを選び、さらに不適切なものを外す。元データの no, name, date, id, text を**そのまま**写し、全体の15〜20%程度に style（red / blue / green / bold）を付ける（ほかは null）
+  - ニュース板・芸スポ速報+ は >>1 を載せず、>>1 に書かれたニュースのURLを newsUrl に入れる
+  - cat は自動分類をうのみにせず、スレの中身を見て正しいカテゴリに直す（当てはまらなければ other）
+  - 歌詞や小説・漫画のセリフを長く書き写したレスは載せない（著作権）
+  - 芸能人などの容姿・体型・恋愛をあげつらうだけのスレは記事にしない
   - ikioi, res, threadUrl, board, cat は元データから
 - 載せないレス：ops/SELECTION.md の4章（実在の個人への中傷、差別、性的な内容、他サイトへの誘導など）
 - `node scripts/build.mjs` でビルドし、エラーがないことを確認する。

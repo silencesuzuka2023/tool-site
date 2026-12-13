@@ -4,13 +4,14 @@
 import fs from 'node:fs/promises';
 
 const [file, maxArg] = process.argv.slice(2);
-const MAX = Number(maxArg || 150);
+const MAX = Number(maxArg || 1000);
 const t = JSON.parse(await fs.readFile(file, 'utf8'));
 const isNews = /newsplus|nagaraplus/.test(t.url || '');
 
 // 載せないレス：差別語・攻撃的な言葉・性的な言葉・他サイト誘導
 const NG = [
-  /死ね|しね|殺す|ころす|キチ|ガイジ|池沼|知恵遅れ|馬鹿|バカ|アホ|カス|クズ|ゴミ|ブス|デブ|ハゲ/,
+  // 掲示板どうしの普通の罵り合い（アホ・カス等）は載せる。殺害予告・障害者差別・容姿攻撃は載せない
+  /死ね|氏ね|殺す|ころす|キチガイ|ｷﾁｶﾞｲ|基地外|ガイジ|池沼|知恵遅れ|ブス|デブ|ハゲ/,
   /ブサヨ|パヨ|ネトウヨ|在日|チョン|シナ人|朝鮮人|支那|部落|エタ/,
   /セックス|ちんこ|まんこ|ちんぽ|おっぱい|乳首|勃起|射精|エロ|AV女優|風俗|ヤリ/,
   /http(?!s?:\/\/(?:[a-z0-9-]+\.)?(?:5ch\.io|5ch\.net|i\.imgur\.com|news\.yahoo\.co\.jp))/i,
@@ -35,4 +36,6 @@ if (keep.length > MAX) {
   const score = (no) => (replies[no] || 0) * 3 + (t.posts.find((p) => p.no === no).text.match(/>>\d+/) ? 1 : 0);
   picked = [...keep].sort((a, b) => score(b) - score(a)).slice(0, MAX).sort((a, b) => a - b);
 }
-console.log(JSON.stringify({ picked, count: picked.length, dropped: dropped.length, replies: Object.entries(replies).sort((a, b) => b[1] - a[1]).slice(0, 15), droppedDetail: dropped.slice(0, 40) }, null, 1));
+// 返信が多いレスは強調の候補（編集者が中身を見て色を決める）
+const suggest = picked.filter((no) => (replies[no] || 0) >= 2);
+console.log(JSON.stringify({ picked, suggest, count: picked.length, dropped: dropped.length, replies: Object.entries(replies).sort((a, b) => b[1] - a[1]).slice(0, 15), droppedDetail: dropped.slice(0, 40) }, null, 1));
