@@ -58,6 +58,13 @@ const tagLinks = (a) => (a.tags || []).length ? `<p class="tags">${a.tags.map((t
 const chip = (c) => `<a class="chip" href="/c/${c.id}/" style="--c:${c.color}">${esc(c.label)}</a>`;
 
 // 一覧のサムネ：記事の写真。写真がない・読み込めないときは、記事の話題を表す短い言葉のタイル（カテゴリ名は出さない）
+// ニュースが元のスレ：>>1 の位置に、元記事の題名・要点・全文リンクを灰色の枠で出す
+const markup = (txt, src) => { let h = esc(txt).replace(/\n/g, '<br>');
+  for (const w of src.bold || []) if (w) h = h.split(esc(w)).join(`<b>${esc(w)}</b>`);
+  for (const w of src.red || []) if (w) h = h.split(esc(w)).join(`<b class="sr">${esc(w)}</b>`);
+  return h; };
+const sourceBox = (a, p1) => !a.source ? '' : `<div class="res" id="r1"><div class="rh">1：<span class="nm">${esc(p1?.name || '名無し')}</span> ：${esc(p1?.date || '')}${p1?.id ? ` ID:${esc(p1.id)}` : ''}</div>
+<div class="srcbox"><p class="st">${esc(a.source.title)}</p><p>${markup(a.source.text, a.source)}</p>${a.source.url ? `<p class="sl">全文はこちら<br><a href="${a.source.url}" target="_blank" rel="noopener">${esc(a.source.url)}</a></p>` : ''}</div></div>`;
 const thumbWord = (a) => a.thumbText || (a.tags || [])[0] || a.title.replace(/【[^】]*】/g, '').split(/[、。「」！？!?→←\s　…]/).filter(Boolean)[0]?.slice(0, 10) || '';
 const thumb = (a) => { const img = a.thumb || (a.approvedImages || [])[0]; const c = cat(a.cat); const w = esc(thumbWord(a));
   return img ? `<span class="th" style="--c:${c.color}" data-w="${w}"><img src="${img}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('th-word');this.remove()"></span>`
@@ -93,12 +100,12 @@ for (const a of arts) {
   const head = `<div class="art-head"><p class="art-meta">${chip(c)}<time>${jst(a.publishedAt)}</time></p><h1>${esc(a.title)}</h1>${tagLinks(a)}</div>`;
   let main;
   if (a.type === 'thread') {
-    const news = a.newsUrl ? `<p class="src">元記事：<a href="${a.newsUrl}" target="_blank" rel="noopener">${esc(a.newsUrl.replace(/^https?:\/\//, '').slice(0, 40))}…</a></p>` : '';
+    const news = a.newsUrl && !a.source ? `<p class="src">元記事：<a href="${a.newsUrl}" target="_blank" rel="noopener">${esc(a.newsUrl.replace(/^https?:\/\//, '').slice(0, 40))}…</a></p>` : '';
     const src = `<p class="src">引用元：<a href="${a.threadUrl}" target="_blank">${esc(a.threadTitle || a.title)}</a>（5ちゃんねる ${esc(a.board)}板）</p>`;
     const REJECTED = new Set(a.rejectedImages || []);
-    const visible = a.posts.filter((p) => ![...REJECTED].some((u) => p.text.includes(u)));
+    const visible = a.posts.filter((p) => ![...REJECTED].some((u) => p.text.includes(u)) && !(a.source && p.no === 1));
     const posts = threadOrder(visible).map((p) => `<div class="res" id="r${p.no}"><div class="rh">${p.no}：<span class="nm">${esc(p.name)}</span> ：${esc(p.date)} ID:${esc(p.id)}</div><div class="rb${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div></div>`).join('\n');
-    main = `${head}${src}${news}<div class="ad" data-slot="5ch-required">広告</div><div class="thread">${posts}</div>${src}`;
+    main = `${head}${src}${news}<div class="ad" data-slot="5ch-required">広告</div><div class="thread">${sourceBox(a, a.source?.p1)}${posts}</div>${src}`;
   } else {
     const body = a.sections.map((s) => `<h2>${esc(s.h)}</h2>${s.items ? `<ul>${s.items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : ''}${s.text ? `<p>${esc(s.text)}</p>` : ''}`).join('');
     main = `${head}<div class="orig-body">${body}<div class="sources"><h2>情報元</h2><ul>${a.sources.map((s) => `<li><a href="${s.url}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join('')}</ul></div></div>`;
