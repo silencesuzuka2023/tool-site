@@ -39,6 +39,26 @@ if (keep.length > MAX) {
   const score = (no) => (replies[no] || 0) * 3 + (t.posts.find((p) => p.no === no).text.match(/>>\d+/) ? 1 : 0);
   picked = [...keep].sort((a, b) => score(b) - score(a)).slice(0, MAX).sort((a, b) => a - b);
 }
+// 画像メイン（女子アナ・アイドル）：GALLERY=1 のとき、画像のレスと、その画像への反応だけを残す
+// 反応＝画像レスにアンカーしたレス、または画像レスの直後3レス以内のアンカーなしの短いレス（60字以内）
+// 体・下着・性的な反応は載せない（実在の人のため）
+if (process.env.GALLERY) {
+  const IMG = /https?:\/\/[^\s"<>]+\.(?:jpe?g|png|gif|webp)/i;
+  const BODY = /巨乳|爆乳|おっぱい|乳|胸|谷間|尻|ケツ|脚|太もも|ふともも|股|下着|パンツ|パンチラ|透け|腋|脇|エロ|ｴﾛ|えろ|抜け|抜い|シコ|ｼｺ|勃|抱きたい|ヤりたい|やりたい|犯|孕|舐め|しゃぶ|ボディ|むちむち|ムチムチ|むっちり|エッチ|えっち|ｴｯﾁ/;
+  const byNo = Object.fromEntries(t.posts.map((p) => [p.no, p]));
+  const imgNos = new Set(picked.filter((no) => IMG.test(byNo[no].text)));
+  const out = new Set(imgNos);
+  for (const no of picked) {
+    if (imgNos.has(no)) continue;
+    const p = byNo[no];
+    if (BODY.test(p.text)) { dropped.push([no, '体・性的な反応']); continue; }
+    const anchors = (p.text.match(/>>(\d+)/g) || []).map((x) => Number(x.slice(2)));
+    if (anchors.some((a) => imgNos.has(a))) { out.add(no); continue; }
+    if (!anchors.length && p.text.length <= 60 && [1, 2, 3].some((d) => imgNos.has(no - d))) out.add(no);
+  }
+  picked = [...out].sort((a, b) => a - b);
+  console.error(`画像レス ${imgNos.size} / 反応込み ${picked.length}`);
+}
 // 返信が多いレスは強調の候補（編集者が中身を見て色を決める）
 const suggest = picked.filter((no) => (replies[no] || 0) >= 2);
 console.log(JSON.stringify({ picked, suggest, count: picked.length, dropped: dropped.length, replies: Object.entries(replies).sort((a, b) => b[1] - a[1]).slice(0, 15), droppedDetail: dropped.slice(0, 40) }, null, 1));
