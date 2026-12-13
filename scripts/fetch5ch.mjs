@@ -5,6 +5,9 @@ import path from 'node:path';
 const BOARDS = JSON.parse(await fs.readFile(new URL('../config/boards.json', import.meta.url)));
 const PER_BOARD = Number(process.env.PER_BOARD || 4);
 const MIN_RES = Number(process.env.MIN_RES || 80);
+const MIN_IKIOI = Number(process.env.MIN_IKIOI || 20);
+// 転載禁止の明記・実況スレ・性的な話題・嫌儲などは取得しない
+const EXCLUDE = /転載禁止|実況|えち|エロ|ｴﾛ|性的|風俗|嫌儲|ワッチョイ.*IP|IPあり/;
 const UA = 'Mozilla/5.0 (compatible; matome-fetcher/0.1)';
 const sjis = new TextDecoder('shift_jis');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -21,7 +24,7 @@ const decode = (s) => s
   .replace(/<br\s*\/?>/gi, '\n')
   .replace(/<a [^>]*>(.*?)<\/a>/gi, '$1')
   .replace(/<[^>]+>/g, '')
-  .replace(/&gt;/g, '>').replace(/&lt;/g, '<').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&')
+  .replace(/&gt;/g, '>').replace(/&lt;/g, '<').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&nbsp;/g, ' ').replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n))).replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16))).replace(/&amp;/g, '&')
   .split('\n').map((l) => l.replace(/^ /, '').replace(/ $/, '')).join('\n').trim();
 
 function parseSubback(html, base) {
@@ -57,7 +60,7 @@ const index = [];
 for (const b of BOARDS) {
   try {
     const list = parseSubback(await get(b.url + 'subback.html'), b.url)
-      .filter((t) => t.res >= MIN_RES && t.res < 1002)
+      .filter((t) => t.res >= MIN_RES && t.res < 1002 && t.ikioi >= MIN_IKIOI && !EXCLUDE.test(t.title))
       .sort((x, y) => y.ikioi - x.ikioi)
       .slice(0, PER_BOARD);
     for (const t of list) {
