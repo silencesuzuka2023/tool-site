@@ -564,56 +564,63 @@
 "name": "宇賀神メグ",
 "images": 78,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-ugajin-megu"
 },
 {
 "id": "volley_1444552364",
 "name": "石井美樹",
 "images": 30,
 "last": "2026/11/04",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "スレタイに「転載禁止」がある（SELECTION 1章）"
 },
 {
 "id": "volley_1795905433",
 "name": "東レアローズ滋賀",
 "images": 24,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "選手の画像10枚未満（観客の話題が中心）"
 },
 {
 "id": "ana_1710411794",
 "name": "滝川クリステル",
 "images": 18,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "画像レスが少なく、成人向けの画像とあだ名の書き込みを除くと使える画像10枚未満"
 },
 {
 "id": "skate_1663337116",
 "name": "三原舞依",
 "images": 24,
 "last": "2026/11/29",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "自動投稿の荒らしが中心で、使える画像10枚未満"
 },
 {
 "id": "volley_1251083155",
 "name": "谷口雅美",
 "images": 25,
 "last": "2026/10/23",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "古いリンク切れ画像と荒らしの書き込みが中心で、使える画像10枚未満"
 },
 {
 "id": "ana_1791694332",
 "name": "瀧口麻衣",
 "images": 2002,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-takiguchi-mai"
 },
 {
 "id": "volley_1464450003",
@@ -636,32 +643,36 @@
 "name": "森山みなみ",
 "images": 317,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-moriyama-minami"
 },
 {
 "id": "volley_1507055118",
 "name": "小幡真子",
 "images": 24,
 "last": "2026/10/23",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "荒らしが貼った政治・一般人・グロ画像ばかりで、本人の画像10枚未満"
 },
 {
 "id": "skate_1672131990",
 "name": "渡辺倫果",
 "images": 22,
 "last": "2026/11/29",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "自動投稿の荒らしが中心で、使える画像10枚未満"
 },
 {
 "id": "ana_1701684450",
 "name": "堂真理子",
 "images": 146,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-dou-mariko"
 },
 {
 "id": "sports_1486737934",
@@ -684,8 +695,9 @@
 "name": "並木万里菜",
 "images": 82,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-namiki-marina"
 },
 {
 "id": "volley_1676839656",
