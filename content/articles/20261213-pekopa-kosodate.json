@@ -11,7 +11,9 @@
  "publishedAt": "2026-12-13T23:59:00+09:00",
  "newsUrl": "https://news.yahoo.co.jp/articles/9e9f0bf3fcc81d5c45a23ca62ab5daf577fa467c",
  "threadTitle": "ぺこぱ松陰寺太勇「子育ては楽しい。大変ってアナウンスは絶対しないほうがいい」フジ女性アナが漏らした育児不安への反論が波紋",
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/6bUqHfk.jpeg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -5774,5 +5776,6 @@
    "text": "自衛隊は楽しい。大変ってアナウンスは絶対しないほうがいい\nって言ってくれないかな",
    "style": "xl"
   }
- ]
+ ],
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000038-jisin-000-6-view.jpg"
 }
