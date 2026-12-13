@@ -24,22 +24,26 @@ const target = Math.round(posts.length * RATIO);
 let styled = posts.filter((p) => p.style).length;
 let xl = posts.filter((p) => p.style === 'xl').length;
 let red = posts.filter((p) => p.style === 'red').length;
-const XL_MAX = Math.max(2, Math.round(posts.length / 120));
-const RED_MAX = Math.max(5, Math.round(posts.length / 40));
+const XL_MAX = Math.max(2, Math.round(posts.length / 100));
+const RED_MAX = Math.max(8, Math.round(posts.length / 25));
+const GREEN_MAX = Math.round(target * 0.25);
+let green = posts.filter((p) => p.style === 'green').length;
+let boldToggle = 0;
 
 const decide = (p) => {
   const r = rep[p.no] || 0;
   const t = p.text.trim();
   const len = [...t].length;
   const anchored = />>\d+/.test(t);
-  if (r >= 6 && xl < XL_MAX) { xl++; return 'xl'; }
-  if (r >= 3 && red < RED_MAX) { red++; return 'red'; }
+  if (r >= 4 && xl < XL_MAX) { xl++; return 'xl'; }
+  if (r >= 2 && red < RED_MAX) { red++; return 'red'; }
   if (LAUGH.test(t) && len <= 60) return 'orange';
-  if (len >= 90) return 'green';
+  if (len >= 90 && green < GREEN_MAX) { green++; return 'green'; }
   if (QUESTION.test(t)) return 'purple';
   if (anchored && len <= 70) return 'blue';
   if (len <= 14 && !anchored) return r ? 'bold' : 'small';
-  return 'bold';
+  boldToggle++;
+  return boldToggle % 3 === 0 ? 'red' : 'bold';
 };
 
 // 優先順：返信が多い → 笑い・短いボケ → 解説 → そのほか
