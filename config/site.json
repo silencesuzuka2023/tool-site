@@ -6,27 +6,27 @@
   {
    "id": "anime",
    "label": "アニメ・漫画",
-   "color": "#d6336c"
+   "color": "#C2255C"
   },
   {
    "id": "game",
    "label": "ゲーム",
-   "color": "#7048e8"
+   "color": "#5F3DC4"
   },
   {
    "id": "slot",
    "label": "パチンコ・スロット",
-   "color": "#e67700"
+   "color": "#D9480F"
   },
   {
    "id": "baseball",
    "label": "野球",
-   "color": "#2b8a3e"
+   "color": "#2B8A3E"
   },
   {
    "id": "news",
    "label": "ニュース・話題",
-   "color": "#1971c2"
+   "color": "#1864AB"
   }
  ],
  "contact": "お問い合わせフォーム（準備中）"

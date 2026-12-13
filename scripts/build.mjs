@@ -1,51 +1,91 @@
 // content/articles/*.json から静的サイトを public/ に生成する
+// type: "thread"（5chまとめ） / "original"（オリジナル記事）
 import fs from 'node:fs/promises';
 import path from 'node:path';
 
 const SITE = JSON.parse(await fs.readFile('config/site.json', 'utf8'));
 const CATS = SITE.categories;
 const OUT = 'public';
-const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const cat = (id) => CATS.find((c) => c.id === id);
 const linkify = (s) => esc(s)
-  .replace(/https?:\/\/[^\s<]+/g, (u) => `<a href="${u}" target="_blank" rel="noopener ugc">${/\.(jpe?g|png|gif|webp)$/i.test(u) ? '［画像］' : u}</a>`)
+  .replace(/https?:\/\/[^\s<]+/g, (u) => `<a href="${u}" target="_blank" rel="noopener ugc">${/\.(jpe?g|png|gif|webp)$/i.test(u) ? '［画像を開く］' : u}</a>`)
   .replace(/&gt;&gt;(\d+)/g, '<a class="anc" href="#r$1">&gt;&gt;$1</a>')
   .replace(/\n/g, '<br>');
-const fmtDate = (iso) => iso.slice(0, 16).replace('T', ' ');
+const jst = (iso) => { const d = new Date(iso); const t = new Date(d.getTime() + 9 * 3600e3); return `${t.getUTCMonth() + 1}/${t.getUTCDate()} ${String(t.getUTCHours()).padStart(2, '0')}:${String(t.getUTCMinutes()).padStart(2, '0')}`; };
+const num = (n) => Number(n).toLocaleString('ja-JP');
 
 const files = (await fs.readdir('content/articles').catch(() => [])).filter((f) => f.endsWith('.json'));
 const arts = (await Promise.all(files.map(async (f) => JSON.parse(await fs.readFile(path.join('content/articles', f), 'utf8')))))
   .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+const threads = arts.filter((a) => a.type === 'thread');
+const hot = [...threads].sort((a, b) => (b.ikioi || 0) - (a.ikioi || 0)).slice(0, 10);
 
-const layout = ({ title, desc, canonical, body }) => `<!DOCTYPE html>
+// 勢いメーター：1日あたりのレス数を5段階で表す
+const heatLevel = (n) => (n >= 3000 ? 5 : n >= 1000 ? 4 : n >= 300 ? 3 : n >= 50 ? 2 : 1);
+const heat = (a) => a.type === 'thread'
+  ? `<span class="heat h${heatLevel(a.ikioi || 0)}" title="1日あたりのレス数"><b>${num(a.ikioi || 0)}</b><small>レス/日</small></span>`
+  : `<span class="heat orig"><b>特集</b></span>`;
+const chip = (c) => `<a class="chip" href="/c/${c.id}/" style="--c:${c.color}">${esc(c.label)}</a>`;
+
+const row = (a) => `<li class="row"><a href="/a/${a.slug}/">${heat(a)}<span class="rt"><span class="ttl">${esc(a.title)}</span><span class="meta"><i style="--c:${cat(a.cat).color}">${esc(cat(a.cat).label)}</i>${jst(a.publishedAt)}${a.type === 'thread' ? `<span class="cnt">${num(a.posts.length)}レス抜粋</span>` : ''}</span></span></a></li>`;
+
+const sidebar = () => `<aside class="side">
+<section class="box"><h2>勢いランキング</h2>${hot.length ? `<ol class="rank">${hot.map((a) => `<li><a href="/a/${a.slug}/"><span class="rk-heat">${num(a.ikioi || 0)}</span><span>${esc(a.title)}</span></a></li>`).join('')}</ol>` : '<p class="muted">まとめ記事の公開後に表示します。</p>'}</section>
+<section class="box"><h2>カテゴリ</h2><ul class="cats">${CATS.map((c) => `<li><a href="/c/${c.id}/" style="--c:${c.color}">${esc(c.label)}<span>${arts.filter((a) => a.cat === c.id).length}</span></a></li>`).join('')}</ul></section>
+<section class="box"><h2>更新情報</h2><p class="muted">新着記事は <a href="/rss.xml">RSS</a> で受け取れます。</p></section>
+</aside>`;
+
+const layout = ({ title, desc, canonical, body, active, wide }) => `<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${SITE.url}${canonical}">
+<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="website"><meta name="theme-color" content="#23308C">
 <link rel="alternate" type="application/rss+xml" title="${esc(SITE.name)}" href="${SITE.url}/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap&text=${encodeURIComponent('レコ速')}">
 <link rel="stylesheet" href="/assets/matome.css"></head><body>
-<header class="hd"><div class="in"><a class="logo" href="/">${esc(SITE.name)}</a><nav>${CATS.map((c) => `<a href="/c/${c.id}/">${esc(c.label)}</a>`).join('')}</nav></div></header>
-<main class="in">${body}</main>
-<footer class="ft"><div class="in"><a href="/about/">運営者情報・お問い合わせ</a><a href="/privacy/">プライバシーポリシー</a><a href="/rss.xml">RSS</a>
-<p>当サイトは5ちゃんねるの使用許諾を得て書き込みを転載しています。当サイトはアフィリエイト広告を利用しています。</p></div></footer></body></html>`;
-
-const card = (a) => { const c = CATS.find((x) => x.id === a.cat); return `<li><a href="/a/${a.slug}/"><span class="tag" style="background:${c.color}">${esc(c.label)}</span><span class="t">${esc(a.title)}</span><span class="d">${fmtDate(a.publishedAt)}</span></a></li>`; };
+<header class="hd"><div class="wrap hd-in"><a class="logo" href="/">レコ速</a><p class="tagline">${esc(SITE.tagline)}</p></div>
+<nav class="gnav"><div class="wrap"><a href="/" class="${active === 'top' ? 'on' : ''}">新着</a>${CATS.map((c) => `<a href="/c/${c.id}/" style="--c:${c.color}" class="${active === c.id ? 'on' : ''}">${esc(c.label)}</a>`).join('')}</div></nav></header>
+<div class="wrap grid${wide ? ' wide' : ''}"><main>${body}</main>${sidebar()}</div>
+<footer class="ft"><div class="wrap"><a class="logo small" href="/">レコ速</a><nav><a href="/about/">運営者情報・削除依頼</a><a href="/privacy/">プライバシーポリシー</a><a href="/rss.xml">RSS</a></nav>
+<p>まとめ記事は5ちゃんねるの使用許諾を得て、書き込みを改変せずに転載しています。当サイトはアフィリエイト広告を利用しています。</p></div></footer></body></html>`;
 
 async function write(p, html) { const f = path.join(OUT, p, 'index.html'); await fs.mkdir(path.dirname(f), { recursive: true }); await fs.writeFile(f, html); }
 
+// 記事ページ
 for (const a of arts) {
-  const c = CATS.find((x) => x.id === a.cat);
-  const posts = a.posts.map((p) => `<div class="res" id="r${p.no}"><div class="rh">${p.no}: <span class="nm">${esc(p.name)}</span> ${esc(p.date)} ID:${esc(p.id)}</div><div class="rb${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div></div>`).join('\n');
-  const src = `<p class="src">引用元：<a href="${a.threadUrl}" target="_blank">${esc(a.title)}</a>（5ちゃんねる ${esc(a.board)}板）</p>`;
-  const related = arts.filter((x) => x.slug !== a.slug).slice(0, 8).map(card).join('');
-  await write(`a/${a.slug}`, layout({ title: `${a.title}｜${SITE.name}`, desc: a.lead, canonical: `/a/${a.slug}/`, body:
-    `<article><p class="cat"><a href="/c/${c.id}/" class="tag" style="background:${c.color}">${esc(c.label)}</a> ${fmtDate(a.publishedAt)}</p><h1>${esc(a.title)}</h1>${src}
-<div class="ad" data-slot="5ch-required">［5ちゃんねる指定広告枠］</div>
-<div class="thread">${posts}</div>${src}</article><h2 class="sec">新着記事</h2><ul class="list">${related}</ul>` }));
+  const c = cat(a.cat);
+  const head = `<div class="art-head"><p class="art-meta">${chip(c)}<time>${jst(a.publishedAt)}</time></p><h1>${esc(a.title)}</h1>${a.lead ? `<p class="lead">${esc(a.lead)}</p>` : ''}</div>`;
+  let main;
+  if (a.type === 'thread') {
+    const src = `<p class="src">引用元：<a href="${a.threadUrl}" target="_blank">${esc(a.title)}</a>（5ちゃんねる ${esc(a.board)}板）</p>`;
+    const posts = a.posts.map((p) => `<div class="res" id="r${p.no}"><div class="rh"><span class="no">${p.no}</span><span class="nm">${esc(p.name)}</span><span class="dt">${esc(p.date)}</span><span class="uid">ID:${esc(p.id)}</span></div><div class="rb${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div></div>`).join('\n');
+    main = `${head}<div class="stat">${heat(a)}<span>このスレの勢い。元スレは${num(a.res || a.posts.length)}レスまで伸びた。</span></div>${src}<div class="ad" data-slot="5ch-required">広告</div><div class="thread">${posts}</div>${src}`;
+  } else {
+    const body = a.sections.map((s) => `<h2>${esc(s.h)}</h2>${s.items ? `<ul>${s.items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : ''}${s.text ? `<p>${esc(s.text)}</p>` : ''}`).join('');
+    main = `${head}<div class="orig-body">${body}<div class="sources"><h2>情報元</h2><ul>${a.sources.map((s) => `<li><a href="${s.url}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join('')}</ul></div></div>`;
+  }
+  const more = arts.filter((x) => x.slug !== a.slug).slice(0, 8);
+  await write(`a/${a.slug}`, layout({ title: `${a.title}｜${SITE.name}`, desc: a.lead || a.title, canonical: `/a/${a.slug}/`, active: a.cat,
+    body: `<article class="art">${main}</article>${more.length ? `<section class="list-sec"><h2 class="sec">次に読む</h2><ul class="list">${more.map(row).join('')}</ul></section>` : ''}` }));
 }
-await write('', layout({ title: `${SITE.name}｜${SITE.tagline}`, desc: SITE.tagline, canonical: '/', body: arts.length ? `<h2 class="sec">新着記事</h2><ul class="list">${arts.slice(0, 50).map(card).join('')}</ul>` : `<div class="soon"><p class="big">レコ速 近日オープン</p><p>5ちゃんねるで盛り上がっているスレッドを、いちばん読みやすくまとめるサイトです。</p><p>アニメ・漫画／ゲーム／パチンコ・スロット／野球／ニュース・話題</p></div>` }));
+
+// トップ
+const pick = arts[0];
+const topBody = arts.length
+  ? `<a class="pick" href="/a/${pick.slug}/" style="--c:${cat(pick.cat).color}"><span class="pick-cat">${esc(cat(pick.cat).label)}</span><span class="pick-ttl">${esc(pick.title)}</span>${pick.lead ? `<span class="pick-lead">${esc(pick.lead)}</span>` : ''}</a>
+<section class="list-sec"><h2 class="sec">新着</h2><ul class="list">${arts.slice(1, 60).map(row).join('')}</ul></section>`
+  : `<div class="soon"><p class="big">近日オープン</p><p>5ちゃんねるで盛り上がっているスレッドを、いちばん読みやすくまとめるサイトです。</p></div>`;
+await write('', layout({ title: `${SITE.name}｜${SITE.tagline}`, desc: SITE.tagline, canonical: '/', active: 'top', body: topBody }));
+
+// カテゴリ
 for (const c of CATS) {
   const list = arts.filter((a) => a.cat === c.id);
-  await write(`c/${c.id}`, layout({ title: `${c.label}｜${SITE.name}`, desc: `${c.label}の記事一覧`, canonical: `/c/${c.id}/`, body: `<h2 class="sec">${esc(c.label)}</h2><ul class="list">${list.map(card).join('') || '<li class="empty">準備中</li>'}</ul>` }));
+  await write(`c/${c.id}`, layout({ title: `${c.label}｜${SITE.name}`, desc: `${c.label}の記事一覧`, canonical: `/c/${c.id}/`, active: c.id,
+    body: `<h1 class="cat-h" style="--c:${c.color}">${esc(c.label)}</h1><ul class="list">${list.map(row).join('') || '<li class="empty">このカテゴリの記事はまだありません。新着からほかの記事を読めます。</li>'}</ul>` }));
 }
-const rss = `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>${esc(SITE.name)}</title><link>${SITE.url}/</link><description>${esc(SITE.tagline)}</description>${arts.slice(0, 30).map((a) => `<item><title>${esc(a.title)}</title><link>${SITE.url}/a/${a.slug}/</link><guid>${SITE.url}/a/${a.slug}/</guid><pubDate>${new Date(a.publishedAt).toUTCString()}</pubDate><category>${esc(CATS.find((c) => c.id === a.cat).label)}</category></item>`).join('')}</channel></rss>`;
+
+const rss = `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>${esc(SITE.name)}</title><link>${SITE.url}/</link><description>${esc(SITE.tagline)}</description>${arts.slice(0, 30).map((a) => `<item><title>${esc(a.title)}</title><link>${SITE.url}/a/${a.slug}/</link><guid>${SITE.url}/a/${a.slug}/</guid><pubDate>${new Date(a.publishedAt).toUTCString()}</pubDate><category>${esc(cat(a.cat).label)}</category></item>`).join('')}</channel></rss>`;
 await fs.writeFile(path.join(OUT, 'rss.xml'), rss);
 await fs.writeFile(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['/', ...CATS.map((c) => `/c/${c.id}/`), ...arts.map((a) => `/a/${a.slug}/`)].map((u) => `<url><loc>${SITE.url}${u}</loc></url>`).join('')}</urlset>`);
-console.log(`built ${arts.length} articles`);
+console.log(`built ${arts.length} articles (${threads.length} threads)`);
