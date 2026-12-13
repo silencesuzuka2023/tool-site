@@ -348,48 +348,54 @@
 "name": "増田紗織",
 "images": 46,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-masuda-saori"
 },
 {
 "id": "volley_1722745291",
 "name": "リガーレ仙台",
 "images": 72,
 "last": "2026/12/02",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "荒らしが貼った一般人・政治の画像ばかりで使える画像10枚未満"
 },
 {
 "id": "volley_1394197124",
 "name": "大林素子",
 "images": 68,
 "last": "2026/11/20",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "古いリンク切れ画像と紅白の視聴率表、bot の画像ばかりで本人の画像10枚未満"
 },
 {
 "id": "ana_1793036282",
 "name": "吉村恵里子",
 "images": 1554,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-yoshimura-eriko"
 },
 {
 "id": "volley_1521242866",
 "name": "栗原恵",
 "images": 62,
 "last": "2026/11/21",
-"status": "todo",
-"cat": "athlete"
+"status": "done",
+"cat": "athlete",
+"slug": "20261214-kurihara-megumi"
 },
 {
 "id": "volley_1777556899",
 "name": "PFUブルーキャッツ",
 "images": 60,
 "last": "2026/12/14",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "荒らしの同じ画像の連投と高校の制服の出品画像ばかりで使える画像10枚未満"
 },
 {
 "id": "ana_1747116834",
