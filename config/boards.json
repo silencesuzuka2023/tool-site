@@ -63,5 +63,10 @@
   "cat": "slot",
   "label": "パチンコ機種",
   "url": "https://medaka.5ch.io/pachik/"
+ },
+ {
+  "cat": "ana",
+  "label": "アナウンサー",
+  "url": "https://medaka.5ch.io/ana/"
  }
 ]

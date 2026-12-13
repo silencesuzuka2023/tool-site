@@ -107,3 +107,4 @@ main{min-width:0}
 .orig-body ul{padding-left:1.3em}.orig-body li{margin:.35em 0}
 .sources{margin-top:24px;font-size:.85rem}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}.tags a{font-size:.8rem;font-weight:700;color:#E64980;background:#FFF0F6;border-radius:3px;padding:2px 8px;text-decoration:none}

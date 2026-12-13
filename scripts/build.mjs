@@ -50,6 +50,8 @@ const heatLevel = (n) => (n >= 3000 ? 5 : n >= 1000 ? 4 : n >= 300 ? 3 : n >= 50
 const heat = (a) => a.type === 'thread'
   ? `<span class="heat h${heatLevel(a.ikioi || 0)}" title="1日あたりのレス数"><b>${num(a.ikioi || 0)}</b><small>レス/日</small></span>`
   : `<span class="heat orig"><b>特集</b></span>`;
+const tagUrl = (t) => `/t/${encodeURIComponent(t)}/`;
+const tagLinks = (a) => (a.tags || []).length ? `<p class="tags">${a.tags.map((t) => `<a href="${tagUrl(t)}">#${esc(t)}</a>`).join('')}</p>` : '';
 const chip = (c) => `<a class="chip" href="/c/${c.id}/" style="--c:${c.color}">${esc(c.label)}</a>`;
 
 const thumb = (a) => { const img = a.thumb || (a.approvedImages || [])[0]; const c = cat(a.cat); return img ? `<span class="th"><img src="${img}" alt="" loading="lazy" referrerpolicy="no-referrer"></span>` : `<span class="th th-cat" style="--c:${c.color}">${esc(c.label.replace(/・.*/, ''))}</span>`; };
@@ -81,7 +83,7 @@ async function write(p, html) { const f = path.join(OUT, p, 'index.html'); await
 for (const a of arts) {
   APPROVED = new Set(a.approvedImages || []);
   const c = cat(a.cat);
-  const head = `<div class="art-head"><p class="art-meta">${chip(c)}<time>${jst(a.publishedAt)}</time></p><h1>${esc(a.title)}</h1></div>`;
+  const head = `<div class="art-head"><p class="art-meta">${chip(c)}<time>${jst(a.publishedAt)}</time></p><h1>${esc(a.title)}</h1>${tagLinks(a)}</div>`;
   let main;
   if (a.type === 'thread') {
     const news = a.newsUrl ? `<p class="src">元記事：<a href="${a.newsUrl}" target="_blank" rel="noopener">${esc(a.newsUrl.replace(/^https?:\/\//, '').slice(0, 40))}…</a></p>` : '';
@@ -112,7 +114,15 @@ for (const c of CATS) {
     body: `<h1 class="cat-h" style="--c:${c.color}">${esc(c.label)}</h1><ul class="list">${list.map(row).join('') || '<li class="empty">このカテゴリの記事はまだありません。新着からほかの記事を読めます。</li>'}</ul>` }));
 }
 
+// タグ（人名・番組名など）
+const TAGS = [...new Set(arts.flatMap((a) => a.tags || []))];
+for (const t of TAGS) {
+  const list = arts.filter((a) => (a.tags || []).includes(t));
+  await write(`t/${t.replace(/[\/\\?#%]/g, "")}`, layout({ title: `${t}｜${SITE.name}`, desc: `${t}の記事一覧`, canonical: tagUrl(t), active: '',
+    body: `<h1 class="cat-h" style="--c:#E64980">#${esc(t)}</h1><ul class="list">${list.map(row).join('')}</ul>` }));
+}
+
 const rss = `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>${esc(SITE.name)}</title><link>${SITE.url}/</link><description>${esc(SITE.tagline)}</description>${arts.slice(0, 30).map((a) => `<item><title>${esc(a.title)}</title><link>${SITE.url}/a/${a.slug}/</link><guid>${SITE.url}/a/${a.slug}/</guid><pubDate>${new Date(a.publishedAt).toUTCString()}</pubDate><category>${esc(cat(a.cat).label)}</category></item>`).join('')}</channel></rss>`;
 await fs.writeFile(path.join(OUT, 'rss.xml'), rss);
-await fs.writeFile(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['/', ...CATS.map((c) => `/c/${c.id}/`), ...arts.map((a) => `/a/${a.slug}/`)].map((u) => `<url><loc>${SITE.url}${u}</loc></url>`).join('')}</urlset>`);
+await fs.writeFile(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['/', ...CATS.map((c) => `/c/${c.id}/`), ...TAGS.map(tagUrl), ...arts.map((a) => `/a/${a.slug}/`)].map((u) => `<url><loc>${SITE.url}${u}</loc></url>`).join('')}</urlset>`);
 console.log(`built ${arts.length} articles (${threads.length} threads)`);
