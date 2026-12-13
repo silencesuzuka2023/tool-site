@@ -111,3 +111,7 @@ main{min-width:0}
 .res.d1{margin-left:10px}.res.d2{margin-left:20px}.res.d3{margin-left:30px}
 .res.rep .rb{padding-left:.6em}
 @media (min-width:700px){.res.d1{margin-left:22px}.res.d2{margin-left:44px}.res.d3{margin-left:66px}}
+/* レス内の画像はその場で表示 */
+.rb a.img{display:block;margin:6px 0;max-width:min(100%,520px)}
+.rb a.img img{display:block;max-width:100%;max-height:70vh;height:auto;border-radius:4px;background:#EEF0F4}
+.rb a.img.broken{display:inline-block}.rb a.img.broken img{display:none}.rb a.img.broken::after{content:"（画像は削除されています）";font-size:.8rem;color:#9AA0AE}
