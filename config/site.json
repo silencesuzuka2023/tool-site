@@ -1,7 +1,7 @@
 {
- "name": "スレ速（仮）",
+ "name": "レコ速",
  "tagline": "5ちゃんねるの盛り上がりスレを、いちばん読みやすく",
- "url": "https://fukugyo-zeikin-lab.com",
+ "url": "https://reco-soku.com",
  "categories": [
   {"id": "anime", "label": "アニメ・漫画", "color": "#d6336c"},
   {"id": "game", "label": "ゲーム", "color": "#7048e8"},
