@@ -2,14 +2,6 @@
 "note": "女子アナの画像メイン記事の順番待ち。上から順に作る。作ったら status を done、作らなかったら skip と理由（reason）を入れる",
 "queue": [
 {
-"id": "ana_1791720864",
-"name": "森香澄",
-"images": 130,
-"last": "2026/12/14",
-"status": "todo",
-"cat": "ana"
-},
-{
 "id": "ana_1782744224",
 "name": "山本恵里伽",
 "images": 74,
@@ -37,28 +29,12 @@
 "cat": "ana"
 },
 {
-"id": "ana_1791573524",
-"name": "宮司愛海",
-"images": 114,
-"last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
-},
-{
 "id": "ana_1795087604",
 "name": "福戸あや",
 "images": 74,
 "last": "2026/12/13",
 "status": "done",
 "slug": "20261214-fukudo-aya",
-"cat": "ana"
-},
-{
-"id": "ana_1795953461",
-"name": "内田敦子",
-"images": 32,
-"last": "2026/12/13",
-"status": "todo",
 "cat": "ana"
 },
 {
@@ -188,12 +164,116 @@
 "cat": "ana"
 },
 {
+"id": "volley_1755367648",
+"name": "群馬グリーンウイングス",
+"images": 270,
+"last": "2026/12/13",
+"status": "todo",
+"cat": "athlete"
+},
+{
+"id": "athletics_1789304980",
+"name": "不破聖衣来",
+"images": 90,
+"last": "2026/12/13",
+"status": "todo",
+"cat": "athlete"
+},
+{
+"id": "ana_1791720864",
+"name": "森香澄",
+"images": 130,
+"last": "2026/12/14",
+"status": "todo",
+"cat": "ana"
+},
+{
+"id": "skate_1580477440",
+"name": "坂本花織",
+"images": 62,
+"last": "2026/12/06",
+"status": "todo",
+"cat": "athlete"
+},
+{
+"id": "volley_1758298152",
+"name": "山田二千華",
+"images": 222,
+"last": "2026/11/12",
+"status": "todo",
+"cat": "athlete"
+},
+{
+"id": "ana_1791573524",
+"name": "宮司愛海",
+"images": 114,
+"last": "2026/12/13",
+"status": "todo",
+"cat": "ana"
+},
+{
+"id": "skate_1551789035",
+"name": "紀平梨花",
+"images": 222,
+"last": "2026/11/29",
+"status": "todo",
+"cat": "athlete"
+},
+{
+"id": "sports_1354278722",
+"name": "オグシオ（小椋久美子・潮田玲子）",
+"images": 185,
+"last": "2026/09/16",
+"status": "todo",
+"cat": "athlete"
+},
+{
+"id": "ana_1795953461",
+"name": "内田敦子",
+"images": 32,
+"last": "2026/12/13",
+"status": "todo",
+"cat": "ana"
+},
+{
+"id": "volley_1769243964",
+"name": "JAぎふリオレーナ",
+"images": 156,
+"last": "2026/12/12",
+"status": "todo",
+"cat": "athlete"
+},
+{
+"id": "skate_1474316123",
+"name": "浅田舞",
+"images": 130,
+"last": "2026/11/29",
+"status": "todo",
+"cat": "athlete"
+},
+{
 "id": "ana_1735219457",
 "name": "舩橋沙貴",
 "images": 312,
 "last": "2026/12/13",
 "status": "todo",
 "cat": "ana"
+},
+{
+"id": "volley_1510266196",
+"name": "仙台ベルフィーユ",
+"images": 153,
+"last": "2026/12/06",
+"status": "todo",
+"cat": "athlete"
+},
+{
+"id": "skate_1519224731",
+"name": "浅田真央",
+"images": 219,
+"last": "2026/09/25",
+"status": "todo",
+"cat": "athlete"
 },
 {
 "id": "ana_1710979344",
@@ -204,12 +284,44 @@
 "cat": "ana"
 },
 {
+"id": "volley_1758935699",
+"name": "東京サンビームズ",
+"images": 138,
+"last": "2026/11/24",
+"status": "todo",
+"cat": "athlete"
+},
+{
+"id": "volley_1762939899",
+"name": "ビオーレ名古屋",
+"images": 116,
+"last": "2026/12/13",
+"status": "todo",
+"cat": "athlete"
+},
+{
 "id": "ana_1710663443",
 "name": "小川彩佳",
 "images": 616,
 "last": "2026/12/13",
 "status": "todo",
 "cat": "ana"
+},
+{
+"id": "pingpong_1524013165",
+"name": "福原愛",
+"images": 26,
+"last": "2026/12/12",
+"status": "todo",
+"cat": "athlete"
+},
+{
+"id": "volley_1466434246",
+"name": "大山加奈",
+"images": 72,
+"last": "2026/11/10",
+"status": "todo",
+"cat": "athlete"
 },
 {
 "id": "ana_1774751326",
@@ -220,12 +332,44 @@
 "cat": "ana"
 },
 {
+"id": "volley_1722745291",
+"name": "リガーレ仙台",
+"images": 72,
+"last": "2026/12/02",
+"status": "todo",
+"cat": "athlete"
+},
+{
+"id": "volley_1394197124",
+"name": "大林素子",
+"images": 68,
+"last": "2026/11/20",
+"status": "todo",
+"cat": "athlete"
+},
+{
 "id": "ana_1793036282",
 "name": "吉村恵里子",
 "images": 1554,
 "last": "2026/12/13",
 "status": "todo",
 "cat": "ana"
+},
+{
+"id": "volley_1521242866",
+"name": "栗原恵",
+"images": 62,
+"last": "2026/11/21",
+"status": "todo",
+"cat": "athlete"
+},
+{
+"id": "volley_1777556899",
+"name": "PFUブルーキャッツ",
+"images": 60,
+"last": "2026/12/14",
+"status": "todo",
+"cat": "athlete"
 },
 {
 "id": "ana_1747116834",
@@ -236,12 +380,44 @@
 "cat": "ana"
 },
 {
+"id": "volley_1451771666",
+"name": "山田美花",
+"images": 60,
+"last": "2026/10/25",
+"status": "todo",
+"cat": "athlete"
+},
+{
+"id": "volley_1332084225",
+"name": "水田祐未",
+"images": 58,
+"last": "2026/10/26",
+"status": "todo",
+"cat": "athlete"
+},
+{
 "id": "ana_1791805486",
 "name": "鈴木唯",
 "images": 208,
 "last": "2026/12/13",
 "status": "todo",
 "cat": "ana"
+},
+{
+"id": "volley_1423615301",
+"name": "高田ありさ",
+"images": 49,
+"last": "2026/11/19",
+"status": "todo",
+"cat": "athlete"
+},
+{
+"id": "volley_1508758139",
+"name": "橘井友香",
+"images": 48,
+"last": "2026/10/23",
+"status": "todo",
+"cat": "athlete"
 },
 {
 "id": "ana_1771928498",
@@ -252,12 +428,44 @@
 "cat": "ana"
 },
 {
+"id": "skate_1223543354",
+"name": "佐藤有香",
+"images": 46,
+"last": "2026/11/29",
+"status": "todo",
+"cat": "athlete"
+},
+{
+"id": "volley_1353578594",
+"name": "フォレストリーヴズ熊本",
+"images": 42,
+"last": "2026/11/15",
+"status": "todo",
+"cat": "athlete"
+},
+{
 "id": "ana_1791621077",
 "name": "江藤愛",
 "images": 88,
 "last": "2026/12/13",
 "status": "todo",
 "cat": "ana"
+},
+{
+"id": "skate_1601167030",
+"name": "アリサ・リウ",
+"images": 36,
+"last": "2026/11/29",
+"status": "todo",
+"cat": "athlete"
+},
+{
+"id": "volley_1439834708",
+"name": "吉原知子",
+"images": 36,
+"last": "2026/10/16",
+"status": "todo",
+"cat": "athlete"
 },
 {
 "id": "ana_1794950012",
@@ -268,12 +476,44 @@
 "cat": "ana"
 },
 {
+"id": "sports_1340848381",
+"name": "緒方亜香里",
+"images": 36,
+"last": "2026/12/11",
+"status": "todo",
+"cat": "athlete"
+},
+{
+"id": "skate_1577372933",
+"name": "アレクサンドラ・トゥルソワ",
+"images": 34,
+"last": "2026/11/29",
+"status": "todo",
+"cat": "athlete"
+},
+{
 "id": "ana_1791629418",
 "name": "井上清華",
 "images": 34,
 "last": "2026/12/13",
 "status": "todo",
 "cat": "ana"
+},
+{
+"id": "volley_1479181167",
+"name": "村永奈央",
+"images": 35,
+"last": "2026/11/18",
+"status": "todo",
+"cat": "athlete"
+},
+{
+"id": "volley_1359571838",
+"name": "竹下佳江",
+"images": 31,
+"last": "2026/10/22",
+"status": "todo",
+"cat": "athlete"
 },
 {
 "id": "ana_1788260675",
@@ -284,12 +524,44 @@
 "cat": "ana"
 },
 {
+"id": "volley_1444552364",
+"name": "石井美樹",
+"images": 30,
+"last": "2026/11/04",
+"status": "todo",
+"cat": "athlete"
+},
+{
+"id": "volley_1795905433",
+"name": "東レアローズ滋賀",
+"images": 24,
+"last": "2026/12/13",
+"status": "todo",
+"cat": "athlete"
+},
+{
 "id": "ana_1710411794",
 "name": "滝川クリステル",
 "images": 18,
 "last": "2026/12/13",
 "status": "todo",
 "cat": "ana"
+},
+{
+"id": "skate_1663337116",
+"name": "三原舞依",
+"images": 24,
+"last": "2026/11/29",
+"status": "todo",
+"cat": "athlete"
+},
+{
+"id": "volley_1251083155",
+"name": "谷口雅美",
+"images": 25,
+"last": "2026/10/23",
+"status": "todo",
+"cat": "athlete"
 },
 {
 "id": "ana_1791694332",
@@ -300,12 +572,44 @@
 "cat": "ana"
 },
 {
+"id": "volley_1464450003",
+"name": "佐藤あり紗",
+"images": 25,
+"last": "2026/10/31",
+"status": "todo",
+"cat": "athlete"
+},
+{
+"id": "volley_1558492767",
+"name": "鍋谷友理枝",
+"images": 24,
+"last": "2026/11/04",
+"status": "todo",
+"cat": "athlete"
+},
+{
 "id": "ana_1796821495",
 "name": "森山みなみ",
 "images": 317,
 "last": "2026/12/13",
 "status": "todo",
 "cat": "ana"
+},
+{
+"id": "volley_1507055118",
+"name": "小幡真子",
+"images": 24,
+"last": "2026/10/23",
+"status": "todo",
+"cat": "athlete"
+},
+{
+"id": "skate_1672131990",
+"name": "渡辺倫果",
+"images": 22,
+"last": "2026/11/29",
+"status": "todo",
+"cat": "athlete"
 },
 {
 "id": "ana_1701684450",
@@ -316,12 +620,44 @@
 "cat": "ana"
 },
 {
+"id": "sports_1486737934",
+"name": "タカマツ（高橋礼華・松友美佐紀）",
+"images": 22,
+"last": "2026/11/27",
+"status": "todo",
+"cat": "athlete"
+},
+{
+"id": "volley_1449929841",
+"name": "栄絵里香",
+"images": 20,
+"last": "2026/11/01",
+"status": "todo",
+"cat": "athlete"
+},
+{
 "id": "ana_1710319882",
 "name": "並木万里菜",
 "images": 82,
 "last": "2026/12/13",
 "status": "todo",
 "cat": "ana"
+},
+{
+"id": "volley_1676839656",
+"name": "古賀紗理那",
+"images": 18,
+"last": "2026/10/22",
+"status": "todo",
+"cat": "athlete"
+},
+{
+"id": "pingpong_1708822581",
+"name": "早田ひな",
+"images": 16,
+"last": "2026/12/11",
+"status": "todo",
+"cat": "athlete"
 },
 {
 "id": "ana_1784955431",
@@ -332,6 +668,22 @@
 "cat": "ana"
 },
 {
+"id": "skate_1695518585",
+"name": "住吉りをん",
+"images": 16,
+"last": "2026/11/29",
+"status": "todo",
+"cat": "athlete"
+},
+{
+"id": "skate_1523783202",
+"name": "高木美帆",
+"images": 16,
+"last": "2026/11/29",
+"status": "todo",
+"cat": "athlete"
+},
+{
 "id": "ana_1790086597",
 "name": "若林有子",
 "images": 750,
@@ -340,12 +692,44 @@
 "cat": "ana"
 },
 {
+"id": "volley_1781813583",
+"name": "ヴィクトリーナ姫路",
+"images": 16,
+"last": "2026/12/13",
+"status": "todo",
+"cat": "athlete"
+},
+{
+"id": "volley_1580548669",
+"name": "長岡望悠",
+"images": 16,
+"last": "2026/12/02",
+"status": "todo",
+"cat": "athlete"
+},
+{
 "id": "ana_1791774244",
 "name": "多田成美",
 "images": 346,
 "last": "2026/12/13",
 "status": "todo",
 "cat": "ana"
+},
+{
+"id": "volley_1585296330",
+"name": "宮下遥",
+"images": 16,
+"last": "2026/11/07",
+"status": "todo",
+"cat": "athlete"
+},
+{
+"id": "athletics_1710545792",
+"name": "第一生命陸上部",
+"images": 14,
+"last": "2026/12/07",
+"status": "todo",
+"cat": "athlete"
 },
 {
 "id": "ana_1771402229",
