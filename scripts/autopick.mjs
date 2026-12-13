@@ -1,9 +1,11 @@
 // スレの本文から「載せてよいレス」を機械的に選ぶ補助ツール
-// 使い方: node scripts/autopick.mjs <thread.json> [最大件数]
+// 使い方: node scripts/autopick.mjs <thread.json> [最大件数] [開始レス番号]
+// 開始レス番号：アナウンサー板などの続きスレで、盛り上がった部分からだけ載せるとき（>>1 は常に残す）
 // 出力: 載せる候補のレス番号（JSON配列）と、除外したレスの理由
 import fs from 'node:fs/promises';
 
-const [file, maxArg] = process.argv.slice(2);
+const [file, maxArg, fromArg] = process.argv.slice(2);
+const FROM = Number(fromArg || 0);
 const MAX = Number(maxArg || 1000);
 const t = JSON.parse(await fs.readFile(file, 'utf8'));
 const isNews = /newsplus|nagaraplus/.test(t.url || '');
@@ -23,6 +25,7 @@ for (const p of t.posts) for (const a of new Set((p.text.match(/>>(\d+)/g) || []
 const keep = [];
 const dropped = [];
 for (const p of t.posts) {
+  if (FROM && p.no !== 1 && p.no < FROM) continue;
   if (isNews && p.no === 1) { dropped.push([p.no, 'ニュース記事の転載（元記事リンクにする）']); continue; }
   const hit = NG.find((re) => re.test(p.text));
   if (hit) { dropped.push([p.no, `NG: ${p.text.match(hit)[0]}`]); continue; }
