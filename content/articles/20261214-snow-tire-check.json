@@ -1017,6 +1017,13 @@
    "text": "罰金というか対処費用実費で払わせればいい"
   }
  ],
+ "newsUrl": "https://www.chugoku-np.co.jp/articles/-/937497",
+ "approvedImages": [
+  "https://i.imgur.com/AltUwac.jpeg",
+  "https://i.imgur.com/ziL6GqB.jpeg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://chugoku-np.ismcdn.jp/mwimgs/8/6/-/img_86c366730d4c15449c9e115f1710451f2272235.png",
  "source": {
   "p1": {
    "name": "えりにゃん ★",
@@ -1033,12 +1040,5 @@
   "bold": [
    "冬用装備がない車の流入を防ぐ"
   ]
- },
- "newsUrl": "https://www.chugoku-np.co.jp/articles/-/937497",
- "approvedImages": [
-  "https://i.imgur.com/AltUwac.jpeg",
-  "https://i.imgur.com/ziL6GqB.jpeg"
- ],
- "rejectedImages": [],
- "thumb": "https://chugoku-np.ismcdn.jp/mwimgs/8/6/-/img_86c366730d4c15449c9e115f1710451f2272235.png"
+ }
 }

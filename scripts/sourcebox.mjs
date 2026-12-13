@@ -1,6 +1,6 @@
 // ニュースが元のスレ：>>1（元記事の転載）から「何を元に始まったスレか」がわかる枠を作り、記事JSONの source に入れる
 // 使い方: node scripts/sourcebox.mjs <記事JSON> <スレJSON>
-// 載せるのは元記事の冒頭の要点だけ（全文は載せない。続きは「全文はこちら」のリンクで元記事へ）
+// >>1 の本文を丸ごと載せる（運営者の決定。元記事が消えても何が書いてあったか残す）
 // 強調：source.red（赤字）、source.bold（太字）に、要点の言葉をそのまま入れる。自動では最初のかぎかっこの発言を赤、最初の一文を太字にする。手で直してよい
 import fs from 'node:fs/promises';
 const [af, tf] = process.argv.slice(2);
@@ -13,8 +13,7 @@ const url = (p1.text.match(/https?:\/\/[^\s"<>]+/g) || []).filter((u) => !/\.(jp
 // 本文：URLや出典名の行を除き、段落を頭から 160〜300字ぶん。文の終わり（。）で切る
 const body = lines.filter((l) => !/https?:\/\//.test(l) && l.trim().length > 4 && !/^[（(].*(ソース|全文|続き|関連|中略|前スレ).*[）)]$/.test(l.trim())).map((l) => l.trim().replace(/^　+/, ''));
 let text = '';
-for (const para of body) { if (text.length >= 160) break; text += (text ? '\n\n' : '') + para; }
-if (text.length > 300) { const cut = text.slice(0, 300); const k = cut.lastIndexOf('。'); text = k > 80 ? cut.slice(0, k + 1) : cut + '…'; }
+text = body.join('\n\n');
 // 出典名：URLのすぐ上の短い行（「報知」「産経」など）だけ。かっこ・矢印・日時・「ソース」等を含む行は使わない
 const ui = lines.findIndex((l) => /https?:\/\//.test(l) && !/\.(jpe?g|png|gif|webp)/i.test(l));
 const cand = ui > 0 ? lines.slice(0, ui).map((l) => l.trim()).filter(Boolean).pop() || '' : '';

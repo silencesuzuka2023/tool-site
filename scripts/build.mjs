@@ -14,10 +14,13 @@ let APPROVED = new Set();
 // 5ch では「ttps://」と h を抜いて貼る人が多いので、h を補って扱う
 const fixUrl = (u) => (u.startsWith('ttp') ? 'h' + u : u);
 const IS_IMG = /\.(jpe?g|png|gif|webp)(\?.*)?$/i;
+// 画像は自前の保存先（R2、config/site.json の imgBase）から出す。まだ保存されていない・読めないときは元のURL、それもだめなら隠す
+const imgUrl = (u) => { if (!SITE.imgBase) return u; const ext = (u.match(/\.(jpe?g|png|gif|webp)/i) || ['.jpg'])[0].toLowerCase(); return `${SITE.imgBase}/${createHash('sha1').update(u).digest('hex')}${ext}`; };
+const IMG_ERR = `onerror="if(this.dataset.o&&this.src!==this.dataset.o){this.src=this.dataset.o}else{this.parentNode.classList.add('broken')}"`;
 const linkify = (s) => esc(s)
   .replace(/h?ttps?:\/\/(?:(?!h?ttps?:\/\/)[^\s<])+/g, (raw) => { const u = fixUrl(raw); return IS_IMG.test(u) && APPROVED.has(u)
-    ? `<a class="img" href="${u}" target="_blank" rel="noopener ugc"><img src="${u}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('broken')"></a>`
-    : IS_IMG.test(u) ? `<a href="${u}" target="_blank" rel="noopener ugc">［画像］</a>` : `<a href="${u}" target="_blank" rel="noopener ugc">${raw}</a>`; })
+    ? `<a class="img" href="${imgUrl(u)}" target="_blank" rel="noopener ugc"><img src="${imgUrl(u)}" data-o="${u}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" ${IMG_ERR}></a>`
+    : IS_IMG.test(u) ? `` : `<a href="${u}" target="_blank" rel="noopener ugc">${raw}</a>`; })
   .replace(/&gt;&gt;(\d+)/g, '<a class="anc" href="#r$1">&gt;&gt;$1</a>')
   .replace(/\n/g, '<br>');
 const jst = (iso) => { const d = new Date(iso); const t = new Date(d.getTime() + 9 * 3600e3); return `${t.getUTCMonth() + 1}/${t.getUTCDate()} ${String(t.getUTCHours()).padStart(2, '0')}:${String(t.getUTCMinutes()).padStart(2, '0')}`; };
@@ -33,7 +36,7 @@ function threadOrder(posts) {
     if (parent) { if (!children.has(parent)) children.set(parent, []); children.get(parent).push(p); } else roots.push(p);
   }
   const out = [];
-  const walk = (p, depth) => { out.push({ ...p, depth }); for (const c of children.get(p.no) || []) walk(c, depth + 1); };
+  const walk = (p, depth, parent) => { out.push({ ...p, depth, parent }); for (const c of children.get(p.no) || []) walk(c, depth + 1, p.no); };
   for (const r of roots) walk(r, 0);
   return out;
 }
@@ -67,14 +70,14 @@ const sourceBox = (a, p1) => !a.source ? '' : `<div class="res" id="r1"><div cla
 <div class="srcbox"><p class="st">${esc(a.source.title)}</p><p>${markup(a.source.text, a.source)}</p>${a.source.url ? `<p class="sl">全文はこちら<br><a href="${a.source.url}" target="_blank" rel="noopener">${esc(a.source.url)}</a></p>` : ''}</div></div>`;
 const thumbWord = (a) => a.thumbText || (a.tags || [])[0] || a.title.replace(/【[^】]*】/g, '').split(/[、。「」！？!?→←\s　…]/).filter(Boolean)[0]?.slice(0, 10) || '';
 const thumb = (a) => { const img = a.thumb || (a.approvedImages || [])[0]; const c = cat(a.cat); const w = esc(thumbWord(a));
-  return img ? `<span class="th" style="--c:${c.color}" data-w="${w}"><img src="${img}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('th-word');this.remove()"></span>`
+  return img ? `<span class="th" style="--c:${c.color}" data-w="${w}"><img src="${imgUrl(img)}" data-o="${img}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="if(this.dataset.o&&this.src!==this.dataset.o){this.src=this.dataset.o}else{this.parentNode.classList.add('th-word');this.remove()}"></span>`
     : `<span class="th th-word" style="--c:${c.color}" data-w="${w}"></span>`; };
 const row = (a) => `<li class="row"><a href="/a/${a.slug}/">${thumb(a)}<span class="rt"><span class="ttl">${esc(a.title)}</span><span class="meta">${jst(a.publishedAt)}<i style="--c:${cat(a.cat).color}">${esc(cat(a.cat).label)}</i></span></span></a></li>`;
 
 const sidebar = () => `<aside class="side">
 <section class="box"><h2>人気のスレ</h2>${hot.length ? `<ol class="rank">${hot.map((a) => `<li><a href="/a/${a.slug}/"><span>${esc(a.title)}</span></a></li>`).join('')}</ol>` : '<p class="muted">まとめ記事の公開後に表示します。</p>'}</section>
 <section class="box"><h2>カテゴリ</h2><ul class="cats">${CATS.map((c) => `<li><a href="/c/${c.id}/" style="--c:${c.color}">${esc(c.label)}<span>${arts.filter((a) => a.cat === c.id).length}</span></a></li>`).join('')}</ul></section>
-<section class="box"><h2>更新情報</h2><p class="muted">新着記事は <a href="/rss.xml">RSS</a> で受け取れます。</p></section>
+<section class="box"><h2>更新情報</h2><p class="muted">新着記事は RSS で受け取れます：<a href="/rss.xml">すべて</a>／<a href="/rss-general.xml">話題</a>／<a href="/rss-gallery.xml">女子アナ・アイドル・スポーツ</a></p></section>
 </aside>`;
 
 const layout = ({ title, desc, canonical, body, active, wide }) => `<!DOCTYPE html>
@@ -104,7 +107,7 @@ for (const a of arts) {
     const src = `<p class="src">引用元：<a href="${a.threadUrl}" target="_blank">${esc(a.threadTitle || a.title)}</a>（5ちゃんねる ${esc(a.board)}板）</p>`;
     const REJECTED = new Set(a.rejectedImages || []);
     const visible = a.posts.filter((p) => ![...REJECTED].some((u) => p.text.includes(u)) && !(a.source && p.no === 1));
-    const posts = threadOrder(visible).map((p) => `<div class="res" id="r${p.no}"><div class="rh">${p.no}：<span class="nm">${esc(p.name)}</span> ：${esc(p.date)} ID:${esc(p.id)}</div><div class="rb${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div></div>`).join('\n');
+    const posts = threadOrder(visible).map((p) => `<div class="res" id="r${p.no}"><div class="rh">${p.parent ? `<span class="to">&gt;&gt;${p.parent}への返信</span>` : ''}${p.no}：<span class="nm">${esc(p.name)}</span> ：${esc(p.date)} ID:${esc(p.id)}</div><div class="rb${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div></div>`).join('\n');
     main = `${head}${src}${news}<div class="ad" data-slot="5ch-required">広告</div><div class="thread">${sourceBox(a, a.source?.p1)}${posts}</div>${src}`;
   } else {
     const body = a.sections.map((s) => `<h2>${esc(s.h)}</h2>${s.items ? `<ul>${s.items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : ''}${s.text ? `<p>${esc(s.text)}</p>` : ''}`).join('');
@@ -136,7 +139,11 @@ for (const t of TAGS) {
     body: `<h1 class="cat-h" style="--c:#E64980">#${esc(t)}</h1><ul class="list">${list.map(row).join('')}</ul>` }));
 }
 
-const rss = `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>${esc(SITE.name)}</title><link>${SITE.url}/</link><description>${esc(SITE.tagline)}</description>${arts.slice(0, 30).map((a) => `<item><title>${esc(a.title)}</title><link>${SITE.url}/a/${a.slug}/</link><guid>${SITE.url}/a/${a.slug}/</guid><pubDate>${new Date(a.publishedAt).toUTCString()}</pubDate><category>${esc(cat(a.cat).label)}</category></item>`).join('')}</channel></rss>`;
-await fs.writeFile(path.join(OUT, 'rss.xml'), rss);
+// RSS：全体（rss.xml）、一般の話題（rss-general.xml）、画像系＝女子アナ・アイドル・スポーツ選手（rss-gallery.xml）
+const GAL = ['ana', 'idol', 'athlete'];
+const rssOf = (list, title) => `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>${esc(title)}</title><link>${SITE.url}/</link><description>${esc(SITE.tagline)}</description>${list.slice(0, 30).map((a) => `<item><title>${esc(a.title)}</title><link>${SITE.url}/a/${a.slug}/</link><guid>${SITE.url}/a/${a.slug}/</guid><pubDate>${new Date(a.publishedAt).toUTCString()}</pubDate><category>${esc(cat(a.cat).label)}</category>${(a.thumb || (a.approvedImages || [])[0]) ? `<enclosure url="${esc(imgUrl(a.thumb || a.approvedImages[0]))}" type="image/jpeg" length="0"/>` : ''}</item>`).join('')}</channel></rss>`;
+await fs.writeFile(path.join(OUT, 'rss.xml'), rssOf(arts, SITE.name));
+await fs.writeFile(path.join(OUT, 'rss-general.xml'), rssOf(arts.filter((a) => !GAL.includes(a.cat)), `${SITE.name}（話題）`));
+await fs.writeFile(path.join(OUT, 'rss-gallery.xml'), rssOf(arts.filter((a) => GAL.includes(a.cat)), `${SITE.name}（女子アナ・アイドル・スポーツ選手）`));
 await fs.writeFile(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['/', ...CATS.map((c) => `/c/${c.id}/`), ...TAGS.map(tagUrl), ...arts.map((a) => `/a/${a.slug}/`)].map((u) => `<url><loc>${SITE.url}${u}</loc></url>`).join('')}</urlset>`);
 console.log(`built ${arts.length} articles (${threads.length} threads)`);

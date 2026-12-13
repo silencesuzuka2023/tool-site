@@ -348,144 +348,162 @@
 "name": "増田紗織",
 "images": 46,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-masuda-saori"
 },
 {
 "id": "volley_1722745291",
 "name": "リガーレ仙台",
 "images": 72,
 "last": "2026/12/02",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "荒らしが貼った一般人・政治の画像ばかりで使える画像10枚未満"
 },
 {
 "id": "volley_1394197124",
 "name": "大林素子",
 "images": 68,
 "last": "2026/11/20",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "古いリンク切れ画像と紅白の視聴率表、bot の画像ばかりで本人の画像10枚未満"
 },
 {
 "id": "ana_1793036282",
 "name": "吉村恵里子",
 "images": 1554,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-yoshimura-eriko"
 },
 {
 "id": "volley_1521242866",
 "name": "栗原恵",
 "images": 62,
 "last": "2026/11/21",
-"status": "todo",
-"cat": "athlete"
+"status": "done",
+"cat": "athlete",
+"slug": "20261214-kurihara-megumi"
 },
 {
 "id": "volley_1777556899",
 "name": "PFUブルーキャッツ",
 "images": 60,
 "last": "2026/12/14",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "荒らしの同じ画像の連投と高校の制服の出品画像ばかりで使える画像10枚未満"
 },
 {
 "id": "ana_1747116834",
 "name": "望月理恵",
 "images": 1124,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-mochizuki-rie"
 },
 {
 "id": "volley_1451771666",
 "name": "山田美花",
 "images": 60,
 "last": "2026/10/25",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "古いリンク切れ画像と荒らしの画像ばかりで使える画像10枚未満"
 },
 {
 "id": "volley_1332084225",
 "name": "水田祐未",
 "images": 58,
 "last": "2026/10/26",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "流出したとされる私的な画像と胸の話が中心"
 },
 {
 "id": "ana_1791805486",
 "name": "鈴木唯",
 "images": 208,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-suzuki-yui"
 },
 {
 "id": "volley_1423615301",
 "name": "高田ありさ",
 "images": 49,
 "last": "2026/11/19",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "リンク切れが多く、関係ない画像を除くと使える画像10枚未満"
 },
 {
 "id": "volley_1508758139",
 "name": "橘井友香",
 "images": 48,
 "last": "2026/10/23",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "生年月日を確かめられず、体を話題にするレスが中心"
 },
 {
 "id": "ana_1771928498",
 "name": "東留伽",
 "images": 24,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "画像10枚未満（取得できたのは8枚）"
 },
 {
 "id": "skate_1223543354",
 "name": "佐藤有香",
 "images": 46,
 "last": "2026/11/29",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "古い画像のリンク切れが多く、荒らしのスパム画像を除くと使える画像10枚未満"
 },
 {
 "id": "volley_1353578594",
 "name": "フォレストリーヴズ熊本",
 "images": 42,
 "last": "2026/11/15",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "同じ画像の重複と古いリンクばかりで使える画像10枚未満"
 },
 {
 "id": "ana_1791621077",
 "name": "江藤愛",
 "images": 88,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-eto-ai"
 },
 {
 "id": "skate_1601167030",
 "name": "アリサ・リウ",
 "images": 36,
 "last": "2026/11/29",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "貼られた画像が15〜16歳当時（2020〜21年）のものばかり"
 },
 {
 "id": "volley_1439834708",
 "name": "吉原知子",
 "images": 36,
 "last": "2026/10/16",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "本人の画像10枚未満（中田久美監督の画像と荒らしのスパム画像が中心）"
 },
 {
 "id": "ana_1794950012",
