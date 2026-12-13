@@ -17,7 +17,9 @@
  "res": 98,
  "publishedAt": "2026-12-14T06:54:00+09:00",
  "approvedImages": [],
- "rejectedImages": [],
+ "rejectedImages": [
+  "https://i.imgur.com/spaaT3S.jpeg"
+ ],
  "posts": [
   {
    "no": 2,
@@ -287,13 +289,6 @@
    "date": "2026/12/14(月) 02:58:15.54",
    "id": "K5+LGsuy0",
    "text": ">>31\n外人に冷たい政策？何か問題ある？"
-  },
-  {
-   "no": 41,
-   "name": "名無しさん＠恐縮です",
-   "date": "2026/12/14(月) 03:02:19.54",
-   "id": "BPpW9Syo0",
-   "text": "！！\nhttps://i.imgur.com/spaaT3S.jpeg"
   },
   {
    "no": 42,
@@ -723,5 +718,6 @@
    "米・ニューヨークから中継で出演した"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/05940255647f51383861ee84f8729a638150ad94"
+ "newsUrl": "https://news.yahoo.co.jp/articles/05940255647f51383861ee84f8729a638150ad94",
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-00000125-dal-000-6-view.jpg"
 }

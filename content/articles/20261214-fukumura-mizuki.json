@@ -16,8 +16,15 @@
  "ikioi": 900,
  "res": 103,
  "publishedAt": "2026-12-14T06:56:00+09:00",
- "approvedImages": [],
- "rejectedImages": [],
+ "approvedImages": [
+  "http://stat.ameba.jp/user_images/20261205/00/moto-fuyuki/8f/30/j/o1080068415848739401.jpg"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/fHAYs7u.jpeg",
+  "https://i.imgur.com/QU4GJur.jpeg",
+  "https://i.imgur.com/ZvMpipv.jpeg",
+  "https://i.imgur.com/sPmQJIR.png"
+ ],
  "posts": [
   {
    "no": 1,
@@ -576,20 +583,6 @@
    "date": "2026/12/14(月) 05:53:53.33",
    "id": "",
    "text": "譜久村も石田も狼的に面白いポストしてくれて今後が楽しみ"
-  },
-  {
-   "no": 79,
-   "name": "名無し募集中。。。",
-   "date": "2026/12/14(月) 05:54:36.79",
-   "id": "",
-   "text": "https://i.imgur.com/fHAYs7u.jpeg"
-  },
-  {
-   "no": 80,
-   "name": "名無し募集中。。。",
-   "date": "2026/12/14(月) 05:55:00.75",
-   "id": "",
-   "text": "https://i.imgur.com/QU4GJur.jpeg\nhttps://i.imgur.com/ZvMpipv.jpeg\nhttps://i.imgur.com/sPmQJIR.png"
   },
   {
    "no": 81,

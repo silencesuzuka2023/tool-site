@@ -17,8 +17,28 @@
  "ikioi": 0,
  "res": 163,
  "publishedAt": "2026-12-14T07:02:00+09:00",
- "approvedImages": [],
- "rejectedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/EySEGg4.png",
+  "https://i.imgur.com/NSxsYY4.gif",
+  "https://pbs.twimg.com/media/HW0-JSMbMAABf0p.jpg",
+  "https://pbs.twimg.com/media/HW3w5Jla8AAyJN9.jpg",
+  "https://n.picvr.net/2611161338577260.jpg",
+  "https://pbs.twimg.com/media/HXYuDTybEAAf4vL.jpg",
+  "https://n.picvr.net/2611200733219865.jpg",
+  "https://pbs.twimg.com/media/HXg9WFGbAAAMM_s.jpg",
+  "https://pbs.twimg.com/media/HXpFAQaboAEmC4X.jpg",
+  "https://n.picvr.net/2611251408016323.jpg",
+  "https://pbs.twimg.com/media/HX9Yv2ObIAAhIXj.jpg",
+  "https://pbs.twimg.com/media/HYhCSo-aYAALZ2V.jpg",
+  "https://pbs.twimg.com/media/HYpVm41bIAALqqM.jpg",
+  "https://pbs.twimg.com/media/HYu3IHSb0AAih-d.jpg",
+  "https://i.imgur.com/bi9LaLb.jpeg",
+  "https://i.imgur.com/CucxUZW.jpeg"
+ ],
+ "rejectedImages": [
+  "https://pbs.twimg.com/media/HXNj9zhaoAAfuCC.jpg",
+  "https://assets.st-note.com/production/uploads/images/20374629/rectangle_large_type_2_fc702be85c8dc2cf747321321b26e68e.jpeg"
+ ],
  "posts": [
   {
    "no": 50,
@@ -81,26 +101,12 @@
    "style": "red"
   },
   {
-   "no": 71,
-   "name": "名無しがお伝えします",
-   "date": "2026/11/16(月) 18:16:34.53",
-   "id": "eEF2ey09",
-   "text": ">>55\nてっきりハーフの子かと思ったね\nhttps://pbs.twimg.com/media/HXNj9zhaoAAfuCC.jpg"
-  },
-  {
    "no": 72,
    "name": "名無しがお伝えします",
    "date": "2026/11/16(月) 18:25:34.53",
    "id": "tP39KfdO",
    "text": ">>70\nすんごい高そうな時計やね",
    "style": "purple"
-  },
-  {
-   "no": 73,
-   "name": "名無しがお伝えします",
-   "date": "2026/11/16(月) 18:43:42.39",
-   "id": "QWmFTHjz",
-   "text": ">>71\nこれがお気に入り\nhttps://assets.st-note.com/production/uploads/images/20374629/rectangle_large_type_2_fc702be85c8dc2cf747321321b26e68e.jpeg"
   },
   {
    "no": 74,
@@ -276,5 +282,6 @@
    "text": "言ってる意味分からん。人気あるんでしょ。\nTBSは番組にアナウンサー良く使ってくれる",
    "style": "blue"
   }
- ]
+ ],
+ "thumb": "https://pbs.twimg.com/media/HXpFAQaboAEmC4X.jpg"
 }

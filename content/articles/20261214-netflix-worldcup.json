@@ -16,8 +16,27 @@
  "ikioi": 461,
  "res": 905,
  "publishedAt": "2026-12-14T06:50:00+09:00",
- "approvedImages": [],
- "rejectedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/3xNjbFW.jpeg",
+  "https://i.imgur.com/Yk2ZTN0.jpg",
+  "https://i.imgur.com/1HS7sb6.jpeg",
+  "https://i.imgur.com/URrQpQK.jpeg",
+  "https://i.imgur.com/uLi3rDm.jpeg",
+  "https://i.imgur.com/BgBuI4c.jpeg",
+  "https://i.imgur.com/wDIQHj5.png",
+  "https://i.imgur.com/7A9SpEP.gif",
+  "https://i.imgur.com/IUs6TRi.jpeg",
+  "https://i.imgur.com/LS1xE1u.jpeg",
+  "https://i.imgur.com/24zvqpD.jpeg",
+  "https://i.imgur.com/WNE8gKc.jpeg",
+  "https://i.imgur.com/HYbghCd.jpeg",
+  "https://i.imgur.com/qw4KQjf.jpeg",
+  "https://i.imgur.com/iNZSMFk.jpeg"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/6Hti1lx.jpeg",
+  "https://i.imgur.com/AUjKfWT.jpeg"
+ ],
  "posts": [
   {
    "no": 2,
@@ -6115,13 +6134,6 @@
    "text": "ドルゴミクズになるからいいんじゃね"
   },
   {
-   "no": 900,
-   "name": "名無しさん＠恐縮です",
-   "date": "2026/12/14(月) 04:17:32.79",
-   "id": "DheexuSu0",
-   "text": ">>897\nハマスタなんてビール売り子目当てのオッサンだらけだろ\nキャバクラかよ\nhttps://i.imgur.com/6Hti1lx.jpeg\nhttps://i.imgur.com/AUjKfWT.jpeg"
-  },
-  {
    "no": 901,
    "name": "名無しさん＠恐縮です",
    "date": "2026/12/14(月) 05:25:45.03",
@@ -6176,5 +6188,6 @@
    "スポーツ中継の配信強化につなげる"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/0995f2ff6139a846b5e783258fa78f26204eae3b"
+ "newsUrl": "https://news.yahoo.co.jp/articles/0995f2ff6139a846b5e783258fa78f26204eae3b",
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00000026-kyodonews-000-3-view.jpg"
 }
