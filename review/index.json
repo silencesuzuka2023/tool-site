@@ -1,87 +1,132 @@
 [
  {
   "n": 0,
-  "url": "https://livetest.net/load/20261127-065527-629.jpg",
-  "error": "HTTP Error 404: Not Found"
+  "url": "https://image-tm.s2mr.jp/i/original/1797122487033.jpeg",
+  "file": "review/img/0000"
  },
  {
   "n": 1,
-  "url": "https://livetest.net/load/20261127-065601-511.jpg",
-  "error": "HTTP Error 404: Not Found"
+  "url": "https://image-tm.s2mr.jp/i/original/1797122494731.jpeg",
+  "file": "review/img/0001"
  },
  {
   "n": 2,
-  "url": "https://livetest.net/load/20261127-065709-532.jpg",
-  "error": "HTTP Error 404: Not Found"
+  "url": "https://image-tm.s2mr.jp/i/original/1796876224829.jpeg",
+  "file": "review/img/0002"
  },
  {
   "n": 3,
-  "url": "https://i.imgur.com/HZIbgBh.png",
+  "url": "https://i.imgur.com/jDAQ2I6.jpeg",
   "file": "review/img/0003"
  },
  {
   "n": 4,
-  "url": "https://i.imgur.com/Byo8grv.jpeg",
+  "url": "https://i.imgur.com/veadyx2.jpeg",
   "file": "review/img/0004"
  },
  {
   "n": 5,
-  "url": "https://i.imgur.com/XunF9NB.jpg",
+  "url": "https://i.imgur.com/UYp60GD.jpeg",
   "file": "review/img/0005"
  },
  {
   "n": 6,
-  "url": "https://i.imgur.com/T1fj8DJ.jpg",
+  "url": "https://image-tm.s2mr.jp/i/original/1797131815738.jpeg",
   "file": "review/img/0006"
  },
  {
   "n": 7,
-  "url": "https://i.imgur.com/XLubWOX.jpeg",
+  "url": "https://image-tm.s2mr.jp/i/original/1797131822366.jpeg",
   "file": "review/img/0007"
  },
  {
   "n": 8,
-  "url": "https://i.imgur.com/g47tOk3.jpeg",
+  "url": "https://i.imgur.com/gxzscZZ.jpeg",
   "file": "review/img/0008"
  },
  {
   "n": 9,
-  "url": "https://i.imgur.com/xZsTLpn.jpeg",
+  "url": "https://i.imgur.com/aHOmhkr.png",
   "file": "review/img/0009"
  },
  {
   "n": 10,
-  "url": "https://pbs.twimg.com/media/F4ToHhkaMAELsx0.jpg",
+  "url": "https://image-tm.s2mr.jp/i/original/1797147492022.jpeg",
   "file": "review/img/0010"
  },
  {
   "n": 11,
-  "url": "https://pbs.twimg.com/media/F4c_0hpbQAARZ6p.jpg",
+  "url": "https://image-tm.s2mr.jp/i/original/1797149836574.jpeg",
   "file": "review/img/0011"
  },
  {
   "n": 12,
-  "url": "https://www.sponichi.co.jp/gamble/news/2026/12/13/jpeg/20261213s10004048210000p_view.webp",
+  "url": "https://imgur.com/o6vtw4Y.jpeg",
   "file": "review/img/0012"
  },
  {
   "n": 13,
-  "url": "https://s.yimg.jp/images/news-web/versions/20261211-37055a9/all/images/ogp_default.png",
+  "url": "https://imgur.com/kSsHXwm.jpeg",
   "file": "review/img/0013"
  },
  {
   "n": 14,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00763694-theanswer-000-7-view.jpg?exp=10800",
+  "url": "https://i.imgur.com/gfXpMAY.jpeg",
   "file": "review/img/0014"
  },
  {
   "n": 15,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00015000-famitsu-000-1-view.jpg?exp=10800",
+  "url": "https://image-tm.s2mr.jp/i/original/1797121004877.jpeg",
   "file": "review/img/0015"
  },
  {
   "n": 16,
-  "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/13/jpeg/20261212s10041000160000p_view.webp",
+  "url": "https://image-tm.s2mr.jp/i/original/1797121089865.jpeg",
   "file": "review/img/0016"
+ },
+ {
+  "n": 17,
+  "url": "https://livetest.net/load/20261127-065527-629.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 18,
+  "url": "https://livetest.net/load/20261127-065601-511.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 19,
+  "url": "https://livetest.net/load/20261127-065709-532.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 20,
+  "url": "https://i.imgur.com/6bUqHfk.jpeg",
+  "file": "review/img/0020"
+ },
+ {
+  "n": 21,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00010000-alterna-000-3-view.jpg?exp=10800",
+  "file": "review/img/0021"
+ },
+ {
+  "n": 22,
+  "url": "https://www.sankei.com/resizer/v2/ZPFRUWRFFBKCRMPHZZO5A4ENME.jpg?auth=effbaf202d65b01cd83bf7f351f31cd1e5a87dfb094abe5add8cca919322071b&amp;quality=50&amp;focal=1039%2C901&amp;width=1200&amp;height=675",
+  "error": "HTTP Error 400: Bad Request"
+ },
+ {
+  "n": 23,
+  "url": "https://img.topics.smt.news.goo.ne.jp/picture/sponichi/m_sponichi-spngoo-20261210-0272.jpg",
+  "file": "review/img/0023"
+ },
+ {
+  "n": 24,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000038-jisin-000-6-view.jpg?exp=10800",
+  "file": "review/img/0024"
+ },
+ {
+  "n": 25,
+  "url": "https://s.yimg.jp/images/news-web/versions/20261211-37055a9/all/images/ogp_default.png",
+  "file": "review/img/0025"
  }
 ]
