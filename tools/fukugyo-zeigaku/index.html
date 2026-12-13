@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>副業の税金はいくら？手取り計算ツール（源泉徴収票で正確に）｜副業税金ラボ</title>
+<meta name="description" content="会社員が副業で稼いだとき、所得税（復興特別所得税込み）と住民税がいくら増えて、手取りがいくらになるかを計算。源泉徴収票の数字を使うので、年収や控除の違いも反映されます。">
+<link rel="canonical" href="/tools/fukugyo-zeigaku/">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"副業の税金・手取り計算","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"}}</script>
+</head>
+<body>
+<header class="site"><div class="in"><a class="logo" href="/">副業税金ラボ</a><a href="/tools/fukugyo-shinkoku/">申告チェッカー</a></div></header>
+<main>
+<h1>副業の税金はいくら？手取り計算ツール</h1>
+<p class="lead">副業の所得を入れると、所得税と住民税がいくら増えて手元にいくら残るかを計算します。本業の源泉徴収票の数字を使うので、年収・家族構成・保険料などの違いがそのまま反映されます。入力内容は送信されません。</p>
+
+<form class="card" id="f">
+  <label for="salaryIncome">源泉徴収票の「給与所得控除後の金額」</label>
+  <input id="salaryIncome" type="text" inputmode="numeric" placeholder="例：3560000">
+  <label for="deductions">源泉徴収票の「所得控除の額の合計額」</label>
+  <input id="deductions" type="text" inputmode="numeric" placeholder="例：1450000">
+  <p class="hint">源泉徴収票の上から2段目、左から2番目と3番目の欄です。手元になければ、昨年分の数字でも目安になります。</p>
+  <label for="side">副業の所得（年間・売上−経費）</label>
+  <input id="side" type="text" inputmode="numeric" placeholder="例：500000">
+  <button type="submit">計算する</button>
+</form>
+
+<section class="card result" id="result" aria-live="polite">
+  <p>副業で手元に残る金額</p>
+  <p class="big" id="takeHome"></p>
+  <table>
+    <tr><th>副業の所得</th><td class="num" id="r-side"></td></tr>
+    <tr><th>増える所得税（復興特別所得税込み）</th><td class="num" id="r-it"></td></tr>
+    <tr><th>増える住民税（概算）</th><td class="num" id="r-rt"></td></tr>
+    <tr><th>税金の合計</th><td class="num" id="r-total"></td></tr>
+    <tr><th>副業所得に対する税負担率</th><td class="num" id="r-rate"></td></tr>
+  </table>
+  <p id="bracket" class="note"></p>
+  <p><a href="/tools/fukugyo-shinkoku/">→ 確定申告が必要か判定する</a></p>
+</section>
+
+<aside class="pr" id="pr">
+  <span class="tag">PR</span>
+  <p><strong>経費をきちんと記録すると、税金は減らせます</strong><br>会計ソフトなら、レシートの写真や銀行明細から経費を自動で記録でき、そのまま確定申告書を作れます。</p>
+  <ul>
+    <li><a data-aff="freee" href="https://www.freee.co.jp/kakuteishinkoku/" rel="sponsored noopener" target="_blank">freee会計</a></li>
+    <li><a data-aff="mf" href="https://biz.moneyforward.com/tax_return/" rel="sponsored noopener" target="_blank">マネーフォワード クラウド確定申告</a></li>
+    <li><a data-aff="yayoi" href="https://www.yayoi-kk.co.jp/shinkoku/" rel="sponsored noopener" target="_blank">やよいの白色・青色申告 オンライン</a></li>
+  </ul>
+</aside>
+
+<h2>計算のしくみ</h2>
+<p>本業の課税所得（給与所得控除後の金額−所得控除の合計）に副業の所得を足し、所得税の速算表で増える税額を出しています。所得税には2.1%の復興特別所得税を含めています。</p>
+<table>
+  <tr><th>課税される所得金額</th><th>税率</th><th>控除額</th></tr>
+  <tr><td>1,000円〜194万9,000円</td><td>5%</td><td class="num">0円</td></tr>
+  <tr><td>195万円〜329万9,000円</td><td>10%</td><td class="num">97,500円</td></tr>
+  <tr><td>330万円〜694万9,000円</td><td>20%</td><td class="num">427,500円</td></tr>
+  <tr><td>695万円〜899万9,000円</td><td>23%</td><td class="num">636,000円</td></tr>
+  <tr><td>900万円〜1,799万9,000円</td><td>33%</td><td class="num">1,536,000円</td></tr>
+  <tr><td>1,800万円〜3,999万9,000円</td><td>40%</td><td class="num">2,796,000円</td></tr>
+  <tr><td>4,000万円以上</td><td>45%</td><td class="num">4,796,000円</td></tr>
+</table>
+<p class="note">出典：国税庁 タックスアンサー No.2260「所得税の税率」</p>
+<p>住民税は、副業の所得×10%（所得割の標準税率）で概算しています。実際の住民税は控除額の違いなどでわずかにずれます。</p>
+
+<h2>税金を減らすためにできること</h2>
+<p>副業にかかった費用（パソコン、通信費の副業分、書籍、ソフトの利用料など）は経費として所得から引けます。経費の証拠になる領収書や明細は保存しておきましょう。副業を事業として行い、帳簿をつけて青色申告をすると、最大65万円の青色申告特別控除が使える場合があります。</p>
+
+<p class="note">この計算は目安です。社会保険料の変化、事業税、定額減税・各種税額控除などは含みません。正確な税額は税務署や税理士にご確認ください。</p>
+</main>
+<footer><div class="in"><a href="/">ツール一覧</a><a href="/about/">運営者情報</a><a href="/privacy/">プライバシーポリシー</a><p>当サイトはアフィリエイト広告を利用しています。</p></div></footer>
+<script type="module">
+import { sideJobTax } from '/assets/js/tax.js';
+import { readYen, yen, pct, track } from '/assets/js/ui.js';
+const $ = (id) => document.getElementById(id);
+$('f').addEventListener('submit', (e) => {
+  e.preventDefault();
+  const base = readYen('salaryIncome') - readYen('deductions');
+  const side = readYen('side');
+  const r = sideJobTax(base, side);
+  $('takeHome').textContent = yen(r.takeHome);
+  $('r-side').textContent = yen(side);
+  $('r-it').textContent = yen(r.incomeTaxIncrease);
+  $('r-rt').textContent = yen(r.residentTaxIncrease);
+  $('r-total').textContent = yen(r.total);
+  $('r-rate').textContent = pct(r.effectiveRate);
+  $('bracket').textContent = r.marginalRateBefore === r.marginalRateAfter
+    ? `所得税率は副業の前後とも${pct(r.marginalRateAfter)}です。`
+    : `副業によって所得税率が${pct(r.marginalRateBefore)}から${pct(r.marginalRateAfter)}に上がる部分があります。`;
+  $('result').classList.add('show'); $('result').scrollIntoView({ behavior: 'smooth' });
+  track('calc', { side });
+});
+document.querySelectorAll('#pr a').forEach((a) => a.addEventListener('click', () => track('pr_click', { aff: a.dataset.aff })));
+</script>
+</body>
+</html>
