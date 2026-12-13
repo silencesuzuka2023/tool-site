@@ -294,48 +294,54 @@
 "name": "塩地美澄",
 "images": 26,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "反応の多くが性的な書き込みで、それを除くと使える画像が10枚未満"
 },
 {
 "id": "volley_1758935699",
 "name": "東京サンビームズ",
 "images": 138,
 "last": "2026/11/24",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "荒らしが貼った政治・個人情報の画像ばかりで、選手の画像がほぼない"
 },
 {
 "id": "volley_1762939899",
 "name": "ビオーレ名古屋",
 "images": 116,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "荒らしが貼った個人情報・政治の画像ばかりで、使える画像が10枚未満"
 },
 {
 "id": "ana_1710663443",
 "name": "小川彩佳",
 "images": 616,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-ogawa-ayaka"
 },
 {
 "id": "pingpong_1524013165",
 "name": "福原愛",
 "images": 26,
 "last": "2026/12/12",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "画像10枚未満（荒らしの書き込みが多い）"
 },
 {
 "id": "volley_1466434246",
 "name": "大山加奈",
 "images": 72,
 "last": "2026/11/10",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "子どもが写った写真とツイートのスクショが中心で、使える本人の画像が10枚未満"
 },
 {
 "id": "ana_1774751326",

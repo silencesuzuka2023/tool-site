@@ -5986,5 +5986,17 @@
    "筋肉を大きくすることばかりに目を向ける風潮へ警鐘を鳴らした"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/112be528b753135682a5911dfefb69a0fa7be03a"
+ "newsUrl": "https://news.yahoo.co.jp/articles/112be528b753135682a5911dfefb69a0fa7be03a",
+ "approvedImages": [
+  "https://gzo.ai/i/brKIzRr.jpg",
+  "https://gzo.ai/i/oyuMYoE.jpg",
+  "https://i.imgur.com/87wXmp9.jpeg",
+  "https://i.imgur.com/XaTcBFL.jpeg",
+  "https://i.imgur.com/ap2i5Ep.jpeg",
+  "https://i.imgur.com/uILqJJe.jpeg",
+  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261121-00410661-tospoweb-000-6-view.jpg",
+  "https://static.thedigestweb.com/v=1752391205/files/topics/99300_ext_04_0_L.jpg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261208-00045043-jprime-000-1-view.jpg"
 }

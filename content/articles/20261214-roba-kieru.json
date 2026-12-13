@@ -1663,5 +1663,14 @@
    "テレビ界・芸能界から老婆が消えていくミステリー"
   ]
  },
- "newsUrl": "https://www.nikkan-gendai.com/articles/view/geinox/396829"
+ "newsUrl": "https://www.nikkan-gendai.com/articles/view/geinox/396829",
+ "approvedImages": [
+  "https://i.imgur.com/9D6SVb6.jpeg",
+  "https://i.imgur.com/CJkN43W.jpeg",
+  "https://i.imgur.com/GblGOuz.jpeg",
+  "https://i.imgur.com/KJHgqe3.jpeg",
+  "https://www.nhk.or.jp/das/image/D0009250/D0009250558_00000_S_003.jpg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://www.nikkan-gendai.com/img/article/000/396/829/6b1a97ce9ecf18baabf14290e7e856fb20261212112850072.jpg"
 }
