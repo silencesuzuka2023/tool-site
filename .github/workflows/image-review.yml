@@ -1,0 +1,26 @@
+name: image-review
+on:
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: 記事のあるブランチ
+        default: fetch-test
+permissions:
+  contents: write
+jobs:
+  sheets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/checkout@v4
+        with: { ref: '${{ inputs.branch }}', path: articles }
+      - run: sudo apt-get install -y -qq imagemagick >/dev/null
+      - run: python3 scripts/image_sheets.py articles/content/articles review
+      - name: data ブランチに保存
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git clone --depth 1 --branch data "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" databranch
+          rm -rf databranch/review && mkdir -p databranch/review && cp review/*.jpg review/index.json databranch/review/ 2>/dev/null || true
+          cd databranch && git add -A && (git commit -q -m "画像確認用シート" && git push -q) || true
