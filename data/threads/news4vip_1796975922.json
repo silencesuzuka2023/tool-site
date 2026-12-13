@@ -3,17 +3,18 @@
  "key": "1796975922",
  "bbs": "news4vip",
  "title": "VIPでモンハンワイルズアセンダンスOBT",
- "res": 192,
- "ageHours": 52.9,
- "ikioi": 87,
+ "res": 194,
+ "ageHours": 53.2,
+ "ikioi": 88,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1796975922/",
  "cat": "game",
  "board": "ニュー速VIP",
- "growth": 3,
+ "growth": 8,
  "trend": null,
  "periodic": false,
  "score": 0,
- "fetchedAt": "2026-12-13T12:55:49.713Z",
+ "images": 2,
+ "fetchedAt": "2026-12-13T13:08:37.778Z",
  "posts": [
   {
    "no": 1,
@@ -1358,6 +1359,20 @@
    "date": "2026/12/13(日) 21:42:42.381",
    "id": "ySOWM9+E0",
    "text": "ノヴァでパンチくんになった"
+  },
+  {
+   "no": 193,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/13(日) 21:55:56.809",
+   "id": "jAE8K5XQ0",
+   "text": "今7人\n双剣よわい"
+  },
+  {
+   "no": 194,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/13(日) 22:02:59.575",
+   "id": "NUdAmI+v0",
+   "text": "やっぱお前ら上手いな"
   }
  ]
 }

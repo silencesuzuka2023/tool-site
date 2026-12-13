@@ -4,8 +4,8 @@
  "bbs": "mnewsplus",
  "title": "【競馬】57歳・武豊、史上初JRA通算4700勝！　阪神競馬場に大歓声　デビュー40年目  [冬月記者★]",
  "res": 300,
- "ageHours": 35,
- "ikioi": 206,
+ "ageHours": 35.2,
+ "ikioi": 205,
  "url": "https://hayabusa9.5ch.io/test/read.cgi/mnewsplus/1797040630/",
  "cat": "baseball",
  "board": "芸スポ速報+",
@@ -13,7 +13,8 @@
  "trend": null,
  "periodic": false,
  "score": 0,
- "fetchedAt": "2026-12-13T12:56:16.118Z",
+ "images": 1,
+ "fetchedAt": "2026-12-13T13:09:03.074Z",
  "posts": [
   {
    "no": 1,

@@ -4,7 +4,7 @@
  "bbs": "slot",
  "title": "【飯】ガリぞう103  【種】",
  "res": 118,
- "ageHours": 97.1,
+ "ageHours": 97.3,
  "ikioi": 29,
  "url": "https://medaka.5ch.io/test/read.cgi/slot/1796816829/",
  "cat": "slot",
@@ -13,7 +13,8 @@
  "trend": null,
  "periodic": false,
  "score": 0,
- "fetchedAt": "2026-12-13T12:56:04.130Z",
+ "images": 23,
+ "fetchedAt": "2026-12-13T13:08:52.889Z",
  "posts": [
   {
    "no": 1,

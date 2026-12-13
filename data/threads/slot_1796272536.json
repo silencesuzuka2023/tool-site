@@ -4,7 +4,7 @@
  "bbs": "slot",
  "title": "ウチさぁ、スロットあんだけど…打ってかない？481",
  "res": 569,
- "ageHours": 248.3,
+ "ageHours": 248.5,
  "ikioi": 55,
  "url": "https://medaka.5ch.io/test/read.cgi/slot/1796272536/",
  "cat": "slot",
@@ -13,7 +13,8 @@
  "trend": null,
  "periodic": false,
  "score": 0,
- "fetchedAt": "2026-12-13T12:55:54.643Z",
+ "images": 17,
+ "fetchedAt": "2026-12-13T13:08:43.002Z",
  "posts": [
   {
    "no": 1,
