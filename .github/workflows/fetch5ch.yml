@@ -1,23 +1,33 @@
 name: fetch5ch
 on:
+  schedule:
+    - cron: '7 * * * *'   # 毎時7分（UTC）
   workflow_dispatch:
-  push:
-    branches: [fetch-test]
-    paths: [scripts/fetch5ch.mjs, config/boards.json, .github/workflows/fetch5ch.yml]
 permissions:
   contents: write
+concurrency:
+  group: fetch5ch
+  cancel-in-progress: false
 jobs:
   fetch:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: data ブランチを用意
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin data >/dev/null; then
+            git clone --depth 1 --branch data "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" databranch
+          else
+            mkdir databranch && cd databranch && git init -q -b data && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" && cd ..
+          fi
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - run: node scripts/fetch5ch.mjs
-      - name: commit data
+      - run: DATA_DIR=databranch/data node scripts/fetch5ch.mjs
+      - name: data ブランチに保存
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add data
-          git commit -m "5chスレッド取得 $(date -u +%FT%TZ)" || echo "no changes"
-          git push
+          cd databranch
+          git add -A
+          git commit -q -m "取得 $(date -u +%FT%TZ)" || exit 0
+          git push -q origin data

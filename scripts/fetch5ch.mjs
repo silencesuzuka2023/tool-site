@@ -1,42 +1,53 @@
-// 5ちゃんねるの勢いのあるスレッドを原文のまま取得して data/raw/ に保存する
+// 毎時実行：5ちゃんねるの各板から候補スレを採点し、上位のスレ本文を原文のまま保存する
+// 出力先は DATA_DIR（GitHub Actions では data ブランチ）
 import fs from 'node:fs/promises';
 import path from 'node:path';
 
+const DATA = process.env.DATA_DIR || 'data';
 const BOARDS = JSON.parse(await fs.readFile(new URL('../config/boards.json', import.meta.url)));
-const PER_BOARD = Number(process.env.PER_BOARD || 4);
-const MIN_RES = Number(process.env.MIN_RES || 80);
-const MIN_IKIOI = Number(process.env.MIN_IKIOI || 20);
-// 転載禁止の明記・実況スレ・性的な話題・嫌儲などは取得しない
-const EXCLUDE = /転載禁止|実況|えち|エロ|ｴﾛ|性的|風俗|嫌儲|ワッチョイ.*IP|IPあり/;
-const UA = 'Mozilla/5.0 (compatible; matome-fetcher/0.1)';
+const FETCH_TOP = Number(process.env.FETCH_TOP || 20);
+const MIN_RES = 80;
+const MIN_IKIOI = 20;
+// 転載禁止・実況・性的な話題・嫌儲・晒しは取得しない
+const EXCLUDE = /転載禁止|実況|えち|エロ|ｴﾛ|性的|風俗|セックス|おっぱい|巨乳|パンツ|下着|嫌儲|ワッチョイ|IPあり|晒し|JC|JK|ロリ|AV|下半身|わいせつ|痴漢|盗撮|ハメ|ちんこ|まんこ/i;
+const PERIODIC = /総合|part\s*\d+|★\s*\d+|\d+(台目|店目|人目|スレ目|杯目|号)|[\s　][0-9０-９]{1,4}\s*$|[＋+]\d+$|せん\b|せん$|アンチスレ|雑談|^\s*\d+\s*$/i;
+// 政治・国際の対立をあおりやすい話題は点を下げる
+const POLITICS = /中国|韓国|北朝鮮|南京|靖国|政権|首相|大統領|自民|立憲|維新|参政|与党|野党|移民|国籍|反日|左翼|右翼|ネトウヨ|パヨク|トランプ|バンス|ゼレンスキー|プーチン/;
+const KW = JSON.parse(await fs.readFile(new URL('../config/keywords.json', import.meta.url)));
+const classify = (title) => Object.keys(KW).find((c) => KW[c].some((k) => title.includes(k))) || null;
+const UA = 'Mozilla/5.0 (compatible; reco-soku-fetcher/1.0; +https://reco-soku.com/about/)';
 const sjis = new TextDecoder('shift_jis');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const nowSec = Date.now() / 1000;
 
-async function get(url) {
+async function get(url, utf8 = false) {
   const res = await fetch(url, { headers: { 'User-Agent': UA } });
   if (!res.ok) throw new Error(`${res.status} ${url}`);
   const buf = Buffer.from(await res.arrayBuffer());
-  const ct = res.headers.get('content-type') || '';
-  return /utf-8/i.test(ct) ? buf.toString('utf8') : sjis.decode(buf);
+  return utf8 || /utf-8/i.test(res.headers.get('content-type') || '') ? buf.toString('utf8') : sjis.decode(buf);
 }
 
 const decode = (s) => s
   .replace(/<br\s*\/?>/gi, '\n')
   .replace(/<a [^>]*>(.*?)<\/a>/gi, '$1')
   .replace(/<[^>]+>/g, '')
-  .replace(/&gt;/g, '>').replace(/&lt;/g, '<').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&nbsp;/g, ' ').replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n))).replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16))).replace(/&amp;/g, '&')
+  .replace(/&gt;/g, '>').replace(/&lt;/g, '<').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&nbsp;/g, ' ')
+  .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n))).replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+  .replace(/&amp;/g, '&')
   .split('\n').map((l) => l.replace(/^ /, '').replace(/ $/, '')).join('\n').trim();
 
-function parseSubback(html, base) {
+function parseSubback(html, board) {
   const out = [];
   const re = /<a href="(\d{9,10})\/l50">\d+:\s*([\s\S]*?)\s*\((\d+)\)<\/a>/g;
+  const host = board.url.replace(/\/[^/]+\/$/, '');
+  const bbs = board.url.split('/').slice(-2)[0];
   let m;
-  const now = Date.now() / 1000;
   while ((m = re.exec(html))) {
-    const key = Number(m[1]); const res = Number(m[3]);
-    if (key > now) continue; // お知らせ等
-    const days = Math.max((now - key) / 86400, 1 / 24);
-    out.push({ key: m[1], title: decode(m[2]), res, ikioi: Math.round(res / days), url: `${base.replace(/\/[^/]+\/$/, '')}/test/read.cgi/${base.split('/').slice(-2)[0]}/${m[1]}/` });
+    const key = Number(m[1]);
+    if (key > nowSec) continue;
+    const res = Number(m[3]);
+    const days = Math.max((nowSec - key) / 86400, 1 / 24);
+    out.push({ id: `${bbs}_${m[1]}`, key: m[1], bbs, title: decode(m[2]), res, ageHours: Math.round((nowSec - key) / 360) / 10, ikioi: Math.round(res / days), url: `${host}/test/read.cgi/${bbs}/${m[1]}/`, cat: board.cat, board: board.label });
   }
   return out;
 }
@@ -47,34 +58,84 @@ function parseThread(html) {
   const re = /<div id="(\d+)"[^>]*class="[^"]*\bpost\b[^"]*"[\s\S]*?<span class="postusername"[\s\S]*?<b>([\s\S]*?)<\/b>[\s\S]*?<time class="date"[^>]*>([\s\S]*?)<\/time>([\s\S]*?)<div class="post-content"[^>]*>([\s\S]*?)<\/div><\/div>/g;
   let m;
   while ((m = re.exec(html))) {
-    const uid = (m[4].match(/ID:([^<\s]+)/) || [])[1] || '';
-    posts.push({ no: Number(m[1]), name: decode(m[2]), date: decode(m[3]), id: uid, html: m[5].trim(), text: decode(m[5]) });
+    posts.push({ no: Number(m[1]), name: decode(m[2]), date: decode(m[3]), id: (m[4].match(/ID:([^<\s]+)/) || [])[1] || '', text: decode(m[5]) });
   }
   return { title, posts };
 }
 
-const day = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
-const dir = path.join('data', 'raw', day);
-await fs.mkdir(dir, { recursive: true });
-const index = [];
+async function readJson(f, fallback) { try { return JSON.parse(await fs.readFile(f, 'utf8')); } catch { return fallback; } }
+
+// Googleトレンド（日本）の急上昇ワード
+let trends = [];
+try {
+  const xml = await get('https://trends.google.co.jp/trending/rss?geo=JP', true);
+  trends = [...xml.matchAll(/<item>[\s\S]*?<title>([\s\S]*?)<\/title>/g)].map((m) => decode(m[1].replace(/<!\[CDATA\[|\]\]>/g, ''))).filter(Boolean);
+} catch (e) { console.log(`NG trends: ${e.message}`); }
+
+// 急上昇ワードを語に分けて照合（例：「モンスターハンターワイルズ アセンダンス…」→「モンスターハンターワイルズ」）
+const trendWords = [...new Set(trends.flatMap((w) => w.split(/[\s　・]+/)).filter((w) => w.length >= 3 && !/^(対|vs|fc|sc|結果|ニュース)$/i.test(w)))];
+const snapPath = path.join(DATA, 'snapshot.json');
+const snap = await readJson(snapPath, {});
+const published = new Set(await readJson(path.join(DATA, 'published.json'), []));
+const newSnap = {};
+const all = [];
+
 for (const b of BOARDS) {
   try {
-    const list = parseSubback(await get(b.url + 'subback.html'), b.url)
-      .filter((t) => t.res >= MIN_RES && t.res < 1002 && t.ikioi >= MIN_IKIOI && !EXCLUDE.test(t.title))
-      .sort((x, y) => y.ikioi - x.ikioi)
-      .slice(0, PER_BOARD);
-    for (const t of list) {
-      await sleep(2000);
-      try {
-        const th = parseThread(await get(t.url));
-        const file = `${b.url.split('/').slice(-2)[0]}_${t.key}.json`;
-        await fs.writeFile(path.join(dir, file), JSON.stringify({ ...t, cat: b.cat, board: b.label, fetchedAt: new Date().toISOString(), ...th }, null, 1));
-        index.push({ file, cat: b.cat, board: b.label, title: th.title || t.title, res: t.res, ikioi: t.ikioi, parsed: th.posts.length });
-        console.log(`OK ${b.label} ${t.ikioi}/日 ${th.posts.length}件 ${th.title}`);
-      } catch (e) { console.log(`NG thread ${t.url}: ${e.message}`); }
+    for (const t of parseSubback(await get(b.url + 'subback.html'), b)) {
+      if (t.cat === 'auto') { t.cat = classify(t.title); if (!t.cat) continue; }
+      newSnap[t.id] = { res: t.res, at: nowSec };
+      const prev = snap[t.id];
+      const hours = prev ? Math.max((nowSec - prev.at) / 3600, 0.25) : null;
+      t.growth = prev ? Math.round((t.res - prev.res) / hours) : null; // 1時間あたりの増加
+      t.trend = trendWords.find((w) => t.title.includes(w)) || null;
+      t.periodic = PERIODIC.test(t.title);
+      all.push(t);
     }
   } catch (e) { console.log(`NG board ${b.url}: ${e.message}`); }
-  await sleep(1500);
+  await sleep(1200);
 }
-await fs.writeFile(path.join(dir, 'index.json'), JSON.stringify(index, null, 1));
-console.log(`done: ${index.length} threads`);
+
+const score = (t) => {
+  let s = 0;
+  if (t.ikioi >= 3000) s += 4; else if (t.ikioi >= 1000) s += 3; else if (t.ikioi >= 300) s += 2;
+  if (t.growth >= 150) s += 3; else if (t.growth >= 50) s += 2;
+  if (t.trend) s += 3;
+  if (t.ageHours <= 6) s += 1;
+  if (POLITICS.test(t.title)) s -= 3;
+  return s;
+};
+const candidates = all
+  .filter((t) => t.res >= MIN_RES && t.res < 1002 && t.ikioi >= MIN_IKIOI && !EXCLUDE.test(t.title) && !published.has(t.id))
+  .filter((t) => !t.periodic || (t.growth ?? 0) >= 150)
+  .map((t) => ({ ...t, score: score(t) }))
+  .sort((a, b) => b.score - a.score || b.ikioi - a.ikioi);
+
+const stamp = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 16).replace(/[-:T]/g, '');
+const tdir = path.join(DATA, 'threads');
+await fs.mkdir(tdir, { recursive: true });
+const fetched = [];
+// カテゴリごとに上位を選ぶ（ニュース板は勢いの桁が違うため）
+const CATS_ALL = ['anime', 'game', 'slot', 'baseball', 'news'];
+const PER_CAT = Number(process.env.PER_CAT || 4);
+const toFetch = CATS_ALL.flatMap((c) => candidates.filter((t) => t.cat === c).slice(0, PER_CAT));
+for (const t of toFetch.slice(0, FETCH_TOP)) {
+  await sleep(2000);
+  try {
+    const th = parseThread(await get(t.url));
+    if (!th.posts.length) continue;
+    await fs.writeFile(path.join(tdir, `${t.id}.json`), JSON.stringify({ ...t, fetchedAt: new Date().toISOString(), ...th }, null, 1));
+    fetched.push(t.id);
+  } catch (e) { console.log(`NG thread ${t.url}: ${e.message}`); }
+}
+
+// 古いスレ本文（3日より前）は削除して容量を抑える
+for (const f of await fs.readdir(tdir)) {
+  const st = await fs.stat(path.join(tdir, f));
+  if (Date.now() - st.mtimeMs > 3 * 86400e3) await fs.unlink(path.join(tdir, f));
+}
+
+await fs.writeFile(snapPath, JSON.stringify(newSnap));
+await fs.writeFile(path.join(DATA, 'trends.json'), JSON.stringify({ at: stamp, words: trends }, null, 1));
+await fs.writeFile(path.join(DATA, 'candidates.json'), JSON.stringify({ at: stamp, fetched, top: CATS_ALL.flatMap((c) => candidates.filter((t) => t.cat === c).slice(0, 10)) }, null, 1));
+console.log(`boards ${BOARDS.length}, threads ${all.length}, candidates ${candidates.length}, fetched ${fetched.length}, trends ${trends.length}`);

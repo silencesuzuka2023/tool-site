@@ -46,7 +46,7 @@ const layout = ({ title, desc, canonical, body, active, wide }) => `<!DOCTYPE ht
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap&text=${encodeURIComponent('レコ速')}">
 <link rel="stylesheet" href="/assets/matome.css?v=${CSSV}"></head><body>
-<header class="hd"><div class="wrap hd-in"><a class="logo" href="/">レコ速</a><p class="tagline">${esc(SITE.tagline)}</p></div>
+<header class="hd"><div class="wrap hd-in"><a class="logo" href="/">レコ速</a></div>
 <nav class="gnav"><div class="wrap"><a href="/" class="${active === 'top' ? 'on' : ''}">新着</a>${CATS.map((c) => `<a href="/c/${c.id}/" style="--c:${c.color}" class="${active === c.id ? 'on' : ''}">${esc(c.label)}</a>`).join('')}</div></nav></header>
 <div class="wrap grid${wide ? ' wide' : ''}"><main>${body}</main>${sidebar()}</div>
 <footer class="ft"><div class="wrap"><a class="logo small" href="/">レコ速</a><nav><a href="/about/">運営者情報・削除依頼</a><a href="/privacy/">プライバシーポリシー</a><a href="/rss.xml">RSS</a></nav>
@@ -60,9 +60,10 @@ for (const a of arts) {
   const head = `<div class="art-head"><p class="art-meta">${chip(c)}<time>${jst(a.publishedAt)}</time></p><h1>${esc(a.title)}</h1>${a.lead ? `<p class="lead">${esc(a.lead)}</p>` : ''}</div>`;
   let main;
   if (a.type === 'thread') {
+    const news = a.newsUrl ? `<p class="src">元記事：<a href="${a.newsUrl}" target="_blank" rel="noopener">${esc(a.newsUrl.replace(/^https?:\/\//, '').slice(0, 40))}…</a></p>` : '';
     const src = `<p class="src">引用元：<a href="${a.threadUrl}" target="_blank">${esc(a.title)}</a>（5ちゃんねる ${esc(a.board)}板）</p>`;
     const posts = a.posts.map((p) => `<div class="res" id="r${p.no}"><div class="rh"><span class="no">${p.no}</span><span class="nm">${esc(p.name)}</span><span class="dt">${esc(p.date)}</span><span class="uid">ID:${esc(p.id)}</span></div><div class="rb${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div></div>`).join('\n');
-    main = `${head}<div class="stat">${heat(a)}<span>このスレの勢い。元スレは${num(a.res || a.posts.length)}レスまで伸びた。</span></div>${src}<div class="ad" data-slot="5ch-required">広告</div><div class="thread">${posts}</div>${src}`;
+    main = `${head}<div class="stat">${heat(a)}<span>このスレの勢い。元スレは${num(a.res || a.posts.length)}レスまで伸びた。</span></div>${src}${news}<div class="ad" data-slot="5ch-required">広告</div><div class="thread">${posts}</div>${src}`;
   } else {
     const body = a.sections.map((s) => `<h2>${esc(s.h)}</h2>${s.items ? `<ul>${s.items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : ''}${s.text ? `<p>${esc(s.text)}</p>` : ''}`).join('');
     main = `${head}<div class="orig-body">${body}<div class="sources"><h2>情報元</h2><ul>${a.sources.map((s) => `<li><a href="${s.url}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join('')}</ul></div></div>`;
@@ -78,7 +79,7 @@ const topBody = arts.length
   ? `<a class="pick" href="/a/${pick.slug}/" style="--c:${cat(pick.cat).color}"><span class="pick-cat">${esc(cat(pick.cat).label)}</span><span class="pick-ttl">${esc(pick.title)}</span>${pick.lead ? `<span class="pick-lead">${esc(pick.lead)}</span>` : ''}</a>
 <section class="list-sec"><h2 class="sec">新着</h2><ul class="list">${arts.slice(1, 60).map(row).join('')}</ul></section>`
   : `<div class="soon"><p class="big">近日オープン</p><p>5ちゃんねるで盛り上がっているスレッドを、いちばん読みやすくまとめるサイトです。</p></div>`;
-await write('', layout({ title: `${SITE.name}｜${SITE.tagline}`, desc: SITE.tagline, canonical: '/', active: 'top', body: topBody }));
+await write('', layout({ title: SITE.name, desc: SITE.tagline, canonical: '/', active: 'top', body: topBody }));
 
 // カテゴリ
 for (const c of CATS) {
