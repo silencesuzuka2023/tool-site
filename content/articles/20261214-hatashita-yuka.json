@@ -51,20 +51,6 @@
    "text": "10/31 インスタストーリー\n\nhttps://i.imgur.com/cBy1uF2_d.webp?maxwidth=760&fidelity=grand\n\nhttps://i.imgur.com/nQh4kty_d.webp?maxwidth=760&fidelity=grand\n\nhttps://i.imgur.com/WyKioLI_d.webp?maxwidth=760&fidelity=grand\n\nhttps://i.imgur.com/KWFCHmO_d.webp?maxwidth=760&fidelity=grand\n\nhttps://i.imgur.com/00xd7dO_d.webp?maxwidth=760&fidelity=grand"
   },
   {
-   "no": 311,
-   "name": "名無しがお伝えします",
-   "date": "2026/11/05(木) 09:41:56.65",
-   "id": "UbjjyAnF",
-   "text": "https://i.imgur.com/xRcYnSd.jpeg"
-  },
-  {
-   "no": 331,
-   "name": "名無しがお伝えします",
-   "date": "2026/11/07(土) 20:00:24.86",
-   "id": "pNedFp5Y",
-   "text": "https://i.imgur.com/Pqw3BGg.jpeg"
-  },
-  {
    "no": 416,
    "name": "名無しがお伝えします",
    "date": "2026/11/21(土) 14:20:50.82",
@@ -103,13 +89,6 @@
    "id": "q/YcmXjz",
    "text": "インスタ更新",
    "style": "small"
-  },
-  {
-   "no": 471,
-   "name": "名無しがお伝えします",
-   "date": "2026/12/01(火) 00:50:17.08",
-   "id": "D0iqbfz9",
-   "text": "https://www.minyu-net.com/common/news/2026113011183957870_0.jpg"
   },
   {
    "no": 478,
@@ -176,5 +155,36 @@
    "text": "有吉ぃぃeeeee\n畑っぴぃぃeeeee",
    "style": "orange"
   }
- ]
+ ],
+ "approvedImages": [
+  "https://i.imgur.com/uq0Qmfo.jpg",
+  "https://i.imgur.com/iLh6XS2.jpg",
+  "https://i.imgur.com/7dCf3KZ.jpg",
+  "https://i.imgur.com/PifR9rG.jpg",
+  "https://i.imgur.com/YmyQCXx.jpg",
+  "https://i.imgur.com/iz8Ma9Q.jpg",
+  "https://i.imgur.com/wBOcZ7z.jpg",
+  "https://i.imgur.com/JQ7lY9W.jpg",
+  "https://i.imgur.com/vDjTvvr.jpg",
+  "https://i.imgur.com/74FMm2l.jpg",
+  "https://i.imgur.com/I2gOure.jpg",
+  "https://i.imgur.com/ggkALZY.jpg",
+  "https://i.imgur.com/UOwWe1z.jpg",
+  "https://i.imgur.com/S0AnY0O.jpg",
+  "https://i.imgur.com/u6XtxJK.jpeg",
+  "https://i.imgur.com/I9eY6M2.jpg",
+  "https://i.imgur.com/cBy1uF2_d.webp?maxwidth=760&fidelity=grand",
+  "https://i.imgur.com/nQh4kty_d.webp?maxwidth=760&fidelity=grand",
+  "https://i.imgur.com/WyKioLI_d.webp?maxwidth=760&fidelity=grand",
+  "https://i.imgur.com/KWFCHmO_d.webp?maxwidth=760&fidelity=grand",
+  "https://i.imgur.com/00xd7dO_d.webp?maxwidth=760&fidelity=grand",
+  "https://i.imgur.com/LRCNbvJ.jpeg",
+  "https://n.picvr.net/2612090236174440.jpg",
+  "https://n.picvr.net/2612100053204436.jpg",
+  "https://pbs.twimg.com/amplify_video_thumb/2129179418778300416/img/Fr8qpbgSL-s5Tria.jpg",
+  "https://i.imgur.com/7BJu3QL.jpeg",
+  "https://i.imgur.com/wUZEAPf.jpeg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://i.imgur.com/u6XtxJK.jpeg"
 }
