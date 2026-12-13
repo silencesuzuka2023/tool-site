@@ -3,9 +3,9 @@
  "key": "1796684564",
  "bbs": "news4vip",
  "title": "VIPで原神 -GENSHIN INPACTO-",
- "res": 557,
- "ageHours": 138.5,
- "ikioi": 97,
+ "res": 559,
+ "ageHours": 139.5,
+ "ikioi": 96,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1796684564/",
  "cat": "game",
  "board": "ニュー速VIP",
@@ -13,8 +13,8 @@
  "trend": null,
  "periodic": false,
  "score": 0,
- "images": 132,
- "fetchedAt": "2026-12-13T17:34:40.521Z",
+ "images": 133,
+ "fetchedAt": "2026-12-13T18:34:44.210Z",
  "posts": [
   {
    "no": 1,
@@ -3914,6 +3914,20 @@
    "date": "2026/12/14(月) 02:01:14.608",
    "id": "mCo5G+iw0",
    "text": "https://i.imgur.com/bJ0tgXN.jpeg\n\nと、思う羊であった。"
+  },
+  {
+   "no": 558,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 02:47:52.124",
+   "id": "4LWmqju30",
+   "text": "真夏の夜の羊夢"
+  },
+  {
+   "no": 559,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 03:25:50.877",
+   "id": "/22uuD5c0",
+   "text": "https://i.imgur.com/r8ciOKP.jpeg"
   }
  ]
 }

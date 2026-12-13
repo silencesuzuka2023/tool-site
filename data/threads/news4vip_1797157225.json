@@ -3,18 +3,18 @@
  "key": "1797157225",
  "bbs": "news4vip",
  "title": "VIPでウマ娘",
- "res": 208,
- "ageHours": 7.2,
- "ikioi": 691,
+ "res": 209,
+ "ageHours": 8.2,
+ "ikioi": 610,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797157225/",
  "cat": "game",
  "board": "ニュー速VIP",
- "growth": 7,
+ "growth": 1,
  "trend": null,
  "periodic": false,
  "score": 2,
  "images": 28,
- "fetchedAt": "2026-12-13T17:34:38.191Z",
+ "fetchedAt": "2026-12-13T18:34:41.762Z",
  "posts": [
   {
    "no": 1,
@@ -1471,6 +1471,13 @@
    "date": "2026/12/14(月) 02:23:51.621",
    "id": "y/D0zidd0",
    "text": "逆に考えるんだ\n眠れなくてもいいさと"
+  },
+  {
+   "no": 209,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 03:15:34.631",
+   "id": "vRdwuk4e0",
+   "text": "おきた\nシコって寝る"
   }
  ]
 }
