@@ -60,9 +60,10 @@ for (const a of arts) {
   const head = `<div class="art-head"><p class="art-meta">${chip(c)}<time>${jst(a.publishedAt)}</time></p><h1>${esc(a.title)}</h1>${a.lead ? `<p class="lead">${esc(a.lead)}</p>` : ''}</div>`;
   let main;
   if (a.type === 'thread') {
+    const news = a.newsUrl ? `<p class="src">元記事：<a href="${a.newsUrl}" target="_blank" rel="noopener">${esc(a.newsUrl.replace(/^https?:\/\//, '').slice(0, 40))}…</a></p>` : '';
     const src = `<p class="src">引用元：<a href="${a.threadUrl}" target="_blank">${esc(a.title)}</a>（5ちゃんねる ${esc(a.board)}板）</p>`;
     const posts = a.posts.map((p) => `<div class="res" id="r${p.no}"><div class="rh"><span class="no">${p.no}</span><span class="nm">${esc(p.name)}</span><span class="dt">${esc(p.date)}</span><span class="uid">ID:${esc(p.id)}</span></div><div class="rb${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div></div>`).join('\n');
-    main = `${head}<div class="stat">${heat(a)}<span>このスレの勢い。元スレは${num(a.res || a.posts.length)}レスまで伸びた。</span></div>${src}<div class="ad" data-slot="5ch-required">広告</div><div class="thread">${posts}</div>${src}`;
+    main = `${head}<div class="stat">${heat(a)}<span>このスレの勢い。元スレは${num(a.res || a.posts.length)}レスまで伸びた。</span></div>${src}${news}<div class="ad" data-slot="5ch-required">広告</div><div class="thread">${posts}</div>${src}`;
   } else {
     const body = a.sections.map((s) => `<h2>${esc(s.h)}</h2>${s.items ? `<ul>${s.items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : ''}${s.text ? `<p>${esc(s.text)}</p>` : ''}`).join('');
     main = `${head}<div class="orig-body">${body}<div class="sources"><h2>情報元</h2><ul>${a.sources.map((s) => `<li><a href="${s.url}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join('')}</ul></div></div>`;
