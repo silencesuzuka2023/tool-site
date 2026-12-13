@@ -82,7 +82,9 @@ for (const a of arts) {
   if (a.type === 'thread') {
     const news = a.newsUrl ? `<p class="src">元記事：<a href="${a.newsUrl}" target="_blank" rel="noopener">${esc(a.newsUrl.replace(/^https?:\/\//, '').slice(0, 40))}…</a></p>` : '';
     const src = `<p class="src">引用元：<a href="${a.threadUrl}" target="_blank">${esc(a.title)}</a>（5ちゃんねる ${esc(a.board)}板）</p>`;
-    const posts = threadOrder(a.posts).map((p) => `<div class="res${p.depth ? ' rep d' + Math.min(p.depth, 3) : ''}" id="r${p.no}"><div class="rh"><span class="no">${p.no}</span><span class="nm">${esc(p.name)}</span><span class="dt">${esc(p.date)}</span><span class="uid">ID:${esc(p.id)}</span></div><div class="rb${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div></div>`).join('\n');
+    const REJECTED = new Set(a.rejectedImages || []);
+    const visible = a.posts.filter((p) => ![...REJECTED].some((u) => p.text.includes(u)));
+    const posts = threadOrder(visible).map((p) => `<div class="res${p.depth ? ' rep d' + Math.min(p.depth, 3) : ''}" id="r${p.no}"><div class="rh"><span class="no">${p.no}</span><span class="nm">${esc(p.name)}</span><span class="dt">${esc(p.date)}</span><span class="uid">ID:${esc(p.id)}</span></div><div class="rb${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div></div>`).join('\n');
     main = `${head}${src}${news}<div class="ad" data-slot="5ch-required">広告</div><div class="thread">${posts}</div>${src}`;
   } else {
     const body = a.sections.map((s) => `<h2>${esc(s.h)}</h2>${s.items ? `<ul>${s.items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : ''}${s.text ? `<p>${esc(s.text)}</p>` : ''}`).join('');

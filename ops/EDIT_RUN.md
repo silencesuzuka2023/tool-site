@@ -26,6 +26,12 @@
   - 芸能人などの容姿・体型・恋愛をあげつらうだけのスレは記事にしない
   - ikioi, res, threadUrl, board, cat は元データから
 - 載せないレス：ops/SELECTION.md の4章（実在の個人への中傷、差別、性的な内容、他サイトへの誘導など）
+- 画像の確認：記事に画像URL（jpg/png/gif/webp）があれば、
+  1. fetch-test に記事を push したあと `gh api -X POST repos/silencesuzuka2023/tool-site/actions/workflows/image-review.yml/dispatches -f ref=main -f 'inputs[branch]=fetch-test'` を実行
+  2. 完了したら data ブランチの `review/sheet_*.jpg` を Read で目視し、`review/index.json` で番号とURLを対応させる
+  3. 表示してよい画像を記事JSONの `approvedImages`、だめな画像を `rejectedImages` に入れる（だめな画像を含むレスは自動で非表示になる）
+  4. だめな画像：性的・扇情的なイラストや写真、漫画のページそのもの、実在の人物の写真（報道写真を含む）、グロ・事故、個人が特定できるもの
+  確認していない画像は表示されず「［画像］」リンクになる
 - `node scripts/build.mjs` でビルドし、エラーがないことを確認する。
 
 ## 公開と記録
