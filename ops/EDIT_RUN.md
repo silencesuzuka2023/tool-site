@@ -2,6 +2,12 @@
 
 定期タスクが1時間ごとにこの手順で動く。取得は GitHub Actions が30分おきに行っている。
 
+
+## 0. 最初にやること（毎回）
+- GitHub の定期実行（30分おきの取得）が動かないことがあるので、毎回まず取得を手動で起動し、終わるのを待ってから data ブランチを読む：
+  `gh api -X POST repos/silencesuzuka2023/tool-site/actions/workflows/fetch5ch.yml/dispatches -f ref=main`
+  `gh api -X POST repos/silencesuzuka2023/tool-site/actions/workflows/popular.yml/dispatches -f ref=main`
+
 ## 準備
 1. silencesuzuka2023/tool-site を push 権限で追加し、クローンする。
 2. `data` ブランチを別フォルダにクローンする（GitHub Actions が毎時更新している取得データ）。
@@ -62,6 +68,8 @@
   3. 反応レスを全部読み、ops/SELECTION.md 3.6 の「外すのは次だけ」に当たるものだけ外す。容姿をけなすレス・悪口は残す
   4. 題名：キニ速の型で（ops/SELECTION.md 3.7。「スレ民」は使わない）、末尾に【過去画像あり】。tags に人名・局名・番組名・競技名。thumb は本人がよく写った1枚（グラフ・商品・スクショは不可）
   5. image-review → シートを見て、ops/SELECTION.md 3.6 の「外すのは次だけ」に当たる画像だけ rejectedImages に。残りは全部 approvedImages に（Claude の好みで外さない）
+  - スポーツ選手（cat athlete）は記事にする前に本人の生年月日を検索し、18歳未満なら skip（reason に年齢）。チーム・ペアのスレは主な選手が18歳以上か確かめる。高校・ジュニアのスレは扱わない
+  - スポーツ選手の取得は `inputs[cat]=athlete`
   6. 画像確認で外した・取れなかった画像しかない画像レスは記事から消す。残った画像が10枚未満なら記事にしない（skip）
   7. 作ったら queue の status を done（slug も記録）。男性だった、画像がほぼ体を狙ったものだった等で作らないときは skip と reason
 - `data/gallery_backlog.json` は毎日4時に作り直される（scan-gallery）。リストにない新しいスレで画像10枚以上のものは queue の末尾に足す
