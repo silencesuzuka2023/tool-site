@@ -3,19 +3,19 @@
  "key": "1796684564",
  "bbs": "news4vip",
  "title": "VIPで原神 -GENSHIN INPACTO-",
- "res": 575,
- "ageHours": 148.6,
+ "res": 577,
+ "ageHours": 149.5,
  "ikioi": 93,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1796684564/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 8,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "score": 0,
  "images": 134,
- "fetchedAt": "2026-12-14T03:38:40.280Z",
+ "fetchedAt": "2026-12-14T04:35:01.221Z",
  "posts": [
   {
    "no": 1,
@@ -4041,6 +4041,20 @@
    "date": "2026/12/14(月) 12:35:54.661",
    "id": "mCo5G+iw0",
    "text": "ﾁﾊﾟ…"
+  },
+  {
+   "no": 576,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 13:03:05.914",
+   "id": "ebKGmshr0",
+   "text": "リーユエの強化で煙緋ちゃんはツノが硬くなるらしい"
+  },
+  {
+   "no": 577,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 13:23:30.970",
+   "id": "EjRNxbWt0",
+   "text": "アリョリョリョはもう完凸してるから引きたいのはプルプルなんだけどまぁどうせ後半だよねぇ"
   }
  ]
 }
