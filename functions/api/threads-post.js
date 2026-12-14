@@ -48,7 +48,12 @@ export async function onRequestPost({ request, env }) {
   const p = new URLSearchParams({ media_type: 'TEXT', text: pick.title.slice(0, 480), link_attachment: pick.url, access_token: token });
   const c = await (await fetch(`${API}/me/threads`, { method: 'POST', body: p })).json().catch(() => ({}));
   if (!c.id) return out({ ok: false, step: 'create', error: c.error?.message || 'unknown' });
-  const pub = await (await fetch(`${API}/me/threads_publish`, { method: 'POST', body: new URLSearchParams({ creation_id: c.id, access_token: token }) })).json().catch(() => ({}));
+  // 作った投稿の準備が整うまで少し待ってから公開する（すぐ公開すると「存在しない」と返るため）
+  let pub = {};
+  for (let i = 0; i < 6 && !pub.id; i++) {
+    await new Promise((r) => setTimeout(r, 4000));
+    pub = await (await fetch(`${API}/me/threads_publish`, { method: 'POST', body: new URLSearchParams({ creation_id: c.id, access_token: token }) })).json().catch(() => ({}));
+  }
   if (!pub.id) return out({ ok: false, step: 'publish', error: pub.error?.message || 'unknown' });
   await db.prepare('INSERT INTO threads_posts (slug, at, post_id) VALUES (?, ?, ?)').bind(pick.slug, now, pub.id).run();
   return out({ ok: true, posted: pick.slug });
