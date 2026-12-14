@@ -3,19 +3,19 @@
  "key": "1797157225",
  "bbs": "news4vip",
  "title": "VIPでウマ娘",
- "res": 535,
- "ageHours": 22.2,
+ "res": 536,
+ "ageHours": 22.3,
  "ikioi": 577,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797157225/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 45,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "score": 2,
- "images": 63,
- "fetchedAt": "2026-12-14T08:35:36.897Z",
+ "images": 64,
+ "fetchedAt": "2026-12-14T08:38:42.012Z",
  "posts": [
   {
    "no": 1,
@@ -3761,6 +3761,13 @@
    "date": "2026/12/14(月) 17:34:46.548",
    "id": "K3SozB1f0",
    "text": "操作してあげるならわかるけど駐車料金支払うまでしてあげるのはたしかに裏ありそうと思っちゃうかも\nまぁ外国人なら千円札とか小銭がなくて困ってた可能性あるけど"
+  },
+  {
+   "no": 536,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 17:37:25.721",
+   "id": "S5cEioMn0",
+   "text": "かわいい\nhttps://i.imgur.com/hba4GAF.png"
   }
  ]
 }

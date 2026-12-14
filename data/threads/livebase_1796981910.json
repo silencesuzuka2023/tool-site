@@ -3,18 +3,18 @@
  "key": "1796981910",
  "bbs": "livebase",
  "title": "巨専】",
- "res": 997,
- "ageHours": 70.9,
- "ikioi": 337,
+ "res": 999,
+ "ageHours": 71,
+ "ikioi": 338,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1796981910/",
  "cat": "baseball",
  "board": "野球",
- "growth": 49,
+ "growth": 8,
  "trend": null,
  "periodic": false,
  "score": 2,
  "images": 8,
- "fetchedAt": "2026-12-14T08:36:02.622Z",
+ "fetchedAt": "2026-12-14T08:39:06.570Z",
  "posts": [
   {
    "no": 1,
@@ -6994,6 +6994,20 @@
    "date": "2026/12/14(月) 17:33:18.51",
    "id": "i2ooTimA0",
    "text": ">>995\n他にもいた気がするけど忘れた"
+  },
+  {
+   "no": 998,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/14(月) 17:37:22.83",
+   "id": "8nvZldOs0",
+   "text": ">>918\n安田と有薗なら有薗欲しいわ"
+  },
+  {
+   "no": 999,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/14(月) 17:37:28.85",
+   "id": "wqIjdJuN0",
+   "text": "次\n巨専\nhttps://tanuki.5ch.io/test/read.cgi/livebase/1796975173/"
   }
  ]
 }

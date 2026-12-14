@@ -3,18 +3,18 @@
  "key": "1797224734",
  "bbs": "morningcoffee",
  "title": "【超速報】今年の漢字「嵐」",
- "res": 158,
+ "res": 159,
  "ageHours": 3.5,
- "ikioi": 1088,
+ "ikioi": 1078,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1797224734/",
  "cat": "idol",
  "board": "モ娘（狼）",
- "growth": 7,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "score": 4,
  "images": 11,
- "fetchedAt": "2026-12-14T08:36:54.345Z",
+ "fetchedAt": "2026-12-14T08:39:54.580Z",
  "posts": [
   {
    "no": 1,
@@ -1121,6 +1121,13 @@
    "date": "2026/12/14(月) 17:34:32.84",
    "id": "",
    "text": "フォードリーム"
+  },
+  {
+   "no": 159,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/14(月) 17:37:11.33",
+   "id": "",
+   "text": "今年の漢字がジャニカスに荒らされたのか"
   }
  ]
 }
