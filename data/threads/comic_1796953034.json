@@ -3,19 +3,19 @@
  "key": "1796953034",
  "bbs": "comic",
  "title": "【灘神影流】TOUGH 第二章 【猿渡哲也】441 Round",
- "res": 585,
- "ageHours": 89,
- "ikioi": 158,
+ "res": 586,
+ "ageHours": 89.5,
+ "ikioi": 157,
  "url": "https://fate.5ch.io/test/read.cgi/comic/1796953034/",
  "cat": "anime",
  "board": "漫画",
- "growth": 0,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 30,
- "fetchedAt": "2026-12-14T18:39:24.732Z",
+ "fetchedAt": "2026-12-14T19:09:17.303Z",
  "posts": [
   {
    "no": 1,
@@ -4111,6 +4111,13 @@
    "date": "2026/12/15(火) 02:14:13.91",
    "id": "x84DzJDh0",
    "text": ">>584\n真のエヴァヲタは婚活なんかしないんだ\n悔しいだろうが仕方ないんだ"
+  },
+  {
+   "no": 586,
+   "name": "名無しんぼ＠お腹いっぱい",
+   "date": "2026/12/15(火) 03:53:24.98",
+   "id": "Axwc7Xv60",
+   "text": "ランと鞍馬父との対決の際はクマのプーさんでも映すんスか？"
   }
  ]
 }
