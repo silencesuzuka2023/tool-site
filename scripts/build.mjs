@@ -88,7 +88,7 @@ const layout = ({ title, desc, canonical, body, active, wide }) => `<!DOCTYPE ht
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap&text=${encodeURIComponent('レコ速')}">
 <link rel="stylesheet" href="/assets/matome.css?v=${CSSV}"></head><body>
-<header class="hd"><div class="wrap hd-in"><a class="logo" href="/">レコ速</a></div>
+<header class="hd"><div class="wrap hd-in"><a class="logo" href="/">レコ速</a><form class="sbox" action="/search/" method="get" role="search"><input type="search" name="q" placeholder="記事名・レスの言葉で検索" aria-label="サイト内検索" autocomplete="off"><button type="submit">検索</button></form></div>
 <nav class="gnav"><div class="wrap"><a href="/" class="${active === 'top' ? 'on' : ''}">新着</a>${CATS.map((c) => `<a href="/c/${c.id}/" style="--c:${c.color}" class="${active === c.id ? 'on' : ''}">${esc(c.label)}</a>`).join('')}</div></nav></header>
 <div class="wrap grid${wide ? ' wide' : ''}"><main>${body}</main>${sidebar()}</div>
 <footer class="ft"><div class="wrap"><a class="logo small" href="/">レコ速</a><nav><a href="/about/">運営者情報・削除依頼</a><a href="/privacy/">プライバシーポリシー</a><a href="/rss.xml">RSS</a></nav>
@@ -148,6 +148,61 @@ const TAGS = [...new Set(arts.flatMap((a) => a.tags || []))];
 for (const t of TAGS) {
   const list = arts.filter((a) => (a.tags || []).includes(t));
   await writeList(`t/${t.replace(/[\/\\?#%]/g, "")}`, tagUrl(t), list, `<h1 class="cat-h" style="--c:#E64980">#${esc(t)}<span class="cnt">${list.length}本</span></h1>`, { title: `${t}の記事一覧｜${SITE.name}`, desc: `${t}の記事一覧`, active: '' });
+}
+
+// サイト内検索：/search/ の画面と索引。サーバーがないので、読者のブラウザで部分一致検索する
+// 索引：search/meta.json（題名・カテゴリ・日付・サムネ・分割数）、search/t-N.json（本文。記事ごとに [slug, [[レス番号, 本文], ...]]、新しい順に約1.2MBずつ）
+{
+  const strip = (t) => t.replace(/h?ttps?:\/\/\S+/g, '').replace(/\s+/g, ' ').trim();
+  const meta = arts.map((a) => ({ s: a.slug, t: a.title, c: cat(a.cat).label, k: cat(a.cat).color, d: jst(a.publishedAt), g: (a.tags || []).join(' ') }));
+  const shards = []; let cur = [], size = 0;
+  for (const a of arts) {
+    const posts = (a.posts || []).map((p) => [p.no, strip(p.text)]).filter((x) => x[1]);
+    if (a.source?.text) posts.unshift([1, strip(a.source.title + ' ' + a.source.text)]);
+    const item = [a.slug, posts]; const n = JSON.stringify(item).length;
+    if (size + n > 1200000 && cur.length) { shards.push(cur); cur = []; size = 0; }
+    cur.push(item); size += n;
+  }
+  if (cur.length) shards.push(cur);
+  await fs.mkdir(path.join(OUT, 'search'), { recursive: true });
+  const ver = createHash('md5').update(JSON.stringify(meta) + shards.length).digest('hex').slice(0, 8);
+  await fs.writeFile(path.join(OUT, 'search', 'meta.json'), JSON.stringify({ v: ver, n: shards.length, a: meta }));
+  for (let i = 0; i < shards.length; i++) await fs.writeFile(path.join(OUT, 'search', `t-${i}.json`), JSON.stringify(shards[i]));
+  await write('search', layout({ title: `検索｜${SITE.name}`, desc: 'レコ速の記事を検索', canonical: '/search/', active: '',
+    body: `<section class="list-sec"><h1 class="cat-h" style="--c:#16C21C">検索<span class="cnt" id="sq"></span></h1><p class="muted" id="sstat">記事名とレスの中身から、言葉の一部が合う記事をすべて探します。</p><ul class="list" id="sres"></ul></section>
+<script>
+(async () => {
+  const q0 = new URLSearchParams(location.search).get('q') || '';
+  const box = document.querySelector('.sbox input'); if (box) box.value = q0;
+  const norm = (x) => x.normalize('NFKC').toLowerCase();
+  const q = norm(q0.trim()); const stat = document.getElementById('sstat'), res = document.getElementById('sres');
+  if (!q) return;
+  document.getElementById('sq').textContent = '「' + q0 + '」';
+  const esc = (x) => x.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const meta = await (await fetch('/search/meta.json')).json();
+  const by = Object.fromEntries(meta.a.map((m, i) => [m.s, { ...m, i }]));
+  const hits = new Map();
+  const show = () => {
+    const list = [...hits.values()].sort((a, b) => a.i - b.i);
+    res.innerHTML = list.map((h) => '<li class="row srow"><a href="/a/' + h.s + '/' + (h.no ? '#r' + h.no : '') + '"><span class="rt"><span class="ttl">' + esc(h.t) + '</span>' + (h.snip ? '<span class="snip">' + h.snip + '</span>' : '') + '<span class="meta">' + esc(h.d) + '<i style="--c:' + h.k + '">' + esc(h.c) + '</i>' + (h.cnt > 1 ? ' ほか' + (h.cnt - 1) + 'か所' : '') + '</span></span></a></li>').join('');
+  };
+  const snip = (text) => { const i = norm(text).indexOf(q); const a = Math.max(0, i - 30); return (a ? '…' : '') + esc(text.slice(a, i)) + '<mark>' + esc(text.slice(i, i + q0.trim().length)) + '</mark>' + esc(text.slice(i + q0.trim().length, i + q0.trim().length + 50)) + '…'; };
+  for (const m of meta.a) if (norm(m.t + ' ' + m.g).includes(q)) hits.set(m.s, { ...by[m.s], cnt: 1 });
+  show(); stat.textContent = '題名で ' + hits.size + ' 件。本文を探しています…';
+  for (let i = 0; i < meta.n; i++) {
+    const shard = await (await fetch('/search/t-' + i + '.json?v=' + meta.v)).json();
+    for (const [slug, posts] of shard) {
+      const found = posts.filter(([, t]) => norm(t).includes(q));
+      if (!found.length) continue;
+      const h = hits.get(slug) || { ...by[slug], cnt: 0 };
+      if (!h.snip) { h.snip = snip(found[0][1]); h.no = found[0][0]; }
+      h.cnt += found.length; hits.set(slug, h);
+    }
+    show(); stat.textContent = hits.size + ' 件の記事が見つかりました' + (i < meta.n - 1 ? '（さらに探しています…）' : '');
+  }
+  if (!hits.size) stat.textContent = '「' + q0 + '」を含む記事は見つかりませんでした。言葉を短くすると見つかることがあります。';
+})();
+</script>` }));
 }
 
 // RSS：全体（rss.xml）、一般の話題（rss-general.xml）、画像系＝女子アナ・アイドル・スポーツ選手（rss-gallery.xml）
