@@ -3,19 +3,19 @@
  "key": "1796963160",
  "bbs": "athletics",
  "title": "高校駅伝・長距離女子総合スレ「第196区」",
- "res": 157,
- "ageHours": 83.1,
+ "res": 158,
+ "ageHours": 83.5,
  "ikioi": 45,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1796963160/",
  "cat": "athlete",
  "board": "陸上競技",
- "growth": 5,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
  "score": 0,
  "images": 1,
- "fetchedAt": "2026-12-14T15:36:50.583Z",
+ "fetchedAt": "2026-12-14T15:57:53.496Z",
  "posts": [
   {
    "no": 1,
@@ -1115,6 +1115,13 @@
    "date": "2026/12/15(火) 00:27:34.15",
    "id": "mlgUrfj0",
    "text": "冬に雨降って風も吹くとなったら低体温症が怖い"
+  },
+  {
+   "no": 158,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/15(火) 00:50:34.18",
+   "id": "o9QTxT5G",
+   "text": ">>155\n今週は気温差が大きく20日に向けて調子の差も出そうです。"
   }
  ]
 }

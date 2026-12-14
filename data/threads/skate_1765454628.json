@@ -3,8 +3,8 @@
  "key": "1765454628",
  "bbs": "skate",
  "title": "★IDにスケート用語が出るまで頑張るスレ★11",
- "res": 769,
- "ageHours": 8822.1,
+ "res": 770,
+ "ageHours": 8835.9,
  "ikioi": 2,
  "url": "https://mevius.5ch.io/test/read.cgi/skate/1765454628/",
  "cat": "athlete",
@@ -12,9 +12,10 @@
  "growth": 4,
  "trend": null,
  "periodic": true,
+ "must": null,
  "score": 0,
  "images": 1,
- "fetchedAt": "2026-12-14T02:09:52.770Z",
+ "fetchedAt": "2026-12-14T15:58:00.617Z",
  "posts": [
   {
    "no": 1,
@@ -5398,6 +5399,13 @@
    "date": "2026/12/14(月) 10:52:11.93",
    "id": "I+TcBuRf0",
    "text": "アンダーローテーション刺さってしもた"
+  },
+  {
+   "no": 770,
+   "name": "氷上の名無しさん＠実況厳禁",
+   "date": "2026/12/15(火) 00:53:51.17",
+   "id": "Y+ll5YeZ0",
+   "text": ">>768\nありがとう"
   }
  ]
 }

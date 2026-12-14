@@ -3,19 +3,19 @@
  "key": "1796817381",
  "bbs": "livebase",
  "title": "西武線",
- "res": 872,
- "ageHours": 123.9,
+ "res": 873,
+ "ageHours": 124,
  "ikioi": 169,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1796817381/",
  "cat": "baseball",
  "board": "野球",
- "growth": 0,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 14,
- "fetchedAt": "2026-12-14T15:52:01.194Z",
+ "fetchedAt": "2026-12-14T15:57:13.906Z",
  "posts": [
   {
    "no": 1,
@@ -6120,6 +6120,13 @@
    "date": "2026/12/15(火) 00:30:46.09",
    "id": "W/i4Yteya",
    "text": "広池はFA獲りにいくのだけはやめてほしいな\n30前後の選手に大型服数年契約はやっぱリスク高いよ\n他球団のFA組も不良債権になってるの多いし\n近藤や浅村クラスならいいけどさ"
+  },
+  {
+   "no": 873,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/15(火) 00:53:46.29",
+   "id": "TTmuBwfx0",
+   "text": ">>872\n聖人みたいな人格こみならアリかなって個人的には思う"
   }
  ]
 }
