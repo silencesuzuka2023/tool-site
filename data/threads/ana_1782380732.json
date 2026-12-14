@@ -3,19 +3,19 @@
  "key": "1782380732",
  "bbs": "ana",
  "title": "【テレ東】鈴木芹里乃",
- "res": 586,
- "ageHours": 4133.1,
+ "res": 587,
+ "ageHours": 4133.4,
  "ikioi": 3,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1782380732/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 4,
+ "growth": 3,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 327,
- "fetchedAt": "2026-12-14T14:52:54.988Z",
+ "fetchedAt": "2026-12-14T15:10:19.526Z",
  "posts": [
   {
    "no": 1,
@@ -4118,6 +4118,13 @@
    "date": "2026/12/14(月) 23:45:24.85",
    "id": "WJMezg/z",
    "text": "https://i.imgur.com/ixZvl8y.jpg\nhttps://i.imgur.com/g5JiLXK.jpg\nhttps://i.imgur.com/mPM8yc1.jpg\nhttps://i.imgur.com/46zFWxx.jpg\nhttps://i.imgur.com/ydqWxxp.jpg"
+  },
+  {
+   "no": 587,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/14(月) 23:56:47.45",
+   "id": "ZBoyhlfl",
+   "text": "リアライブなう"
   }
  ]
 }
