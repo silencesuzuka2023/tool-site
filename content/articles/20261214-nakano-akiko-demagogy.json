@@ -15,9 +15,12 @@
  "board": "芸スポ速報+",
  "ikioi": 4217,
  "res": 212,
- "publishedAt": "2026-12-14T16:00:00+09:00",
+ "publishedAt": "2026-12-14T15:48:00+09:00",
  "newsUrl": "https://news.yahoo.co.jp/articles/964cd7077bc32ff20554e7af41d14d485ffa2068",
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/EoIFKEB.jpeg",
+  "https://kyoto.uplink.co.jp/wp/wp-content/uploads/2022/11/honneamise_4K_AD002-1920x1080.jpg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -1398,5 +1401,6 @@
    "劇場版『世紀末救世主伝説 北斗の拳』や『王立宇宙軍 オネアミスの翼』で原画を担当",
    "問題となった元投稿はすでに削除されている"
   ]
- }
+ },
+ "thumb": "https://i.imgur.com/EoIFKEB.jpeg"
 }

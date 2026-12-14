@@ -15,7 +15,7 @@
  "board": "芸スポ速報+",
  "ikioi": 2472,
  "res": 135,
- "publishedAt": "2026-12-14T16:00:00+09:00",
+ "publishedAt": "2026-12-14T15:48:00+09:00",
  "newsUrl": "https://news.yahoo.co.jp/articles/50d3972d05c419328d9cdbaf82f0976e3f0b5979",
  "approvedImages": [],
  "rejectedImages": [],
@@ -995,5 +995,6 @@
    "観客動員671万9286人",
    "209億円の「国宝」（2025年）"
   ]
- }
+ },
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000191-spnannex-000-12-view.jpg"
 }
