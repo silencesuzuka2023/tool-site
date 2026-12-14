@@ -3,18 +3,18 @@
  "key": "1796817381",
  "bbs": "livebase",
  "title": "西武線",
- "res": 765,
- "ageHours": 113.2,
+ "res": 766,
+ "ageHours": 113.6,
  "ikioi": 162,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1796817381/",
  "cat": "baseball",
  "board": "野球",
- "growth": 0,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "score": 0,
- "images": 10,
- "fetchedAt": "2026-12-14T05:09:05.575Z",
+ "images": 11,
+ "fetchedAt": "2026-12-14T05:35:31.658Z",
  "posts": [
   {
    "no": 1,
@@ -5370,6 +5370,13 @@
    "date": "2026/12/14(月) 13:28:24.62",
    "id": "21u/ytn30",
    "text": ">>709\nこれか\n西武２５年ドラ１捕手の夢　小島大河、１８セーブの同級生とバッテリー賞「一緒に取れたら嬉しい」\nhttps://hochi.news/articles/20261213-OHT1T51292.html"
+  },
+  {
+   "no": 766,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/14(月) 14:20:04.05",
+   "id": "W1Wb3gtx0",
+   "text": ">>765\n新聞も来てたのかw\n\n全く触れられてないが岸潤一郎さんも\n小島さんの生意気キャラを引き出してくれて\nありがたい存在だった！\n\n甲斐野や岸潤レベルだとタメ語の小島大河\nおかわりさんにはどうなのか聞きたかった\nhttps://i.imgur.com/QocO8Hn.jpeg"
   }
  ]
 }
