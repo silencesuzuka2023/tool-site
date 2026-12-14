@@ -96,3 +96,6 @@
 
 ## Mリーグ記事の「その瞬間」の後追い
 - ops/LOG.md に「clips 追加待ち」とある麻雀の記事は、翌日の昼の回（12〜15時）で、Mリーグ公式・チーム・ABEMA麻雀・選手の X 投稿や公式YouTubeのハイライトを WebSearch で探し、記事の clips に足す（ops/SELECTION.md 3.55）
+
+## 【巨胸】の順番待ち
+- ops/gallery_queue.json で kyokyo: true のもの（グラドル・コスプレイヤー）は題名の頭に【巨胸】＋ドエッ♥系（SELECTION 3.585）。18歳以上を確認してから記事にする。順番待ちは先頭から毎回最大6本
