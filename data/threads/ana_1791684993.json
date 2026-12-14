@@ -3,18 +3,12 @@
  "key": "1791684993",
  "bbs": "ana",
  "title": "TBS♪出水麻衣のちゃきちゃき大放送♪42【Nスタ】",
- "res": 185,
- "ageHours": 1535.4,
- "ikioi": 3,
+ "res": 186,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1791684993/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 4,
- "trend": null,
- "periodic": false,
- "score": 0,
  "images": 105,
- "fetchedAt": "2026-12-14T01:39:12.833Z",
+ "fetchedAt": "2026-12-14T02:40:28.987Z",
  "posts": [
   {
    "no": 1,
@@ -1310,6 +1304,13 @@
    "date": "2026/12/14(月) 10:35:13.61",
    "id": "kTXGN+sx",
    "text": "先週の上目使いのキャプはないのでしょうか？"
+  },
+  {
+   "no": 186,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/14(月) 11:19:14.21",
+   "id": "ddSKL0AK",
+   "text": ">>184\n>>182のことか"
   }
  ]
 }
