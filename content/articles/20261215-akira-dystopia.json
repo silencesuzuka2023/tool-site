@@ -665,5 +665,11 @@
    "「ミキシング」サービス"
   ]
  },
- "newsUrl": "https://www.sankei.com/article/20261214-IW2VAUWIVFMPRJ2O44FVE47N4E/"
+ "newsUrl": "https://www.sankei.com/article/20261214-IW2VAUWIVFMPRJ2O44FVE47N4E/",
+ "approvedImages": [
+  "https://i.imgur.com/UhbC5HQ.jpg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://www.sankei.com/resizer/v2/USBEWHCORVLNNHLCBORTFZ7PIE.jpg?auth=9a9fd2277df99db00b242df9bbed30b03021891bc3a15e7659d6a6627379fe43&quality=50&smart=true&width=1200&height=675",
+ "publishedAt": "2026-12-15T01:55:00+09:00"
 }

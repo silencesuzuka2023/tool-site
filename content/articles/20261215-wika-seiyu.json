@@ -652,14 +652,6 @@
    "text": "声優だったら美人扱いされたろうな"
   },
   {
-   "no": 105,
-   "name": "社説＋で新規スレ立て人募集中",
-   "date": "2026/12/12(土) 19:13:22.87",
-   "id": "rwfTaJW00",
-   "text": "https://gzo.ai/i/c6OkiBo.jpg\n>>33\nアラフォー芸人なのに、韓国アイドル+あのちゃんの中に混じっててもそんなに浮いてないと感心されてたけどな",
-   "style": "red"
-  },
-  {
    "no": 106,
    "name": "社説＋で新規スレ立て人募集中",
    "date": "2026/12/12(土) 19:15:36.77",
@@ -680,13 +672,6 @@
    "date": "2026/12/12(土) 19:24:31.95",
    "id": "+ioWvrCq0",
    "text": "ヒコロヒーはブスだろ\n女ってブス芸能人をあげておけば相対的に自分も可愛い判定に近づけるからブスを持ち上げるよな"
-  },
-  {
-   "no": 109,
-   "name": "社説＋で新規スレ立て人募集中",
-   "date": "2026/12/12(土) 19:27:38.09",
-   "id": "CCZOn1460",
-   "text": ">>105\nあのちゃん小顔だな"
   },
   {
    "no": 110,
@@ -829,27 +814,12 @@
    "text": ">>14\nだからあんなうまかったんか"
   },
   {
-   "no": 132,
-   "name": "社説＋で新規スレ立て人募集中",
-   "date": "2026/12/13(日) 00:15:57.03",
-   "id": "YXiCdp+f0",
-   "text": "https://i.imgur.com/pDB4K2X.jpeg\nhttps://i.imgur.com/Ighmdn1.jpeg",
-   "style": "bold"
-  },
-  {
    "no": 133,
    "name": "社説＋で新規スレ立て人募集中",
    "date": "2026/12/13(日) 01:06:44.70",
    "id": "zHrwjf650",
    "text": ">>118\n真木よう子はびっくりするくらい棒読みだった",
    "style": "red"
-  },
-  {
-   "no": 134,
-   "name": "社説＋で新規スレ立て人募集中",
-   "date": "2026/12/13(日) 01:08:58.35",
-   "id": "zHrwjf650",
-   "text": ">>105\nホントだ\nもっと顔デカいと思ってた"
   },
   {
    "no": 135,
@@ -993,5 +963,12 @@
    "BiSとしてデビュー"
   ]
  },
- "newsUrl": "https://www.oricon.co.jp/news/2499267/full/"
+ "newsUrl": "https://www.oricon.co.jp/news/2499267/full/",
+ "approvedImages": [],
+ "rejectedImages": [
+  "https://i.imgur.com/pDB4K2X.jpeg",
+  "https://i.imgur.com/Ighmdn1.jpeg"
+ ],
+ "thumb": "https://contents.oricon.co.jp/upimg/news/2500000/2499267/20210531_141107_p_o_5208.jpg",
+ "publishedAt": "2026-12-15T01:57:00+09:00"
 }
