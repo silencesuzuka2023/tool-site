@@ -1150,7 +1150,9 @@
    "text": "ダダーン　ダダーン　ダダーン\nお守り持って来てない時に右行っても左行ってもドラゴンに囲まれた時の絶望感\nあれがこのゲームのトラウマポイントだったな"
   }
  ],
- "approvedImages": [],
+ "approvedImages": [
+  "http://xxup.org/u20hKwkw.jpg"
+ ],
  "rejectedImages": [],
  "source": {
   "p1": {
@@ -1171,5 +1173,6 @@
    "場面に応じて横から縦にスクロール方向が変化した"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/5d082d940e3e5b8d9925e1ba6503e7fd7493418b"
+ "newsUrl": "https://news.yahoo.co.jp/articles/5d082d940e3e5b8d9925e1ba6503e7fd7493418b",
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00015001-famitsu-000-1-view.jpg"
 }

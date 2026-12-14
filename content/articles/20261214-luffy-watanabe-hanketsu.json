@@ -4830,7 +4830,11 @@
    "text": ">>692\n大元を殲滅せんと意味が無いな"
   }
  ],
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/S52h72Z.jpeg",
+  "https://i.imgur.com/MoOntb0.jpeg",
+  "https://i.imgur.com/W7yvUNo.png"
+ ],
  "rejectedImages": [],
  "source": {
   "p1": {
@@ -4852,5 +4856,6 @@
    "「ルフィ」などと名乗る指示役による強盗事件や特殊詐欺事件"
   ]
  },
- "newsUrl": "https://newsdig.tbs.co.jp/articles/-/3155483?display=1"
+ "newsUrl": "https://newsdig.tbs.co.jp/articles/-/3155483?display=1",
+ "thumb": "https://newsdig.ismcdn.jp/mwimgs/7/9/1200w/img_7955ae1cf303ef77325f3c5f83a5c698239401.jpg"
 }

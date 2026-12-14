@@ -2106,7 +2106,11 @@
    "style": "blue"
   }
  ],
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/5ERzkcU.jpeg",
+  "https://i.imgur.com/iQd99oz.jpeg",
+  "https://i.imgur.com/S5sXlRO.jpeg"
+ ],
  "rejectedImages": [],
  "source": {
   "p1": {
@@ -2129,5 +2133,6 @@
    "「もっと静かなお店がいいです」"
   ]
  },
- "newsUrl": "https://bunshun.jp/articles/-/94401"
+ "newsUrl": "https://bunshun.jp/articles/-/94401",
+ "thumb": "https://bunshun.jp/mwimgs/2/f/1200wm/img_2f83fee2c7aa747e4341481689d4bdf9121005.jpg"
 }

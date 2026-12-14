@@ -1169,8 +1169,9 @@
    "name": "八木麻紗子",
    "images": 40,
    "last": "2026/12/12",
-   "status": "todo",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "確認できた画像5枚（多くの画像が消えていた）"
   },
   {
    "id": "voiceactor_1795693239",
@@ -1188,8 +1189,9 @@
    "name": "平井理央",
    "images": 1524,
    "last": "2026/12/13",
-   "status": "todo",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "画像レスが本人をネタにした性的な定型文（「〜リオニー」）とセットで、外すと画像が残らない"
   },
   {
    "id": "voiceactor_1794905557",
@@ -1207,36 +1209,40 @@
    "name": "林美沙希",
    "images": 188,
    "last": "2026/12/13",
-   "status": "todo",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261214-hayashi-misaki"
   },
   {
    "id": "voiceactor_1785926010",
    "name": "矢野妃菜喜",
    "images": 16,
    "last": "2026/12/14",
-   "status": "todo",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1785926010/",
-   "title": "矢野妃菜喜 Part3"
+   "title": "矢野妃菜喜 Part3",
+   "reason": "画像3枚（告知画像のみ）"
   },
   {
    "id": "ana_1783676613",
    "name": "佐々木舞音",
    "images": 534,
    "last": "2026/12/13",
-   "status": "todo",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261214-sasaki-maine"
   },
   {
    "id": "voiceactor_1700716559",
    "name": "Machico",
    "images": 32,
    "last": "2026/12/14",
-   "status": "todo",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1700716559/",
-   "title": "Machico part23"
+   "title": "Machico part23",
+   "reason": "画像9枚で反応が性的な書き込み中心"
   },
   {
    "id": "ana_1792618193",
