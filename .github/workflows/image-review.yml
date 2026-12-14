@@ -4,7 +4,7 @@ on:
     inputs:
       branch:
         description: 記事のあるブランチ
-        default: fetch-test
+        default: main
 permissions:
   contents: write
 jobs:

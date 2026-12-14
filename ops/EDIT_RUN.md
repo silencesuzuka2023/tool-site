@@ -9,7 +9,7 @@
 - 記事JSONの `source.red`（赤字）と `source.bold`（太字）に、要点の言葉を本文のまま入れる。赤は3〜6か所（逮捕・数字・本人の発言など大事な所）、太字は2〜4か所
 
 ## 公開の順番（運営者の指摘 2026-12-14：画像確認前の記事が一覧に出て、サムネが文字になっていた）
-- 記事は **画像確認（approvedImages）とサムネ（thumb）の設定が終わってから** fetch-test にコミットする。確認が同じ回で終わらない記事は、次の回まで公開しない（作りかけは content/drafts/ に置く）
+- 記事は **画像確認（approvedImages）とサムネ（thumb）の設定が終わってから** main にコミットする。確認が同じ回で終わらない記事は、次の回まで公開しない（作りかけは content/drafts/ に置く）
 - サムネは記事を代表する写真：女子アナ・アイドル・スポーツ選手は本人の顔がよく写った1枚、ニュースは元記事の写真、アニメ・ゲームは公式サイトの og:image。文字だけのタイルになる記事を出さない
 
 ## 0. 最初にやること（毎回）
@@ -21,8 +21,7 @@
 ## 準備
 1. silencesuzuka2023/tool-site を push 権限で追加し、クローンする。
 2. `data` ブランチを別フォルダにクローンする（GitHub Actions が毎時更新している取得データ）。
-3. 作業ブランチ `fetch-test`（非公開の試作サイト）に切り替える。
-   - 5ch使用許諾が下りるまでは、5ch記事は **fetch-test にだけ** 置く。main には入れない。
+3. 作業ブランチは `main`（本番 reco-soku.com）。2026-12-14 オーナー決定で直接公開する。
    - 許諾後は ops/LOG.md に「許諾済み」と記録されるので、それ以降は main に入れる。その最初の回で、main の type: "original" の記事4本を削除する。
 
 ## 記事を選ぶ
@@ -44,7 +43,7 @@
   - ikioi, res, threadUrl, board, cat は元データから
 - 載せないレス：ops/SELECTION.md の4章（実在の個人への中傷、差別、性的な内容、他サイトへの誘導など）
 - 画像の確認：記事に画像URL（jpg/png/gif/webp）があれば、
-  1. fetch-test に記事を push したあと `gh api -X POST repos/silencesuzuka2023/tool-site/actions/workflows/image-review.yml/dispatches -f ref=main -f 'inputs[branch]=fetch-test'` を実行
+  1. main に記事を push したあと `gh api -X POST repos/silencesuzuka2023/tool-site/actions/workflows/image-review.yml/dispatches -f ref=main -f 'inputs[branch]=main'` を実行
   2. 完了したら data ブランチの `review/sheet_*.jpg` を Read で目視し、`review/index.json` で番号とURLを対応させる
   3. 表示してよい画像を記事JSONの `approvedImages`、だめな画像を `rejectedImages` に入れる（だめな画像を含むレスは自動で非表示になる）
   4. 外すのは**次のものだけ**（運営者の方針。これ以外は編集者の好みで外さない）：
@@ -58,7 +57,7 @@
 - `node scripts/build.mjs` でビルドし、エラーがないことを確認する。
 
 ## 公開と記録
-1. fetch-test にコミットして push する（試作サイトに反映。Cloudflareのアクセス制限で運営者だけが見られる）。
+1. main にコミットして push する（本番 reco-soku.com に数分で反映）。
 2. `data` ブランチの `data/published.json`（スレIDの配列）に、記事にしたスレIDを追記して push する。
 3. ops/LOG.md（main）に「日時・記事名・カテゴリ」を1行ずつ追記して push する。
 4. 運営者への報告は、1日1回（その日の最初の実行時、日本時間 9時前後）だけ。前日に作った記事の一覧と試作サイトのURLを短く送る。それ以外の回は報告しない。

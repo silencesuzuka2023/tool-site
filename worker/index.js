@@ -12,8 +12,8 @@ async function heartbeat(env) {
   const c = await gh(env, '/commits?sha=data&per_page=1');
   const lastData = c.ok ? new Date((await c.json())[0]?.commit?.committer?.date || 0) : new Date(0);
   if (Date.now() - lastData > 3 * 3600e3) problems.push(`5chの取得が ${Math.round((Date.now() - lastData) / 3600e3)} 時間止まっています（data ブランチの最終更新 ${lastData.toISOString()}）`);
-  // 2) 記事（fetch-test、許諾後は main）が4時間以上増えていない
-  const branch = env.ARTICLE_BRANCH || 'fetch-test';
+  // 2) 記事（main）が4時間以上増えていない
+  const branch = env.ARTICLE_BRANCH || 'main';
   const a = await gh(env, `/commits?sha=${branch}&path=content/articles&per_page=1`);
   const lastArt = a.ok ? new Date((await a.json())[0]?.commit?.committer?.date || 0) : new Date(0);
   if (Date.now() - lastArt > 4 * 3600e3) problems.push(`記事が ${Math.round((Date.now() - lastArt) / 3600e3)} 時間増えていません（${branch} の最終更新 ${lastArt.toISOString()}）`);
