@@ -147,9 +147,9 @@ const score = (t) => {
   return s;
 };
 for (const t of all) { t.must = mustOf(t.title); if (t.must) { const p = MUST_RE.find((x) => x.name === t.must); if (['ana', 'idol', 'seiyu'].includes(p.cat) && !['news', 'other'].includes(t.cat) || MUST_ONLY.includes(t.bbs)) t.cat = p.cat; } }
-// 外す：体・性的な題名、アンチスレ、転載禁止、動いていない古いスレ（60日より前に立ち、前回から伸びていない）
+// 外す：体・性的な題名、アンチスレ、転載禁止、動いていない古いスレ（ニュース板は30日より前のもの。個人の板は続きスレ〈Part〜〉か半年以内のもの）
 const MUST_NG = /エロ|オカズ|抜け|ヌケ|谷間|乳|おっぱい|尻|パンチラ|胸|水着|下着|アンチ|転載禁止|【転載】.*【禁止】/;
-const mustCands = all.filter((t) => t.must && t.res >= 10 && t.res < 1002 && !published.has(t.id) && !MUST_NG.test(t.title) && (t.ageHours < 60 * 24 || (t.growth ?? 0) >= 1)).map((t) => ({ ...t, score: 100 }));
+const mustCands = all.filter((t) => t.must && t.res >= 10 && t.res < 1002 && !published.has(t.id) && !MUST_NG.test(t.title) && (t.ageHours < 30 * 24 || (t.growth ?? 0) >= 1 || (!/plus$/.test(t.bbs) && (t.ageHours < 180 * 24 || /part\s*\d+|★\s*\d+|[\s　]\d+$/i.test(t.title))))).map((t) => ({ ...t, score: 100 }));
 const candidates0 = all
   .filter((t) => !MUST_ONLY.includes(t.bbs))
   .filter((t) => t.res < 1002 && !EXCLUDE.test(t.title) && !published.has(t.id))
