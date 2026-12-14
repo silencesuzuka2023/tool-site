@@ -4,19 +4,19 @@
  "bbs": "news4vip",
  "title": "育さんのお誕生日までもうすぐアイドルマスターミリオンライブシアターデイズアイマスミリマスグリマスミリシタスレ",
  "res": 975,
- "ageHours": 66.9,
- "ikioi": 350,
+ "ageHours": 67.4,
+ "ikioi": 347,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797030692/",
  "cat": "idol",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 6,
+ "growth": 0,
  "trend": "誕生日",
  "periodic": false,
  "must": null,
  "score": 5,
  "images": 98,
- "fetchedAt": "2026-12-14T18:10:58.351Z",
+ "fetchedAt": "2026-12-14T18:37:05.876Z",
  "posts": [
   {
    "no": 1,
@@ -6842,6 +6842,13 @@
    "date": "2026/12/15(火) 02:56:22.456",
    "id": "boWhQKhD0",
    "text": "🦾💤"
+  },
+  {
+   "no": 976,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 03:35:57.011",
+   "id": "gKzdHAI90",
+   "text": "ねうね"
   }
  ]
 }
