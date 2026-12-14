@@ -21,112 +21,127 @@
  },
  {
   "n": 4,
+  "url": "https://i.imgur.com/qXLswjE.jpeg",
+  "file": "review/img/0004"
+ },
+ {
+  "n": 5,
   "url": "https://tadaup.jp/CEsibVaW.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 5,
-  "url": "https://i.imgur.com/P8404Ms.gif",
-  "file": "review/img/0005"
- },
- {
   "n": 6,
-  "url": "https://i.imgur.com/oftafkJ.gif",
+  "url": "https://i.imgur.com/P8404Ms.gif",
   "file": "review/img/0006"
  },
  {
   "n": 7,
+  "url": "https://i.imgur.com/oftafkJ.gif",
+  "file": "review/img/0007"
+ },
+ {
+  "n": 8,
   "url": "https://pbs.twimg.com/media/HVuROvSbcAAV6-z.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 8,
+  "n": 9,
   "url": "http://pa.dip.jp/jlab/r1/s/pa1356792505283.jpg",
   "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
  },
  {
-  "n": 9,
+  "n": 10,
   "url": "http://pa.dip.jp/jlab/r1/s/pa1356792513936.jpg",
   "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
  },
  {
-  "n": 10,
+  "n": 11,
   "url": "http://pa.dip.jp/jlab/r1/s/pa1356792520367.jpg",
   "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
  },
  {
-  "n": 11,
+  "n": 12,
   "url": "http://pa.dip.jp/jlab/r1/s/pa1356792629041.jpg",
   "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
  },
  {
-  "n": 12,
+  "n": 13,
   "url": "http://pa.dip.jp/jlab/r1/s/pa1356792635735.jpg",
   "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
  },
  {
-  "n": 13,
+  "n": 14,
   "url": "http://pa.dip.jp/jlab/r1/s/pa1356792642739.jpg",
   "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
  },
  {
-  "n": 14,
+  "n": 15,
   "url": "http://pa.dip.jp/jlab/r1/s/pa1356792649023.jpg",
   "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
  },
  {
-  "n": 15,
+  "n": 16,
   "url": "http://pa.dip.jp/jlab/r1/s/pa1356792797457.jpg",
   "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
  },
  {
-  "n": 16,
+  "n": 17,
   "url": "http://pa.dip.jp/jlab/r1/s/pa1356792804346.jpg",
   "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
  },
  {
-  "n": 17,
+  "n": 18,
   "url": "http://pa.dip.jp/jlab/r1/s/pa1356793115235.jpg",
   "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
  },
  {
-  "n": 18,
+  "n": 19,
   "url": "http://pa.dip.jp/jlab/r1/s/pa1356793122113.jpg",
   "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
  },
  {
-  "n": 19,
+  "n": 20,
   "url": "http://pa.dip.jp/jlab/r1/s/pa1356792916422.jpg",
   "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
  },
  {
-  "n": 20,
+  "n": 21,
   "url": "http://pa.dip.jp/jlab/r1/s/pa1356792909211.jpg",
   "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
  },
  {
-  "n": 21,
+  "n": 22,
   "url": "http://pa.dip.jp/jlab/r1/s/pa1356793093143.jpg",
   "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
  },
  {
-  "n": 22,
-  "url": "https://s.yimg.jp/images/news-web/versions/20261211-37055a9/all/images/ogp_default.png",
-  "file": "review/img/0022"
- },
- {
   "n": 23,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-01531410-shincho-000-1-view.jpg?exp=10800",
+  "url": "https://i.imgur.com/g9upzZr.jpeg",
   "file": "review/img/0023"
  },
  {
   "n": 24,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-00000048-dal-000-5-view.jpg?exp=10800",
+  "url": "https://s.yimg.jp/images/news-web/versions/20261211-37055a9/all/images/ogp_default.png",
   "file": "review/img/0024"
  },
  {
   "n": 25,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-00000243-spnannex-000-5-view.jpg?exp=10800",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-90206591-ann-000-2-view.jpg?exp=10800",
   "file": "review/img/0025"
+ },
+ {
+  "n": 26,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000025-san-000-5-view.jpg?exp=10800",
+  "file": "review/img/0026"
+ },
+ {
+  "n": 27,
+  "url": "https://www.techno-edge.net/imgs/ogp_f/36726.jpg",
+  "file": "review/img/0027"
+ },
+ {
+  "n": 28,
+  "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/14/jpeg/20261213s10041000372000p_view.webp",
+  "file": "review/img/0028"
  }
 ]
