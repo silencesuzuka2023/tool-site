@@ -35,7 +35,7 @@
   },
   "article-mid2": {
    "label": "記事の途中の2か所目（article-mid と別の広告枠IDが必要）",
-   "html": ""
+   "html": "<div class=\"admax-ads\" data-admax-id=\"06238bc9d4ce69f76fd8b5a692403ea6\" style=\"display:inline-block;\"></div><script type=\"text/javascript\">(admaxads = window.admaxads || []).push({admax_id: \"06238bc9d4ce69f76fd8b5a692403ea6\",type: \"banner\"});</script><script type=\"text/javascript\" charset=\"utf-8\" src=\"https://adm.shinobi.jp/st/t.js\" async></script>"
   }
  },
  "affiliate": {
