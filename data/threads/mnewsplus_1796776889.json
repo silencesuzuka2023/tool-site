@@ -10,12 +10,12 @@
  "cat": "baseball",
  "board": "芸スポ速報+",
  "autoCat": true,
- "growth": 2,
+ "growth": 0,
  "trend": null,
  "periodic": false,
  "score": 0,
  "images": 18,
- "fetchedAt": "2026-12-14T12:36:40.053Z",
+ "fetchedAt": "2026-12-14T12:39:51.328Z",
  "posts": [
   {
    "no": 1,

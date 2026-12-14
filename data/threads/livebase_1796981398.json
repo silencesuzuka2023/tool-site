@@ -9,12 +9,12 @@
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1796981398/",
  "cat": "baseball",
  "board": "野球",
- "growth": 22,
+ "growth": 0,
  "trend": null,
  "periodic": false,
  "score": 0,
  "images": 12,
- "fetchedAt": "2026-12-14T12:36:34.355Z",
+ "fetchedAt": "2026-12-14T12:39:46.025Z",
  "posts": [
   {
    "no": 1,
@@ -6392,6 +6392,13 @@
    "date": "2026/12/14(月) 21:28:02.13",
    "id": "BuPIuv+i0",
    "text": "近藤いなかったら栗原がどれくらいうてるのかが興味深い\n\n後半はほんとリンクしてたから"
+  },
+  {
+   "no": 912,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/14(月) 21:38:40.40",
+   "id": "r9n1iiYa0",
+   "text": ">>907\n私は東京"
   }
  ]
 }

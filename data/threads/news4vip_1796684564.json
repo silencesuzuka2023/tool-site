@@ -3,19 +3,19 @@
  "key": "1796684564",
  "bbs": "news4vip",
  "title": "VIPで原神 -GENSHIN INPACTO-",
- "res": 611,
- "ageHours": 157.5,
+ "res": 612,
+ "ageHours": 157.6,
  "ikioi": 93,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1796684564/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 2,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "score": 0,
  "images": 145,
- "fetchedAt": "2026-12-14T12:36:14.192Z",
+ "fetchedAt": "2026-12-14T12:39:24.289Z",
  "posts": [
   {
    "no": 1,
@@ -4293,6 +4293,13 @@
    "date": "2026/12/14(月) 21:22:17.293",
    "id": "y+j94o5y0",
    "text": "プリンセス激かわ"
+  },
+  {
+   "no": 612,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 21:36:27.329",
+   "id": "dp87LPFn0",
+   "text": "つまりリサおねもかわいい…ってコト？"
   }
  ]
 }

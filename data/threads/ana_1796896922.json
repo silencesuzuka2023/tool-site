@@ -3,18 +3,18 @@
  "key": "1796896922",
  "bbs": "ana",
  "title": "田村真子スレ８７",
- "res": 946,
+ "res": 948,
  "ageHours": 98.6,
- "ikioi": 230,
+ "ikioi": 231,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1796896922/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 24,
+ "growth": 8,
  "trend": null,
  "periodic": false,
  "score": 0,
  "images": 0,
- "fetchedAt": "2026-12-14T12:36:59.490Z",
+ "fetchedAt": "2026-12-14T12:40:07.928Z",
  "posts": [
   {
    "no": 1,
@@ -6637,6 +6637,20 @@
    "date": "2026/12/14(月) 21:34:23.67",
    "id": "8flTC4dS",
    "text": "奈良の監獄ミュージアムか"
+  },
+  {
+   "no": 947,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/14(月) 21:37:06.65",
+   "id": "8flTC4dS",
+   "text": "後二曲だけにしとくか"
+  },
+  {
+   "no": 948,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/14(月) 21:37:57.69",
+   "id": "8flTC4dS",
+   "text": "吉幾三の雪国，０８やな"
   }
  ]
 }

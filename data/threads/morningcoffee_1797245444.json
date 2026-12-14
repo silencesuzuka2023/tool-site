@@ -3,18 +3,18 @@
  "key": "1797245444",
  "bbs": "morningcoffee",
  "title": "小泉進次郎「死亡した自衛官は格闘技イベントに参加して死んだとの報告だった」",
- "res": 237,
- "ageHours": 1.7,
- "ikioi": 3268,
+ "res": 241,
+ "ageHours": 1.8,
+ "ikioi": 3224,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1797245444/",
  "cat": "idol",
  "board": "モ娘（狼）",
- "growth": 62,
+ "growth": 16,
  "trend": null,
  "periodic": false,
- "score": 7,
+ "score": 5,
  "images": 7,
- "fetchedAt": "2026-12-14T12:37:18.587Z",
+ "fetchedAt": "2026-12-14T12:40:26.380Z",
  "posts": [
   {
    "no": 1,
@@ -1695,6 +1695,13 @@
    "date": "2026/12/14(月) 21:37:10.83",
    "id": "",
    "text": "軍法会議もないし結局は検察が起訴して通常な裁判所で裁判するんだから組織的隠蔽ぐらいしか役割がない"
+  },
+  {
+   "no": 241,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/14(月) 21:38:32.79",
+   "id": "",
+   "text": "読売新聞がスクープって時点でもう高市降ろしで一致してんじゃないの？"
   }
  ]
 }
