@@ -3,20 +3,20 @@
  "key": "1796684564",
  "bbs": "news4vip",
  "title": "VIPで原神 -GENSHIN INPACTO-",
- "res": 618,
- "ageHours": 159.1,
+ "res": 619,
+ "ageHours": 159.5,
  "ikioi": 93,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1796684564/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 8,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 146,
- "fetchedAt": "2026-12-14T14:09:25.426Z",
+ "fetchedAt": "2026-12-14T14:36:01.770Z",
  "posts": [
   {
    "no": 1,
@@ -4343,6 +4343,13 @@
    "date": "2026/12/14(月) 23:06:47.716",
    "id": "zIPum39D0",
    "text": "シアターむずかしかった"
+  },
+  {
+   "no": 619,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 23:33:52.326",
+   "id": "ooKK/q6E0",
+   "text": "白銀の城やる元気がない"
   }
  ]
 }

@@ -3,19 +3,19 @@
  "key": "1796953034",
  "bbs": "comic",
  "title": "【灘神影流】TOUGH 第二章 【猿渡哲也】441 Round",
- "res": 571,
- "ageHours": 84.5,
+ "res": 572,
+ "ageHours": 85,
  "ikioi": 162,
  "url": "https://fate.5ch.io/test/read.cgi/comic/1796953034/",
  "cat": "anime",
  "board": "漫画",
- "growth": 0,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 29,
- "fetchedAt": "2026-12-14T14:09:10.718Z",
+ "fetchedAt": "2026-12-14T14:35:46.270Z",
  "posts": [
   {
    "no": 1,
@@ -4013,6 +4013,13 @@
    "date": "2026/12/14(月) 22:39:49.51",
    "id": "PpeDyAbu0",
    "text": ">>568\nお腹から変なものが出てきたですゥは死んだと思ってたが確かに猿ワールドならば生きている可能性あるか"
+  },
+  {
+   "no": 572,
+   "name": "名無しんぼ＠お腹いっぱい",
+   "date": "2026/12/14(月) 23:33:11.47",
+   "id": "2qO6r5x10",
+   "text": "格闘技イベントということは、格闘技をする興行ということです"
   }
  ]
 }
