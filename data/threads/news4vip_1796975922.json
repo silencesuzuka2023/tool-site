@@ -3,19 +3,19 @@
  "key": "1796975922",
  "bbs": "news4vip",
  "title": "VIPでモンハンワイルズアセンダンスOBT",
- "res": 275,
- "ageHours": 75.6,
- "ikioi": 87,
+ "res": 276,
+ "ageHours": 75.7,
+ "ikioi": 88,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1796975922/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 0,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "score": 0,
  "images": 2,
- "fetchedAt": "2026-12-14T11:33:15.583Z",
+ "fetchedAt": "2026-12-14T11:38:56.475Z",
  "posts": [
   {
    "no": 1,
@@ -1941,6 +1941,13 @@
    "date": "2026/12/14(月) 20:27:43.296",
    "id": "vlql/Q5c0",
    "text": "少しだけイグーかな"
+  },
+  {
+   "no": 276,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 20:37:16.866",
+   "id": "CKCRmoLq0",
+   "text": "すいっち版でやり直してみてるけど確かにHRあげるのだるくてマジオスと巨戟武器遠かった\n逆に歴戦王とオメガこんなはやいんだってびっくりした　HR50くらいだと鎧玉全然足りてなくて初心者泣いちゃうだろこれ"
   }
  ]
 }
