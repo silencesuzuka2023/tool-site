@@ -14,8 +14,11 @@
  "board": "モ娘（狼）",
  "ikioi": 642,
  "res": 84,
- "publishedAt": "2026-12-14T16:00:00+09:00",
- "approvedImages": [],
+ "publishedAt": "2026-12-14T15:48:00+09:00",
+ "approvedImages": [
+  "https://i.imgur.com/YPWhP01.jpeg",
+  "https://i.imgur.com/FJpI9nk.jpeg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -624,5 +627,6 @@
    "id": "",
    "text": ">>76\nあー"
   }
- ]
+ ],
+ "thumb": "https://i.imgur.com/YPWhP01.jpeg"
 }

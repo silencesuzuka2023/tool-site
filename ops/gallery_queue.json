@@ -1086,64 +1086,72 @@
 "name": "杉野真実",
 "images": 140,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-sugino-mami"
 },
 {
 "id": "ana_1789349707",
 "name": "河出奈都美",
 "images": 818,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-kawade-natsumi"
 },
 {
 "id": "ana_1784953182",
 "name": "岡田桃佳",
 "images": 18,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "画像レス4件（画像10枚未満）"
 },
 {
 "id": "ana_1784772918",
 "name": "高崎春",
 "images": 680,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-takasaki-haru"
 },
 {
 "id": "ana_1792068453",
 "name": "良原安美",
 "images": 14,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "画像レス4件（画像10枚未満）"
 },
 {
 "id": "ana_1791791347",
 "name": "阿部華也子",
 "images": 270,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-abe-kayako"
 },
 {
 "id": "ana_1782204474",
 "name": "永田莉紗",
 "images": 378,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "画像の大半が同じ名字のプロレスラーの荒らし画像で、本人の画像10枚未満"
 },
 {
 "id": "ana_1777384872",
 "name": "吉岡恵麻",
 "images": 3168,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-yoshioka-ema"
 },
 {
 "id": "ana_1791700844",
