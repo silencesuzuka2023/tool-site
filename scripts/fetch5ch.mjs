@@ -80,7 +80,11 @@ if (process.env.THREADS) {
     const m = url.match(/^(https:\/\/[^/]+)\/test\/read\.cgi\/([^/]+)\/(\d+)/);
     if (!m) { console.log('NG url', url); continue; }
     const [, host, bbs, key] = m;
-    const th = parseThread(await get(`${host}/test/read.cgi/${bbs}/${key}/`));
+    // 落ちたスレ（404）や一時的な混雑（503）で全体を失敗にしない：1回だけ待って再挑戦し、だめなら飛ばす
+    let html = null;
+    for (let i = 0; i < 2 && !html; i++) { try { html = await get(`${host}/test/read.cgi/${bbs}/${key}/`); } catch (e) { console.log('skip?', e.message); if (i === 0) await sleep(8000); } }
+    if (!html) { console.log('取れなかったので飛ばす', url); continue; }
+    const th = parseThread(html);
     const IMG = /h?ttps?:\/\/[^\s"<>]+\.(?:jpe?g|png|gif|webp)/gi;
     const board = (BOARDS.find((b) => b.url.includes(`/${bbs}/`)) || {}).label || bbs;
     const t = { id: `${bbs}_${key}`, key, bbs, title: th.title, res: th.posts.length, url: `${host}/test/read.cgi/${bbs}/${key}/`, cat: process.env.CAT || 'other', board,
