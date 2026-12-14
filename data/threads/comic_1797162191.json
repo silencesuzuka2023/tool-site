@@ -3,19 +3,19 @@
  "key": "1797162191",
  "bbs": "comic",
  "title": "【南勝久】ザ・ファブル The Third Secret【ファブル3】65",
- "res": 550,
- "ageHours": 28.2,
+ "res": 551,
+ "ageHours": 28.3,
  "ikioi": 468,
  "url": "https://fate.5ch.io/test/read.cgi/comic/1797162191/",
  "cat": "anime",
  "board": "漫画",
- "growth": 16,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 2,
- "images": 8,
- "fetchedAt": "2026-12-14T15:56:35.979Z",
+ "images": 10,
+ "fetchedAt": "2026-12-14T16:00:57.011Z",
  "posts": [
   {
    "no": 1,
@@ -3866,6 +3866,20 @@
    "date": "2026/12/15(火) 00:53:16.05",
    "id": "0nYzncMK0",
    "text": ">>470\n明のルクルド盗られたままだからセカンドステージがあって取り戻すかもね"
+  },
+  {
+   "no": 551,
+   "name": "名無しんぼ＠お腹いっぱい",
+   "date": "2026/12/15(火) 00:57:52.55",
+   "id": "Y5qsbk/s0",
+   "text": "シュパ\nhttps://imgvb.com/images/2026/12/14/e2d0bb44f1a141f7a650d8f0bf016aa6.jpg\nhttps://imgvb.com/images/2026/12/14/f332cb032392f26ab7a07009320b1fb8.jpg"
+  },
+  {
+   "no": 552,
+   "name": "名無しんぼ＠お腹いっぱい",
+   "date": "2026/12/15(火) 01:00:38.58",
+   "id": "L1LQuPgL0",
+   "text": "なんにしろ最終的に井土は岬のパンチを食らってのされると思う"
   }
  ]
 }

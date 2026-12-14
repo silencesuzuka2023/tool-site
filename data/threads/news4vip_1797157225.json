@@ -3,20 +3,21 @@
  "key": "1797157225",
  "bbs": "news4vip",
  "title": "VIPでウマ娘",
- "res": 892,
- "ageHours": 29.6,
- "ikioi": 724,
+ "res": 893,
+ "ageHours": 29.7,
+ "ikioi": 723,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797157225/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 0,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
+ "fanservice": true,
  "score": 5,
  "images": 92,
- "fetchedAt": "2026-12-14T15:56:45.604Z",
+ "fetchedAt": "2026-12-14T16:01:07.187Z",
  "posts": [
   {
    "no": 1,
@@ -6268,6 +6269,13 @@
    "date": "2026/12/15(火) 00:56:04.663",
    "id": "TBuRq9DE0",
    "text": "すぅの字の目の前でダイヤちゃんに種付けプレスしたい"
+  },
+  {
+   "no": 894,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 01:00:04.655",
+   "id": "/rapacMW0",
+   "text": "ダイヤちゃんの目の前ですぅおじに種付けプレスならしてもいいよ"
   }
  ]
 }

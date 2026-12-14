@@ -13,9 +13,10 @@
  "trend": null,
  "periodic": true,
  "must": null,
+ "fanservice": true,
  "score": 3,
  "images": 0,
- "fetchedAt": "2026-12-14T15:58:12.028Z",
+ "fetchedAt": "2026-12-14T16:02:39.455Z",
  "posts": [
   {
    "no": 1,

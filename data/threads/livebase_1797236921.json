@@ -3,19 +3,19 @@
  "key": "1797236921",
  "bbs": "livebase",
  "title": "巨専】",
- "res": 183,
- "ageHours": 7.4,
- "ikioi": 590,
+ "res": 185,
+ "ageHours": 7.5,
+ "ikioi": 591,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1797236921/",
  "cat": "baseball",
  "board": "野球",
- "growth": 24,
+ "growth": 8,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 2,
  "images": 4,
- "fetchedAt": "2026-12-14T15:57:08.788Z",
+ "fetchedAt": "2026-12-14T16:01:32.713Z",
  "posts": [
   {
    "no": 1,
@@ -1304,6 +1304,13 @@
    "date": "2026/12/15(火) 00:56:18.51",
    "id": "Qdr3c3jr0",
    "text": "山下唆して追い出したの誰？"
+  },
+  {
+   "no": 185,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/15(火) 00:57:53.17",
+   "id": "MjsDmohj0",
+   "text": "はたして関蓮太郎くんとバッテリーを組む日が来るのか\nちょっと間に合わないか"
   }
  ]
 }
