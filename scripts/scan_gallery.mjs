@@ -16,10 +16,13 @@ const BOARDS = [
   { bbs: 'pingpong', cat: 'athlete', host: 'https://mao.5ch.io' },
   { bbs: 'sports', cat: 'athlete', host: 'https://mao.5ch.io' },
   { bbs: 'voiceactor', cat: 'seiyu', host: 'https://kizuna.5ch.io' },
+  // 2026-12-15 運営者の指示で追加：グラビアアイドル板・コスプレイヤー板（画像10枚以上のスレを順番待ちへ。18歳未満・ジュニア・着エロは入れない）
+  { bbs: 'gidol', cat: 'idol', host: 'https://krsw.5ch.io' },
+  { bbs: 'cosplayer', cat: 'idol', host: 'https://krsw.5ch.io' },
   { bbs: 'voice', cat: 'seiyu', host: 'https://rio2016.5ch.io' },
 ].filter((b) => !process.env.ONLY || process.env.ONLY.split(',').includes(b.bbs));
 // 体・下着が主題のスレ、総合・雑談・荒らしのスレ、男性向けでない用途のスレはリストに入れない
-const SKIP = /おっぱい|お尻|尻|腋|脇|パンチラ|ブラチラ|胸|谷間|太もも|脚|水着|総合|自治|荒らし|暴れる|コテハン|ショップチャンネル|QVC|学生キャスター|内定|アンチ|ヲチ|晒し|男性|男子/;
+const SKIP = /おっぱい|お尻|尻|腋|脇|パンチラ|ブラチラ|胸|谷間|太もも|脚|水着|総合|自治|荒らし|暴れる|コテハン|ショップチャンネル|QVC|学生キャスター|内定|アンチ|ヲチ|晒し|男性|男子|ジュニア|着エロ|JC|JK|中学|高校生|小学|ロリ|U-?1[0-7]|1[0-7]歳|盗撮|流出|アンチ/;
 const UA = 'Mozilla/5.0 (compatible; reco-soku-bot/1.0)';
 const sjis = new TextDecoder('shift_jis');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
