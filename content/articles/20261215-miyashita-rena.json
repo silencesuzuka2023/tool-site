@@ -14,7 +14,7 @@
  "board": "女性アイドル",
  "ikioi": 0,
  "res": 111,
- "publishedAt": "",
+ "publishedAt": "2026-12-15T06:20:30+09:00",
  "shop": {
   "items": [
    {
@@ -58,14 +58,16 @@
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/11/04(水) 12:26:36.90",
    "id": "X9ffq06C",
-   "text": "https://pbs.twimg.com/media/F_m090obYAAwM7F.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/F_m089nbcAAmI8b.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/F_m089nbAAAMXoU.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/F_m089obwAAYT9f.jpg:orig#.jpg"
+   "text": "https://pbs.twimg.com/media/F_m090obYAAwM7F.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/F_m089nbcAAmI8b.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/F_m089nbAAAMXoU.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/F_m089obwAAYT9f.jpg:orig#.jpg",
+   "style": "bold"
   },
   {
    "no": 85,
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/11/05(木) 01:36:24.07",
    "id": "35Gi/msv",
-   "text": "宮下玲奈@rena_miyashita\nhttps://x.com/rena_miyashita/status/2117821799065121037\nhttps://pbs.twimg.com/media/HWQDs6MacAAns7O.jpg:orig#.jpg\n\nよっ🩵\n\n2026年11月4日 12:30"
+   "text": "宮下玲奈@rena_miyashita\nhttps://x.com/rena_miyashita/status/2117821799065121037\nhttps://pbs.twimg.com/media/HWQDs6MacAAns7O.jpg:orig#.jpg\n\nよっ🩵\n\n2026年11月4日 12:30",
+   "style": "red"
   },
   {
    "no": 87,
@@ -93,14 +95,16 @@
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/11/12(木) 18:04:19.02",
    "id": "GOpQZShh",
-   "text": "宮下玲奈@rena_miyashita\nhttps://x.com/rena_miyashita/status/2119647340197990788\nhttps://pbs.twimg.com/media/HWqABVUaYAAWP37.jpg:orig#.jpg\n\nよっ🪼\n\n2026年11月9日 13:24"
+   "text": "宮下玲奈@rena_miyashita\nhttps://x.com/rena_miyashita/status/2119647340197990788\nhttps://pbs.twimg.com/media/HWqABVUaYAAWP37.jpg:orig#.jpg\n\nよっ🪼\n\n2026年11月9日 13:24",
+   "style": "bold"
   },
   {
    "no": 91,
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/11/12(木) 18:26:22.50",
    "id": "GOpQZShh",
-   "text": "https://pbs.twimg.com/media/HWlYe-5bAAAntAf.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HWlSgJ6a8AA_FHw.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HWlcUSDa4AARxdD.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HWlTTJTbEAAr_gC.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HWlTfZkbAAAdvhp.jpg:orig#.jpg"
+   "text": "https://pbs.twimg.com/media/HWlYe-5bAAAntAf.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HWlSgJ6a8AA_FHw.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HWlcUSDa4AARxdD.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HWlTTJTbEAAr_gC.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HWlTfZkbAAAdvhp.jpg:orig#.jpg",
+   "style": "green"
   },
   {
    "no": 92,
@@ -156,7 +160,8 @@
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/12/01(火) 00:35:28.32",
    "id": "2UZCX8mT",
-   "text": "おお"
+   "text": "おお",
+   "style": "orange"
   },
   {
    "no": 101,
@@ -177,14 +182,16 @@
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/12/01(火) 20:04:36.81",
    "id": "OZ0IcFeM",
-   "text": "ブルマ\nhttps://pbs.twimg.com/media/HJjANoxbIAANZ37.jpg:orig#.jpg"
+   "text": "ブルマ\nhttps://pbs.twimg.com/media/HJjANoxbIAANZ37.jpg:orig#.jpg",
+   "style": "bold"
   },
   {
    "no": 104,
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/12/02(水) 07:37:26.04",
    "id": "7bZsweIZ",
-   "text": ">>103\nかわいい"
+   "text": ">>103\nかわいい",
+   "style": "xl"
   },
   {
    "no": 105,
@@ -226,14 +233,55 @@
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/12/10(木) 09:03:47.59",
    "id": "jXyYtiA5",
-   "text": "そうかも"
+   "text": "そうかも",
+   "style": "small"
   },
   {
    "no": 112,
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/12/10(木) 22:09:31.82",
    "id": "1BTNcQXu",
-   "text": ">>110\nhttps://x.com/gotphotobook/status/2125808245159960864\n\nhttps://pbs.twimg.com/media/HYBjPlAaoAAzhAE.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HYBjPlDa4AAC4aX.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HYBjPlCaIAAjCuq.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HYBjT2ib0AAqOnD.jpg:orig#.jpg\n\n【情報解禁】#宮下玲奈 写真集『Pellicule』オンラインイベント参加権付予約開始✨ \n\nさらに1/16お渡し会も決定🎉（詳細は後日！） 透明感と成熟した美しさを綴じ込めたエモーショナルヌード写真集。"
+   "text": ">>110\nhttps://x.com/gotphotobook/status/2125808245159960864\n\nhttps://pbs.twimg.com/media/HYBjPlAaoAAzhAE.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HYBjPlDa4AAC4aX.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HYBjPlCaIAAjCuq.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HYBjT2ib0AAqOnD.jpg:orig#.jpg\n\n【情報解禁】#宮下玲奈 写真集『Pellicule』オンラインイベント参加権付予約開始✨ \n\nさらに1/16お渡し会も決定🎉（詳細は後日！） 透明感と成熟した美しさを綴じ込めたエモーショナルヌード写真集。",
+   "style": "green"
   }
- ]
+ ],
+ "approvedImages": [
+  "https://pbs.twimg.com/media/GbyZ30mbMAAwgMr.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/GbyZ31UaIAAX2kS.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/GpIm-eNb0AAPgxd.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/G_vReVIbYAA08WW.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/F_m090obYAAwM7F.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/F_m089nbcAAmI8b.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/F_m089nbAAAMXoU.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/F_m089obwAAYT9f.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HWQDs6MacAAns7O.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HW39P3Ta4AALl9Y.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HWooiAWbQAAcVnc.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HWm6VhobkAAxA6c.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HWqABVUaYAAWP37.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HWlYe-5bAAAntAf.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HWlSgJ6a8AA_FHw.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HWlcUSDa4AARxdD.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HWlTTJTbEAAr_gC.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HWlTfZkbAAAdvhp.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/Gi8FPbTa4AU1A6N.jpg:orig#.jpg",
+  "http://www.floral-village.info/up/1794595098.jpg",
+  "https://pbs.twimg.com/media/HXI60bjWcAAsTSy.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HWk9giwacAAV9rW.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/Gw2C6N8bwAA300E.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HWb-PYTacAAUIEk.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/F1AbNSAaAAEsEcE.jpg:orig#.jpg",
+  "https://i.imgur.com/dhWL2wC.jpeg",
+  "https://pbs.twimg.com/media/HJjANoxbIAANZ37.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HYhmf38aUAADI-S.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HYQYBQ1bEAA4wUi.jpg:orig#.jpg",
+  "http://www.floral-village.info/up/1796540508.jpg",
+  "https://pbs.twimg.com/media/HZC9S6ka4AAsRZz.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HYBjPlAaoAAzhAE.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HYBjPlDa4AAC4aX.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HYBjPlCaIAAjCuq.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HYBjT2ib0AAqOnD.jpg:orig#.jpg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://pbs.twimg.com/media/F_m090obYAAwM7F.jpg:orig#.jpg"
 }

@@ -14,7 +14,7 @@
  "board": "女性アイドル",
  "ikioi": 0,
  "res": 149,
- "publishedAt": "",
+ "publishedAt": "2026-12-15T06:20:30+09:00",
  "shop": {
   "items": [
    {
@@ -37,7 +37,8 @@
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/10/19(月) 08:47:38.62",
    "id": "tumIK9aM0",
-   "text": "https://pbs.twimg.com/media/HUyUKA5aYAANECl.jpg:orig#.jpg\nhttps://i.imgur.com/yqs69TK.jpeg\nhttps://i.imgur.com/0aOtqs6.jpeg\nhttps://res.booklive.jp/20000302/729/thumbnail/X.jpg\nhttps://pbs.twimg.com/media/HUyUKA4aYAAZO2Q.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HUyUKA4bAAAWtV9.jpg:orig#.jpg\n\nhttps://pbs.twimg.com/media/G3nO-21WgAACOyy.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/G3nO-23XUAAjBFs.jpg:orig#.jpg"
+   "text": "https://pbs.twimg.com/media/HUyUKA5aYAANECl.jpg:orig#.jpg\nhttps://i.imgur.com/yqs69TK.jpeg\nhttps://i.imgur.com/0aOtqs6.jpeg\nhttps://res.booklive.jp/20000302/729/thumbnail/X.jpg\nhttps://pbs.twimg.com/media/HUyUKA4aYAAZO2Q.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HUyUKA4bAAAWtV9.jpg:orig#.jpg\n\nhttps://pbs.twimg.com/media/G3nO-21WgAACOyy.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/G3nO-23XUAAjBFs.jpg:orig#.jpg",
+   "style": "green"
   },
   {
    "no": 114,
@@ -51,7 +52,8 @@
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/10/24(土) 03:33:28.81",
    "id": "FriYX6RVH",
-   "text": "「臭そう」という感想しか湧いてこない"
+   "text": "「臭そう」という感想しか湧いてこない",
+   "style": "blue"
   },
   {
    "no": 118,
@@ -65,7 +67,8 @@
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/10/25(日) 11:44:28.29",
    "id": "bQ+FeA620",
-   "text": "アゴ尖らせすぎだろカマキリかよ"
+   "text": "アゴ尖らせすぎだろカマキリかよ",
+   "style": "orange"
   },
   {
    "no": 120,
@@ -100,7 +103,8 @@
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/11/03(火) 05:58:09.78",
    "id": "LNE5JH/K0",
-   "text": "MYFESで四年ぶりに撮影させてもらったけど\n数秒毎にポーズ変えて行くの流石ベテランって感じで撮影していて楽しかったわ"
+   "text": "MYFESで四年ぶりに撮影させてもらったけど\n数秒毎にポーズ変えて行くの流石ベテランって感じで撮影していて楽しかったわ",
+   "style": "green"
   },
   {
    "no": 128,
@@ -128,7 +132,8 @@
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/11/27(金) 21:03:52.90",
    "id": "FKwuoOmL0",
-   "text": "写真集のリリイベお前ら行くの？"
+   "text": "写真集のリリイベお前ら行くの？",
+   "style": "purple"
   },
   {
    "no": 143,
@@ -156,7 +161,8 @@
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/12/06(日) 04:02:04.39",
    "id": "Y9VHAY2b0",
-   "text": ">>143\nあーIVEウォニョンに寄せたかったのね　でも無理だよ年齢がw"
+   "text": ">>143\nあーIVEウォニョンに寄せたかったのね　でも無理だよ年齢がw",
+   "style": "xl"
   },
   {
    "no": 148,
@@ -165,5 +171,51 @@
    "id": "hctFiDp60",
    "text": "はい"
   }
- ]
+ ],
+ "approvedImages": [
+  "https://pbs.twimg.com/media/HUBsQL8aQAA74Ij.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HUBsNzeawAI3TD-.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HUBsLenbEAAgnr8.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HUBr6ZnbMAAdDRX.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HUyUKA5aYAANECl.jpg:orig#.jpg",
+  "https://i.imgur.com/yqs69TK.jpeg",
+  "https://i.imgur.com/0aOtqs6.jpeg",
+  "https://res.booklive.jp/20000302/729/thumbnail/X.jpg",
+  "https://pbs.twimg.com/media/HUyUKA4aYAAZO2Q.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HUyUKA4bAAAWtV9.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/G3nO-21WgAACOyy.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/G3nO-23XUAAjBFs.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HVOv-kgaYAAE7ry.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HVOv-kgbEAAgKNW.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HVOv-kkbQAA0go4.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HVOv-kcboAAlTca.jpg:orig#.jpg",
+  "https://ul.h3z.jp/rwniF60V.jpg",
+  "https://ul.h3z.jp/oYxaW7pt.jpg",
+  "https://ul.h3z.jp/C9X5EUnj.jpg",
+  "https://ul.h3z.jp/pUs9Nee7.jpg",
+  "https://ul.h3z.jp/w5moVtES.jpg",
+  "https://ul.h3z.jp/Rlggluzj.jpg",
+  "https://ul.h3z.jp/reJITlPJ.jpg",
+  "https://pbs.twimg.com/media/HVndZOnbUAADsYI.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HVndZ4xaEAAq4n7.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HVndaikb0AADQgz.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HVndbLaa0AAXg70.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HWJ1CxkbcAA1stR.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HWJ1D4abYAADdpx.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HWJ1E2daYAA-Ket.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HWJ1Gt4aoAANm2T.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HVYYyPyaYAEmiZr.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HVYYyk_aUAAqGnV.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HVYYy21aAAAB3rI.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HVYYzLYbgAEdmgM.jpg:orig#.jpg",
+  "https://res.booklive.jp/10000042/779/thumbnail/X.jpg",
+  "https://res.booklive.jp/2538911/001/thumbnail/X.jpg",
+  "https://pbs.twimg.com/media/HXQYcm3a0AA59-Y.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HXQYdNqawAA7gVv.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HXQYeOoaIAAI-R3.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HXQYfPLbkAAqNXe.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HXan7rKbEAAxPba.jpg:orig#.jpg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://pbs.twimg.com/media/HWJ1E2daYAA-Ket.jpg:orig#.jpg"
 }

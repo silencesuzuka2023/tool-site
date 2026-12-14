@@ -15,7 +15,7 @@
  "board": "女性アイドル",
  "ikioi": 0,
  "res": 489,
- "publishedAt": "",
+ "publishedAt": "2026-12-15T06:20:30+09:00",
  "shop": {
   "items": [
    {
@@ -38,7 +38,8 @@
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/09/28(月) 07:03:38.52",
    "id": "c2dX6l9K0",
-   "text": "いろいろ試行錯誤してる感じだけど次はどんな事やるんだろ"
+   "text": "いろいろ試行錯誤してる感じだけど次はどんな事やるんだろ",
+   "style": "xl"
   },
   {
    "no": 304,
@@ -80,14 +81,16 @@
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/10/02(金) 18:24:34.54",
    "id": "U3zkVcqa0",
-   "text": "このまま\n「やっぱり発表無しです。引退します」\nコースもありうる"
+   "text": "このまま\n「やっぱり発表無しです。引退します」\nコースもありうる",
+   "style": "purple"
   },
   {
    "no": 364,
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/10/02(金) 18:30:36.29",
    "id": "tschzx0/0",
-   "text": "このグダグダな展開は今までの活動からして納得だわ"
+   "text": "このグダグダな展開は今までの活動からして納得だわ",
+   "style": "blue"
   },
   {
    "no": 368,
@@ -108,14 +111,16 @@
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/10/02(金) 21:23:48.37",
    "id": "Fgepn9MY0",
-   "text": "翌日の20時にあらためて発表あったかなと見てみたらチェキの再販のみで草\nいや、マジでなんだったんよw"
+   "text": "翌日の20時にあらためて発表あったかなと見てみたらチェキの再販のみで草\nいや、マジでなんだったんよw",
+   "style": "orange"
   },
   {
    "no": 373,
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/10/03(土) 02:14:28.78",
    "id": "UVjgX5m/0",
-   "text": "https://pbs.twimg.com/media/F8IpzyracAANGmH.jpg:orig#.jp\nghttps://pbs.twimg.com/media/F8IpzyLakAATZzd.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/F8IpzyFagAAWw3W.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/F8G8u7WaQAA8V38.jpg:orig#.jpg"
+   "text": "https://pbs.twimg.com/media/F8IpzyracAANGmH.jpg:orig#.jp\nghttps://pbs.twimg.com/media/F8IpzyLakAATZzd.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/F8IpzyFagAAWw3W.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/F8G8u7WaQAA8V38.jpg:orig#.jpg",
+   "style": "green"
   },
   {
    "no": 376,
@@ -160,20 +165,6 @@
    "text": "https://pbs.twimg.com/media/HXE__c_a8AACuh2.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HXE__c4bIAARbRO.jpg:orig#.jpg"
   },
   {
-   "no": 479,
-   "name": "ファンクラブ会員番号７７４",
-   "date": "2026/11/24(火) 17:17:27.50",
-   "id": "IT4pwjuAa",
-   "text": "https://pbs.twimg.com/media/HXaK1gkaIAAygZe.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HXaK1gbaEAE6ngQ.jpg:orig#.jpg"
-  },
-  {
-   "no": 482,
-   "name": "ファンクラブ会員番号７７４",
-   "date": "2026/11/25(水) 03:37:56.17",
-   "id": "qFV9ob1la",
-   "text": "https://pbs.twimg.com/media/HXaK1gbakAABDGL.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HXaK1gcaEAAtdqx.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HXaK1glaEAA_25l.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HXaK1gebgAAOl2d.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HXZiUHRa0AAWbjR.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HXZiUHQakAA6o_5.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HXZiUHPakAAHkx9.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HXZiUHda4AALvx1.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HXZiUHQagAAc-RV.jpg:orig#.jpg"
-  },
-  {
    "no": 483,
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/11/25(水) 16:12:42.92",
@@ -185,14 +176,16 @@
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/12/02(水) 00:30:35.20",
    "id": "lZdMPER00",
-   "text": "U-NEXTのポイントが余ってるから大葉めも時代の写真集みたいの見たけどやっぱ最高の体だわ"
+   "text": "U-NEXTのポイントが余ってるから大葉めも時代の写真集みたいの見たけどやっぱ最高の体だわ",
+   "style": "green"
   },
   {
    "no": 485,
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/12/10(木) 09:12:19.61",
    "id": "2kjerax40",
-   "text": "https://pbs.twimg.com/media/HYhGYgxaAAEh88o.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HYhGYg2a0AA3a7L.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HYhGYgxacAA0tV0.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HYhGYg1aAAINN2t.jpg:orig#.jpg"
+   "text": "https://pbs.twimg.com/media/HYhGYgxaAAEh88o.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HYhGYg2a0AA3a7L.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HYhGYgxacAA0tV0.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HYhGYg1aAAINN2t.jpg:orig#.jpg",
+   "style": "bold"
   },
   {
    "no": 487,
@@ -206,7 +199,8 @@
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/12/14(月) 11:14:47.69",
    "id": "3QYMZfZU0",
-   "text": "とにかくもっと食え3キロ増量しろ\n話はそれからだ"
+   "text": "とにかくもっと食え3キロ増量しろ\n話はそれからだ",
+   "style": "small"
   },
   {
    "no": 489,
@@ -215,5 +209,38 @@
    "id": "ynhzBnARa",
    "text": "https://pbs.twimg.com/media/HY_GQr9aAAAUnrQ.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HY_GQsSagAADRwN.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HY_GQrwbAAA2RJP.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HY_GQrybIAEsG9E.jpg:orig#.jpg"
   }
- ]
+ ],
+ "approvedImages": [
+  "https://pbs.twimg.com/media/HQLHfEDbcAAEOLP.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/FV0i8RtVIAALDoz.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/FV0i8RrUAAIJP7s.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HTam1u2bEAA8URR.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HTam1uqaQAEUuSN.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/F-SEdeYaMAA-n5z.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/F-SEdeYb0AA3dpx.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/F-SEdeaa8AAvZCy.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/F-P2AAdaoAAAYnZ.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/F-P2AAeawAA9ObO.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/F8IpzyLakAATZzd.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/F8IpzyFagAAWw3W.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/F8G8u7WaQAA8V38.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/FV0i8RvUsAEFtY5.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HTam1upagAAFtaB.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HXaqkVpa8AE_p7t.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HXan7rQb0AAM0gI.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HXE__c_a8AACuh2.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HXE__c4bIAARbRO.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HYhGYgxaAAEh88o.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HYhGYg2a0AA3a7L.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HYhGYgxacAA0tV0.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HYhGYg1aAAINN2t.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HY_GQr9aAAAUnrQ.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HY_GQsSagAADRwN.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HY_GQrwbAAA2RJP.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HY_GQrybIAEsG9E.jpg:orig#.jpg"
+ ],
+ "rejectedImages": [
+  "https://pbs.twimg.com/media/HQLHfDzbQAAtfpy.jpg:orig#.jpg"
+ ],
+ "thumb": "https://pbs.twimg.com/media/HXE__c4bIAARbRO.jpg:orig#.jpg"
 }
