@@ -3,20 +3,20 @@
  "key": "1796975922",
  "bbs": "news4vip",
  "title": "VIPでモンハンワイルズアセンダンスOBT",
- "res": 313,
- "ageHours": 79.6,
- "ikioi": 94,
+ "res": 314,
+ "ageHours": 79.7,
+ "ikioi": 95,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1796975922/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 7,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 2,
- "fetchedAt": "2026-12-14T15:35:44.855Z",
+ "fetchedAt": "2026-12-14T15:39:25.989Z",
  "posts": [
   {
    "no": 1,
@@ -2208,6 +2208,13 @@
    "date": "2026/12/15(火) 00:20:11.744",
    "id": "gzA1zFDR0",
    "text": "おつ\nもう誰もいないか...？"
+  },
+  {
+   "no": 314,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 00:36:44.997",
+   "id": "9O7LvlQO0",
+   "text": "アセンダンス面白かっただろ？お前らワイルズ帰ってこいよアプデまで遊ぼうぜ"
   }
  ]
 }
