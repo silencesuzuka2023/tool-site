@@ -43,3 +43,8 @@
 ## メール確認（運営者が「メール確認して」と言ったとき）
 - 自動の毎朝確認は止めた（2026-12-14 運営者の指示）。運営者の Chrome の Gmail で u/0〜u/4 の5アカウントを、迷惑メールも含めて `in:anywhere newer_than:3d (5ch OR 5ちゃんねる OR Loki OR 使用許諾 OR 削除 OR DMCA OR reco-soku OR レコ速 OR 提携 OR 承認 OR 否認 OR 審査 OR AdMax OR 忍者 OR A8 OR もしも OR DMM OR Amazon OR 楽天アフィリエイト)` で調べる
 - 読むだけ（送信・削除・リンク先での入力はしない）。5chの返事・削除依頼・審査結果を1行ずつ報告し、承認された案件はサイトに反映する
+
+## コメント欄（2026-12-14）
+- 記事下のコメント欄は Cloudflare Pages Functions（functions/api/comments.js, vote.js）＋ D1（データベース reco-comments、バインディング DB）。表は初回アクセスで自動作成
+- 番号・名前（既定「名無しのレコ速民」）・日時・日替わりID、>>番号の返信と小窓表示、👍👎、人気コメント（👍−👎が3以上の上位3件）、通報3件で自動非表示、同じ接続元から20秒以内の連続投稿は不可、URL・殺害予告・差別語・個人情報は拒否（lib/comments.js の NG）
+- 削除依頼のあったコメントは Cloudflare の D1 コンソールで `UPDATE comments SET hidden=1 WHERE slug='…' AND no=…` で消す
