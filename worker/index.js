@@ -40,6 +40,7 @@ export default {
     if (m < 30 && h % 3 === 0) jobs.push(dispatch(env, 'popular.yml'));   // 3時間おき：閲覧数と計測
     if (m < 30 && h === 19) jobs.push(dispatch(env, 'scan-gallery.yml')); // 毎日4時（日本時間）：画像スレ一覧
     if (m < 30) jobs.push(heartbeat(env));                                 // 1時間おき：見張り
+    if (m >= 30) jobs.push(fetch('https://reco-soku.com/api/threads-post', { method: 'POST' })); // 1時間おき：Threads に1本（上限・時間帯は Pages 側で判断）
     ctx.waitUntil(Promise.all(jobs));
   },
   // 動作確認用：/check で見張りの結果を返す（秘密の値は返さない）
