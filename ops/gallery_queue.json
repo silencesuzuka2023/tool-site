@@ -1050,32 +1050,36 @@
 "name": "鷲見玲奈",
 "images": 126,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-sumi-reina"
 },
 {
 "id": "ana_1750854942",
 "name": "山内彩加",
 "images": 18,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "画像レス7件（使える画像10枚未満）"
 },
 {
 "id": "ana_1716468935",
 "name": "黒木千晶",
 "images": 192,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-kuroki-chiaki"
 },
 {
 "id": "ana_1791684745",
 "name": "荒井理咲子",
 "images": 38,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-arai-risako"
 },
 {
 "id": "ana_1757818394",
