@@ -3,19 +3,19 @@
  "key": "1797236921",
  "bbs": "livebase",
  "title": "巨専】",
- "res": 276,
- "ageHours": 13.1,
- "ikioi": 506,
+ "res": 279,
+ "ageHours": 13.2,
+ "ikioi": 509,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1797236921/",
  "cat": "baseball",
  "board": "野球",
- "growth": 22,
+ "growth": 12,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 2,
  "images": 4,
- "fetchedAt": "2026-12-14T21:36:31.504Z",
+ "fetchedAt": "2026-12-14T21:40:03.767Z",
  "posts": [
   {
    "no": 1,
@@ -1962,6 +1962,20 @@
    "date": "2026/12/15(火) 06:35:36.53",
    "id": "bzjUbEIH0",
    "text": "ソフトバンクみたいな補強って\nあとからじわじわと獲得しといて\n良かったって実感するような\n補強なんだよなぁ"
+  },
+  {
+   "no": 279,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/15(火) 06:37:01.96",
+   "id": "oNS+xWF90",
+   "text": "ここまで戦力強化なし"
+  },
+  {
+   "no": 280,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/15(火) 06:39:26.36",
+   "id": "bjYmRo+v0",
+   "text": "巨人はウイットリーを切ってねえぞ\n残留要請はしていた\n年間に数か月しか稼働しない選手に大金は積めないんだよ"
   }
  ]
 }
