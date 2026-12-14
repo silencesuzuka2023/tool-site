@@ -3,19 +3,19 @@
  "key": "1797157225",
  "bbs": "news4vip",
  "title": "VIPでウマ娘",
- "res": 415,
- "ageHours": 19.2,
- "ikioi": 518,
+ "res": 420,
+ "ageHours": 19.3,
+ "ikioi": 523,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797157225/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 43,
+ "growth": 20,
  "trend": null,
  "periodic": false,
  "score": 2,
  "images": 44,
- "fetchedAt": "2026-12-14T05:35:03.703Z",
+ "fetchedAt": "2026-12-14T05:38:35.744Z",
  "posts": [
   {
    "no": 1,
@@ -2942,6 +2942,20 @@
    "date": "2026/12/14(月) 14:34:54.344",
    "id": "DmFlEsbJ0",
    "text": "どう見ても組織票だろ\nもう終わりだよ猫\n\n25 名無しさん＠恐縮です  2026/12/14(月) 14:09:49.14 ID:+PW93Fyn0\nダントツで嵐、4万5000票\nhttps://i.imgur.com/hpftqtX.jpeg"
+  },
+  {
+   "no": 419,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 14:35:11.375",
+   "id": "Z+SgZcRB0",
+   "text": ">>416\nマジでこれ"
+  },
+  {
+   "no": 420,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 14:37:40.796",
+   "id": "/NYjkc0/0",
+   "text": ">>416\nガチでそれはそう"
   }
  ]
 }
