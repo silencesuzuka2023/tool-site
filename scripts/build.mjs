@@ -113,30 +113,41 @@ for (const a of arts) {
     const body = a.sections.map((s) => `<h2>${esc(s.h)}</h2>${s.items ? `<ul>${s.items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : ''}${s.text ? `<p>${esc(s.text)}</p>` : ''}`).join('');
     main = `${head}<div class="orig-body">${body}<div class="sources"><h2>情報元</h2><ul>${a.sources.map((s) => `<li><a href="${s.url}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join('')}</ul></div></div>`;
   }
-  const more = arts.filter((x) => x.slug !== a.slug).slice(0, 8);
+  const person = (a.tags || [])[0];
+  const same = person ? arts.filter((x) => x.slug !== a.slug && (x.tags || []).includes(person)) : [];
+  const related = same.length ? `<section class="list-sec"><h2 class="sec">${esc(person)}の関連記事</h2><ul class="list">${same.slice(0, 12).map(row).join('')}</ul>${same.length > 12 ? `<p class="more-link"><a href="${tagUrl(person)}">${esc(person)}の記事をすべて見る（${same.length}本）</a></p>` : ''}</section>` : '';
+  const more = arts.filter((x) => x.slug !== a.slug && !same.includes(x) && x.cat === a.cat).slice(0, 8);
   await write(`a/${a.slug}`, layout({ title: `${a.title}｜${SITE.name}`, desc: a.lead || a.title, canonical: `/a/${a.slug}/`, active: a.cat,
-    body: `<article class="art${['ana', 'idol', 'athlete'].includes(a.cat) ? ' gal' : ''}">${main}</article>${more.length ? `<section class="list-sec"><h2 class="sec">次に読む</h2><ul class="list">${more.map(row).join('')}</ul></section>` : ''}` }));
+    body: `<article class="art${['ana', 'idol', 'athlete'].includes(a.cat) ? ' gal' : ''}">${main}</article>${related}${more.length ? `<section class="list-sec"><h2 class="sec">次に読む</h2><ul class="list">${more.map(row).join('')}</ul></section>` : ''}` }));
+}
+
+// 一覧のページ分け：30本ずつ。1ページ目は base、2ページ目以降は base/page/N/
+const PER_PAGE = 30;
+const pager = (base, n, cur) => n <= 1 ? '' : `<nav class="pager">${cur > 1 ? `<a class="pg-prev" href="${cur === 2 ? base : `${base}page/${cur - 1}/`}">← 前へ</a>` : ''}${Array.from({ length: n }, (_, i) => i + 1).filter((i) => i === 1 || i === n || Math.abs(i - cur) <= 2).map((i, k, arr) => `${k && i - arr[k - 1] > 1 ? '<span class="pg-gap">…</span>' : ''}${i === cur ? `<span class="pg-cur">${i}</span>` : `<a href="${i === 1 ? base : `${base}page/${i}/`}">${i}</a>`}`).join('')}${cur < n ? `<a class="pg-next" href="${base}page/${cur + 1}/">次へ →</a>` : ''}</nav>`;
+async function writeList(dir, base, list, headHtml, meta) {
+  const n = Math.max(1, Math.ceil(list.length / PER_PAGE));
+  for (let i = 1; i <= n; i++) {
+    const items = list.slice((i - 1) * PER_PAGE, i * PER_PAGE);
+    await write(i === 1 ? dir : `${dir ? dir + '/' : ''}page/${i}`, layout({ ...meta, title: i === 1 ? meta.title : `${meta.title}（${i}ページ目）`, canonical: i === 1 ? base : `${base}page/${i}/`,
+      body: `${headHtml}<ul class="list">${items.map(row).join('') || '<li class="empty">まだ記事がありません。</li>'}</ul>${pager(base, n, i)}` }));
+  }
 }
 
 // トップ
-const topBody = arts.length
-  ? `<section class="list-sec"><h2 class="sec">新着</h2><ul class="list">${arts.slice(0, 80).map(row).join('')}</ul></section>`
-  : `<div class="soon"><p class="big">近日オープン</p><p>5ちゃんねるで盛り上がっているスレッドを、いちばん読みやすくまとめるサイトです。</p></div>`;
-await write('', layout({ title: SITE.name, desc: SITE.tagline, canonical: '/', active: 'top', body: topBody }));
+if (arts.length) await writeList('', '/', arts, '<h2 class="sec">新着</h2>', { title: SITE.name, desc: SITE.tagline, active: 'top' });
+else await write('', layout({ title: SITE.name, desc: SITE.tagline, canonical: '/', active: 'top', body: `<div class="soon"><p class="big">近日オープン</p><p>5ちゃんねるで盛り上がっているスレッドを、いちばん読みやすくまとめるサイトです。</p></div>` }));
 
 // カテゴリ
 for (const c of CATS) {
   const list = arts.filter((a) => a.cat === c.id);
-  await write(`c/${c.id}`, layout({ title: `${c.label}｜${SITE.name}`, desc: `${c.label}の記事一覧`, canonical: `/c/${c.id}/`, active: c.id,
-    body: `<h1 class="cat-h" style="--c:${c.color}">${esc(c.label)}</h1><ul class="list">${list.map(row).join('') || '<li class="empty">このカテゴリの記事はまだありません。新着からほかの記事を読めます。</li>'}</ul>` }));
+  await writeList(`c/${c.id}`, `/c/${c.id}/`, list, `<h1 class="cat-h" style="--c:${c.color}">${esc(c.label)}</h1>`, { title: `${c.label}｜${SITE.name}`, desc: `${c.label}の記事一覧`, active: c.id });
 }
 
 // タグ（人名・番組名など）
 const TAGS = [...new Set(arts.flatMap((a) => a.tags || []))];
 for (const t of TAGS) {
   const list = arts.filter((a) => (a.tags || []).includes(t));
-  await write(`t/${t.replace(/[\/\\?#%]/g, "")}`, layout({ title: `${t}｜${SITE.name}`, desc: `${t}の記事一覧`, canonical: tagUrl(t), active: '',
-    body: `<h1 class="cat-h" style="--c:#E64980">#${esc(t)}</h1><ul class="list">${list.map(row).join('')}</ul>` }));
+  await writeList(`t/${t.replace(/[\/\\?#%]/g, "")}`, tagUrl(t), list, `<h1 class="cat-h" style="--c:#E64980">#${esc(t)}<span class="cnt">${list.length}本</span></h1>`, { title: `${t}の記事一覧｜${SITE.name}`, desc: `${t}の記事一覧`, active: '' });
 }
 
 // RSS：全体（rss.xml）、一般の話題（rss-general.xml）、画像系＝女子アナ・アイドル・スポーツ選手（rss-gallery.xml）
