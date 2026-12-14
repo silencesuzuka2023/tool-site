@@ -5,7 +5,13 @@ import path from 'node:path';
 const MLEAGUER = /二階堂亜樹|勝又健志|永井孝典|内川幸太郎|佐々木寿人|高宮まり|伊達朱里紗|滝沢和典|萩原聖人|瀬戸熊直樹|黒沢咲|本田朋広|鈴木大介|中田花奈|下石戟|東城りお|茅森早香|醍醐大|竹内元太|佐野ひなこ|園田賢|鈴木たろう|浅見真紀|渡辺太|多井隆晴|白鳥翔|松本吉弘|日向藍子|瑞原明奈|鈴木優|仲林圭|朝倉康心|岡田紗佳|堀慎吾|阿久津翔太|尻無濱航|石井一馬|三浦智博|逢川恵夢|HIRO柴田|風林火山|格闘倶楽部|雷電|RAIDEN|BEAST|下石|フェニックス|ドリブンズ|ABEMAS|アベマズ|Pirates|パイレーツ|サクラナイツ|EARTH|JETS|ジェッツ|Mリーグ|Ｍリーグ|Mリーガー/;
 
 const DATA = process.env.DATA_DIR || 'data';
-const BOARDS = JSON.parse(await fs.readFile(new URL('../config/boards.json', import.meta.url)));
+const BOARDS0 = JSON.parse(await fs.readFile(new URL('../config/boards.json', import.meta.url)));
+// 必ず追う人（config/must.json、運営者の指名）：その人のスレだけを拾う板も見る
+const MUST = JSON.parse(await fs.readFile(new URL('../config/must.json', import.meta.url)));
+const MUST_RE = MUST.people.map((p) => ({ ...p, rx: new RegExp(p.re, 'i') }));
+const mustOf = (title) => (MUST_RE.find((p) => p.rx.test(title)) || {}).name || null;
+const MUST_ONLY = MUST.boards.map((b) => b.url.split('/').slice(-2)[0]);
+const BOARDS = [...BOARDS0, ...MUST.boards.filter((b) => !BOARDS0.some((x) => x.url === b.url))];
 const FETCH_TOP = Number(process.env.FETCH_TOP || 30);
 const MIN_RES = 80;
 const INVEST_B = ['market', 'stock', 'stockb', 'money', 'livemarket2', 'cryptocoin', 'livecoin']; // 投資・マネーの板
@@ -140,7 +146,10 @@ const score = (t) => {
   if (POLITICS.test(t.title)) s -= 3;
   return s;
 };
-const candidates = all
+for (const t of all) { t.must = mustOf(t.title); if (t.must) { const p = MUST_RE.find((x) => x.name === t.must); if (['ana', 'idol', 'seiyu'].includes(p.cat) && !['news', 'other'].includes(t.cat) || MUST_ONLY.includes(t.bbs)) t.cat = p.cat; } }
+const mustCands = all.filter((t) => t.must && t.res >= 10 && t.res < 1002 && !published.has(t.id) && !/転載禁止|【転載】.*【禁止】/.test(t.title)).map((t) => ({ ...t, score: 100 }));
+const candidates0 = all
+  .filter((t) => !MUST_ONLY.includes(t.bbs))
   .filter((t) => t.res < 1002 && !EXCLUDE.test(t.title) && !published.has(t.id))
   .filter((t) => !(((t.cat === 'ana' || t.cat === 'seiyu') || REAL.test(t.title)) && BODY.test(t.title)))
   // アナウンサー板は流れがゆっくりで、ほぼ全部が個人ごとの続きスレ。1時間に10レス以上伸びていれば候補にする
@@ -152,6 +161,8 @@ const candidates = all
   .filter((t) => INVEST_B.includes(t.bbs) || (t.bbs === 'mj' || ['ana', 'idol', 'nogizaka', 'keyakizaka46', 'morningcoffee', 'idolplus', 'volley', 'skate', 'athletics', 'gymnastics', 'pingpong', 'voiceactor', 'voice'].includes(t.bbs) ? (t.res >= 50 && (t.growth ?? 0) >= 3) : (t.res >= MIN_RES && t.ikioi >= MIN_IKIOI && (!t.periodic || (t.growth ?? 0) >= 150))))
   .map((t) => ({ ...t, score: score(t) }))
   .sort((a, b) => b.score - a.score || b.ikioi - a.ikioi);
+// 必ず追う人のスレは基準に関係なく先頭に（同じスレが両方にあれば must の方を残す）
+const candidates = [...mustCands, ...candidates0.filter((t) => !mustCands.some((m) => m.id === t.id))];
 
 const stamp = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 16).replace(/[-:T]/g, '');
 const tdir = path.join(DATA, 'threads');
@@ -162,8 +173,8 @@ const CATS_ALL = ['anime', 'game', 'slot', 'baseball', 'mahjong', 'ana', 'idol',
 // 女子アナ・アイドルは「画像がたっぷり貼られたスレ」だけを記事にするので、本文を多めに取って画像の数を数える
 const PER_GAL = Number(process.env.PER_GAL || 10);
 const PER_CAT = Number(process.env.PER_CAT || 5);
-const toFetch = CATS_ALL.flatMap((c) => candidates.filter((t) => t.cat === c).slice(0, ['ana', 'idol', 'athlete', 'seiyu'].includes(c) ? PER_GAL : PER_CAT));
-for (const t of toFetch.slice(0, FETCH_TOP + PER_GAL * 2)) {
+const toFetch = [...mustCands, ...CATS_ALL.flatMap((c) => candidates.filter((t) => t.cat === c).slice(0, ['ana', 'idol', 'athlete', 'seiyu'].includes(c) ? PER_GAL : PER_CAT))].filter((t, i, a) => a.findIndex((x) => x.id === t.id) === i);
+for (const t of toFetch.slice(0, FETCH_TOP + PER_GAL * 2 + mustCands.length)) {
   await sleep(2000);
   try {
     const th = parseThread(await get(t.url));
@@ -171,7 +182,7 @@ for (const t of toFetch.slice(0, FETCH_TOP + PER_GAL * 2)) {
     const IMG = /h?ttps?:\/\/[^\s"<>]+\.(?:jpe?g|png|gif|webp)/gi;
     t.images = new Set(th.posts.flatMap((p) => p.text.match(IMG) || [])).size;
     // 芸スポ等で女子アナ・選手の名前から分類されたスレでも、画像10枚未満なら画像記事にならないので「その他」（発言・話題の記事）
-    if (t.autoCat && ['ana', 'athlete', 'seiyu'].includes(t.cat) && t.images < 10) t.cat = 'other';
+    if (t.autoCat && !t.must && ['ana', 'athlete', 'seiyu'].includes(t.cat) && t.images < 10) t.cat = 'other';
     await fs.writeFile(path.join(tdir, `${t.id}.json`), JSON.stringify({ ...t, fetchedAt: new Date().toISOString(), ...th }, null, 1));
     fetched.push(t.id);
   } catch (e) { console.log(`NG thread ${t.url}: ${e.message}`); }
@@ -185,5 +196,5 @@ for (const f of await fs.readdir(tdir)) {
 
 await fs.writeFile(snapPath, JSON.stringify(newSnap));
 await fs.writeFile(path.join(DATA, 'trends.json'), JSON.stringify({ at: stamp, words: trends }, null, 1));
-await fs.writeFile(path.join(DATA, 'candidates.json'), JSON.stringify({ at: stamp, fetched, top: CATS_ALL.flatMap((c) => candidates.filter((t) => t.cat === c).slice(0, 10)) }, null, 1));
+await fs.writeFile(path.join(DATA, 'candidates.json'), JSON.stringify({ at: stamp, fetched, must: mustCands.map((t) => ({ id: t.id, must: t.must, cat: t.cat, title: t.title, res: t.res, url: t.url })), top: CATS_ALL.flatMap((c) => candidates.filter((t) => t.cat === c).slice(0, 10)) }, null, 1));
 console.log(`boards ${BOARDS.length}, threads ${all.length}, candidates ${candidates.length}, fetched ${fetched.length}, trends ${trends.length}`);

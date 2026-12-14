@@ -1,0 +1,62 @@
+{
+ "_note": "運営者が指名した『スレが立っていたら必ず最優先で記事にする人』（2026-12-14）。re はスレタイに当てる正規表現。fetch5ch が基準に関係なく候補の先頭に入れ、must に名前を付ける。記事づくりは毎回これを最初に処理し、画像は全部取る（ops/SELECTION.md 3.65）",
+ "people": [
+  {
+   "name": "戸北美月",
+   "re": "戸北美月|戸北",
+   "cat": "ana"
+  },
+  {
+   "name": "えなこ",
+   "re": "えなこ",
+   "cat": "idol"
+  },
+  {
+   "name": "伊織もえ",
+   "re": "伊織もえ|いおりもえ",
+   "cat": "idol"
+  },
+  {
+   "name": "菊地姫奈",
+   "re": "菊地姫奈|菊池姫奈|きくちひな",
+   "cat": "idol"
+  },
+  {
+   "name": "篠崎愛",
+   "re": "篠崎愛",
+   "cat": "idol"
+  },
+  {
+   "name": "あの",
+   "re": "あのちゃん|(?<![A-Za-z])ano(?![A-Za-z])|【あの】|^あの[\\s　、]",
+   "cat": "idol"
+  },
+  {
+   "name": "井口裕香",
+   "re": "井口裕香|井口ゆか|いのくちゆか",
+   "cat": "seiyu"
+  }
+ ],
+ "boards": [
+  {
+   "label": "グラビアアイドル",
+   "url": "https://krsw.5ch.io/gidol/",
+   "cat": "idol"
+  },
+  {
+   "label": "コスプレイヤー",
+   "url": "https://krsw.5ch.io/cosplayer/",
+   "cat": "idol"
+  },
+  {
+   "label": "コスプレ",
+   "url": "https://medaka.5ch.io/cosp/",
+   "cat": "idol"
+  },
+  {
+   "label": "芸能",
+   "url": "https://egg.5ch.io/geino/",
+   "cat": "other"
+  }
+ ]
+}

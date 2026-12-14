@@ -90,3 +90,6 @@
 - スレに貼られた mp4（video.twimg.com・i.imgur.com など）は、画像と同じく image-review の一覧に「番号 動画」として出る（動画全体から9コマを抜いた3x3）。approvedImages に入れたものだけ記事内のプレーヤーになり、rejectedImages に入れるとそのレスごと消える。未確認のものはリンクのまま
 - 載せる：スレの話題に沿った動画（番組・試合・作品のクリップ、本人の公式動画など）。外す：画像と同じ最低限に加えて、**話題と関係ない女性の短い動画がURLだけで貼られたもの**（5chの荒らしが無関係なスレに貼る釣り動画。一般の人や未成年の可能性がある）。2026-12-14 の確認で26本をこれで外した
 - YouTube のリンクは確認なしで埋め込みになる（youtube-nocookie）。X の投稿リンクは X の埋め込み
+
+## 必ず追う人（毎回いちばん最初に）
+- data/candidates.json の `must`（config/must.json の指名の人のスレ）を、他の候補より先に全部処理する。画像は全部 image-review にかけ、最低限の除外以外は approvedImages に。ops/SELECTION.md 3.65
