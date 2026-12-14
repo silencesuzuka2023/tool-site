@@ -11,7 +11,7 @@
 ## 判定（Museの確認 2026-12-14）
 | アンテナ | 判定 | 申請先・条件 | RSS |
 |---|---|---|---|
-| おまとめ | 今日申請 | https://0matome.com/guide.html（2〜3日で確認、1〜2ヶ月送出なしで停止）。一般系→まとめ、画像系→動画・画像 | https://0matome.com/feed/index.xml |
+| おまとめ | 2026-12-14 申請済み（rss-general.xml → まとめ。2〜3日で確認） | https://0matome.com/guide.html（2〜3日で確認、1〜2ヶ月送出なしで停止）。一般系→まとめ、画像系→動画・画像 | https://0matome.com/feed/index.xml |
 | キター！アンテナ | 今日申請 | トップ「相互RSS募集中」 | 申請後に確認 |
 | つべこアンテナ | 今日申請 | twobeko.com のナビ「サイト申請」 | https://twobeko.com/rss/index.xml |
 | 5chまとめMAP | 1週間送出後 | https://vip.5chmap.com/?p=concern（相互RSS必須、エロ・グラビアNG） | https://vip.5chmap.com/index.xml |
