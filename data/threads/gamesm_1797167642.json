@@ -3,20 +3,20 @@
  "key": "1797167642",
  "bbs": "gamesm",
  "title": "【シノネク】シノビNEXUS –閃乱カグラ– Part25",
- "res": 635,
- "ageHours": 33.4,
- "ikioi": 456,
+ "res": 639,
+ "ageHours": 33.9,
+ "ikioi": 452,
  "url": "https://krsw.5ch.io/test/read.cgi/gamesm/1797167642/",
  "cat": "game",
  "board": "スマホゲーム",
- "growth": 2,
+ "growth": 8,
  "trend": null,
  "periodic": true,
  "must": null,
  "fanservice": true,
  "score": 5,
  "images": 32,
- "fetchedAt": "2026-12-14T22:39:22.005Z",
+ "fetchedAt": "2026-12-14T23:09:18.044Z",
  "posts": [
   {
    "no": 1,
@@ -4469,6 +4469,27 @@
    "date": "2026/12/15(火) 07:39:08.77",
    "id": "PhTA0Eva0",
    "text": "敵硬すぎていうと防御力と思ってしまう\nHPが多い敵を硬いって言うんだね\n知らなかった"
+  },
+  {
+   "no": 637,
+   "name": "名無しですよ、名無し！",
+   "date": "2026/12/15(火) 07:53:57.75",
+   "id": "jbkkmDNy0",
+   "text": "act5終わったけど地味に長い気がする幕間返して！"
+  },
+  {
+   "no": 638,
+   "name": "名無しですよ、名無し！",
+   "date": "2026/12/15(火) 07:58:40.28",
+   "id": "jbkkmDNy0",
+   "text": "普通に誤爆ですまん"
+  },
+  {
+   "no": 639,
+   "name": "名無しですよ、名無し！",
+   "date": "2026/12/15(火) 08:06:01.55",
+   "id": "q1XLD9ZT0",
+   "text": "HP多いのはタフか？"
   }
  ]
 }
