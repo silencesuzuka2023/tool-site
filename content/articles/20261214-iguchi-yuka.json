@@ -153,13 +153,6 @@
    "style": "purple"
   },
   {
-   "no": 657,
-   "name": "名無しさん＠お腹いっぱい。",
-   "date": "2026/10/17(土) 04:34:41.19",
-   "id": "gxlh76k40",
-   "text": "https://i.imgur.com/zHOuyYB.jpeg"
-  },
-  {
    "no": 662,
    "name": "名無しさん＠お腹いっぱい。",
    "date": "2026/10/18(日) 08:05:40.28",
@@ -241,18 +234,48 @@
    "style": "purple"
   },
   {
-   "no": 846,
-   "name": "名無しさん＠お腹いっぱい。",
-   "date": "2026/11/26(木) 15:59:21.15",
-   "id": "QGkGqrus0",
-   "text": "https://i.imgur.com/7PFUJlR.jpeg"
-  },
-  {
    "no": 890,
    "name": "名無しさん＠お腹いっぱい。",
    "date": "2026/12/14(月) 01:14:23.98",
    "id": "rKXT6TV/0",
    "text": ">>883\n\nhttps://pbs.twimg.com/media/HWcDJUEbUAA0OHG.jpg"
   }
- ]
+ ],
+ "approvedImages": [
+  "https://i.imgur.com/DFH4srl.jpeg",
+  "https://i.imgur.com/oo8tHGi.jpeg",
+  "https://i.imgur.com/rv0zkbu.jpeg",
+  "https://i.imgur.com/y9Bxhhs.jpeg",
+  "https://i.imgur.com/pqYEthK.jpeg",
+  "https://i.imgur.com/DQP1qv9.jpeg",
+  "https://i.imgur.com/LSh0MYo.jpeg",
+  "https://i.imgur.com/CjYpucE.jpeg",
+  "https://i.imgur.com/jORMJah.jpeg",
+  "https://i.imgur.com/12H4TRN.jpeg",
+  "https://i.imgur.com/0xAvcGG.jpeg",
+  "https://i.imgur.com/QDDxEBI.jpeg",
+  "https://i.imgur.com/1p7sYOu.jpeg",
+  "https://i.imgur.com/C8qtSoM.jpeg",
+  "https://i.imgur.com/kJ6s9e5.jpeg",
+  "https://i.imgur.com/RDaRN2j.jpeg",
+  "https://i.imgur.com/pBnzaDZ.png",
+  "https://i.imgur.com/7Ctzj29.jpeg",
+  "https://i.imgur.com/msb6WHP.jpeg",
+  "https://i.imgur.com/mzpjOyg.jpeg",
+  "https://blog-imgs-184.fc2.com/y/a/r/yarakan/BssgicF.jpeg",
+  "https://i.imgur.com/qWykSxv.jpeg",
+  "https://i.imgur.com/dKwxH6R.jpeg",
+  "https://i.imgur.com/o7JsW6N.jpeg",
+  "https://i.imgur.com/fpxLr6E.jpeg",
+  "https://i.imgur.com/Mfj1cXU.jpeg",
+  "https://i.imgur.com/snlsXGa.jpeg",
+  "https://i.imgur.com/LjnDqX9.jpeg",
+  "https://blog-imgs-190.fc2.com/y/a/r/yarakan/NOLllnF.jpeg",
+  "https://pbs.twimg.com/media/HWcDJUEbUAA0OHG.jpg"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/zHOuyYB.jpeg",
+  "https://i.imgur.com/7PFUJlR.jpeg"
+ ],
+ "thumb": "https://i.imgur.com/DFH4srl.jpeg"
 }

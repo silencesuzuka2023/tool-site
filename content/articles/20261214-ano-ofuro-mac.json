@@ -6244,5 +6244,12 @@
    "そこまで考えてない"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/e346751aa9caade7a673d84a2de36eaa041e802d"
+ "newsUrl": "https://news.yahoo.co.jp/articles/e346751aa9caade7a673d84a2de36eaa041e802d",
+ "approvedImages": [
+  "https://i.imgur.com/OYnk1eG.jpeg",
+  "https://cdn-ak.f.st-hatena.com/images/fotolife/i/imadokiyuuka/20190406/20190406202709.jpg",
+  "https://i.imgur.com/sSdPpgW.jpeg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://i.imgur.com/OYnk1eG.jpeg"
 }

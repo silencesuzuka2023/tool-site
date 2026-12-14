@@ -692,13 +692,6 @@
    "text": "嫌いじゃ無いけど生理的に無理"
   },
   {
-   "no": 115,
-   "name": "名無しさん＠恐縮です",
-   "date": "2026/11/25(水) 17:52:32.70",
-   "id": "nIxgZlBn0",
-   "text": ">>113\n大阪顔がなんだって？\nhttps://i.imgur.com/pHCk6qo.jpeg"
-  },
-  {
    "no": 117,
    "name": "名無しさん＠恐縮です",
    "date": "2026/11/25(水) 18:03:29.36",
@@ -1067,5 +1060,10 @@
    "美味しいお菓子を知れたのはよかった"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/e7f33d398a85b54ba3ea160ff92a8753b9221687"
+ "newsUrl": "https://news.yahoo.co.jp/articles/e7f33d398a85b54ba3ea160ff92a8753b9221687",
+ "approvedImages": [],
+ "rejectedImages": [
+  "https://i.imgur.com/pHCk6qo.jpeg"
+ ],
+ "thumb": "https://i.imgur.com/OYnk1eG.jpeg"
 }
