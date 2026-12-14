@@ -3,19 +3,19 @@
  "key": "1797208135",
  "bbs": "livemarket2",
  "title": "【USD/JPY】ドル円専用スレ Part38266【$\\】",
- "res": 317,
- "ageHours": 15.3,
- "ikioi": 498,
+ "res": 320,
+ "ageHours": 15.4,
+ "ikioi": 500,
  "url": "https://hayabusa9.5ch.io/test/read.cgi/livemarket2/1797208135/",
  "cat": "invest",
  "board": "市況2",
- "growth": 16,
+ "growth": 12,
  "trend": null,
  "periodic": true,
  "must": null,
  "score": 2,
  "images": 18,
- "fetchedAt": "2026-12-14T15:49:15.552Z",
+ "fetchedAt": "2026-12-14T15:52:56.680Z",
  "posts": [
   {
    "no": 1,
@@ -2249,6 +2249,13 @@
    "date": "2026/12/15(火) 00:48:41.49",
    "id": "clFH/Bvx0",
    "text": "利便性はVivaldiとかええんやが、大切なリンクを一生預けるには不安なんや(´・ω・｀)"
+  },
+  {
+   "no": 320,
+   "name": "Trader＠Live!",
+   "date": "2026/12/15(火) 00:49:27.72",
+   "id": "clFH/Bvx0",
+   "text": "バックアップしとけばええか(´・ω・｀)"
   }
  ]
 }

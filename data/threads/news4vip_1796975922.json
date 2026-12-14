@@ -3,8 +3,8 @@
  "key": "1796975922",
  "bbs": "news4vip",
  "title": "VIPでモンハンワイルズアセンダンスOBT",
- "res": 315,
- "ageHours": 79.8,
+ "res": 316,
+ "ageHours": 79.9,
  "ikioi": 95,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1796975922/",
  "cat": "game",
@@ -16,7 +16,7 @@
  "must": null,
  "score": 0,
  "images": 2,
- "fetchedAt": "2026-12-14T15:47:49.195Z",
+ "fetchedAt": "2026-12-14T15:51:38.164Z",
  "posts": [
   {
    "no": 1,
@@ -2222,6 +2222,13 @@
    "date": "2026/12/15(火) 00:45:27.509",
    "id": "vTjXggUq0",
    "text": "誰かおる？\nまだテオくんやっつけてないからやっつけときたい！"
+  },
+  {
+   "no": 316,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 00:49:06.962",
+   "id": "gzA1zFDR0",
+   "text": "まだロビーにいるぞ"
   }
  ]
 }

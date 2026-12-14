@@ -3,9 +3,9 @@
  "key": "1797157225",
  "bbs": "news4vip",
  "title": "VIPでウマ娘",
- "res": 891,
- "ageHours": 29.4,
- "ikioi": 727,
+ "res": 892,
+ "ageHours": 29.5,
+ "ikioi": 726,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797157225/",
  "cat": "game",
  "board": "ニュー速VIP",
@@ -16,7 +16,7 @@
  "must": null,
  "score": 2,
  "images": 92,
- "fetchedAt": "2026-12-14T15:47:46.743Z",
+ "fetchedAt": "2026-12-14T15:51:35.840Z",
  "posts": [
   {
    "no": 1,
@@ -6254,6 +6254,13 @@
    "date": "2026/12/15(火) 00:46:08.444",
    "id": "TBuRq9DE0",
    "text": "3分タキオンヘリオスダイヤトランヴィブち"
+  },
+  {
+   "no": 892,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 00:48:54.946",
+   "id": "/rapacMW0",
+   "text": "ねるか"
   }
  ]
 }
