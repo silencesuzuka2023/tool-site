@@ -17,7 +17,13 @@ const PERIODIC = /総合|part\s*\d+|★\s*\d+|\d+(台目|店目|人目|スレ目
 // 政治・国際の対立をあおりやすい話題は点を下げる
 const POLITICS = /中国|韓国|北朝鮮|南京|靖国|政権|首相|大統領|自民|立憲|維新|参政|与党|野党|移民|国籍|反日|左翼|右翼|ネトウヨ|パヨク|トランプ|バンス|ゼレンスキー|プーチン/;
 const KW = JSON.parse(await fs.readFile(new URL('../config/keywords.json', import.meta.url)));
-const classify = (title) => Object.keys(KW).find((c) => KW[c].some((k) => title.includes(k))) || null;
+// 自動分類：先頭の【〇〇】が _tags にあればそれを優先し、なければキーワード（上のカテゴリから順に）で決める
+const TAGS = KW._tags || {};
+const classify = (title) => {
+  const tag = (title.trim().match(/^【([^】]+)】/) || [])[1];
+  if (tag && TAGS[tag]) return TAGS[tag];
+  return Object.keys(KW).filter((c) => !c.startsWith('_')).find((c) => KW[c].some((k) => title.includes(k))) || null;
+};
 const UA = 'Mozilla/5.0 (compatible; reco-soku-fetcher/1.0; +https://reco-soku.com/about/)';
 const sjis = new TextDecoder('shift_jis');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -106,7 +112,7 @@ const all = [];
 for (const b of BOARDS) {
   try {
     for (const t of parseSubback(await get(b.url + 'subback.html'), b)) {
-      if (t.cat === 'auto') t.cat = classify(t.title) || 'other';
+      if (t.cat === 'auto') { t.autoCat = true; t.cat = classify(t.title) || 'other'; }
       newSnap[t.id] = { res: t.res, at: nowSec };
       const prev = snap[t.id];
       const hours = prev ? Math.max((nowSec - prev.at) / 3600, 0.25) : null;
@@ -153,6 +159,8 @@ for (const t of toFetch.slice(0, FETCH_TOP + PER_GAL * 2)) {
     if (!th.posts.length) continue;
     const IMG = /h?ttps?:\/\/[^\s"<>]+\.(?:jpe?g|png|gif|webp)/gi;
     t.images = new Set(th.posts.flatMap((p) => p.text.match(IMG) || [])).size;
+    // 芸スポ等で女子アナ・選手の名前から分類されたスレでも、画像10枚未満なら画像記事にならないので「その他」（発言・話題の記事）
+    if (t.autoCat && ['ana', 'athlete'].includes(t.cat) && t.images < 10) t.cat = 'other';
     await fs.writeFile(path.join(tdir, `${t.id}.json`), JSON.stringify({ ...t, fetchedAt: new Date().toISOString(), ...th }, null, 1));
     fetched.push(t.id);
   } catch (e) { console.log(`NG thread ${t.url}: ${e.message}`); }
