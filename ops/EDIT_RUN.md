@@ -8,6 +8,10 @@
 - 枠には **>>1 の本文を丸ごと** 載せる（運営者の決定：元記事は時間で消えるので、何が書いてあったかを残すことに価値がある）
 - 記事JSONの `source.red`（赤字）と `source.bold`（太字）に、要点の言葉を本文のまま入れる。赤は3〜6か所（逮捕・数字・本人の発言など大事な所）、太字は2〜4か所
 
+## 公開の順番（運営者の指摘 2026-12-14：画像確認前の記事が一覧に出て、サムネが文字になっていた）
+- 記事は **画像確認（approvedImages）とサムネ（thumb）の設定が終わってから** fetch-test にコミットする。確認が同じ回で終わらない記事は、次の回まで公開しない（作りかけは content/drafts/ に置く）
+- サムネは記事を代表する写真：女子アナ・アイドル・スポーツ選手は本人の顔がよく写った1枚、ニュースは元記事の写真、アニメ・ゲームは公式サイトの og:image。文字だけのタイルになる記事を出さない
+
 ## 0. 最初にやること（毎回）
 - **すべての記事に一覧用のサムネ（thumb）を必ず入れる**（運営者の指示：一覧の左はカテゴリの色ブロックではなく記事を表す写真）。画像のないスレはニュース元の代表画像（review/thumbs.json）を使う。どちらもないときは、元記事の写真を Chrome 等で探さず、その記事の話題の公式画像（作品・商品の公式サイトの og:image）を image-review で確認してから使う
 - GitHub の定期実行（30分おきの取得）が動かないことがあるので、毎回まず取得を手動で起動し、終わるのを待ってから data ブランチを読む：
@@ -72,7 +76,7 @@
   1. 対象スレを取得：`gh api -X POST repos/silencesuzuka2023/tool-site/actions/workflows/fetch5ch.yml/dispatches -f ref=main -f 'inputs[threads]=URL,URL,...' -f 'inputs[cat]=ana'`（URLは data ブランチ `data/gallery_backlog.json` の id から引く）
   2. `GALLERY=1 node scripts/autopick.mjs data/threads/<id>.json` → 新しい方から約60枚の画像レスと反応
   3. 反応レスを全部読み、ops/SELECTION.md 3.6 の「外すのは次だけ」に当たるものだけ外す。容姿をけなすレス・悪口は残す
-  4. 題名：キニ速の型で（ops/SELECTION.md 3.7。「スレ民」は使わない）、末尾に【過去画像あり】。tags に人名・局名・番組名・競技名。thumb は本人がよく写った1枚（グラフ・商品・スクショは不可）
+  4. 題名：キニ速の型で（ops/SELECTION.md 3.7。「スレ民」は使わない）、先頭に【画像多数】（【過去画像あり】は付けない）。tags に人名・局名・番組名・競技名。thumb は本人がよく写った1枚（グラフ・商品・スクショは不可）
   5. image-review → シートを見て、ops/SELECTION.md 3.6 の「外すのは次だけ」に当たる画像だけ rejectedImages に。残りは全部 approvedImages に（Claude の好みで外さない）
   - スポーツ選手（cat athlete）は記事にする前に本人の生年月日を検索し、18歳未満なら skip（reason に年齢）。チーム・ペアのスレは主な選手が18歳以上か確かめる。高校・ジュニアのスレは扱わない
   - スポーツ選手の取得は `inputs[cat]=athlete`
