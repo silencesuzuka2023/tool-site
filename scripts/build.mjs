@@ -121,7 +121,7 @@ for (const a of arts) {
   const related = same.length ? `<section class="list-sec"><h2 class="sec">${esc(person)}の関連記事</h2><ul class="list">${same.slice(0, 12).map(row).join('')}</ul>${same.length > 12 ? `<p class="more-link"><a href="${tagUrl(person)}">${esc(person)}の記事をすべて見る（${same.length}本）</a></p>` : ''}</section>` : '';
   const more = arts.filter((x) => x.slug !== a.slug && !same.includes(x) && x.cat === a.cat).slice(0, 8);
   await write(`a/${a.slug}`, layout({ title: `${a.title}｜${SITE.name}`, desc: a.lead || a.title, canonical: `/a/${a.slug}/`, active: a.cat,
-    body: `<article class="art${['ana', 'idol', 'athlete'].includes(a.cat) ? ' gal' : ''}">${main}</article>${related}${more.length ? `<section class="list-sec"><h2 class="sec">次に読む</h2><ul class="list">${more.map(row).join('')}</ul></section>` : ''}` }));
+    body: `<article class="art${['ana', 'idol', 'athlete', 'seiyu'].includes(a.cat) ? ' gal' : ''}">${main}</article>${related}${more.length ? `<section class="list-sec"><h2 class="sec">次に読む</h2><ul class="list">${more.map(row).join('')}</ul></section>` : ''}` }));
 }
 
 // 一覧のページ分け：30本ずつ。1ページ目は base、2ページ目以降は base/page/N/
@@ -209,7 +209,7 @@ for (const t of TAGS) {
 }
 
 // RSS：全体（rss.xml）、一般の話題（rss-general.xml）、画像系＝女子アナ・アイドル・スポーツ選手（rss-gallery.xml）
-const GAL = ['ana', 'idol', 'athlete'];
+const GAL = ['ana', 'idol', 'athlete', 'seiyu'];
 const rssOf = (list, title) => `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>${esc(title)}</title><link>${SITE.url}/</link><description>${esc(SITE.tagline)}</description>${list.slice(0, 30).map((a) => `<item><title>${esc(a.title)}</title><link>${SITE.url}/a/${a.slug}/</link><guid>${SITE.url}/a/${a.slug}/</guid><pubDate>${new Date(a.publishedAt).toUTCString()}</pubDate><category>${esc(cat(a.cat).label)}</category>${(a.thumb || (a.approvedImages || [])[0]) ? `<enclosure url="${esc(imgUrl(a.thumb || a.approvedImages[0]))}" type="image/jpeg" length="0"/>` : ''}</item>`).join('')}</channel></rss>`;
 await fs.writeFile(path.join(OUT, 'rss.xml'), rssOf(arts, SITE.name));
 await fs.writeFile(path.join(OUT, 'rss-general.xml'), rssOf(arts.filter((a) => !GAL.includes(a.cat)), `${SITE.name}（話題）`));

@@ -140,10 +140,10 @@ const score = (t) => {
 };
 const candidates = all
   .filter((t) => t.res < 1002 && !EXCLUDE.test(t.title) && !published.has(t.id))
-  .filter((t) => !((t.cat === 'ana' || REAL.test(t.title)) && BODY.test(t.title)))
+  .filter((t) => !(((t.cat === 'ana' || t.cat === 'seiyu') || REAL.test(t.title)) && BODY.test(t.title)))
   // アナウンサー板は流れがゆっくりで、ほぼ全部が個人ごとの続きスレ。1時間に10レス以上伸びていれば候補にする
   .filter((t) => t.bbs === 'mj' ? (t.res >= 80 && (t.growth ?? 0) >= 10) : true)
-  .filter((t) => t.bbs === 'mj' || ['ana', 'idol', 'nogizaka', 'keyakizaka46', 'morningcoffee', 'idolplus', 'volley', 'skate', 'athletics', 'gymnastics', 'pingpong'].includes(t.bbs) ? (t.res >= 50 && (t.growth ?? 0) >= 3) : (t.res >= MIN_RES && t.ikioi >= MIN_IKIOI && (!t.periodic || (t.growth ?? 0) >= 150)))
+  .filter((t) => t.bbs === 'mj' || ['ana', 'idol', 'nogizaka', 'keyakizaka46', 'morningcoffee', 'idolplus', 'volley', 'skate', 'athletics', 'gymnastics', 'pingpong', 'voiceactor', 'voice'].includes(t.bbs) ? (t.res >= 50 && (t.growth ?? 0) >= 3) : (t.res >= MIN_RES && t.ikioi >= MIN_IKIOI && (!t.periodic || (t.growth ?? 0) >= 150)))
   .map((t) => ({ ...t, score: score(t) }))
   .sort((a, b) => b.score - a.score || b.ikioi - a.ikioi);
 
@@ -152,11 +152,11 @@ const tdir = path.join(DATA, 'threads');
 await fs.mkdir(tdir, { recursive: true });
 const fetched = [];
 // カテゴリごとに上位を選ぶ（ニュース板は勢いの桁が違うため）
-const CATS_ALL = ['anime', 'game', 'slot', 'baseball', 'mahjong', 'ana', 'idol', 'athlete', 'news', 'other'];
+const CATS_ALL = ['anime', 'game', 'slot', 'baseball', 'mahjong', 'ana', 'idol', 'athlete', 'seiyu', 'news', 'other'];
 // 女子アナ・アイドルは「画像がたっぷり貼られたスレ」だけを記事にするので、本文を多めに取って画像の数を数える
 const PER_GAL = Number(process.env.PER_GAL || 10);
 const PER_CAT = Number(process.env.PER_CAT || 5);
-const toFetch = CATS_ALL.flatMap((c) => candidates.filter((t) => t.cat === c).slice(0, ['ana', 'idol', 'athlete'].includes(c) ? PER_GAL : PER_CAT));
+const toFetch = CATS_ALL.flatMap((c) => candidates.filter((t) => t.cat === c).slice(0, ['ana', 'idol', 'athlete', 'seiyu'].includes(c) ? PER_GAL : PER_CAT));
 for (const t of toFetch.slice(0, FETCH_TOP + PER_GAL * 2)) {
   await sleep(2000);
   try {
@@ -165,7 +165,7 @@ for (const t of toFetch.slice(0, FETCH_TOP + PER_GAL * 2)) {
     const IMG = /h?ttps?:\/\/[^\s"<>]+\.(?:jpe?g|png|gif|webp)/gi;
     t.images = new Set(th.posts.flatMap((p) => p.text.match(IMG) || [])).size;
     // 芸スポ等で女子アナ・選手の名前から分類されたスレでも、画像10枚未満なら画像記事にならないので「その他」（発言・話題の記事）
-    if (t.autoCat && ['ana', 'athlete'].includes(t.cat) && t.images < 10) t.cat = 'other';
+    if (t.autoCat && ['ana', 'athlete', 'seiyu'].includes(t.cat) && t.images < 10) t.cat = 'other';
     await fs.writeFile(path.join(tdir, `${t.id}.json`), JSON.stringify({ ...t, fetchedAt: new Date().toISOString(), ...th }, null, 1));
     fetched.push(t.id);
   } catch (e) { console.log(`NG thread ${t.url}: ${e.message}`); }

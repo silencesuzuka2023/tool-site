@@ -49,6 +49,11 @@
    "color": "#0CA678"
   },
   {
+   "id": "seiyu",
+   "label": "声優",
+   "color": "#7048E8"
+  },
+  {
    "id": "other",
    "label": "その他",
    "color": "#495057"

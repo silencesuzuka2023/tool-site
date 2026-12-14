@@ -33,7 +33,7 @@
 ## 記事にする
 - `content/articles/<YYYYMMDD>-<英数字の短い名前>.json` を作る。形式は既存の type: "thread" の記事と同じ。
   - title：読みたくなる題名に付け直したもの（ops/SELECTION.md 3.7）。threadTitle：スレタイから末尾の `[◯◯★]` を取ったもの
-  - 女子アナ・アイドル（cat ana / idol）は ops/SELECTION.md 3.6 の作り方（画像10枚以上のスレだけ、`GALLERY=1` で画像と反応だけ、tags 必須）
+  - 女子アナ・アイドル・スポーツ選手・声優（cat ana / idol / athlete / seiyu）は ops/SELECTION.md 3.6 の作り方（画像10枚以上のスレだけ、`GALLERY=1` で画像と反応だけ、tags 必須）
   - lead：何の話か1文（画面には出さない。検索エンジン向けの説明文にだけ使う）
   - posts：まず `node scripts/autopick.mjs <スレのJSON>`（上限なし） で載せてよいレスを選び、さらに不適切なものを外す。元データの no, name, date, id, text を**そのまま**写し、中身を読んで核心・オチ・ツッコミ・名言に style を付け、最後に `node scripts/autostyle.mjs <記事JSON> 0.3` で全体の約3割まで補う（強調の種類は ops/SELECTION.md 5章）
   - ニュース板・芸スポ速報+ は >>1 を載せず、>>1 に書かれたニュースのURLを newsUrl に入れる
@@ -78,7 +78,7 @@
   4. 題名：キニ速の型で（ops/SELECTION.md 3.7。「スレ民」は使わない）、先頭に【画像多数】（【過去画像あり】は付けない）。tags に人名・局名・番組名・競技名。thumb は本人がよく写った1枚（グラフ・商品・スクショは不可）
   5. image-review → シートを見て、ops/SELECTION.md 3.6 の「外すのは次だけ」に当たる画像だけ rejectedImages に。残りは全部 approvedImages に（Claude の好みで外さない）
   - スポーツ選手（cat athlete）は記事にする前に本人の生年月日を検索し、18歳未満なら skip（reason に年齢）。チーム・ペアのスレは主な選手が18歳以上か確かめる。高校・ジュニアのスレは扱わない
-  - スポーツ選手の取得は `inputs[cat]=athlete`
+  - スポーツ選手の取得は `inputs[cat]=athlete`、声優は `inputs[cat]=seiyu`（声優も生年月日を検索し18歳未満は skip）
   6. 画像確認で外した・取れなかった画像しかない画像レスは記事から消す。残った画像が10枚未満なら記事にしない（skip）
   7. 作ったら queue の status を done（slug も記録）。男性だった、画像がほぼ体を狙ったものだった等で作らないときは skip と reason
 - `data/gallery_backlog.json` は毎日4時に作り直される（scan-gallery）。リストにない新しいスレで画像10枚以上のものは queue の末尾に足す

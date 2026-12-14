@@ -15,6 +15,8 @@ const BOARDS = [
   { bbs: 'gymnastics', cat: 'athlete', host: 'https://mao.5ch.io' },
   { bbs: 'pingpong', cat: 'athlete', host: 'https://mao.5ch.io' },
   { bbs: 'sports', cat: 'athlete', host: 'https://mao.5ch.io' },
+  { bbs: 'voiceactor', cat: 'seiyu', host: 'https://kizuna.5ch.io' },
+  { bbs: 'voice', cat: 'seiyu', host: 'https://rio2016.5ch.io' },
 ].filter((b) => !process.env.ONLY || process.env.ONLY.split(',').includes(b.bbs));
 // 体・下着が主題のスレ、総合・雑談・荒らしのスレ、男性向けでない用途のスレはリストに入れない
 const SKIP = /おっぱい|お尻|尻|腋|脇|パンチラ|ブラチラ|胸|谷間|太もも|脚|水着|総合|自治|荒らし|暴れる|コテハン|ショップチャンネル|QVC|学生キャスター|内定|アンチ|ヲチ|晒し|男性|男子/;
