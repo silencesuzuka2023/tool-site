@@ -627,16 +627,18 @@
 "name": "佐藤あり紗",
 "images": 25,
 "last": "2026/10/31",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "スレタイに転載禁止"
 },
 {
 "id": "volley_1558492767",
 "name": "鍋谷友理枝",
 "images": 24,
 "last": "2026/11/04",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "スレタイに転載禁止"
 },
 {
 "id": "ana_1796821495",
@@ -679,16 +681,18 @@
 "name": "タカマツ（高橋礼華・松友美佐紀）",
 "images": 22,
 "last": "2026/11/27",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "スレタイに転載禁止"
 },
 {
 "id": "volley_1449929841",
 "name": "栄絵里香",
 "images": 20,
 "last": "2026/11/01",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "スレタイに転載禁止"
 },
 {
 "id": "ana_1710319882",
@@ -704,72 +708,81 @@
 "name": "古賀紗理那",
 "images": 18,
 "last": "2026/10/22",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "荒らしの自動投稿が中心で、本人の画像が10枚未満"
 },
 {
 "id": "pingpong_1708822581",
 "name": "早田ひな",
 "images": 16,
 "last": "2026/12/11",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "荒らしの自動投稿が中心で、本人の画像が10枚未満"
 },
 {
 "id": "ana_1784955431",
 "name": "中村彩賀",
 "images": 30,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "本人の画像が10枚未満（残りは別人の裸画像ブログの転載）"
 },
 {
 "id": "skate_1695518585",
 "name": "住吉りをん",
 "images": 16,
 "last": "2026/11/29",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "荒らしの自動投稿が中心で、本人の画像が10枚未満"
 },
 {
 "id": "skate_1523783202",
 "name": "高木美帆",
 "images": 16,
 "last": "2026/11/29",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "荒らしの自動投稿が中心で、本人の画像が10枚未満"
 },
 {
 "id": "ana_1790086597",
 "name": "若林有子",
 "images": 750,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-wakabayashi-yuko"
 },
 {
 "id": "volley_1781813583",
 "name": "ヴィクトリーナ姫路",
 "images": 16,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "荒らしの自動投稿が中心で、本人の画像が10枚未満"
 },
 {
 "id": "volley_1580548669",
 "name": "長岡望悠",
 "images": 16,
 "last": "2026/12/02",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "荒らしの自動投稿が中心で、本人の画像が10枚未満"
 },
 {
 "id": "ana_1791774244",
 "name": "多田成美",
 "images": 346,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-tada-narumi"
 },
 {
 "id": "volley_1585296330",
