@@ -3,20 +3,20 @@
  "key": "1796684564",
  "bbs": "news4vip",
  "title": "VIPで原神 -GENSHIN INPACTO-",
- "res": 623,
- "ageHours": 160.6,
+ "res": 624,
+ "ageHours": 160.7,
  "ikioi": 93,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1796684564/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 0,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 147,
- "fetchedAt": "2026-12-14T15:39:28.570Z",
+ "fetchedAt": "2026-12-14T15:47:51.788Z",
  "posts": [
   {
    "no": 1,
@@ -4378,6 +4378,13 @@
    "date": "2026/12/15(火) 00:32:58.100",
    "id": "jioWQaIy0",
    "text": "ヴォジャ見ておちつ毛"
+  },
+  {
+   "no": 624,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 00:41:01.935",
+   "id": "MWNugLa/0",
+   "text": "グラ水準は良いけどアニメ調のくせにキラキラし過ぎだし線にAI出力イラストみたいなクセあって好みじゃない"
   }
  ]
 }

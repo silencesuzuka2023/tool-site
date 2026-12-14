@@ -3,19 +3,19 @@
  "key": "1797246343",
  "bbs": "newsplus",
  "title": "【NHK世論調査】内閣支持51%、不支持34%  [蚤の市★]",
- "res": 383,
- "ageHours": 4.5,
- "ikioi": 2026,
+ "res": 384,
+ "ageHours": 4.7,
+ "ikioi": 1971,
  "url": "https://asahi.5ch.io/test/read.cgi/newsplus/1797246343/",
  "cat": "news",
  "board": "ニュース",
- "growth": 8,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 4,
  "images": 4,
- "fetchedAt": "2026-12-14T15:41:04.264Z",
+ "fetchedAt": "2026-12-14T15:49:27.120Z",
  "posts": [
   {
    "no": 1,
@@ -2697,6 +2697,13 @@
    "date": "2026/12/15(火) 00:34:45.12",
    "id": "CBhrPCwn0",
    "text": ">>11\n知らない電話番号に出るのは簡単に詐欺に引っかかる情弱ジジババ\n実数はもっと多いか少ないか"
+  },
+  {
+   "no": 384,
+   "name": "名無しどんぶらこ",
+   "date": "2026/12/15(火) 00:43:32.62",
+   "id": "G0lDPfX20",
+   "text": ">>364\n中国の飛ばし記事貼るな"
   }
  ]
 }
