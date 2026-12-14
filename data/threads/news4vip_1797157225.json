@@ -3,18 +3,18 @@
  "key": "1797157225",
  "bbs": "news4vip",
  "title": "VIPでウマ娘",
- "res": 261,
- "ageHours": 14.8,
- "ikioi": 424,
+ "res": 263,
+ "ageHours": 15.2,
+ "ikioi": 414,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797157225/",
  "cat": "game",
  "board": "ニュー速VIP",
- "growth": 20,
+ "growth": 5,
  "trend": null,
  "periodic": false,
  "score": 2,
- "images": 30,
- "fetchedAt": "2026-12-14T01:08:35.133Z",
+ "images": 31,
+ "fetchedAt": "2026-12-14T01:35:12.329Z",
  "posts": [
   {
    "no": 1,
@@ -1842,6 +1842,20 @@
    "date": "2026/12/14(月) 10:07:06.697",
    "id": "Ygd3j3ft0",
    "text": "ﾒﾝﾃ期間で実装予定の娘は明けたら2人同時実装とかなるのかな"
+  },
+  {
+   "no": 262,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 10:09:00.924",
+   "id": "DmFlEsbJ0",
+   "text": "ウマ娘入れたら反動で射精しまくりそう"
+  },
+  {
+   "no": 263,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 10:31:50.430",
+   "id": "Zo0tsnunM",
+   "text": "ウラサー…ってなんだっけ…\nhttps://i.imgur.com/Rh3NLhl.png"
   }
  ]
 }

@@ -3,18 +3,18 @@
  "key": "1796975922",
  "bbs": "news4vip",
  "title": "VIPでモンハンワイルズアセンダンスOBT",
- "res": 229,
- "ageHours": 65.2,
+ "res": 230,
+ "ageHours": 65.6,
  "ikioi": 84,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1796975922/",
  "cat": "game",
  "board": "ニュー速VIP",
- "growth": 8,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "score": 0,
  "images": 2,
- "fetchedAt": "2026-12-14T01:08:39.628Z",
+ "fetchedAt": "2026-12-14T01:35:17.551Z",
  "posts": [
   {
    "no": 1,
@@ -1618,6 +1618,13 @@
    "date": "2026/12/14(月) 10:02:57.308",
    "id": "vlql/Q5c0",
    "text": "でけえフワフワクイナは怪力の種くれるのか確率かな？"
+  },
+  {
+   "no": 230,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 10:31:17.699",
+   "id": "vlql/Q5c0",
+   "text": "双剣とテオは相性いいんじゃないかとやってて思ったり\n粉塵爆発のタイミングをジャスト回避狙えるようになったらけっこう楽に感じた"
   }
  ]
 }

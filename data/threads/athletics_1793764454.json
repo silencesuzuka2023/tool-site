@@ -3,18 +3,18 @@
  "key": "1793764454",
  "bbs": "athletics",
  "title": "日本男子短距離・フィールド総合297",
- "res": 370,
- "ageHours": 957.2,
+ "res": 372,
+ "ageHours": 957.7,
  "ikioi": 9,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1793764454/",
  "cat": "athlete",
  "board": "陸上競技",
- "growth": 4,
+ "growth": 5,
  "trend": null,
  "periodic": true,
  "score": 0,
  "images": 2,
- "fetchedAt": "2026-12-14T01:10:00.585Z",
+ "fetchedAt": "2026-12-14T01:36:36.902Z",
  "posts": [
   {
    "no": 1,
@@ -2605,6 +2605,20 @@
    "date": "2026/12/14(月) 10:08:07.28",
    "id": "2Wv5/b80",
    "text": "https://video.twimg.com/amplify_video/2132161581941235712/vid/avc1/1280x720/VW2PR5FqAxv8sqec.mp4?tag=16"
+  },
+  {
+   "no": 371,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/14(月) 10:28:26.60",
+   "id": "2Wv5/b80",
+   "text": "https://video.twimg.com/amplify_video/2131850004008435713/vid/avc1/1080x1920/zrfGNjpk42BaJife.mp4"
+  },
+  {
+   "no": 372,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/14(月) 10:31:22.89",
+   "id": "2Wv5/b80",
+   "text": "https://video.twimg.com/amplify_video/2132064969944625152/vid/avc1/720x1280/Br9AYbVNMYcFlH-w.mp4"
   }
  ]
 }

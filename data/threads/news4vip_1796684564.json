@@ -3,18 +3,18 @@
  "key": "1796684564",
  "bbs": "news4vip",
  "title": "VIPで原神 -GENSHIN INPACTO-",
- "res": 568,
- "ageHours": 146.1,
+ "res": 569,
+ "ageHours": 146.5,
  "ikioi": 93,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1796684564/",
  "cat": "game",
  "board": "ニュー速VIP",
- "growth": 0,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "score": 0,
- "images": 133,
- "fetchedAt": "2026-12-14T01:08:37.467Z",
+ "images": 134,
+ "fetchedAt": "2026-12-14T01:35:15.116Z",
  "posts": [
   {
    "no": 1,
@@ -3991,6 +3991,13 @@
    "date": "2026/12/14(月) 09:37:18.297",
    "id": "fIWz9t7fp",
    "text": "ヴェスナさんやパンタローネさんは忙しいらしいからオレーが代わりに性の印回収しにいくね"
+  },
+  {
+   "no": 569,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 10:31:37.643",
+   "id": "eeJ0N+hF0",
+   "text": "https://i.imgur.com/vlkvo9n.png"
   }
  ]
 }
