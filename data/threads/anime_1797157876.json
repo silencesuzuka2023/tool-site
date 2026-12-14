@@ -3,19 +3,19 @@
  "key": "1797157876",
  "bbs": "anime",
  "title": "FX戦士くるみちゃん -21万円",
- "res": 197,
- "ageHours": 32.6,
- "ikioi": 145,
+ "res": 198,
+ "ageHours": 33.1,
+ "ikioi": 144,
  "url": "https://pug.5ch.io/test/read.cgi/anime/1797157876/",
  "cat": "anime",
  "board": "アニメ",
- "growth": 6,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 4,
- "fetchedAt": "2026-12-14T19:09:19.717Z",
+ "fetchedAt": "2026-12-14T19:39:20.305Z",
  "posts": [
   {
    "no": 1,
@@ -1395,6 +1395,13 @@
    "date": "2026/12/15(火) 03:53:52.34",
    "id": "lAj5vjyt0",
    "text": "120円今で持ってたらどうなるんやろ"
+  },
+  {
+   "no": 198,
+   "name": "風の谷の名無しさん＠実況は実況板で",
+   "date": "2026/12/15(火) 04:10:46.10",
+   "id": "ARZDMgLf0",
+   "text": "モチコは可哀想な過去があるから少なからず共感する層は絶対にいる\nイブキは共感する要素がない\nただのマヌケ"
   }
  ]
 }

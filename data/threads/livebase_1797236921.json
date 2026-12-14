@@ -3,19 +3,19 @@
  "key": "1797236921",
  "bbs": "livebase",
  "title": "巨専】",
- "res": 218,
- "ageHours": 10.7,
- "ikioi": 491,
+ "res": 219,
+ "ageHours": 11.2,
+ "ikioi": 471,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1797236921/",
  "cat": "baseball",
  "board": "野球",
- "growth": 0,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 2,
  "images": 4,
- "fetchedAt": "2026-12-14T19:09:51.326Z",
+ "fetchedAt": "2026-12-14T19:39:52.246Z",
  "posts": [
   {
    "no": 1,
@@ -1542,6 +1542,13 @@
    "date": "2026/12/15(火) 03:29:00.43",
    "id": "tioP2hlb0",
    "text": "Xのアンチの顔真っ赤にして喚いてるの笑える\nこれで飯10杯行けるわｗ\n後半戦くらいからローテ入りで中10日で回す感じかな"
+  },
+  {
+   "no": 219,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/15(火) 04:19:30.97",
+   "id": "BieOID090",
+   "text": "アンチはまあ仕方ないが\n拗らせた信者みたいなのが未だに\n織田はいらないと宣ってるのは痛ましい"
   }
  ]
 }

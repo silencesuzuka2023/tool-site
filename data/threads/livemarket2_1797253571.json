@@ -3,19 +3,19 @@
  "key": "1797253571",
  "bbs": "livemarket2",
  "title": "金・銀⭐︎2742",
- "res": 303,
- "ageHours": 6,
- "ikioi": 1206,
+ "res": 306,
+ "ageHours": 6.5,
+ "ikioi": 1125,
  "url": "https://hayabusa9.5ch.io/test/read.cgi/livemarket2/1797253571/",
  "cat": "invest",
  "board": "市況2",
- "growth": 18,
+ "growth": 6,
  "trend": null,
  "periodic": false,
  "must": null,
- "score": 4,
+ "score": 3,
  "images": 1,
- "fetchedAt": "2026-12-14T19:10:27.167Z",
+ "fetchedAt": "2026-12-14T19:40:40.460Z",
  "posts": [
   {
    "no": 1,
@@ -2137,6 +2137,27 @@
    "date": "2026/12/15(火) 04:07:59.22",
    "id": "KBi5Tnoy0",
    "text": "ダウはまだいけるやろ"
+  },
+  {
+   "no": 304,
+   "name": "Trader＠Live!",
+   "date": "2026/12/15(火) 04:13:37.45",
+   "id": "Dk3L4CcL0",
+   "text": "はい。奈落wwww"
+  },
+  {
+   "no": 305,
+   "name": "Trader＠Live!",
+   "date": "2026/12/15(火) 04:14:41.29",
+   "id": "ejVlcAWd0",
+   "text": ">>304\nニチャア"
+  },
+  {
+   "no": 306,
+   "name": "Trader＠Live!",
+   "date": "2026/12/15(火) 04:38:09.26",
+   "id": "ZDiKNMm60",
+   "text": "もうちょい下で買いたいから下げちくり～"
   }
  ]
 }

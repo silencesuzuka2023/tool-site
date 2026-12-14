@@ -3,19 +3,19 @@
  "key": "1796817381",
  "bbs": "livebase",
  "title": "西武線",
- "res": 884,
- "ageHours": 127.2,
- "ikioi": 167,
+ "res": 885,
+ "ageHours": 127.7,
+ "ikioi": 166,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1796817381/",
  "cat": "baseball",
  "board": "野球",
- "growth": 0,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 14,
- "fetchedAt": "2026-12-14T19:09:56.892Z",
+ "fetchedAt": "2026-12-14T19:39:57.835Z",
  "posts": [
   {
    "no": 1,
@@ -6204,6 +6204,13 @@
    "date": "2026/12/15(火) 02:55:12.47",
    "id": "HpXGDZta0",
    "text": ">>837\nこれ、公式オークション参加した人はわかると思うけど、52万円じゃなくて、消費税と手数料合わせて63万円だよ\nメルカリの25倍の価格w"
+  },
+  {
+   "no": 885,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/15(火) 04:28:58.25",
+   "id": "rU+03CTM0",
+   "text": "メルカリのはおそらくキャンペーン当選品だね\nボール付きだからわかりやすいw\n\nttps://jp.mercari.com/item/m80754776580?utm_medium=share&source_location=share&utm_source=ios\n\nttps://www.seibulions.jp/news/detail/202600689374.html#seiburail"
   }
  ]
 }
