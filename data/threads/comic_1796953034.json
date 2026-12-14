@@ -3,19 +3,19 @@
  "key": "1796953034",
  "bbs": "comic",
  "title": "【灘神影流】TOUGH 第二章 【猿渡哲也】441 Round",
- "res": 583,
- "ageHours": 86.5,
- "ikioi": 162,
+ "res": 584,
+ "ageHours": 87,
+ "ikioi": 161,
  "url": "https://fate.5ch.io/test/read.cgi/comic/1796953034/",
  "cat": "anime",
  "board": "漫画",
- "growth": 0,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 30,
- "fetchedAt": "2026-12-14T16:09:14.901Z",
+ "fetchedAt": "2026-12-14T16:36:22.682Z",
  "posts": [
   {
    "no": 1,
@@ -4097,6 +4097,13 @@
    "date": "2026/12/15(火) 00:58:01.12",
    "id": "C80AVUja0",
    "text": "タフはいいねえ\nリリンの生み出した文化の極みだよ"
+  },
+  {
+   "no": 584,
+   "name": "名無しんぼ＠お腹いっぱい",
+   "date": "2026/12/15(火) 01:15:05.40",
+   "id": "XGYBMe8P0",
+   "text": "うん、会ってみたら思ってた通り、すっごいオタク。 四十歳なのに、ずっとエバンゲリオンの話してるの"
   }
  ]
 }
