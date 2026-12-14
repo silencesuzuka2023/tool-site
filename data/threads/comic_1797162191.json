@@ -3,18 +3,18 @@
  "key": "1797162191",
  "bbs": "comic",
  "title": "【南勝久】ザ・ファブル The Third Secret【ファブル3】65",
- "res": 365,
+ "res": 367,
  "ageHours": 18.9,
- "ikioi": 465,
+ "ikioi": 466,
  "url": "https://fate.5ch.io/test/read.cgi/comic/1797162191/",
  "cat": "anime",
  "board": "漫画",
- "growth": 14,
+ "growth": 8,
  "trend": null,
  "periodic": false,
  "score": 2,
  "images": 8,
- "fetchedAt": "2026-12-14T06:35:02.935Z",
+ "fetchedAt": "2026-12-14T06:38:27.238Z",
  "posts": [
   {
    "no": 1,
@@ -2577,6 +2577,13 @@
    "date": "2026/12/14(月) 15:34:44.92",
    "id": "BnRsJajp0",
    "text": "アキラが殺す気ならやれてたしサクは底が見えた感\n一方のギュー兄ちゃんは計り知れない\nあんな動きファブルでもできない"
+  },
+  {
+   "no": 367,
+   "name": "名無しんぼ＠お腹いっぱい",
+   "date": "2026/12/14(月) 15:36:24.45",
+   "id": "H9Fp/XOd0",
+   "text": "4th出さなくても最後はボスとアキラのタイマンで話は終わるんだろ知ってるぜ"
   }
  ]
 }

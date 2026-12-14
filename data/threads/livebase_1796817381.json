@@ -3,18 +3,18 @@
  "key": "1796817381",
  "bbs": "livebase",
  "title": "西武線",
- "res": 774,
- "ageHours": 114.6,
+ "res": 775,
+ "ageHours": 114.7,
  "ikioi": 162,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1796817381/",
  "cat": "baseball",
  "board": "野球",
- "growth": 0,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "score": 0,
  "images": 14,
- "fetchedAt": "2026-12-14T06:35:42.514Z",
+ "fetchedAt": "2026-12-14T06:39:04.104Z",
  "posts": [
   {
    "no": 1,
@@ -5433,6 +5433,13 @@
    "date": "2026/12/14(月) 15:05:33.54",
    "id": "XobmO7dd0",
    "text": "山村はフル出場すれば15本60打点は普通に打てる実力あるから頑張れ"
+  },
+  {
+   "no": 775,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/14(月) 15:37:24.73",
+   "id": "45QtfBF/0",
+   "text": "テスト"
   }
  ]
 }

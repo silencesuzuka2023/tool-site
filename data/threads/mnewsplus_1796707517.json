@@ -10,12 +10,12 @@
  "cat": "other",
  "board": "芸スポ速報+",
  "autoCat": true,
- "growth": 2,
+ "growth": 0,
  "trend": null,
  "periodic": false,
  "score": 0,
  "images": 5,
- "fetchedAt": "2026-12-14T06:36:03.799Z",
+ "fetchedAt": "2026-12-14T06:39:21.874Z",
  "posts": [
   {
    "no": 1,

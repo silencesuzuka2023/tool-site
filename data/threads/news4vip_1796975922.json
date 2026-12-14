@@ -3,19 +3,19 @@
  "key": "1796975922",
  "bbs": "news4vip",
  "title": "VIPでモンハンワイルズアセンダンスOBT",
- "res": 255,
- "ageHours": 70.6,
+ "res": 256,
+ "ageHours": 70.7,
  "ikioi": 87,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1796975922/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 11,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "score": 0,
  "images": 2,
- "fetchedAt": "2026-12-14T06:35:18.864Z",
+ "fetchedAt": "2026-12-14T06:38:40.354Z",
  "posts": [
   {
    "no": 1,
@@ -1801,6 +1801,13 @@
    "date": "2026/12/14(月) 15:30:42.006",
    "id": "vlql/Q5c0",
    "text": "次でぬけりゅ"
+  },
+  {
+   "no": 256,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 15:36:34.597",
+   "id": "yPAE0K32M",
+   "text": "俺のざんぎょうが…ほしけりゃくれてやる…探せ！残りの仕事をそこに置いてきた！"
   }
  ]
 }
