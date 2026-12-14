@@ -107,7 +107,7 @@ for (const a of arts) {
     const src = `<p class="src">引用元：<a href="${a.threadUrl}" target="_blank">${esc(a.threadTitle || a.title)}</a>（5ちゃんねる ${esc(a.board)}板）</p>`;
     const REJECTED = new Set(a.rejectedImages || []);
     const visible = a.posts.filter((p) => ![...REJECTED].some((u) => p.text.includes(u)) && !(a.source && p.no === 1));
-    const posts = threadOrder(visible).map((p) => `<div class="res" id="r${p.no}"><div class="rh">${p.parent ? `<span class="to">&gt;&gt;${p.parent}への返信</span>` : ''}${p.no}：<span class="nm">${esc(p.name)}</span> ：${esc(p.date)} ID:${esc(p.id)}</div><div class="rb${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div></div>`).join('\n');
+    const posts = threadOrder(visible).map((p) => `<div class="res" id="r${p.no}"><div class="rh">${p.no}：<span class="nm">${esc(p.name)}</span> ：${esc(p.date)} ID:${esc(p.id)}</div><div class="rb${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div></div>`).join('\n');
     main = `${head}${src}${news}<div class="ad" data-slot="5ch-required">広告</div><div class="thread">${sourceBox(a, a.source?.p1)}${posts}</div>${src}`;
   } else {
     const body = a.sections.map((s) => `<h2>${esc(s.h)}</h2>${s.items ? `<ul>${s.items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : ''}${s.text ? `<p>${esc(s.text)}</p>` : ''}`).join('');
