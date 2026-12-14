@@ -1,0 +1,19 @@
+{
+ "_note": "広告の設定。各枠の html に広告ネットワークのタグを貼ると、その位置に出る（空なら何も出さない）。affiliate は ID を入れた分だけ記事下の『関連商品』に出る。adsTxt は public/ads.txt に書き出す行。",
+ "slots": {
+  "header": { "label": "全ページ上（ナビの下）", "html": "" },
+  "article-top": { "label": "記事の題名の下（5ch指定広告もここ）", "html": "" },
+  "article-mid": { "label": "記事の途中（レスの1/3と2/3の位置）", "html": "" },
+  "article-bottom": { "label": "記事の最後（引用元の下）", "html": "" },
+  "list-infeed": { "label": "一覧の8件ごと", "html": "" },
+  "side-top": { "label": "サイドバー上（PC）", "html": "" },
+  "side-bottom": { "label": "サイドバー下（PC・追従）", "html": "" },
+  "sticky-sp": { "label": "スマホ画面下に固定", "html": "" }
+ },
+ "affiliate": {
+  "rakutenId": "",
+  "amazonTag": "",
+  "dmmAffiliateId": ""
+ },
+ "adsTxt": []
+}

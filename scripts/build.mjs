@@ -75,13 +75,27 @@ const thumbWord = (a) => a.thumbText || (a.tags || [])[0] || a.title.replace(/�
 const thumb = (a) => { const img = a.thumb || (a.approvedImages || [])[0]; const c = cat(a.cat); const w = esc(thumbWord(a));
   return img ? `<span class="th" style="--c:${c.color}" data-w="${w}"><img src="${imgUrl(img)}" data-o="${img}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="if(this.dataset.o&&this.src!==this.dataset.o){this.src=this.dataset.o}else{this.parentNode.classList.add('th-word');this.remove()}"></span>`
     : `<span class="th th-word" style="--c:${c.color}" data-w="${w}"></span>`; };
+// 広告枠：config/ads.json の html が空なら何も出さない
+const ADS = JSON.parse(await fs.readFile('config/ads.json', 'utf8').catch(() => '{}'));
+const ad = (k) => { const h = ADS.slots?.[k]?.html; return h ? `<div class="ad ad-${k}" data-slot="${k}">${h}</div>` : ''; };
+// 記事下の関連商品（PR）：主人物・作品名で楽天／Amazon／DMMの検索結果へ。ID が無いものは出さない
+const AFF = ADS.affiliate || {};
+const SHOP_WORD = { ana: '写真集', idol: '写真集', athlete: '写真集', seiyu: '写真集 CD', anime: 'Blu-ray コミック', game: 'ゲーム ソフト', slot: 'パチスロ 本', baseball: 'グッズ', mahjong: '麻雀 本' };
+const shopBox = (a) => {
+  const key = (a.tags || [])[0]; if (!key) return '';
+  const q = `${key} ${SHOP_WORD[a.cat] || ''}`.trim(); const e = encodeURIComponent(q); const links = [];
+  if (AFF.rakutenId) links.push(['楽天市場で探す', `https://hb.afl.rakuten.co.jp/hgc/${AFF.rakutenId}/?pc=${encodeURIComponent('https://search.rakuten.co.jp/search/mall/' + e + '/')}`, 'rk']);
+  if (AFF.amazonTag) links.push(['Amazonで探す', `https://www.amazon.co.jp/s?k=${e}&tag=${AFF.amazonTag}`, 'az']);
+  if (AFF.dmmAffiliateId && ['anime', 'game', 'seiyu', 'idol'].includes(a.cat)) links.push(['DMMで探す', `https://al.dmm.com/?lurl=${encodeURIComponent('https://www.dmm.com/search/=/searchstr=' + e + '/')}&af_id=${AFF.dmmAffiliateId}&ch=link_tool&ch_id=text`, 'dm']);
+  return links.length ? `<section class="shop"><h2 class="sec">「${esc(key)}」の関連商品<span class="pr">PR</span></h2><div class="shop-btns">${links.map(([t, u, c]) => `<a class="sb sb-${c}" href="${u}" target="_blank" rel="sponsored noopener">${t}</a>`).join('')}</div></section>` : '';
+};
 const row = (a) => `<li class="row"><a href="/a/${a.slug}/">${thumb(a)}<span class="rt"><span class="ttl">${esc(a.title)}</span><span class="meta">${jst(a.publishedAt)}<i style="--c:${cat(a.cat).color}">${esc(cat(a.cat).label)}</i></span></span></a></li>`;
 
-const sidebar = () => `<aside class="side">
+const sidebar = () => `<aside class="side">${ad('side-top')}
 <section class="box"><h2>人気のスレ</h2>${hot.length ? `<ol class="rank">${hot.map((a) => `<li><a href="/a/${a.slug}/"><span>${esc(a.title)}</span></a></li>`).join('')}</ol>` : '<p class="muted">まとめ記事の公開後に表示します。</p>'}</section>
 <section class="box"><h2>カテゴリ</h2><ul class="cats">${CATS.map((c) => `<li><a href="/c/${c.id}/" style="--c:${c.color}">${esc(c.label)}<span>${arts.filter((a) => a.cat === c.id).length}</span></a></li>`).join('')}</ul></section>
 <section class="box"><h2>更新情報</h2><p class="muted">新着記事は RSS で受け取れます：<a href="/rss.xml">すべて</a>／<a href="/rss-general.xml">話題</a>／<a href="/rss-gallery.xml">女子アナ・アイドル・スポーツ</a></p></section>
-</aside>`;
+${ad('side-bottom') ? `<div class="side-sticky">${ad('side-bottom')}</div>` : ''}</aside>`;
 
 const layout = ({ title, desc, canonical, body, active, wide }) => `<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -93,9 +107,9 @@ const layout = ({ title, desc, canonical, body, active, wide }) => `<!DOCTYPE ht
 <link rel="stylesheet" href="/assets/matome.css?v=${CSSV}"></head><body>
 <header class="hd"><div class="wrap hd-in"><a class="logo" href="/">レコ速</a><form class="sbox" action="/search/" method="get" role="search"><input type="search" name="q" placeholder="記事名・レスの言葉で検索" aria-label="サイト内検索" autocomplete="off"><button type="submit">検索</button></form></div>
 <nav class="gnav"><div class="wrap"><a href="/" class="${active === 'top' ? 'on' : ''}">新着</a>${CATS.map((c) => `<a href="/c/${c.id}/" style="--c:${c.color}" class="${active === c.id ? 'on' : ''}">${esc(c.label)}</a>`).join('')}</div></nav></header>
-<div class="wrap grid${wide ? ' wide' : ''}"><main>${body}</main>${sidebar()}</div>
+<div class="wrap">${ad('header')}</div><div class="wrap grid${wide ? ' wide' : ''}"><main>${body}</main>${sidebar()}</div>
 <footer class="ft"><div class="wrap"><a class="logo small" href="/">レコ速</a><nav><a href="/about/">運営者情報・削除依頼</a><a href="/privacy/">プライバシーポリシー</a><a href="/rss.xml">RSS</a></nav>
-<p>まとめ記事は5ちゃんねるの使用許諾を得て、書き込みを改変せずに転載しています。当サイトはアフィリエイト広告を利用しています。</p></div></footer></body></html>`;
+<p>まとめ記事は5ちゃんねるのスレッドを、書き込みを改変せずに引用元を明記して掲載しています。削除のご依頼は運営者情報のページからお送りください。当サイトはアフィリエイト広告を利用しています。</p></div></footer>${ad('sticky-sp') ? `<div class="sticky-sp">${ad('sticky-sp')}</div>` : ''}</body></html>`;
 
 async function write(p, html) { const f = path.join(OUT, p, 'index.html'); await fs.mkdir(path.dirname(f), { recursive: true }); await fs.writeFile(f, html); }
 
@@ -110,8 +124,9 @@ for (const a of arts) {
     const src = `<p class="src">引用元：<a href="${a.threadUrl}" target="_blank">${esc(a.threadTitle || a.title)}</a>（5ちゃんねる ${esc(a.board)}板）</p>`;
     const REJECTED = new Set(a.rejectedImages || []);
     const visible = a.posts.filter((p) => ![...REJECTED].some((u) => p.text.includes(u)) && !(a.source && p.no === 1));
-    const posts = threadOrder(visible).map((p) => `<div class="res" id="r${p.no}"><div class="rh">${p.no}：<span class="nm">${esc(p.name)}</span> ：${esc(p.date)} ID:${esc(p.id)}</div><div class="rb${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div></div>`).join('\n');
-    main = `${head}${src}${news}<div class="ad" data-slot="5ch-required">広告</div><div class="thread">${sourceBox(a, a.source?.p1)}${posts}</div>${src}`;
+    const ordered = threadOrder(visible); const cut = [Math.floor(ordered.length / 3), Math.floor(ordered.length * 2 / 3)];
+    const posts = ordered.map((p, i) => (ordered.length >= 15 && cut.includes(i) ? ad('article-mid') : '') + `<div class="res" id="r${p.no}"><div class="rh">${p.no}：<span class="nm">${esc(p.name)}</span> ：${esc(p.date)} ID:${esc(p.id)}</div><div class="rb${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div></div>`).join('\n');
+    main = `${head}${src}${news}${ad('article-top')}<div class="thread">${sourceBox(a, a.source?.p1)}${posts}</div>${src}${ad('article-bottom')}${shopBox(a)}`;
   } else {
     const body = a.sections.map((s) => `<h2>${esc(s.h)}</h2>${s.items ? `<ul>${s.items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : ''}${s.text ? `<p>${esc(s.text)}</p>` : ''}`).join('');
     main = `${head}<div class="orig-body">${body}<div class="sources"><h2>情報元</h2><ul>${a.sources.map((s) => `<li><a href="${s.url}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join('')}</ul></div></div>`;
@@ -132,7 +147,7 @@ async function writeList(dir, base, list, headHtml, meta) {
   for (let i = 1; i <= n; i++) {
     const items = list.slice((i - 1) * PER_PAGE, i * PER_PAGE);
     await write(i === 1 ? dir : `${dir ? dir + '/' : ''}page/${i}`, layout({ ...meta, title: i === 1 ? meta.title : `${meta.title}（${i}ページ目）`, canonical: i === 1 ? base : `${base}page/${i}/`,
-      body: `${headHtml}<ul class="list">${items.map(row).join('') || '<li class="empty">まだ記事がありません。</li>'}</ul>${pager(base, n, i)}` }));
+      body: `${headHtml}<ul class="list">${items.map((x, j) => row(x) + ((j + 1) % 8 === 0 && ad('list-infeed') ? `<li class="row-ad">${ad('list-infeed')}</li>` : '')).join('') || '<li class="empty">まだ記事がありません。</li>'}</ul>${pager(base, n, i)}` }));
   }
 }
 
@@ -216,3 +231,6 @@ await fs.writeFile(path.join(OUT, 'rss-general.xml'), rssOf(arts.filter((a) => !
 await fs.writeFile(path.join(OUT, 'rss-gallery.xml'), rssOf(arts.filter((a) => GAL.includes(a.cat)), `${SITE.name}（女子アナ・アイドル・スポーツ選手）`));
 await fs.writeFile(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['/', ...CATS.map((c) => `/c/${c.id}/`), ...TAGS.map(tagUrl), ...arts.map((a) => `/a/${a.slug}/`)].map((u) => `<url><loc>${SITE.url}${u}</loc></url>`).join('')}</urlset>`);
 console.log(`built ${arts.length} articles (${threads.length} threads)`);
+
+// ads.txt（広告ネットワークの指定行）
+if ((ADS.adsTxt || []).length) await fs.writeFile(path.join(OUT, 'ads.txt'), ADS.adsTxt.join('\n') + '\n');
