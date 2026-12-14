@@ -1715,19 +1715,20 @@
    "name": "南みゆか",
    "images": 408,
    "last": "2026/12/15",
-   "status": "todo",
+   "status": "skip",
    "slug": null,
    "cat": "idol",
    "kyokyo": true,
-   "note": "グラドル（【巨胸】）。18歳以上を確認してから"
+   "note": "グラドル（【巨胸】）。18歳以上を確認してから",
+   "reason": "高校生でデビュー。貼られた写真に18歳未満の頃のものが混じっていないか確かめられない（2026-12-15）"
   },
   {
    "id": "idol_1721407146",
    "name": "原つむぎ",
    "images": 372,
    "last": "2026/12/15",
-   "status": "todo",
-   "slug": null,
+   "status": "done",
+   "slug": "20261215-hara-tsumugi",
    "cat": "idol",
    "kyokyo": true,
    "note": "グラドル（【巨胸】）。18歳以上を確認してから"
@@ -1737,8 +1738,8 @@
    "name": "雪平莉左",
    "images": 356,
    "last": "2026/12/15",
-   "status": "todo",
-   "slug": null,
+   "status": "done",
+   "slug": "20261215-yukihira-risa",
    "cat": "idol",
    "kyokyo": true,
    "note": "グラドル（【巨胸】）。18歳以上を確認してから"
@@ -1748,19 +1749,20 @@
    "name": "小日向ゆか",
    "images": 338,
    "last": "2026/12/15",
-   "status": "todo",
+   "status": "skip",
    "slug": null,
    "cat": "idol",
    "kyokyo": true,
-   "note": "グラドル（【巨胸】）。18歳以上を確認してから"
+   "note": "グラドル（【巨胸】）。18歳以上を確認してから",
+   "reason": "画像レスのほとんどに本人の体への性的な文が添えられていて、本文を変えずに載せられる画像レスが残らない（2026-12-15）"
   },
   {
    "id": "idol_1750217071",
    "name": "堀みなみ",
    "images": 338,
    "last": "2026/12/15",
-   "status": "todo",
-   "slug": null,
+   "status": "done",
+   "slug": "20261215-hori-minami",
    "cat": "idol",
    "kyokyo": true,
    "note": "グラドル（【巨胸】）。18歳以上を確認してから"
@@ -1792,11 +1794,12 @@
    "name": "入間ゆい",
    "images": 284,
    "last": "2026/12/15",
-   "status": "todo",
+   "status": "skip",
    "slug": null,
    "cat": "idol",
    "kyokyo": true,
-   "note": "グラドル（【巨胸】）。18歳以上を確認してから"
+   "note": "グラドル（【巨胸】）。18歳以上を確認してから",
+   "reason": "2005年7月生まれ。貼られた写真に18歳未満の頃のものが混じっていないか確かめられない（2026-12-15）"
   },
   {
    "id": "idol_1749887616",

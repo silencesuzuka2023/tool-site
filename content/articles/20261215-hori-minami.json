@@ -25,20 +25,6 @@
  },
  "posts": [
   {
-   "no": 171,
-   "name": "ファンクラブ会員番号７７４",
-   "date": "2026/04/14(火) 00:09:54.06",
-   "id": "B+Drt9yg0",
-   "text": "https://pbs.twimg.com/media/HEub85saUAArcuR.jpg:orig#.jpg"
-  },
-  {
-   "no": 172,
-   "name": "ファンクラブ会員番号７７４",
-   "date": "2026/04/14(火) 23:52:05.10",
-   "id": "P5bFYl6G0",
-   "text": "https://pbs.twimg.com/media/HEub85jacAAlRqg.jpg:orig#.jpg"
-  },
-  {
    "no": 173,
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/04/15(水) 00:03:36.76",
@@ -51,21 +37,6 @@
    "date": "2026/04/22(水) 20:43:39.20",
    "id": "Bm3QPDHz0",
    "text": "https://pbs.twimg.com/media/HGUtiLKbQAAayx5.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HGUtitGaEAAUJ4O.jpg:orig#.jpg",
-   "style": "green"
-  },
-  {
-   "no": 176,
-   "name": "ファンクラブ会員番号７７４",
-   "date": "2026/04/26(日) 18:58:22.78",
-   "id": "CAW0sBjQ0",
-   "text": "https://pbs.twimg.com/media/HGuC6dVasAA-fls.jpg:orig#.jpg"
-  },
-  {
-   "no": 177,
-   "name": "ファンクラブ会員番号７７４",
-   "date": "2026/04/29(水) 13:00:35.93",
-   "id": "CKRrGFBR0",
-   "text": "https://pbs.twimg.com/media/HGvGCPibsAAyWx0.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HGvGCPkbAAApc-4.jpg:orig#.jpg",
    "style": "green"
   },
   {
@@ -127,13 +98,6 @@
    "text": "https://pbs.twimg.com/media/HOIAnwMbYAAGjk5.jpg:orig#.jpg"
   },
   {
-   "no": 186,
-   "name": "ファンクラブ会員番号７７４",
-   "date": "2026/08/07(金) 14:55:20.94",
-   "id": "S/wMdTvE0",
-   "text": "https://pbs.twimg.com/media/HPFaA8AboAAdBa0.jpg:orig#.jpg"
-  },
-  {
    "no": 188,
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/08/07(金) 22:06:07.89",
@@ -155,13 +119,6 @@
    "date": "2026/08/17(月) 21:07:47.27",
    "id": "JokiBjJHa",
    "text": "https://pbs.twimg.com/media/HPcAjEqaQAA5Bwb.jpg:orig#.jpg"
-  },
-  {
-   "no": 191,
-   "name": "ファンクラブ会員番号７７４",
-   "date": "2026/08/20(木) 19:58:35.62",
-   "id": "z1/EP3p30",
-   "text": "https://pbs.twimg.com/media/HF2C-jjasAARL7n.jpg:orig#.jpg"
   },
   {
    "no": 192,
@@ -426,5 +383,66 @@
    "text": "本人もビビる位の加工w",
    "style": "orange"
   }
- ]
+ ],
+ "approvedImages": [
+  "https://pbs.twimg.com/media/HFrUMFebIAA2p6_.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HGUtiLKbQAAayx5.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HGUtitGaEAAUJ4O.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HG5ikH6a0AApWiP.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HI6v1s-acAAXeER.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HKkvd8MakAA1WUV.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HKqSeIhaoAAp-Pu.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HKlVZIzbUAA2ajt.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HKxFhZeasAAE1C4.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HLT8OrrbwAA4q45.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HOIAnwMbYAAGjk5.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HPcAjEqaQAA5Bwb.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HQK8QdHaMAAebBs.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HP6kaZRboAAmR6H.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HR-rGRSakAEMSJ4.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HTJGJMIbUAAYzd-.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HTTiwmPbEAA6aqQ.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HTNzJqhagAAylQo.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HTVmYEga8AAptzp.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HTVmYEqaQAAyjJx.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HTmXbScaEAANqBu.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HTcFh5nbYAAX6zp.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HTcFh5nacAA5IUt.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HPqiFPdbIAA2C_O.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HPqiGA2boAAW6NG.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HPqiG4WawAAtJJn.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HPqiHerbMAAzER0.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HUO9ovJaQAA3nlG.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HUjb1n2aQAAj3tq.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HVCLk4Xa4AADqcQ.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HVCLk4Ma8AAE0u2.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HUlyKnXbIAApuwT.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HVEeMxSbcAAj4yM.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HVIw6a5a0AA_Pte.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HYb9Bk_b0AEZMQD.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HYgaTTJbIAAH3Ve.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HY8F97vWIAAqhzI.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HY1mBJDbcAAe0EH.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HY1mBJFa4AA7vE3.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HZQFZCFbMAAG4V1.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HZUVJFabcAAWoc7.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HZPEtYwb0AAbxBU.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HZPEtaCb0AATdu6.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HZPEtbhaEAA0UY0.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HZPEtbDaQAAleL8.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HZPEtafbQAEgXnJ.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HZPEtaJaUAACgKm.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HZPEtbSaoAAbVNT.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HZPEtcDbAAANy5U.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HZPEtb7bMAEp8sY.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HZPEtctbQAAyST8.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HZPEtcsa0AEBGFv.jpg:orig#.jpg"
+ ],
+ "rejectedImages": [
+  "https://pbs.twimg.com/media/HGuC6dVasAA-fls.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HGvGCPibsAAyWx0.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HGvGCPkbAAApc-4.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HF2C-jjasAARL7n.jpg:orig#.jpg"
+ ],
+ "thumb": "https://pbs.twimg.com/media/HG5ikH6a0AApWiP.jpg:orig#.jpg"
 }
