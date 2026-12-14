@@ -3,19 +3,19 @@
  "key": "1797157225",
  "bbs": "news4vip",
  "title": "VIPでウマ娘",
- "res": 661,
- "ageHours": 24.2,
+ "res": 663,
+ "ageHours": 24.3,
  "ikioi": 655,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797157225/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 65,
+ "growth": 8,
  "trend": null,
  "periodic": false,
- "score": 4,
+ "score": 2,
  "images": 73,
- "fetchedAt": "2026-12-14T10:34:44.058Z",
+ "fetchedAt": "2026-12-14T10:38:44.163Z",
  "posts": [
   {
    "no": 1,
@@ -4643,6 +4643,20 @@
    "date": "2026/12/14(月) 19:32:58.626",
    "id": "3BvFjjRb0",
    "text": ">>649\nキンタマこわれちゃえでるこわれりゅ\nhttps://gzo.ai/i/HfIY01m.jpg\nhttps://gzo.ai/i/ZRGSWwZ.jpg"
+  },
+  {
+   "no": 662,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 19:34:47.536",
+   "id": "OzLZkWc50",
+   "text": "ギャル(ギャル)"
+  },
+  {
+   "no": 663,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 19:35:35.913",
+   "id": "K3SozB1f0",
+   "text": "ギャルフジさんとかすごくすごいよね"
   }
  ]
 }

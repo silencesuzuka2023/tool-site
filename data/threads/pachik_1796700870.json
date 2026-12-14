@@ -3,18 +3,18 @@
  "key": "1796700870",
  "bbs": "pachik",
  "title": "海物語シリーズ",
- "res": 278,
- "ageHours": 151,
+ "res": 279,
+ "ageHours": 151.1,
  "ikioi": 44,
  "url": "https://medaka.5ch.io/test/read.cgi/pachik/1796700870/",
  "cat": "slot",
  "board": "パチンコ機種",
- "growth": 0,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "score": 0,
  "images": 1,
- "fetchedAt": "2026-12-14T10:34:55.527Z",
+ "fetchedAt": "2026-12-14T10:38:56.129Z",
  "posts": [
   {
    "no": 1,
@@ -1961,6 +1961,13 @@
    "date": "2026/12/14(月) 18:14:57.16",
    "id": "nA8QCls80",
    "text": "399はチャージ入るから駄目だろ"
+  },
+  {
+   "no": 279,
+   "name": "名無しさん＠ドル箱いっぱい",
+   "date": "2026/12/14(月) 19:35:35.89",
+   "id": "iYIUMb1g0",
+   "text": "これの唯一の不満点は三洋仕様の強め以外だと球筋がアホみたいにずれまくるとこだな\nあれわざとやってるだろ\n数ミリならともかく数センチずれまくるからな"
   }
  ]
 }

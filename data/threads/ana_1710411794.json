@@ -3,12 +3,18 @@
  "key": "1710411794",
  "bbs": "ana",
  "title": "滝川クリステル69",
- "res": 230,
+ "res": 232,
+ "ageHours": 24120.2,
+ "ikioi": 0,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1710411794/",
  "cat": "ana",
  "board": "アナウンサー",
+ "growth": 4,
+ "trend": null,
+ "periodic": false,
+ "score": 0,
  "images": 9,
- "fetchedAt": "2026-12-13T23:36:53.481Z",
+ "fetchedAt": "2026-12-14T10:39:42.459Z",
  "posts": [
   {
    "no": 1,
@@ -1619,6 +1625,20 @@
    "date": "2026/12/13(日) 18:48:35.71",
    "id": "FoCwJyUy",
    "text": "【TBS】滝川クリステルの事故に鮮やかな手際で対応した人物の“素性”に爆問ら「サンジャポ」出演者驚き【12月13日放送分】\nhttps://www.nikkansports.com/entertainment/news/202612130000854.html\n\n>>229\n【J－WAVE】滝川クリステル　ラジオ出演を当面見合わせ「本人の申し出を受け」　6日に息子ら2人はねる交通事故 \nhttps://www.sponichi.co.jp/entertainment/news/2026/12/13/kiji/20261213s00041000156000c.html"
+  },
+  {
+   "no": 231,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/14(月) 18:14:41.46",
+   "id": "v7W5LLUN",
+   "text": "おもてなしと言っていた頃が人生での全盛期か"
+  },
+  {
+   "no": 232,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/14(月) 19:35:29.94",
+   "id": "qakqgtdB",
+   "text": "その頃から合の子特有の過大評価\n胡散臭さ満載だった"
   }
  ]
 }
