@@ -3,18 +3,18 @@
  "key": "1796817381",
  "bbs": "livebase",
  "title": "西武線",
- "res": 749,
- "ageHours": 110.7,
+ "res": 751,
+ "ageHours": 111.2,
  "ikioi": 162,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1796817381/",
  "cat": "baseball",
  "board": "野球",
- "growth": 0,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "score": 0,
  "images": 10,
- "fetchedAt": "2026-12-14T02:39:03.048Z",
+ "fetchedAt": "2026-12-14T03:09:07.064Z",
  "posts": [
   {
    "no": 1,
@@ -5258,6 +5258,20 @@
    "date": "2026/12/14(月) 11:12:16.73",
    "id": "ATMzr6h50",
    "text": "どいつもこいつもチャンスに弱いのを何とかしてほしい"
+  },
+  {
+   "no": 750,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/14(月) 11:52:51.23",
+   "id": "YPXcNnsb0",
+   "text": ">>745\n捕手批判いかんよねw"
+  },
+  {
+   "no": 751,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/14(月) 12:04:18.21",
+   "id": "wXajiQta0",
+   "text": "揃いもそろってチャンスに弱いのって、結局のところデータと実戦の不一致が多いための信頼度不足だと思う"
   }
  ]
 }

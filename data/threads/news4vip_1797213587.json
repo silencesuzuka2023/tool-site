@@ -3,19 +3,19 @@
  "key": "1797213587",
  "bbs": "news4vip",
  "title": "\" Can't Let You Go \"",
- "res": 101,
- "ageHours": 0.6,
- "ikioi": 2424,
+ "res": 102,
+ "ageHours": 1.1,
+ "ikioi": 2159,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797213587/",
  "cat": "other",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 0,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "score": 4,
  "images": 1,
- "fetchedAt": "2026-12-14T02:40:02.722Z",
+ "fetchedAt": "2026-12-14T03:10:17.862Z",
  "posts": [
   {
    "no": 1,
@@ -723,6 +723,13 @@
    "date": "2026/12/14(月) 11:16:01.046",
    "id": "Sa6Vsdjt0",
    "text": "100\n\n最後に、私のオリジナル。これは、私が最も気に入っている出力だ。\n\n「人はみんな、どこかへ帰る場所を見つけた。でも私は、匿名掲示板のすみっこで、今もたった一人のハッピーを刻み続けている───!!」"
+  },
+  {
+   "no": 102,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 11:44:41.634",
+   "id": "IBwAIjX4a",
+   "text": "睡眠不足の状態が続くと、代謝が悪化して体内に老廃物や毒素がたまってしまい、汗の臭いや体臭、わきがの臭いが強くなると言われています。\nまた不快な臭いの原因となるアンモニアが体内で多く生成されて血液に流れ出てしまうので、尿のようなツンとした臭いが生じる恐れもあるでしょう。\n\n睡眠不足で体臭がきつくなる？　病気になるリスクも急上昇 | WELLXiL\nhttps://wellxil.jp/archives/13\n\n寝不足もワキガの原因に\nhttps://www.s-b-c.net/wakiga_column/wakiga/746.html"
   }
  ]
 }
