@@ -3,18 +3,18 @@
  "key": "1796479966",
  "bbs": "pachik",
  "title": "eシャングリラ・フロンティア",
- "res": 276,
- "ageHours": 202.4,
+ "res": 277,
+ "ageHours": 202.9,
  "ikioi": 33,
  "url": "https://medaka.5ch.io/test/read.cgi/pachik/1796479966/",
  "cat": "slot",
  "board": "パチンコ機種",
- "growth": 0,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "score": 0,
  "images": 3,
- "fetchedAt": "2026-12-14T00:38:59.077Z",
+ "fetchedAt": "2026-12-14T01:08:54.091Z",
  "posts": [
   {
    "no": 1,
@@ -1947,6 +1947,13 @@
    "date": "2026/12/14(月) 00:32:37.22",
    "id": "ATID4Dk+0",
    "text": "からすまは本当にクソ台じゃないと打たない"
+  },
+  {
+   "no": 277,
+   "name": "名無しさん＠ドル箱いっぱい",
+   "date": "2026/12/14(月) 09:53:19.10",
+   "id": "euU/VBAn0",
+   "text": "今年の台では慶次の次に面白いな 先月に出して欲しかった"
   }
  ]
 }

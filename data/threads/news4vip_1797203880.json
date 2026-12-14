@@ -3,18 +3,18 @@
  "key": "1797203880",
  "bbs": "news4vip",
  "title": "車って何年で買い換えるもんなの？",
- "res": 80,
- "ageHours": 1.3,
- "ikioi": 1443,
+ "res": 81,
+ "ageHours": 1.8,
+ "ikioi": 1062,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797203880/",
  "cat": "other",
  "board": "ニュー速VIP",
- "growth": 4,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "score": 4,
  "images": 0,
- "fetchedAt": "2026-12-14T00:40:16.598Z",
+ "fetchedAt": "2026-12-14T01:10:19.095Z",
  "posts": [
   {
    "no": 1,
@@ -575,6 +575,13 @@
    "date": "2026/12/14(月) 09:35:59.242",
    "id": "wfbgmMq/0",
    "text": ">>16\nワゴン尺？"
+  },
+  {
+   "no": 81,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 09:59:59.976",
+   "id": "MDF8aiWn0",
+   "text": "軽は10年、普通車は15年が目安では？それ以上はリスク出てくる"
   }
  ]
 }
