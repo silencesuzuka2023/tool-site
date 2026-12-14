@@ -3,18 +3,18 @@
  "key": "1796816829",
  "bbs": "slot",
  "title": "【飯】ガリぞう103  【種】",
- "res": 126,
- "ageHours": 108.3,
+ "res": 128,
+ "ageHours": 108.8,
  "ikioi": 28,
  "url": "https://medaka.5ch.io/test/read.cgi/slot/1796816829/",
  "cat": "slot",
  "board": "スロット",
- "growth": 0,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "score": 0,
  "images": 23,
- "fetchedAt": "2026-12-14T00:05:49.376Z",
+ "fetchedAt": "2026-12-14T00:35:26.072Z",
  "posts": [
   {
    "no": 1,
@@ -897,6 +897,20 @@
    "date": "2026/12/14(月) 08:06:44.20",
    "id": "OA8VDQNl0",
    "text": "昔から121が2端末で書いてるだけだから"
+  },
+  {
+   "no": 127,
+   "name": "(　´∀｀)ノ７７７７さん",
+   "date": "2026/12/14(月) 09:30:44.27",
+   "id": "M9yi+YFA0",
+   "text": "飯の種きたやん"
+  },
+  {
+   "no": 128,
+   "name": "(　´∀｀)ノ７７７７さん",
+   "date": "2026/12/14(月) 09:32:49.20",
+   "id": "Wfl3r4wr0",
+   "text": "ガリ信、師匠とともにピンチw"
   }
  ]
 }
