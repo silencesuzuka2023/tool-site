@@ -1,0 +1,22 @@
+name: deploy-worker
+# 見張り役（Cloudflare Worker）を worker/ の中身で更新する
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['worker/**']
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_WORKERS_TOKEN }}
+          accountId: 9e955459b037aefa1e968881d4fa3f2f
+          workingDirectory: worker
+          command: deploy
+          secrets: |
+            GH_TOKEN
+        env:
+          GH_TOKEN: ${{ secrets.WORKER_GH_TOKEN }}

@@ -15,11 +15,6 @@
   "url": "https://lavender.5ch.io/gamenews/"
  },
  {
-  "cat": "game",
-  "label": "家ゲー",
-  "url": "https://headline.5ch.io/bbygame2/"
- },
- {
   "cat": "slot",
   "label": "スロット",
   "url": "https://medaka.5ch.io/slot/"
@@ -118,5 +113,10 @@
   "cat": "athlete",
   "label": "卓球",
   "url": "https://mao.5ch.io/pingpong/"
+ },
+ {
+  "cat": "mahjong",
+  "label": "麻雀・他",
+  "url": "https://egg.5ch.io/mj/"
  }
 ]

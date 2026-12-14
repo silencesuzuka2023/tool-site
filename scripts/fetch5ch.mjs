@@ -17,7 +17,13 @@ const PERIODIC = /総合|part\s*\d+|★\s*\d+|\d+(台目|店目|人目|スレ目
 // 政治・国際の対立をあおりやすい話題は点を下げる
 const POLITICS = /中国|韓国|北朝鮮|南京|靖国|政権|首相|大統領|自民|立憲|維新|参政|与党|野党|移民|国籍|反日|左翼|右翼|ネトウヨ|パヨク|トランプ|バンス|ゼレンスキー|プーチン/;
 const KW = JSON.parse(await fs.readFile(new URL('../config/keywords.json', import.meta.url)));
-const classify = (title) => Object.keys(KW).find((c) => KW[c].some((k) => title.includes(k))) || null;
+// 自動分類：先頭の【〇〇】が _tags にあればそれを優先し、なければキーワード（上のカテゴリから順に）で決める
+const TAGS = KW._tags || {};
+const classify = (title) => {
+  const tag = (title.trim().match(/^【([^】]+)】/) || [])[1];
+  if (tag && TAGS[tag]) return TAGS[tag];
+  return Object.keys(KW).filter((c) => !c.startsWith('_')).find((c) => KW[c].some((k) => title.includes(k))) || null;
+};
 const UA = 'Mozilla/5.0 (compatible; reco-soku-fetcher/1.0; +https://reco-soku.com/about/)';
 const sjis = new TextDecoder('shift_jis');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -106,7 +112,7 @@ const all = [];
 for (const b of BOARDS) {
   try {
     for (const t of parseSubback(await get(b.url + 'subback.html'), b)) {
-      if (t.cat === 'auto') t.cat = classify(t.title) || 'other';
+      if (t.cat === 'auto') { t.autoCat = true; t.cat = classify(t.title) || 'other'; }
       newSnap[t.id] = { res: t.res, at: nowSec };
       const prev = snap[t.id];
       const hours = prev ? Math.max((nowSec - prev.at) / 3600, 0.25) : null;
@@ -132,7 +138,8 @@ const candidates = all
   .filter((t) => t.res < 1002 && !EXCLUDE.test(t.title) && !published.has(t.id))
   .filter((t) => !((t.cat === 'ana' || REAL.test(t.title)) && BODY.test(t.title)))
   // アナウンサー板は流れがゆっくりで、ほぼ全部が個人ごとの続きスレ。1時間に10レス以上伸びていれば候補にする
-  .filter((t) => ['ana', 'idol', 'nogizaka', 'keyakizaka46', 'morningcoffee', 'idolplus', 'volley', 'skate', 'athletics', 'gymnastics', 'pingpong'].includes(t.bbs) ? (t.res >= 50 && (t.growth ?? 0) >= 3) : (t.res >= MIN_RES && t.ikioi >= MIN_IKIOI && (!t.periodic || (t.growth ?? 0) >= 150)))
+  .filter((t) => t.bbs === 'mj' ? (t.res >= 80 && (t.growth ?? 0) >= 10) : true)
+  .filter((t) => t.bbs === 'mj' || ['ana', 'idol', 'nogizaka', 'keyakizaka46', 'morningcoffee', 'idolplus', 'volley', 'skate', 'athletics', 'gymnastics', 'pingpong'].includes(t.bbs) ? (t.res >= 50 && (t.growth ?? 0) >= 3) : (t.res >= MIN_RES && t.ikioi >= MIN_IKIOI && (!t.periodic || (t.growth ?? 0) >= 150)))
   .map((t) => ({ ...t, score: score(t) }))
   .sort((a, b) => b.score - a.score || b.ikioi - a.ikioi);
 
@@ -141,7 +148,7 @@ const tdir = path.join(DATA, 'threads');
 await fs.mkdir(tdir, { recursive: true });
 const fetched = [];
 // カテゴリごとに上位を選ぶ（ニュース板は勢いの桁が違うため）
-const CATS_ALL = ['anime', 'game', 'slot', 'baseball', 'ana', 'idol', 'athlete', 'news', 'other'];
+const CATS_ALL = ['anime', 'game', 'slot', 'baseball', 'mahjong', 'ana', 'idol', 'athlete', 'news', 'other'];
 // 女子アナ・アイドルは「画像がたっぷり貼られたスレ」だけを記事にするので、本文を多めに取って画像の数を数える
 const PER_GAL = Number(process.env.PER_GAL || 10);
 const PER_CAT = Number(process.env.PER_CAT || 5);
@@ -153,6 +160,8 @@ for (const t of toFetch.slice(0, FETCH_TOP + PER_GAL * 2)) {
     if (!th.posts.length) continue;
     const IMG = /h?ttps?:\/\/[^\s"<>]+\.(?:jpe?g|png|gif|webp)/gi;
     t.images = new Set(th.posts.flatMap((p) => p.text.match(IMG) || [])).size;
+    // 芸スポ等で女子アナ・選手の名前から分類されたスレでも、画像10枚未満なら画像記事にならないので「その他」（発言・話題の記事）
+    if (t.autoCat && ['ana', 'athlete'].includes(t.cat) && t.images < 10) t.cat = 'other';
     await fs.writeFile(path.join(tdir, `${t.id}.json`), JSON.stringify({ ...t, fetchedAt: new Date().toISOString(), ...th }, null, 1));
     fetched.push(t.id);
   } catch (e) { console.log(`NG thread ${t.url}: ${e.message}`); }
