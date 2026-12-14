@@ -3,19 +3,19 @@
  "key": "1797157225",
  "bbs": "news4vip",
  "title": "VIPでウマ娘",
- "res": 501,
- "ageHours": 21.2,
- "ikioi": 566,
+ "res": 503,
+ "ageHours": 21.3,
+ "ikioi": 567,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797157225/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 20,
+ "growth": 8,
  "trend": null,
  "periodic": false,
  "score": 2,
  "images": 51,
- "fetchedAt": "2026-12-14T07:35:19.058Z",
+ "fetchedAt": "2026-12-14T07:38:41.791Z",
  "posts": [
   {
    "no": 1,
@@ -3523,6 +3523,20 @@
    "date": "2026/12/14(月) 16:33:47.931",
    "id": "XmrD55KC0",
    "text": "五目並べとかオンラインで出来ないのかな\nトレーナーちゃんと対戦したい"
+  },
+  {
+   "no": 502,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 16:35:58.408",
+   "id": "smRFWpKg0",
+   "text": "マチカネ部屋でバルサンたいた"
+  },
+  {
+   "no": 503,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 16:36:17.441",
+   "id": "AhIYeUdz0",
+   "text": "ウマージャン"
   }
  ]
 }
