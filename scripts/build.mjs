@@ -13,7 +13,7 @@ const cat = (id) => CATS.find((c) => c.id === id);
 let APPROVED = new Set();
 // 5ch では「ttps://」と h を抜いて貼る人が多いので、h を補って扱う
 const fixUrl = (u) => (u.startsWith('ttp') ? 'h' + u : u);
-const IS_IMG = /\.(jpe?g|png|gif|webp)(\?.*)?$/i;
+const IS_IMG = /\.(jpe?g|png|gif|webp)(:(orig|large|medium|small))?(\?.*)?$/i;
 // 画像は自前の保存先（R2、config/site.json の imgBase）から出す。まだ保存されていない・読めないときは元のURL、それもだめなら隠す
 const imgUrl = (u) => { if (!SITE.imgBase) return u; const ext = (u.match(/\.(jpe?g|png|gif|webp)/i) || ['.jpg'])[0].toLowerCase(); return `${SITE.imgBase}/${createHash('sha1').update(u).digest('hex')}${ext}`; };
 const IMG_ERR = `onerror="if(this.dataset.o&&this.src!==this.dataset.o){this.src=this.dataset.o}else{this.parentNode.classList.add('broken')}"`;
