@@ -15,7 +15,9 @@
  "res": 536,
  "publishedAt": "2026-12-14T17:50:00+09:00",
  "newsUrl": "https://trafficnews.jp/post/733560",
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/gVKuJ34.jpeg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -3536,5 +3538,6 @@
    "犯罪件数が減少している可能性について言及しました",
    "「20年前、彼らはビデオゲームが暴力を引き起こすと言っていたのに（笑）」"
   ]
- }
+ },
+ "thumb": "https://trafficnews.jp/wp-content/uploads/2027/12/261202_no_01.jpg"
 }

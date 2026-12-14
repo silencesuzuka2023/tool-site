@@ -1278,28 +1278,31 @@
    "name": "石原夏織",
    "images": 14,
    "last": "2026/12/14",
-   "status": "todo",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1794219359/",
-   "title": "石原夏織 Part142"
+   "title": "石原夏織 Part142",
+   "reason": "使える画像が7枚（同じ画像の貼り直しが多い）で10枚未満"
   },
   {
    "id": "ana_1774609121",
    "name": "入江あんな",
    "images": 36,
    "last": "2026/12/12",
-   "status": "todo",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261214-irie-anna"
   },
   {
    "id": "voiceactor_1766562371",
    "name": "小原好美",
    "images": 36,
    "last": "2026/12/14",
-   "status": "todo",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1766562371/",
-   "title": "小原好美 Part24"
+   "title": "小原好美 Part24",
+   "reason": "画像レス4件・画像10枚未満"
   },
   {
    "id": "ana_1791695379",
@@ -1324,8 +1327,9 @@
    "name": "古旗笑佳",
    "images": 205,
    "last": "2026/12/12",
-   "status": "todo",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261214-furuhata-emika"
   },
   {
    "id": "voiceactor_1785996563",

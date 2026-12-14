@@ -7,7 +7,7 @@
   "小泉進次郎",
   "特別防衛監察"
  ],
- "title": "【悲報】陸自3尉死亡の「私的訓練」、小泉防衛相が2カ月半後に特別監察→「いまさらｗｗｗ」",
+ "title": "【悲報】陸自3尉死亡の「私的訓練」、小泉防衛相が2カ月半後に特別監察→「いまさら」",
  "threadTitle": "【3尉死亡】私的「訓練」事件で特別防衛監察実施の方針　小泉防衛相が今夕表明へ",
  "lead": "長野県の山中で陸上自衛隊の3等陸尉が私的な訓練の後に死亡した事件で、小泉防衛相が特別防衛監察を実施する方針を表明することになり、対応の遅さに批判が集まった。",
  "threadUrl": "https://asahi.5ch.io/test/read.cgi/newsplus/1797232092/",
@@ -16,7 +16,11 @@
  "res": 832,
  "publishedAt": "2026-12-14T17:55:00+09:00",
  "newsUrl": "https://news.yahoo.co.jp/articles/05e27a1b4066768bc3014ba74acb17bdb82cabab",
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/uEl8sLf.jpeg",
+  "https://i.imgur.com/4M1IJz3.jpeg",
+  "https://i.imgur.com/4d6X9Ph.jpeg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -5770,5 +5774,6 @@
    "元検事がトップを務める直轄組織「防衛監察本部」",
    "元自衛官の民間人が企画した活動"
   ]
- }
+ },
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000024-asahi-000-3-view.jpg"
 }

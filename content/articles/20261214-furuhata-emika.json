@@ -15,8 +15,69 @@
  "ikioi": null,
  "res": 169,
  "publishedAt": "2026-12-14T18:15:00+09:00",
- "approvedImages": [],
- "rejectedImages": [],
+ "approvedImages": [
+  "https://img-mdpr.freetls.fastly.net/article/Gc3y/wm/Gc3y8qkQF828HvoPBZ2AABUXGMyuvSCc0b9ho_xzZOk.jpg",
+  "https://i.imgur.com/GzOq9Oc.jpg",
+  "https://i.imgur.com/BvFansJ.jpg",
+  "https://pbs.twimg.com/media/HW-NfSsbkAIIAi9.jpg?name=orig",
+  "https://i.imgur.com/35veXIz.jpg",
+  "https://i.imgur.com/1mUmwJf.jpg",
+  "https://i.imgur.com/H3Puqjz.jpg",
+  "https://i.imgur.com/TP7RsFv.jpg",
+  "https://i.imgur.com/21s1eic.jpg",
+  "https://i.imgur.com/gP2OtLi.jpg",
+  "https://i.imgur.com/GgmL9Mz.jpg",
+  "https://i.imgur.com/rod53Ko.jpg",
+  "https://i.imgur.com/j7QIdgr.gif",
+  "https://i.imgur.com/RcSe3oo.gif",
+  "https://i.imgur.com/rcCFcai.gif",
+  "https://i.imgur.com/v6GU46p.jpg",
+  "https://i.imgur.com/pqvBqSi.jpg",
+  "https://i.imgur.com/YOstRif.jpg",
+  "https://i.imgur.com/zFs9UjS.jpg",
+  "https://i.imgur.com/7qtSXdI.jpg",
+  "http://i.imgur.com/MDbx9zN.jpg",
+  "http://i.imgur.com/mA47UTy.jpg",
+  "http://i.imgur.com/ZrZpzJs.jpg",
+  "http://i.imgur.com/yyKWoiN.jpg",
+  "http://i.imgur.com/USCj26d.jpg",
+  "http://i.imgur.com/5a9GNdu.jpg",
+  "http://i.imgur.com/t5W42dg.jpg",
+  "http://i.imgur.com/QfIukll.jpg",
+  "http://i.imgur.com/1rA5qH3.jpg",
+  "https://i.imgur.com/uu1DbW2.jpg",
+  "https://i.imgur.com/nNmeyvF.jpg",
+  "https://i.imgur.com/uVHjoNg.jpg",
+  "https://i.imgur.com/J43z5cS.jpg",
+  "https://i.imgur.com/m3jXnUX.jpg",
+  "https://i.imgur.com/EHGiuLO.jpg",
+  "https://i.imgur.com/fZTKnx0.jpg",
+  "https://i.imgur.com/N9tRRg7.jpg",
+  "https://i.imgur.com/WehkY62.jpg",
+  "https://i.imgur.com/cMfqMK7.jpg",
+  "https://i.imgur.com/vRYaTgM.jpg",
+  "https://i.imgur.com/5kEFdLQ.jpg",
+  "https://i.imgur.com/itVT391.jpg",
+  "https://i.imgur.com/5hSbKVo.jpg",
+  "https://i.imgur.com/2sTWMHT.jpg",
+  "https://i.imgur.com/Ilh4Dlj.jpg",
+  "https://i.imgur.com/T2FA8tr.jpg",
+  "https://i.imgur.com/ZeudXZT.jpg",
+  "https://i.imgur.com/DrpRZUS.jpg"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/vAHLXOA.jpg",
+  "https://i.imgur.com/lWphOJ7.jpg",
+  "https://i.imgur.com/5POm4UB.jpg",
+  "https://i.imgur.com/dirJHzT.jpg",
+  "https://i.imgur.com/uujXbzU.jpg",
+  "https://i.imgur.com/QBcZEBY.jpg",
+  "https://i.imgur.com/RIQwLZM.jpg",
+  "https://i.imgur.com/Dw3YPoc.jpg",
+  "https://i.imgur.com/1v3STSV.jpg",
+  "https://i.imgur.com/QmebOb2.jpg",
+  "https://i.imgur.com/6llmdCE.jpg"
+ ],
  "posts": [
   {
    "no": 59,
@@ -144,13 +205,6 @@
    "text": "アメリカの大学ってどこなの？"
   },
   {
-   "no": 126,
-   "name": "名無しがお伝えします",
-   "date": "2026/11/25(水) 17:22:19.37",
-   "id": "rpIyAbf1",
-   "text": "23日（月）哲学者 マルクス・ガブリエル インタビュー\nttps://i.imgur.com/vAHLXOA.jpg\nttps://i.imgur.com/lWphOJ7.jpg\nttps://i.imgur.com/5POm4UB.jpg\nttps://i.imgur.com/dirJHzT.jpg\nttps://i.imgur.com/uujXbzU.jpg\nttps://i.imgur.com/QBcZEBY.jpg\nttps://i.imgur.com/RIQwLZM.jpg\nttps://i.imgur.com/Dw3YPoc.jpg\nttps://i.imgur.com/1v3STSV.jpg\nttps://i.imgur.com/QmebOb2.jpg\nttps://i.imgur.com/6llmdCE.jpg"
-  },
-  {
    "no": 127,
    "name": "名無しがお伝えします",
    "date": "2026/11/25(水) 17:27:29.62",
@@ -211,5 +265,6 @@
    "text": ">>59\nこの人どうでもいいけどかなり優秀なんだっけ",
    "style": "purple"
   }
- ]
+ ],
+ "thumb": "https://i.imgur.com/J43z5cS.jpg"
 }

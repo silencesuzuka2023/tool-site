@@ -16,16 +16,26 @@
  "ikioi": null,
  "res": 139,
  "publishedAt": "2026-12-14T18:10:00+09:00",
- "approvedImages": [],
- "rejectedImages": [],
+ "approvedImages": [
+  "https://funakamome.com/i/78678greg.jpg",
+  "https://i.imgur.com/RWjSQGy.jpeg",
+  "https://i.imgur.com/imn46mG.jpeg",
+  "https://i.imgur.com/LW0GYUx.jpeg",
+  "https://i.imgur.com/8TeYT9u.jpeg",
+  "https://i.imgur.com/7haHT2M.jpeg",
+  "https://i.imgur.com/0RPJizj.jpeg",
+  "https://i.imgur.com/gsQsCnm.jpeg",
+  "https://i.imgur.com/DjYYXE4.jpeg",
+  "https://i.imgur.com/lJKfqmV.jpeg",
+  "https://i.imgur.com/qkzZq7K.jpeg"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/HdXulez.jpeg",
+  "https://xxup.org/y8RIY.jpg",
+  "https://xxup.org/WNWHV.jpg",
+  "https://xxup.org/Zx6uc.jpg"
+ ],
  "posts": [
-  {
-   "no": 3,
-   "name": "名無しがお伝えします",
-   "date": "2026/03/27(金) 20:05:01.19",
-   "id": "J2qzBXm/",
-   "text": "https://i.imgur.com/HdXulez.jpeg"
-  },
   {
    "no": 4,
    "name": "名無しがお伝えします",
@@ -79,33 +89,11 @@
    "style": "purple"
   },
   {
-   "no": 31,
-   "name": "名無しがお伝えします",
-   "date": "2026/04/02(木) 19:12:16.32",
-   "id": "ErnRX+dw",
-   "text": "https://xxup.org/y8RIY.jpg\nhttps://xxup.org/WNWHV.jpg\nhttps://xxup.org/Zx6uc.jpg"
-  },
-  {
    "no": 33,
    "name": "名無しがお伝えします",
    "date": "2026/04/02(木) 20:11:35.44",
    "id": "BRb+EGrt",
    "text": "院だから一緒に出てる佐々木若葉と同い年だな。もう局アナは目指してないでしょ。いつまで続けるかわからないけど"
-  },
-  {
-   "no": 37,
-   "name": "名無しがお伝えします",
-   "date": "2026/04/02(木) 23:31:30.29",
-   "id": "JM+GEfNY",
-   "text": ">>31\nもっさい\n髪質悪そう"
-  },
-  {
-   "no": 44,
-   "name": "名無しがお伝えします",
-   "date": "2026/04/03(金) 15:47:03.22",
-   "id": "v1o6AEdC",
-   "text": ">>31\n売れない昭和のアイドルみたい\nなんでこんな人起用したの？",
-   "style": "blue"
   },
   {
    "no": 77,
@@ -181,5 +169,6 @@
    "text": "乃木坂にいたら誰くらいの人気だったと思う？",
    "style": "bold"
   }
- ]
+ ],
+ "thumb": "https://i.imgur.com/RWjSQGy.jpeg"
 }
