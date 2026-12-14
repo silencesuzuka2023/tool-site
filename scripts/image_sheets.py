@@ -4,7 +4,7 @@ import json,glob,re,sys,os,urllib.request,subprocess
 src,out=sys.argv[1],sys.argv[2]
 os.makedirs(out+'/img',exist_ok=True)
 urls=[]
-for f in sorted(glob.glob(src+'/*.json')+glob.glob('content/drafts/*.json')):
+for f in sorted(glob.glob(src+'/*.json')+glob.glob(os.path.join(os.path.dirname(src.rstrip('/')),'drafts','*.json'))):
     a=json.load(open(f,encoding='utf-8'))
     done=set(a.get('approvedImages',[]))|set(a.get('rejectedImages',[]))
     for p in a.get('posts',[]):
@@ -12,7 +12,7 @@ for f in sorted(glob.glob(src+'/*.json')+glob.glob('content/drafts/*.json')):
             if u not in done and u not in urls: urls.append(u)
 # ニュース記事の代表画像（og:image）をサムネ候補にする
 thumbs={}
-for f in sorted(glob.glob(src+'/*.json')+glob.glob('content/drafts/*.json')):
+for f in sorted(glob.glob(src+'/*.json')+glob.glob(os.path.join(os.path.dirname(src.rstrip('/')),'drafts','*.json'))):
     a=json.load(open(f,encoding='utf-8'))
     if a.get('thumb') or a.get('approvedImages') or not a.get('newsUrl'): continue
     try:
