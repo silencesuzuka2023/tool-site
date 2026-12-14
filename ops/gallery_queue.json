@@ -1158,10 +1158,11 @@
    "name": "羊宮妃那",
    "images": 88,
    "last": "2026/12/14",
-   "status": "todo",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1794666853/",
-   "title": "羊宮妃那 Part26"
+   "title": "羊宮妃那 Part26",
+   "slug": "20261214-yomiya-hina"
   },
   {
    "id": "ana_1791700844",
@@ -1176,10 +1177,11 @@
    "name": "水瀬いのり",
    "images": 174,
    "last": "2026/12/14",
-   "status": "todo",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1795693239/",
-   "title": "水瀬いのり Part227"
+   "title": "水瀬いのり Part227",
+   "slug": "20261214-minase-inori"
   },
   {
    "id": "ana_1791634928",
@@ -1194,10 +1196,11 @@
    "name": "伊藤美来",
    "images": 12,
    "last": "2026/12/14",
-   "status": "todo",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1794905557/",
-   "title": "伊藤美来 Part44"
+   "title": "伊藤美来 Part44",
+   "reason": "取得時点で画像6枚（10枚未満）"
   },
   {
    "id": "ana_1795184339",
