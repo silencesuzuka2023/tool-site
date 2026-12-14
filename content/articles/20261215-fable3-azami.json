@@ -30,8 +30,11 @@
  "board": "漫画",
  "ikioi": 445,
  "res": 583,
- "publishedAt": "2026-12-15T05:00:00+09:00",
- "approvedImages": [],
+ "publishedAt": "2026-12-15T04:42:06+09:00",
+ "approvedImages": [
+  "https://imgvb.com/images/2026/12/13/c49da2b491126b15ef3fe2e4bcee3471.jpg",
+  "https://i.imgur.com/J37rqUM.jpeg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -4232,5 +4235,6 @@
    "id": "ecyazW5S0",
    "text": ">>533\nパッと思い付くのはBLUE GIANTくらいかな\n喧嘩、ベルセルク、ハンター、バガボンドとかはある程度まとまってからでいいやって感じ\nもう本誌を追う気にはならんね\nぶっちゃけ完結が期待できるのはベルセルクだけだと思うが"
   }
- ]
+ ],
+ "thumb": "https://imgvb.com/images/2026/12/13/c49da2b491126b15ef3fe2e4bcee3471.jpg"
 }

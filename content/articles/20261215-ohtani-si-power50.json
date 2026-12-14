@@ -29,7 +29,7 @@
  "board": "芸スポ速報+",
  "ikioi": 142,
  "res": 820,
- "publishedAt": "2026-12-15T05:00:00+09:00",
+ "publishedAt": "2026-12-15T04:42:06+09:00",
  "source": {
   "p1": {
    "name": "冬月記者 ★",
@@ -47,7 +47,25 @@
   ]
  },
  "newsUrl": "https://news.yahoo.co.jp/articles/e873df91e04f0756f0d35a3d7f3f8d0db75a4232",
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/ogrlO65.mp4",
+  "https://i.imgur.com/iClvBwu.jpeg",
+  "https://i.imgur.com/3xNjbFW.jpeg",
+  "https://i.imgur.com/2dUewPV.jpeg",
+  "https://i.imgur.com/Yk2ZTN0.jpg",
+  "https://i.imgur.com/1HS7sb6.jpeg",
+  "https://i.imgur.com/BgBuI4c.jpeg",
+  "https://i.imgur.com/2pFg1Ey.jpeg",
+  "https://i.imgur.com/5wnmCaw.jpeg",
+  "https://i.imgur.com/zVPYLxd.jpeg",
+  "https://i.imgur.com/jNTV1Cz.jpeg",
+  "https://i.imgur.com/MjTVTlK.jpeg",
+  "https://i.imgur.com/RSNX4IX.jpeg",
+  "https://i.imgur.com/kLoEokU.jpeg",
+  "https://i.imgur.com/L5AM52h.jpeg",
+  "https://i.imgur.com/FJ4CvKA.jpeg",
+  "https://i.imgur.com/Jd4mO7s.jpeg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -5547,5 +5565,6 @@
    "id": "2+8j7K/g0",
    "text": "アリゾナのツーソンて所に半年飛ばされてたけどさ\nコロナ以降はアジアンヘイトがスゲエんだ\nまあ中国が悪いんだが、差別をするような馬鹿は黄色なら一括り\n街へ出れば一度はイヤな思いをするという感じ\nそんな中、しょうへーサンはアジアのプレゼンスを上げてくれる唯一のアジアン\n頑張ってくれしょうへーさん\n応援してるぜしょうへーさん！"
   }
- ]
+ ],
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261209-00412634-tospoweb-000-1-view.jpg"
 }
