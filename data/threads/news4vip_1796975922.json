@@ -3,19 +3,19 @@
  "key": "1796975922",
  "bbs": "news4vip",
  "title": "VIPでモンハンワイルズアセンダンスOBT",
- "res": 270,
- "ageHours": 75.2,
- "ikioi": 86,
+ "res": 272,
+ "ageHours": 75.3,
+ "ikioi": 87,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1796975922/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 2,
+ "growth": 8,
  "trend": null,
  "periodic": false,
  "score": 0,
  "images": 2,
- "fetchedAt": "2026-12-14T11:08:53.821Z",
+ "fetchedAt": "2026-12-14T11:15:31.341Z",
  "posts": [
   {
    "no": 1,
@@ -1906,6 +1906,20 @@
    "date": "2026/12/14(月) 20:04:37.313",
    "id": "BLY0xCgr0",
    "text": "恋"
+  },
+  {
+   "no": 271,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 20:11:35.905",
+   "id": "Ya0W4ui40",
+   "text": "きっと君はこない"
+  },
+  {
+   "no": 272,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 20:13:07.346",
+   "id": "pI8XSpt90",
+   "text": "まだマジオスすら倒してないんだがお前ら速すぎないか？\n僕はついていけるだろうか"
   }
  ]
 }

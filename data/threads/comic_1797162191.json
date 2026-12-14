@@ -3,18 +3,18 @@
  "key": "1797162191",
  "bbs": "comic",
  "title": "【南勝久】ザ・ファブル The Third Secret【ファブル3】65",
- "res": 432,
- "ageHours": 23.4,
- "ikioi": 443,
+ "res": 433,
+ "ageHours": 23.5,
+ "ikioi": 442,
  "url": "https://fate.5ch.io/test/read.cgi/comic/1797162191/",
  "cat": "anime",
  "board": "漫画",
- "growth": 34,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "score": 2,
  "images": 8,
- "fetchedAt": "2026-12-14T11:08:36.719Z",
+ "fetchedAt": "2026-12-14T11:15:21.384Z",
  "posts": [
   {
    "no": 1,
@@ -3039,6 +3039,13 @@
    "date": "2026/12/14(月) 20:06:08.92",
    "id": "dghAYuus0",
    "text": ">>427\nそうなんだよな\nだから、作者は事前に予防線を張ってたから\n負けたのは本物だよな"
+  },
+  {
+   "no": 433,
+   "name": "名無しんぼ＠お腹いっぱい",
+   "date": "2026/12/14(月) 20:12:27.23",
+   "id": "ArOaR7hm0",
+   "text": ">>371\nバトル・ロワイアルでしか聞かない擬音だな\nｽﾊﾟｧｱｱｱｱ"
   }
  ]
 }
