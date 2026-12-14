@@ -1,0 +1,11 @@
+name: adcheck
+on: { workflow_dispatch: {} }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          UA="Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
+          for u in https://adm.shinobi.jp/st/t.js https://adm.shinobi.jp/s/f43112d447ce4c863a84df4e50f7d31f; do
+            echo "== $u"; curl -s -o /tmp/b -w "%{http_code} %{size_download} %{url_effective}\n" -L -A "$UA" -e "https://reco-soku.com/a/20261214-yomiya-hina/" "$u"; head -c 300 /tmp/b; echo
+          done
