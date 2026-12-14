@@ -46,6 +46,9 @@ const files = (await fs.readdir('content/articles').catch(() => [])).filter((f) 
 const arts = (await Promise.all(files.map(async (f) => JSON.parse(await fs.readFile(path.join('content/articles', f), 'utf8')))))
   .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 const threads = arts.filter((a) => a.type === 'thread');
+// 取り下げた記事のページを残さない（content/articles に無い public/a/◯◯ を消す）
+{ const keep = new Set(arts.map((a) => a.slug));
+  for (const d of await fs.readdir(path.join(OUT, 'a')).catch(() => [])) if (!keep.has(d)) await fs.rm(path.join(OUT, 'a', d), { recursive: true, force: true }); }
 let views = {};
 try { views = JSON.parse(await fs.readFile('config/popular.json', 'utf8')).views || {}; } catch {}
 const hasViews = Object.keys(views).length > 0;
