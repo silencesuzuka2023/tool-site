@@ -11,7 +11,10 @@ const MUST = JSON.parse(await fs.readFile(new URL('../config/must.json', import.
 const MUST_RE = MUST.people.map((p) => ({ ...p, rx: new RegExp(p.re, 'i') }));
 const mustOf = (title) => (MUST_RE.find((p) => p.rx.test(title)) || {}).name || null;
 const MUST_ONLY = MUST.boards.map((b) => b.url.split('/').slice(-2)[0]);
-const BOARDS = [...BOARDS0, ...MUST.boards.filter((b) => !BOARDS0.some((x) => x.url === b.url))];
+const FAN = JSON.parse(await fs.readFile(new URL('../config/fanservice.json', import.meta.url)));
+const FAN_RX = new RegExp(FAN.keywords.join('|'));
+const FAN_ONLY = FAN.boards.map((b) => b.url.split('/').slice(-2)[0]);
+const BOARDS = [...BOARDS0, ...[...MUST.boards, ...FAN.boards].filter((b, i, a) => !BOARDS0.some((x) => x.url === b.url) && a.findIndex((y) => y.url === b.url) === i)];
 const FETCH_TOP = Number(process.env.FETCH_TOP || 30);
 const MIN_RES = 80;
 const INVEST_B = ['market', 'stock', 'stockb', 'money', 'livemarket2', 'cryptocoin', 'livecoin']; // 投資・マネーの板
@@ -147,6 +150,8 @@ const score = (t) => {
   if (isBodyPic(t)) s += 3;
   // グラドル・コスプレイヤーの名前やグラビアの話題（【巨胸】の対象。2026-12-15 運営者の指示）
   if (GRAV_RX.test(t.title) && !BODY_NG.test(t.title)) { s += 3; t.kyokyo = true; }
+  // 胸・脚を売りにしている作品（ソシャゲ・アニメ）の話題
+  if (FAN_RX.test(t.title) && !BODY_NG.test(t.title)) { s += 3; t.fanservice = true; }
   if (t.ikioi >= 3000) s += 4; else if (t.ikioi >= 1000) s += 3; else if (t.ikioi >= 300) s += 2;
   if (t.growth >= 150) s += 3; else if (t.growth >= 50) s += 2;
   if (t.trend) s += 3;
@@ -160,6 +165,7 @@ const MUST_NG = /アンチ|転載禁止|【転載】.*【禁止】/; // 性的�
 const mustCands = all.filter((t) => t.must && t.res >= 10 && t.res < 1002 && !published.has(t.id) && !MUST_NG.test(t.title) && (t.ageHours < 30 * 24 || (t.growth ?? 0) >= 1 || (!/plus$/.test(t.bbs) && (t.ageHours < 180 * 24 || /part\s*\d+|★\s*\d+|[\s　]\d+$/i.test(t.title))))).map((t) => ({ ...t, score: 100 }));
 const candidates0 = all
   .filter((t) => !MUST_ONLY.includes(t.bbs))
+  .filter((t) => !FAN_ONLY.includes(t.bbs) || (FAN_RX.test(t.title) && t.res >= 30))
   .filter((t) => t.res < 1002 && !EXCLUDE.test(t.title) && !published.has(t.id))
   .filter((t) => !(((t.cat === 'ana' || t.cat === 'seiyu') || REAL.test(t.title)) && BODY.test(t.title)))
   // アナウンサー板は流れがゆっくりで、ほぼ全部が個人ごとの続きスレ。1時間に10レス以上伸びていれば候補にする
@@ -168,7 +174,7 @@ const candidates0 = all
   .filter((t) => t.bbs === 'mj' ? (MLEAGUER.test(t.title) ? (t.res >= 30 && (t.growth ?? 0) >= 1) : (t.res >= 80 && (t.growth ?? 0) >= 10)) : true)
   // 投資・マネー（2026-12-14 運営者の指示）：投資系の板は200レス以上を目安に、短くない限りまとめる
   .filter((t) => !INVEST_B.includes(t.bbs) || t.res >= 200)
-  .filter((t) => INVEST_B.includes(t.bbs) || (t.bbs === 'mj' || ['ana', 'idol', 'nogizaka', 'keyakizaka46', 'morningcoffee', 'idolplus', 'volley', 'skate', 'athletics', 'gymnastics', 'pingpong', 'voiceactor', 'voice'].includes(t.bbs) ? (t.res >= 50 && (t.growth ?? 0) >= 3) : (t.res >= MIN_RES && t.ikioi >= MIN_IKIOI && (!t.periodic || (t.growth ?? 0) >= 150))))
+  .filter((t) => FAN_ONLY.includes(t.bbs) || INVEST_B.includes(t.bbs) || (t.bbs === 'mj' || ['ana', 'idol', 'nogizaka', 'keyakizaka46', 'morningcoffee', 'idolplus', 'volley', 'skate', 'athletics', 'gymnastics', 'pingpong', 'voiceactor', 'voice'].includes(t.bbs) ? (t.res >= 50 && (t.growth ?? 0) >= 3) : (t.res >= MIN_RES && t.ikioi >= MIN_IKIOI && (!t.periodic || (t.growth ?? 0) >= 150))))
   .map((t) => ({ ...t, score: score(t) }))
   .sort((a, b) => b.score - a.score || b.ikioi - a.ikioi);
 // 必ず追う人のスレは基準に関係なく先頭に（同じスレが両方にあれば must の方を残す）
