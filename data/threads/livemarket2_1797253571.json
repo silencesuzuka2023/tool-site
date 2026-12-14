@@ -3,9 +3,9 @@
  "key": "1797253571",
  "bbs": "livemarket2",
  "title": "金・銀⭐︎2742",
- "res": 289,
+ "res": 294,
  "ageHours": 5.5,
- "ikioi": 1267,
+ "ikioi": 1276,
  "url": "https://hayabusa9.5ch.io/test/read.cgi/livemarket2/1797253571/",
  "cat": "invest",
  "board": "市況2",
@@ -15,7 +15,7 @@
  "must": null,
  "score": 4,
  "images": 1,
- "fetchedAt": "2026-12-14T18:37:08.175Z",
+ "fetchedAt": "2026-12-14T18:40:33.251Z",
  "posts": [
   {
    "no": 1,
@@ -2067,6 +2067,13 @@
    "date": "2026/12/15(火) 03:37:07.03",
    "id": "Dk3L4CcL0",
    "text": "ここでさらにショート！！"
+  },
+  {
+   "no": 294,
+   "name": "Trader＠Live!",
+   "date": "2026/12/15(火) 03:37:12.95",
+   "id": "dqKGlD9I0",
+   "text": "3700 見えてきたな"
   }
  ]
 }

@@ -3,19 +3,19 @@
  "key": "1797244193",
  "bbs": "livemarket2",
  "title": "【USD/JPY】新ドル円27882【雑談禁コテ禁IP無】",
- "res": 570,
+ "res": 574,
  "ageHours": 8.1,
  "ikioi": 1693,
  "url": "https://hayabusa9.5ch.io/test/read.cgi/livemarket2/1797244193/",
  "cat": "invest",
  "board": "市況2",
- "growth": 40,
+ "growth": 16,
  "trend": null,
  "periodic": true,
  "must": null,
  "score": 3,
  "images": 5,
- "fetchedAt": "2026-12-14T18:37:12.765Z",
+ "fetchedAt": "2026-12-14T18:40:35.617Z",
  "posts": [
   {
    "no": 1,
@@ -4027,6 +4027,27 @@
    "date": "2026/12/15(火) 03:36:31.96",
    "id": "/TdCuLUi0",
    "text": "円とドルは買われてる\nただドルの方が買われてるだけ"
+  },
+  {
+   "no": 574,
+   "name": "Trader＠Live!",
+   "date": "2026/12/15(火) 03:37:19.08",
+   "id": "kxMgXXYr0",
+   "text": "このジリあげはどこまで行ってくれるんやろか"
+  },
+  {
+   "no": 575,
+   "name": "Trader＠Live!",
+   "date": "2026/12/15(火) 03:39:44.76",
+   "id": "DbRcyaZo0",
+   "text": "日足確定まであと3時間だが、この3時間で162円行きそうな予感がする"
+  },
+  {
+   "no": 576,
+   "name": "Trader＠Live!",
+   "date": "2026/12/15(火) 03:40:21.95",
+   "id": "Y5eEHJGw0",
+   "text": ">>565\n平均年収と物価スライドや税負担見ても何も良く無いけどな\n株保有してるとこぐらいやろ\nそんでその株も外国に保有されたり上場企業ですら使途不明のおかしな金の流れたくさんあるしな"
   }
  ]
 }
