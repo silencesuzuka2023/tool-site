@@ -3,19 +3,19 @@
  "key": "1796896922",
  "bbs": "ana",
  "title": "田村真子スレ８７",
- "res": 966,
- "ageHours": 100.5,
+ "res": 969,
+ "ageHours": 100.6,
  "ikioi": 231,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1796896922/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 5,
+ "growth": 12,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 0,
- "fetchedAt": "2026-12-14T14:36:41.369Z",
+ "fetchedAt": "2026-12-14T14:40:16.420Z",
  "posts": [
   {
    "no": 1,
@@ -6785,6 +6785,20 @@
    "date": "2026/12/14(月) 23:35:29.06",
    "id": "8flTC4dS",
    "text": "特に出したいようなの見当たらんな"
+  },
+  {
+   "no": 968,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/14(月) 23:37:10.67",
+   "id": "8flTC4dS",
+   "text": "昨年は何本かあったけどなもう忘れたな"
+  },
+  {
+   "no": 969,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/14(月) 23:38:09.37",
+   "id": "8flTC4dS",
+   "text": "黒柳徹子出てきた番組しか覚えてないな"
   }
  ]
 }

@@ -3,19 +3,19 @@
  "key": "1796953034",
  "bbs": "comic",
  "title": "【灘神影流】TOUGH 第二章 【猿渡哲也】441 Round",
- "res": 572,
+ "res": 573,
  "ageHours": 85,
  "ikioi": 162,
  "url": "https://fate.5ch.io/test/read.cgi/comic/1796953034/",
  "cat": "anime",
  "board": "漫画",
- "growth": 2,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 29,
- "fetchedAt": "2026-12-14T14:35:46.270Z",
+ "fetchedAt": "2026-12-14T14:39:22.120Z",
  "posts": [
   {
    "no": 1,
@@ -4020,6 +4020,13 @@
    "date": "2026/12/14(月) 23:33:11.47",
    "id": "2qO6r5x10",
    "text": "格闘技イベントということは、格闘技をする興行ということです"
+  },
+  {
+   "no": 573,
+   "name": "名無しんぼ＠お腹いっぱい",
+   "date": "2026/12/14(月) 23:37:19.20",
+   "id": "EhUV+WFp0",
+   "text": "ロー・キックで脚をへし折って海に落としておいて助けた様子もないオソメ・ブラザーズが死んでないんやからなんとかるやろ、たぶん"
   }
  ]
 }

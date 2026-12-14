@@ -3,19 +3,19 @@
  "key": "1796817381",
  "bbs": "livebase",
  "title": "西武線",
- "res": 858,
- "ageHours": 122.6,
+ "res": 860,
+ "ageHours": 122.7,
  "ikioi": 168,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1796817381/",
  "cat": "baseball",
  "board": "野球",
- "growth": 16,
+ "growth": 8,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 14,
- "fetchedAt": "2026-12-14T14:36:27.063Z",
+ "fetchedAt": "2026-12-14T14:40:01.946Z",
  "posts": [
   {
    "no": 1,
@@ -6029,6 +6029,13 @@
    "date": "2026/12/14(月) 23:35:28.93",
    "id": "+sJVOZCe0",
    "text": "他のところは助っ人複数年してないか、単年契約だから代わりを持って来ないといけないだけなんじゃないですかね\nうちは助っ人ほぼ全員複数年っすよ"
+  },
+  {
+   "no": 860,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/14(月) 23:37:51.81",
+   "id": "wf1hoHLg0",
+   "text": ">>858\n潮崎も編成のトップ陣営から退いて今はなんちゃらアドバイザーとかいう微妙な役職になってるから…"
   }
  ]
 }
