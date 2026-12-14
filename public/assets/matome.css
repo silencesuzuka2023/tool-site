@@ -138,3 +138,18 @@ main{min-width:0}
 .lv-heat{background:var(--card);border-radius:10px;padding:12px 14px;margin:12px 0}.lv-heat-t{font-size:.8rem;color:#495057;margin:0 0 6px;font-weight:700}.lv-bars{display:flex;align-items:flex-end;gap:3px;height:70px}.lv-bar{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;text-decoration:none;position:relative}.lv-bar i{display:block;background:#E64980;border-radius:3px 3px 0 0;min-height:2px}.lv-bar span{position:absolute;bottom:-16px;left:0;font-size:.6rem;color:#868E96;white-space:nowrap}.lv-heat{padding-bottom:22px}
 .lv{background:var(--card);border-radius:10px;padding:6px 16px;margin:12px 0}.lv-scene{border-top:1px solid #EEF0F3;padding:12px 0}.lv-scene:first-child{border-top:none}.lv-at{display:inline-block;font-size:.72rem;font-weight:800;color:#fff;background:#16C21C;border-radius:10px;padding:1px 9px;margin:0 0 8px}
 .lv-r{display:flex;gap:10px;align-items:baseline;padding:4px 0;border-bottom:1px dashed #F1F3F5}.lv-r:last-child{border-bottom:none}.lv-b{flex:1;line-height:1.65;word-break:break-word}.lv-t{font-size:.65rem;color:#ADB5BD;white-space:nowrap}.lv-head .lv-b img{width:100%;max-width:640px;border-radius:8px;display:block;margin:4px 0}.lv-head{border-bottom:none}
+
+/* 2026-12-14 運営者の指示：検索ボックスはロゴの真横、カテゴリは折り返して全部見せる */
+.hd-in{display:flex;align-items:center;gap:12px;flex-wrap:nowrap}
+.hd-in .sbox{flex:1;min-width:0;max-width:460px;margin:0 0 0 auto;flex-basis:auto}
+.gnav .wrap{flex-wrap:wrap;overflow:visible}
+@media(max-width:560px){
+ .hd-in{gap:10px;padding-top:10px;padding-bottom:6px}
+ .hd-in .logo{font-size:1.6rem;flex:none}
+ .hd-in .sbox{max-width:none;margin:0}
+ .hd-in .sbox input{font-size:.85rem;padding:7px 10px}
+ .hd-in .sbox button{padding:0 12px;font-size:.85rem}
+ .gnav .wrap{padding:2px 6px 0}
+ .gnav a{font-size:.85rem;padding:7px 8px 6px}
+}
+@media(min-width:561px){.gnav a{padding:12px 10px 10px;font-size:.95rem}}
