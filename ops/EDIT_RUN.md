@@ -93,3 +93,6 @@
 
 ## 必ず追う人（毎回いちばん最初に）
 - data/candidates.json の `must`（config/must.json の指名の人のスレ）を、他の候補より先に全部処理する。画像は全部 image-review にかけ、最低限の除外以外は approvedImages に。ops/SELECTION.md 3.65
+
+## Mリーグ記事の「その瞬間」の後追い
+- ops/LOG.md に「clips 追加待ち」とある麻雀の記事は、翌日の昼の回（12〜15時）で、Mリーグ公式・チーム・ABEMA麻雀・選手の X 投稿や公式YouTubeのハイライトを WebSearch で探し、記事の clips に足す（ops/SELECTION.md 3.55）
