@@ -4,18 +4,18 @@
  "bbs": "stock",
  "title": "楽天証券 part229",
  "res": 206,
- "ageHours": 12.1,
- "ikioi": 408,
+ "ageHours": 12.2,
+ "ikioi": 406,
  "url": "https://egg.5ch.io/test/read.cgi/stock/1797210547/",
  "cat": "invest",
  "board": "株式",
- "growth": 4,
+ "growth": 0,
  "trend": null,
  "periodic": true,
  "must": null,
  "score": 2,
  "images": 4,
- "fetchedAt": "2026-12-14T13:18:57.941Z",
+ "fetchedAt": "2026-12-14T13:22:45.524Z",
  "posts": [
   {
    "no": 1,
@@ -1458,6 +1458,13 @@
    "date": "2026/12/14(月) 22:13:18.56",
    "id": "TdTdahv5",
    "text": "精神的苦痛という損害は間違いなく発生しているよ\n資産に損害が発生したら、それを請求するのは別問題"
+  },
+  {
+   "no": 207,
+   "name": "山師さん",
+   "date": "2026/12/14(月) 22:20:40.46",
+   "id": "UoCOBFbA",
+   "text": "牧野弁護士のほう、もうマイページ出来たとさ"
   }
  ]
 }

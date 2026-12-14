@@ -4,18 +4,18 @@
  "bbs": "comic",
  "title": "【真鍋昌平】九条の大罪　第百六十条【でも、いつか連載する】",
  "res": 826,
- "ageHours": 239.8,
+ "ageHours": 239.9,
  "ikioi": 83,
  "url": "https://fate.5ch.io/test/read.cgi/comic/1796390779/",
  "cat": "anime",
  "board": "漫画",
- "growth": 8,
+ "growth": 0,
  "trend": "九条の大罪",
  "periodic": false,
  "must": null,
  "score": 3,
  "images": 174,
- "fetchedAt": "2026-12-14T13:17:00.787Z",
+ "fetchedAt": "2026-12-14T13:21:07.446Z",
  "posts": [
   {
    "no": 1,
@@ -5798,6 +5798,20 @@
    "date": "2026/12/14(月) 22:12:24.79",
    "id": "UCFeAYcG0",
    "text": ">>824\nエザキくんでは死んだとされてた"
+  },
+  {
+   "no": 827,
+   "name": "名無しんぼ＠お腹いっぱい",
+   "date": "2026/12/14(月) 22:19:58.14",
+   "id": "RzNaFtUi0",
+   "text": "しっゕしよぉ…"
+  },
+  {
+   "no": 828,
+   "name": "名無しんぼ＠お腹いっぱい",
+   "date": "2026/12/14(月) 22:20:41.11",
+   "id": "nJDtjwsf0",
+   "text": ">>826\n早くね？\n普通10年くらいは執行されないだろ"
   }
  ]
 }

@@ -3,20 +3,20 @@
  "key": "1796975922",
  "bbs": "news4vip",
  "title": "VIPでモンハンワイルズアセンダンスOBT",
- "res": 294,
- "ageHours": 77.3,
- "ikioi": 91,
+ "res": 295,
+ "ageHours": 77.4,
+ "ikioi": 92,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1796975922/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 0,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 2,
- "fetchedAt": "2026-12-14T13:17:17.747Z",
+ "fetchedAt": "2026-12-14T13:21:23.591Z",
  "posts": [
   {
    "no": 1,
@@ -2075,6 +2075,20 @@
    "date": "2026/12/14(月) 22:06:50.149",
    "id": "JUOj83oG0",
    "text": "ラオシャンロンはいらない"
+  },
+  {
+   "no": 295,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 22:19:45.046",
+   "id": "eeJ0N+hF0",
+   "text": "おつ ターボ餅つきをデフォにしてくれ"
+  },
+  {
+   "no": 296,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 22:20:37.965",
+   "id": "5iika2jE0",
+   "text": "風圧耐性無しでクシャとか絶対やりたくねぇ"
   }
  ]
 }

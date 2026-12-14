@@ -4,7 +4,7 @@
  "bbs": "news4vip",
  "title": "VIPで原神 -GENSHIN INPACTO-",
  "res": 613,
- "ageHours": 158.2,
+ "ageHours": 158.3,
  "ikioi": 93,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1796684564/",
  "cat": "game",
@@ -16,7 +16,7 @@
  "must": null,
  "score": 0,
  "images": 145,
- "fetchedAt": "2026-12-14T13:17:15.468Z",
+ "fetchedAt": "2026-12-14T13:21:21.366Z",
  "posts": [
   {
    "no": 1,
@@ -4308,6 +4308,20 @@
    "date": "2026/12/14(月) 22:07:10.606",
    "id": "O2PZAgX50",
    "text": "はい"
+  },
+  {
+   "no": 614,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 22:20:26.101",
+   "id": "CgC2XZ7m0",
+   "text": "おおむねそう"
+  },
+  {
+   "no": 615,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 22:20:47.969",
+   "id": "zWVvhiJp0",
+   "text": "リサお姉ちゃんすき"
   }
  ]
 }

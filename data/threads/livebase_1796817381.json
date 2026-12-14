@@ -3,19 +3,19 @@
  "key": "1796817381",
  "bbs": "livebase",
  "title": "西武線",
- "res": 844,
- "ageHours": 121.3,
+ "res": 846,
+ "ageHours": 121.4,
  "ikioi": 167,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1796817381/",
  "cat": "baseball",
  "board": "野球",
- "growth": 4,
+ "growth": 8,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 14,
- "fetchedAt": "2026-12-14T13:17:37.626Z",
+ "fetchedAt": "2026-12-14T13:21:42.219Z",
  "posts": [
   {
    "no": 1,
@@ -5931,6 +5931,13 @@
    "date": "2026/12/14(月) 22:16:01.75",
    "id": "gthBQxty0",
    "text": "メルカリは到着してからが勝負"
+  },
+  {
+   "no": 846,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/14(月) 22:19:28.29",
+   "id": "GXsFvtA80",
+   "text": ">>845\n取引終了になってるから無事届いたみたい"
   }
  ]
 }

@@ -3,18 +3,19 @@
  "key": "1790682553",
  "bbs": "ana",
  "title": "■静岡のアナ総合スレッド165■",
- "res": 969,
- "ageHours": 1824.3,
+ "res": 970,
+ "ageHours": 1825.5,
  "ikioi": 13,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1790682553/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 6,
+ "growth": 4,
  "trend": null,
  "periodic": true,
+ "must": null,
  "score": 0,
  "images": 15,
- "fetchedAt": "2026-12-14T12:09:39.928Z",
+ "fetchedAt": "2026-12-14T13:22:10.660Z",
  "posts": [
   {
    "no": 1,
@@ -6798,6 +6799,13 @@
    "date": "2026/12/14(月) 20:56:49.14",
    "id": "8XE/R5Oe",
    "text": ">>961\nメ～テレとかぶるけど商店GUYのロバート秋山がいるだろ"
+  },
+  {
+   "no": 970,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/14(月) 22:17:36.09",
+   "id": "KZXHchYf",
+   "text": ">>965\n森山さんって意外とわかいのか"
   }
  ]
 }
