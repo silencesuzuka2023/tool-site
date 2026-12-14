@@ -3,12 +3,18 @@
  "key": "1780575036",
  "bbs": "ana",
  "title": "TBS★御手洗菜々 Vol.6★S☆1　ひるおび",
- "res": 576,
+ "res": 578,
+ "ageHours": 4622.4,
+ "ikioi": 3,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1780575036/",
  "cat": "ana",
  "board": "アナウンサー",
+ "growth": 5,
+ "trend": null,
+ "periodic": false,
+ "score": 0,
  "images": 415,
- "fetchedAt": "2026-12-13T15:19:30.163Z",
+ "fetchedAt": "2026-12-14T02:35:51.651Z",
  "posts": [
   {
    "no": 1,
@@ -4041,6 +4047,20 @@
    "date": "2026/12/14(月) 00:13:19.02",
    "id": "MGTVPZm9",
    "text": "阪神ジュベナイルフィリーズの\n阪神競馬場は身近なはずなんだが"
+  },
+  {
+   "no": 577,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/14(月) 11:14:59.22",
+   "id": "8gzbY+Oe",
+   "text": "なんか出番が増えてる感じ"
+  },
+  {
+   "no": 578,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/14(月) 11:16:37.16",
+   "id": "ZSVjPHjk",
+   "text": "通販番組出てたのか🤣"
   }
  ]
 }
