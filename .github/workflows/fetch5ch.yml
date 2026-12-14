@@ -36,4 +36,6 @@ jobs:
           cd databranch
           git add -A
           git commit -q -m "取得 $(date -u +%FT%TZ)" || exit 0
-          git push -q origin data
+          # 他の作業（画像の保存・確認など）と同時に data を書き換えても失敗しないよう、取り込み直して最大5回押し直す
+          for i in 1 2 3 4 5; do git push -q origin HEAD:data && break; sleep $((i*5)); git fetch -q --deepen=100 origin data; git rebase -q FETCH_HEAD; done
+          git push -q origin HEAD:data --dry-run

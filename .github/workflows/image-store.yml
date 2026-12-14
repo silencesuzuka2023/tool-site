@@ -24,4 +24,4 @@ jobs:
           cd databranch
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add -A && (git commit -q -m "画像の保存記録" && git pull -q --rebase && git push -q) || true
+          git add -A && (git commit -q -m "画像の保存記録" && true) && (for i in 1 2 3 4 5; do git push -q origin HEAD:data && break; sleep $((i*5)); git fetch -q --deepen=100 origin data; git rebase -q FETCH_HEAD; done) || true
