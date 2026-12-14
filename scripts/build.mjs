@@ -85,10 +85,11 @@ const SHOP_WORD = { ana: '写真集', idol: '写真集', athlete: '写真集', s
 const shopBox = (a) => { // 最大2件（Museとの相談）
   const key = (a.tags || [])[0]; if (!key) return '';
   const q = `${key} ${SHOP_WORD[a.cat] || ''}`.trim(); const e = encodeURIComponent(q); const links = [];
+  for (const x of AFF.a8 || []) if (x.cats.includes(a.cat)) links.push([x.text, `https://px.a8.net/svt/ejp?a8mat=${x.mat}`, 'a8', `<img border="0" width="1" height="1" src="https://${x.img}.a8.net/0.gif?a8mat=${x.mat}" alt="">`]);
   if (AFF.rakutenId) links.push(['楽天市場で探す', `https://hb.afl.rakuten.co.jp/hgc/${AFF.rakutenId}/?pc=${encodeURIComponent('https://search.rakuten.co.jp/search/mall/' + e + '/')}`, 'rk']);
   if (AFF.amazonTag) links.push(['Amazonで探す', `https://www.amazon.co.jp/s?k=${e}&tag=${AFF.amazonTag}`, 'az']);
   if (AFF.dmmAffiliateId && ['anime', 'game', 'seiyu', 'idol'].includes(a.cat)) links.push(['DMMで探す', `https://al.dmm.com/?lurl=${encodeURIComponent('https://www.dmm.com/search/=/searchstr=' + e + '/')}&af_id=${AFF.dmmAffiliateId}&ch=link_tool&ch_id=text`, 'dm']);
-  links.splice(2); return links.length ? `<section class="shop"><h2 class="sec">「${esc(key)}」の関連商品<span class="pr">PR</span></h2><div class="shop-btns">${links.map(([t, u, c]) => `<a class="sb sb-${c}" href="${u}" target="_blank" rel="sponsored noopener">${t}</a>`).join('')}</div></section>` : '';
+  links.splice(2); return links.length ? `<section class="shop"><h2 class="sec">「${esc(key)}」の関連商品<span class="pr">PR</span></h2><div class="shop-btns">${links.map(([t, u, c, px]) => `<a class="sb sb-${c}" href="${u}" target="_blank" rel="sponsored noopener">${t}</a>${px || ''}`).join('')}</div></section>` : '';
 };
 const row = (a) => `<li class="row"><a href="/a/${a.slug}/">${thumb(a)}<span class="rt"><span class="ttl">${esc(a.title)}</span><span class="meta">${jst(a.publishedAt)}<i style="--c:${cat(a.cat).color}">${esc(cat(a.cat).label)}</i></span></span></a></li>`;
 
@@ -118,7 +119,7 @@ async function write(p, html) { const f = path.join(OUT, p, 'index.html'); await
 for (const a of arts) {
   APPROVED = new Set(a.approvedImages || []);
   const c = cat(a.cat);
-  const head = `<div class="art-head"><p class="art-meta">${chip(c)}<time>${jst(a.publishedAt)}</time></p><h1>${esc(a.title)}</h1>${tagLinks(a)}</div>`;
+  const head = `<div class="art-head"><p class="art-meta">${chip(c)}<time>${jst(a.publishedAt)}</time></p><h1>${esc(a.title)}</h1>${tagLinks(a)}<p class="pr-note">※当サイトはアフィリエイト広告を利用しています</p></div>`;
   let main;
   if (a.type === 'thread') {
     const news = a.newsUrl && !a.source ? `<p class="src">元記事：<a href="${a.newsUrl}" target="_blank" rel="noopener">${esc(a.newsUrl.replace(/^https?:\/\//, '').slice(0, 40))}…</a></p>` : '';

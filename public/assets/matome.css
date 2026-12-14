@@ -122,3 +122,5 @@ main{min-width:0}
 #sstat{color:#fff;font-weight:700;margin:4px 2px 10px}
 
 @media(max-width:860px){.side-sticky{display:none}}
+.sb-a8{background:#2B8A3E}
+.pr-note{font-size:.7rem;color:#868E96;margin:6px 0 0}

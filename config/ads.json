@@ -41,7 +41,28 @@
  "affiliate": {
   "rakutenId": "5ae38b8c.62883c72.5ae38b8d.e8fe57ba",
   "amazonTag": "",
-  "dmmAffiliateId": ""
+  "dmmAffiliateId": "",
+  "a8": [
+   {
+    "name": "ABEMAプレミアム",
+    "cats": [
+     "mahjong"
+    ],
+    "text": "すべての作品が見放題【ABEMA】",
+    "mat": "4BIQIA+2NUTY2+4EKC+60WN6",
+    "img": "www11"
+   },
+   {
+    "name": "漫画全巻ドットコム",
+    "cats": [
+     "anime"
+    ],
+    "text": "漫画を買うなら漫画全巻ドットコム！",
+    "mat": "4BIQIA+2Q8KD6+1892+5Z6WY",
+    "img": "www14"
+   }
+  ],
+  "_a8note": "A8の広告文は広告主が用意した文言をそのまま使う（書き換えない）"
  },
  "adsTxt": []
 }
