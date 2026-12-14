@@ -4,7 +4,7 @@
  "bbs": "news4vip",
  "title": "VIPでモンハンワイルズアセンダンスOBT",
  "res": 308,
- "ageHours": 78.7,
+ "ageHours": 78.9,
  "ikioi": 94,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1796975922/",
  "cat": "game",
@@ -16,7 +16,7 @@
  "must": null,
  "score": 0,
  "images": 2,
- "fetchedAt": "2026-12-14T14:39:34.309Z",
+ "fetchedAt": "2026-12-14T14:52:02.719Z",
  "posts": [
   {
    "no": 1,
@@ -2173,6 +2173,13 @@
    "date": "2026/12/14(月) 23:30:33.780",
    "id": "fVPInUa60",
    "text": "部屋どこ？"
+  },
+  {
+   "no": 309,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 23:50:20.726",
+   "id": "wPT7MhXM0",
+   "text": ">>268\nここ"
   }
  ]
 }

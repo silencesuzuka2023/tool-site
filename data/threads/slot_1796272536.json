@@ -3,19 +3,19 @@
  "key": "1796272536",
  "bbs": "slot",
  "title": "ウチさぁ、スロットあんだけど…打ってかない？481",
- "res": 640,
- "ageHours": 274,
+ "res": 641,
+ "ageHours": 274.3,
  "ikioi": 56,
  "url": "https://medaka.5ch.io/test/read.cgi/slot/1796272536/",
  "cat": "slot",
  "board": "スロット",
- "growth": 0,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 19,
- "fetchedAt": "2026-12-14T14:39:39.463Z",
+ "fetchedAt": "2026-12-14T14:52:07.415Z",
  "posts": [
   {
    "no": 1,
@@ -4496,6 +4496,13 @@
    "date": "2026/12/14(月) 22:56:31.17",
    "id": "RtP+JF/B0",
    "text": "あ先輩こいつまた安価先間違いましたよ(痴呆)\nやっぱ疲れてるんすねぇ(言い訳)"
+  },
+  {
+   "no": 641,
+   "name": "(　´∀｀)ノ７７７７さん",
+   "date": "2026/12/14(月) 23:44:46.28",
+   "id": "VJjNHTQY0",
+   "text": "よくもこんなキチガイスロットを…"
   }
  ]
 }
