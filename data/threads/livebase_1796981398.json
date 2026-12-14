@@ -3,18 +3,18 @@
  "key": "1796981398",
  "bbs": "livebase",
  "title": "〓たかせん〓",
- "res": 857,
- "ageHours": 71.1,
- "ikioi": 289,
+ "res": 860,
+ "ageHours": 71.6,
+ "ikioi": 288,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1796981398/",
  "cat": "baseball",
  "board": "野球",
- "growth": 0,
+ "growth": 6,
  "trend": null,
  "periodic": false,
  "score": 0,
  "images": 11,
- "fetchedAt": "2026-12-14T08:39:09.327Z",
+ "fetchedAt": "2026-12-14T09:09:03.935Z",
  "posts": [
   {
    "no": 1,
@@ -6021,6 +6021,20 @@
    "date": "2026/12/14(月) 17:38:17.76",
    "id": "IzD+PLEp0",
    "text": "契約更改は無かったんか"
+  },
+  {
+   "no": 859,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/14(月) 17:50:50.65",
+   "id": "zZ2zVP1V0",
+   "text": "石塚綜一郎が〝正木智也風〟スイングで2桁本塁打に照準\nhttps://news.yahoo.co.jp/articles/04791f98f96f5a5be366c61349b4c9deb02b08ad"
+  },
+  {
+   "no": 860,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/14(月) 18:03:31.45",
+   "id": "WihlyXbd0",
+   "text": "正木の打ち方はバレルターンなんだろ\n右バッターはどんどん真似したらいい"
   }
  ]
 }

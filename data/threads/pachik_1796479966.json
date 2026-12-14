@@ -3,18 +3,18 @@
  "key": "1796479966",
  "bbs": "pachik",
  "title": "eシャングリラ・フロンティア",
- "res": 288,
- "ageHours": 210.4,
+ "res": 289,
+ "ageHours": 210.9,
  "ikioi": 33,
  "url": "https://medaka.5ch.io/test/read.cgi/pachik/1796479966/",
  "cat": "slot",
  "board": "パチンコ機種",
- "growth": 0,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "score": 0,
  "images": 3,
- "fetchedAt": "2026-12-14T08:39:01.496Z",
+ "fetchedAt": "2026-12-14T09:08:59.189Z",
  "posts": [
   {
    "no": 1,
@@ -2031,6 +2031,13 @@
    "date": "2026/12/14(月) 16:26:36.79",
    "id": "Nm8+ksEl0",
    "text": "40％でやると保ゼロでしか落下しねえw"
+  },
+  {
+   "no": 289,
+   "name": "名無しさん＠ドル箱いっぱい",
+   "date": "2026/12/14(月) 17:45:28.88",
+   "id": "q05ZfeY80",
+   "text": "STはカスタムなしのほうが面白い"
   }
  ]
 }
