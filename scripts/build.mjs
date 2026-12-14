@@ -269,11 +269,17 @@ for (const t of TAGS) {
 // RSS：全体（rss.xml）、一般の話題（rss-general.xml）、画像系＝女子アナ・アイドル・スポーツ選手（rss-gallery.xml）
 // GAL は先頭で定義
 // アンテナの新着をレコ速だけで埋めないよう、1時間あたり最大4本までに絞る（Museとの相談）
-const capHour = (list, n = 4) => { const c = {}; return list.filter((a) => { const h = a.publishedAt.slice(0, 13); c[h] = (c[h] || 0) + 1; return c[h] <= n; }); };
-const rssOf = (list0, title, n = 4) => { const list = capHour(list0, n); return `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>${esc(title)}</title><link>${SITE.url}/</link><description>${esc(SITE.tagline)}</description>${list.slice(0, 30).map((a) => `<item><title>${esc(a.title)}</title><link>${SITE.url}/a/${a.slug}/</link><guid>${SITE.url}/a/${a.slug}/</guid><pubDate>${new Date(a.publishedAt).toUTCString()}</pubDate><category>${esc(cat(a.cat).label)}</category>${(a.thumb || (a.approvedImages || [])[0]) ? `<enclosure url="${esc(imgUrl(a.thumb || a.approvedImages[0]))}" type="image/jpeg" length="0"/>` : ''}<description>${esc(`${a.threadTitle || ''}（5ちゃんねる ${a.board || ''}板）`)}</description></item>`).join('')}</channel></rss>`; };
+// アンテナに出す件数の上限（2026-12-14 Museと相談：記事は全部作り、RSSだけ絞る。つべこ・キターの「更新が異常に多いサイト」扱いを避ける）
+//  [日中の1時間あたり, 深夜0〜6時の1時間あたり, 1日あたり]。同じ人物・作品（tags[0]）は3時間以内に重ねない
+const capFeed = (list, [hour, night, day]) => { const ch = {}, cd = {}, last = {}; return list.filter((a) => {
+  const hk = a.publishedAt.slice(0, 13), dk = a.publishedAt.slice(0, 10), hh = +a.publishedAt.slice(11, 13), t = Date.parse(a.publishedAt), k = (a.tags || [])[0];
+  if ((ch[hk] || 0) >= (hh < 6 ? night : hour) || (cd[dk] || 0) >= day) return false;
+  if (k && last[k] && Math.abs(last[k] - t) < 3 * 3600e3) return false;
+  ch[hk] = (ch[hk] || 0) + 1; cd[dk] = (cd[dk] || 0) + 1; if (k) last[k] = t; return true; }); };
+const rssOf = (list0, title, lim = [4, 2, 60]) => { const list = capFeed(list0, lim); return `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>${esc(title)}</title><link>${SITE.url}/</link><description>${esc(SITE.tagline)}</description>${list.slice(0, 30).map((a) => `<item><title>${esc(a.title)}</title><link>${SITE.url}/a/${a.slug}/</link><guid>${SITE.url}/a/${a.slug}/</guid><pubDate>${new Date(a.publishedAt).toUTCString()}</pubDate><category>${esc(cat(a.cat).label)}</category>${(a.thumb || (a.approvedImages || [])[0]) ? `<enclosure url="${esc(imgUrl(a.thumb || a.approvedImages[0]))}" type="image/jpeg" length="0"/>` : ''}<description>${esc(`${a.threadTitle || ''}（5ちゃんねる ${a.board || ''}板）`)}</description></item>`).join('')}</channel></rss>`; };
 await fs.writeFile(path.join(OUT, 'rss.xml'), rssOf(arts, SITE.name));
-await fs.writeFile(path.join(OUT, 'rss-general.xml'), rssOf(arts.filter((a) => !GAL.includes(a.cat)), `${SITE.name}（話題）`, 6));
-await fs.writeFile(path.join(OUT, 'rss-gallery.xml'), rssOf(arts.filter((a) => GAL.includes(a.cat)), `${SITE.name}（女子アナ・アイドル・スポーツ選手・声優）`, 3));
+await fs.writeFile(path.join(OUT, 'rss-general.xml'), rssOf(arts.filter((a) => !GAL.includes(a.cat)), `${SITE.name}（話題）`, [2, 1, 30]));
+await fs.writeFile(path.join(OUT, 'rss-gallery.xml'), rssOf(arts.filter((a) => GAL.includes(a.cat)), `${SITE.name}（女子アナ・アイドル・スポーツ選手・声優）`, [1, 1, 12]));
 await fs.writeFile(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['/', ...CATS.map((c) => `/c/${c.id}/`), ...TAGS.map(tagUrl), ...arts.map((a) => `/a/${a.slug}/`)].map((u) => `<url><loc>${SITE.url}${u}</loc></url>`).join('')}</urlset>`);
 console.log(`built ${arts.length} articles (${threads.length} threads)`);
 
