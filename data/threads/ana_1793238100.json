@@ -3,8 +3,8 @@
  "key": "1793238100",
  "bbs": "ana",
  "title": "北海道 NHK・STV・HBC・UHB・HTB・TVh 39",
- "res": 479,
- "ageHours": 1115.5,
+ "res": 480,
+ "ageHours": 1116.2,
  "ikioi": 10,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1793238100/",
  "cat": "ana",
@@ -15,7 +15,7 @@
  "must": null,
  "score": 0,
  "images": 11,
- "fetchedAt": "2026-12-14T13:14:08.882Z",
+ "fetchedAt": "2026-12-14T13:55:27.505Z",
  "posts": [
   {
    "no": 1,
@@ -3369,6 +3369,13 @@
    "date": "2026/12/14(月) 22:10:28.92",
    "id": "NWG/a2Qe",
    "text": ">>469\n大栗とかそんなやつ居た？レベルで忘れ去られてる"
+  },
+  {
+   "no": 480,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/14(月) 22:51:55.29",
+   "id": "dGVU6ELh",
+   "text": "元HBCだろ？\n結構かわいかったけどあっさり辞めた印象が"
   }
  ]
 }

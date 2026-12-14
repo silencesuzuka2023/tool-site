@@ -3,19 +3,19 @@
  "key": "1796226579",
  "bbs": "idol",
  "title": "菊地姫奈 ★48",
- "res": 109,
- "ageHours": 285.8,
+ "res": 110,
+ "ageHours": 286.1,
  "ikioi": 9,
  "url": "https://fate.5ch.io/test/read.cgi/idol/1796226579/",
  "cat": "idol",
  "board": "女性アイドル",
- "growth": 0,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": "菊地姫奈",
  "score": 100,
  "images": 17,
- "fetchedAt": "2026-12-14T13:39:28.512Z",
+ "fetchedAt": "2026-12-14T13:54:07.393Z",
  "posts": [
   {
    "no": 1,
@@ -779,6 +779,13 @@
    "date": "2026/12/14(月) 18:30:32.38",
    "id": "sytJA3x/0",
    "text": "分かるけどそんなんこのスレで100万回言われてるぞ"
+  },
+  {
+   "no": 110,
+   "name": "ファンクラブ会員番号７７４",
+   "date": "2026/12/14(月) 22:48:09.14",
+   "id": "jFQOxBht0",
+   "text": "魅惑のモブ顔やで"
   }
  ]
 }

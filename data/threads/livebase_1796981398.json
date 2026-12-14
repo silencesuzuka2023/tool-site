@@ -3,19 +3,19 @@
  "key": "1796981398",
  "bbs": "livebase",
  "title": "〓たかせん〓",
- "res": 921,
- "ageHours": 76.1,
+ "res": 922,
+ "ageHours": 76.4,
  "ikioi": 290,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1796981398/",
  "cat": "baseball",
  "board": "野球",
- "growth": 0,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 12,
- "fetchedAt": "2026-12-14T13:40:18.065Z",
+ "fetchedAt": "2026-12-14T13:54:54.833Z",
  "posts": [
   {
    "no": 1,
@@ -6463,6 +6463,13 @@
    "date": "2026/12/14(月) 22:34:17.05",
    "id": "BwUzBDx30",
    "text": ">>920\n山本由伸レベルのエースとイチローレベルの外野手3人出てきたら強くなるんじゃね\n実際に出てくるかどうかは知らんが"
+  },
+  {
+   "no": 922,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/14(月) 22:43:46.23",
+   "id": "qnqV4aru0",
+   "text": "トミージョン組が復帰してパフォーマンス戻ったらそれだけで強いけど、その間にまただれか靭帯やりそうなのが笑えない"
   }
  ]
 }
