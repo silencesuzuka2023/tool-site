@@ -3,19 +3,19 @@
  "key": "1797253571",
  "bbs": "livemarket2",
  "title": "金・銀⭐︎2742",
- "res": 308,
- "ageHours": 7,
- "ikioi": 1052,
+ "res": 313,
+ "ageHours": 7.5,
+ "ikioi": 1006,
  "url": "https://hayabusa9.5ch.io/test/read.cgi/livemarket2/1797253571/",
  "cat": "invest",
  "board": "市況2",
- "growth": 4,
+ "growth": 11,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 3,
- "images": 1,
- "fetchedAt": "2026-12-14T20:10:33.567Z",
+ "images": 2,
+ "fetchedAt": "2026-12-14T20:37:08.753Z",
  "posts": [
   {
    "no": 1,
@@ -2179,6 +2179,41 @@
    "date": "2026/12/15(火) 05:09:47.75",
    "id": "Dk3L4CcL0",
    "text": "追加でショート！！さがれや"
+  },
+  {
+   "no": 310,
+   "name": "Trader＠Live!",
+   "date": "2026/12/15(火) 05:10:36.75",
+   "id": "9qkCLKrj0",
+   "text": ">>309\nニチャア"
+  },
+  {
+   "no": 311,
+   "name": "Trader＠Live!",
+   "date": "2026/12/15(火) 05:15:19.83",
+   "id": "VU5iQNNI0",
+   "text": "https://i.imgur.com/Dobpppk.jpeg"
+  },
+  {
+   "no": 312,
+   "name": "Trader＠Live!",
+   "date": "2026/12/15(火) 05:23:44.58",
+   "id": "d1CB7+o50",
+   "text": "もう動かんか"
+  },
+  {
+   "no": 313,
+   "name": "Trader＠Live!",
+   "date": "2026/12/15(火) 05:34:36.34",
+   "id": "Dk3L4CcL0",
+   "text": "明日のアジアで3500か"
+  },
+  {
+   "no": 314,
+   "name": "Trader＠Live!",
+   "date": "2026/12/15(火) 05:36:10.77",
+   "id": "TTr64emr0",
+   "text": ">>313\nニチャア"
   }
  ]
 }

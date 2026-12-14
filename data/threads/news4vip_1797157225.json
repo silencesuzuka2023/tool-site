@@ -4,8 +4,8 @@
  "bbs": "news4vip",
  "title": "VIPでウマ娘",
  "res": 902,
- "ageHours": 33.8,
- "ikioi": 641,
+ "ageHours": 34.2,
+ "ikioi": 632,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797157225/",
  "cat": "game",
  "board": "ニュー速VIP",
@@ -17,7 +17,7 @@
  "fanservice": true,
  "score": 5,
  "images": 93,
- "fetchedAt": "2026-12-14T20:09:25.748Z",
+ "fetchedAt": "2026-12-14T20:35:54.007Z",
  "posts": [
   {
    "no": 1,
