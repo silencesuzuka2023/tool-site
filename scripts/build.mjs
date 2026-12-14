@@ -109,7 +109,7 @@ const layout = ({ title, desc, canonical, body, active, wide }) => `<!DOCTYPE ht
 <link rel="alternate" type="application/rss+xml" title="${esc(SITE.name)}" href="${SITE.url}/rss.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap&text=${encodeURIComponent('レコ速')}">
-<link rel="stylesheet" href="/assets/matome.css?v=${CSSV}"></head><body>
+<link rel="stylesheet" href="/assets/matome.css?v=${CSSV}"></head><body${/<article class="art/.test(body) ? ' class="is-art"' : ''}>
 <header class="hd"><div class="wrap hd-in"><a class="logo" href="/">レコ速</a><form class="sbox" action="/search/" method="get" role="search"><input type="search" name="q" placeholder="記事・レスを検索" aria-label="サイト内検索" autocomplete="off"><button type="submit">検索</button></form></div>
 <nav class="gnav"><div class="wrap"><a href="/" class="${active === 'top' ? 'on' : ''}">新着</a>${CATS.map((c) => `<a href="/c/${c.id}/" style="--c:${c.color}" class="${active === c.id ? 'on' : ''}">${esc(c.label)}</a>`).join('')}</div></nav></header>
 <div class="wrap grid${wide ? ' wide' : ''}"><main>${body}</main>${sidebar()}</div>
