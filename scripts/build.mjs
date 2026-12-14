@@ -124,8 +124,8 @@ const sidebar = () => `<aside class="side">
 ${PARTNERS.length ? `<section class="box"><h2>相互リンク</h2><ul class="cats">${PARTNERS.map((p) => `<li><a href="${p.url}" target="_blank" rel="noopener">${esc(p.name)}</a></li>`).join('')}</ul></section>` : ''}<section class="box"><h2>更新情報</h2><p class="muted">新着記事は RSS で受け取れます：<a href="/rss.xml">すべて</a>／<a href="/rss-general.xml">話題</a>／<a href="/rss-gallery.xml">女子アナ・アイドル・スポーツ</a></p></section>
 ${ad('side-sticky') ? `<div class="side-sticky">${ad('side-sticky')}</div>` : ''}</aside>`;
 
-const layout = ({ title, desc, canonical, body, active, wide }) => `<!DOCTYPE html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+const layout = ({ title, desc, canonical, body, active, wide, noindex }) => `<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">${noindex ? '<meta name="robots" content="noindex,follow">' : ''}
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${SITE.url}${canonical}">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="website"><meta name="theme-color" content="#23308C">
 <link rel="alternate" type="application/rss+xml" title="${esc(SITE.name)}" href="${SITE.url}/rss.xml">
@@ -206,9 +206,11 @@ for (const c of CATS) {
 
 // タグ（人名・番組名など）
 const TAGS = [...new Set(arts.flatMap((a) => a.tags || []))];
+// 記事が5本未満のタグページは薄いので検索に出さない（noindex・サイトマップから外す。2026-12-14 Museと相談）
+const TAG_MIN = 5; const tagCount = (t) => arts.filter((a) => (a.tags || []).includes(t)).length;
 for (const t of TAGS) {
   const list = arts.filter((a) => (a.tags || []).includes(t));
-  await writeList(`t/${t.replace(/[\/\\?#%]/g, "")}`, tagUrl(t), list, `<h1 class="cat-h" style="--c:#E64980">#${esc(t)}<span class="cnt">${list.length}本</span></h1>`, { title: `${t}の記事一覧｜${SITE.name}`, desc: `${t}の記事一覧`, active: '' });
+  await writeList(`t/${t.replace(/[\/\\?#%]/g, "")}`, tagUrl(t), list, `<h1 class="cat-h" style="--c:#E64980">#${esc(t)}<span class="cnt">${list.length}本</span></h1>`, { title: `${t}の記事一覧｜${SITE.name}`, desc: `${t}の記事一覧`, active: '', noindex: list.length < TAG_MIN });
 }
 
 // サイト内検索：/search/ の画面と索引。サーバーがないので、読者のブラウザで部分一致検索する
@@ -280,7 +282,7 @@ const rssOf = (list0, title, lim = [4, 2, 60]) => { const list = capFeed(list0, 
 await fs.writeFile(path.join(OUT, 'rss.xml'), rssOf(arts, SITE.name));
 await fs.writeFile(path.join(OUT, 'rss-general.xml'), rssOf(arts.filter((a) => !GAL.includes(a.cat)), `${SITE.name}（話題）`, [2, 1, 30]));
 await fs.writeFile(path.join(OUT, 'rss-gallery.xml'), rssOf(arts.filter((a) => GAL.includes(a.cat)), `${SITE.name}（女子アナ・アイドル・スポーツ選手・声優）`, [1, 1, 12]));
-await fs.writeFile(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['/', ...CATS.map((c) => `/c/${c.id}/`), ...TAGS.map(tagUrl), ...arts.map((a) => `/a/${a.slug}/`)].map((u) => `<url><loc>${SITE.url}${u}</loc></url>`).join('')}</urlset>`);
+await fs.writeFile(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['/', ...CATS.map((c) => `/c/${c.id}/`), ...TAGS.filter((t) => tagCount(t) >= TAG_MIN).map(tagUrl), ...arts.map((a) => `/a/${a.slug}/`)].map((u) => `<url><loc>${SITE.url}${u}</loc></url>`).join('')}</urlset>`);
 console.log(`built ${arts.length} articles (${threads.length} threads)`);
 
 // ads.txt（広告ネットワークの指定行）
