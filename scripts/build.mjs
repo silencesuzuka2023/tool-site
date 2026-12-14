@@ -81,7 +81,7 @@ const ADS = JSON.parse(await fs.readFile('config/ads.json', 'utf8').catch(() => 
 const ad = (k) => { const h = ADS.slots?.[k]?.html; return h ? `<div class="ad ad-${k}" data-slot="${k}">${h}</div>` : ''; };
 // 記事下の関連商品（PR）：主人物・作品名で楽天／Amazon／DMMの検索結果へ。ID が無いものは出さない
 const AFF = ADS.affiliate || {};
-const SHOP_WORD = { ana: '写真集', idol: '写真集', athlete: '写真集', seiyu: '写真集 CD', anime: 'Blu-ray コミック', game: 'ゲーム ソフト', slot: 'パチスロ 本', baseball: 'グッズ', mahjong: '麻雀 本' };
+const SHOP_WORD = { invest: 'NISA 投資 本', ana: '写真集', idol: '写真集', athlete: '写真集', seiyu: '写真集 CD', anime: 'Blu-ray コミック', game: 'ゲーム ソフト', slot: 'パチスロ 本', baseball: 'グッズ', mahjong: '麻雀 本' };
 const shopBox = (a) => { // 最大2件（Museとの相談）
   const key = (a.tags || [])[0]; if (!key) return '';
   const q = `${key} ${SHOP_WORD[a.cat] || ''}`.trim(); const e = encodeURIComponent(q); const links = [];

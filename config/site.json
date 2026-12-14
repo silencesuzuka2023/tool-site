@@ -54,6 +54,11 @@
    "color": "#7048E8"
   },
   {
+   "id": "invest",
+   "label": "投資・マネー",
+   "color": "#B08900"
+  },
+  {
    "id": "other",
    "label": "その他",
    "color": "#495057"

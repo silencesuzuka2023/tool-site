@@ -146,7 +146,9 @@ const candidates = all
   // 麻雀板：Mリーグ本スレ（実況）は夜のMリーグ実況まとめで扱うので毎時の候補から外す。Mリーガー・チームのスレは基本取り上げる（運営者の指示 2026-12-14）
   .filter((t) => !(t.bbs === 'mj' && /【プロ麻雀リーグ】Mリーグ Part/.test(t.title)))
   .filter((t) => t.bbs === 'mj' ? (MLEAGUER.test(t.title) ? (t.res >= 30 && (t.growth ?? 0) >= 1) : (t.res >= 80 && (t.growth ?? 0) >= 10)) : true)
-  .filter((t) => t.bbs === 'mj' || ['ana', 'idol', 'nogizaka', 'keyakizaka46', 'morningcoffee', 'idolplus', 'volley', 'skate', 'athletics', 'gymnastics', 'pingpong', 'voiceactor', 'voice'].includes(t.bbs) ? (t.res >= 50 && (t.growth ?? 0) >= 3) : (t.res >= MIN_RES && t.ikioi >= MIN_IKIOI && (!t.periodic || (t.growth ?? 0) >= 150)))
+  // 投資・マネー（2026-12-14 運営者の指示）：投資系の板は200レス以上を目安に、短くない限りまとめる
+  .filter((t) => !['market', 'stock', 'stockb', 'money', 'livemarket2', 'cryptocoin', 'livecoin'].includes(t.bbs) || t.res >= 200)
+  .filter((t) => ['market', 'stock', 'stockb', 'money', 'livemarket2', 'cryptocoin', 'livecoin'].includes(t.bbs) || t.bbs === 'mj' || ['ana', 'idol', 'nogizaka', 'keyakizaka46', 'morningcoffee', 'idolplus', 'volley', 'skate', 'athletics', 'gymnastics', 'pingpong', 'voiceactor', 'voice'].includes(t.bbs) ? (t.res >= 50 && (t.growth ?? 0) >= 3) : (t.res >= MIN_RES && t.ikioi >= MIN_IKIOI && (!t.periodic || (t.growth ?? 0) >= 150)))
   .map((t) => ({ ...t, score: score(t) }))
   .sort((a, b) => b.score - a.score || b.ikioi - a.ikioi);
 
@@ -155,7 +157,7 @@ const tdir = path.join(DATA, 'threads');
 await fs.mkdir(tdir, { recursive: true });
 const fetched = [];
 // カテゴリごとに上位を選ぶ（ニュース板は勢いの桁が違うため）
-const CATS_ALL = ['anime', 'game', 'slot', 'baseball', 'mahjong', 'ana', 'idol', 'athlete', 'seiyu', 'news', 'other'];
+const CATS_ALL = ['anime', 'game', 'slot', 'baseball', 'mahjong', 'ana', 'idol', 'athlete', 'seiyu', 'invest', 'news', 'other'];
 // 女子アナ・アイドルは「画像がたっぷり貼られたスレ」だけを記事にするので、本文を多めに取って画像の数を数える
 const PER_GAL = Number(process.env.PER_GAL || 10);
 const PER_CAT = Number(process.env.PER_CAT || 5);
