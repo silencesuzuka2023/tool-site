@@ -564,464 +564,522 @@
 "name": "宇賀神メグ",
 "images": 78,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-ugajin-megu"
 },
 {
 "id": "volley_1444552364",
 "name": "石井美樹",
 "images": 30,
 "last": "2026/11/04",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "スレタイに「転載禁止」がある（SELECTION 1章）"
 },
 {
 "id": "volley_1795905433",
 "name": "東レアローズ滋賀",
 "images": 24,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "選手の画像10枚未満（観客の話題が中心）"
 },
 {
 "id": "ana_1710411794",
 "name": "滝川クリステル",
 "images": 18,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "画像レスが少なく、成人向けの画像とあだ名の書き込みを除くと使える画像10枚未満"
 },
 {
 "id": "skate_1663337116",
 "name": "三原舞依",
 "images": 24,
 "last": "2026/11/29",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "自動投稿の荒らしが中心で、使える画像10枚未満"
 },
 {
 "id": "volley_1251083155",
 "name": "谷口雅美",
 "images": 25,
 "last": "2026/10/23",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "古いリンク切れ画像と荒らしの書き込みが中心で、使える画像10枚未満"
 },
 {
 "id": "ana_1791694332",
 "name": "瀧口麻衣",
 "images": 2002,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-takiguchi-mai"
 },
 {
 "id": "volley_1464450003",
 "name": "佐藤あり紗",
 "images": 25,
 "last": "2026/10/31",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "スレタイに転載禁止"
 },
 {
 "id": "volley_1558492767",
 "name": "鍋谷友理枝",
 "images": 24,
 "last": "2026/11/04",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "スレタイに転載禁止"
 },
 {
 "id": "ana_1796821495",
 "name": "森山みなみ",
 "images": 317,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-moriyama-minami"
 },
 {
 "id": "volley_1507055118",
 "name": "小幡真子",
 "images": 24,
 "last": "2026/10/23",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "荒らしが貼った政治・一般人・グロ画像ばかりで、本人の画像10枚未満"
 },
 {
 "id": "skate_1672131990",
 "name": "渡辺倫果",
 "images": 22,
 "last": "2026/11/29",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "自動投稿の荒らしが中心で、使える画像10枚未満"
 },
 {
 "id": "ana_1701684450",
 "name": "堂真理子",
 "images": 146,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-dou-mariko"
 },
 {
 "id": "sports_1486737934",
 "name": "タカマツ（高橋礼華・松友美佐紀）",
 "images": 22,
 "last": "2026/11/27",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "スレタイに転載禁止"
 },
 {
 "id": "volley_1449929841",
 "name": "栄絵里香",
 "images": 20,
 "last": "2026/11/01",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "スレタイに転載禁止"
 },
 {
 "id": "ana_1710319882",
 "name": "並木万里菜",
 "images": 82,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-namiki-marina"
 },
 {
 "id": "volley_1676839656",
 "name": "古賀紗理那",
 "images": 18,
 "last": "2026/10/22",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "荒らしの自動投稿が中心で、本人の画像が10枚未満"
 },
 {
 "id": "pingpong_1708822581",
 "name": "早田ひな",
 "images": 16,
 "last": "2026/12/11",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "荒らしの自動投稿が中心で、本人の画像が10枚未満"
 },
 {
 "id": "ana_1784955431",
 "name": "中村彩賀",
 "images": 30,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "本人の画像が10枚未満（残りは別人の裸画像ブログの転載）"
 },
 {
 "id": "skate_1695518585",
 "name": "住吉りをん",
 "images": 16,
 "last": "2026/11/29",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "荒らしの自動投稿が中心で、本人の画像が10枚未満"
 },
 {
 "id": "skate_1523783202",
 "name": "高木美帆",
 "images": 16,
 "last": "2026/11/29",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "荒らしの自動投稿が中心で、本人の画像が10枚未満"
 },
 {
 "id": "ana_1790086597",
 "name": "若林有子",
 "images": 750,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-wakabayashi-yuko"
 },
 {
 "id": "volley_1781813583",
 "name": "ヴィクトリーナ姫路",
 "images": 16,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "荒らしの自動投稿が中心で、本人の画像が10枚未満"
 },
 {
 "id": "volley_1580548669",
 "name": "長岡望悠",
 "images": 16,
 "last": "2026/12/02",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "荒らしの自動投稿が中心で、本人の画像が10枚未満"
 },
 {
 "id": "ana_1791774244",
 "name": "多田成美",
 "images": 346,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-tada-narumi"
 },
 {
 "id": "volley_1585296330",
 "name": "宮下遥",
 "images": 16,
 "last": "2026/11/07",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "画像レスが8件で10枚未満"
 },
 {
 "id": "athletics_1710545792",
 "name": "第一生命陸上部",
 "images": 14,
 "last": "2026/12/07",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "画像レスが4件で10枚未満"
 },
 {
 "id": "ana_1771402229",
 "name": "久慈暁子",
 "images": 226,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "画像レスが3件で10枚未満"
 },
 {
 "id": "ana_1717078628",
 "name": "渡辺真理",
 "images": 414,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "反応が性的な書き込みと自宅周辺の話が中心"
 },
 {
 "id": "ana_1767832140",
 "name": "田辺真南葉",
 "images": 16,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "画像レスが6件で10枚未満"
 },
 {
 "id": "ana_1758879454",
 "name": "安藤咲良",
 "images": 20,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "画像レスが3件で10枚未満"
 },
 {
 "id": "ana_1791798986",
 "name": "高橋優菜",
 "images": 388,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-takahashi-yuna"
 },
 {
 "id": "ana_1786003632",
 "name": "中川安奈",
 "images": 80,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "露出の話題と真偽不明の画像が中心で、使える画像10枚未満の見込み"
 },
 {
 "id": "ana_1792330391",
 "name": "齋藤陽",
 "images": 84,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-saito-hinata"
 },
 {
 "id": "ana_1789900259",
 "name": "皆藤愛子",
 "images": 420,
 "last": "2026/12/14",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "性的な書き込み・成人向け作品の画像・AI画像が中心"
 },
 {
 "id": "ana_1791590031",
 "name": "渡邊渚",
 "images": 112,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "画像の大半がフォロワー数のスクショで本人の画像10枚未満、書き込みはアンチ中心"
 },
 {
 "id": "ana_1780659378",
 "name": "笠井美穂",
 "images": 1308,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-kasai-miho"
 },
 {
 "id": "ana_1781434956",
 "name": "黒田みゆ",
 "images": 805,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-kuroda-miyu"
 },
 {
 "id": "ana_1791684993",
 "name": "出水麻衣",
 "images": 210,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-izumi-mai"
 },
 {
 "id": "ana_1782128364",
 "name": "林佑香",
 "images": 859,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-hayashi-yuka"
 },
 {
 "id": "ana_1788764270",
 "name": "松尾由美子",
 "images": 150,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "反応が性的な書き込み中心、AIで加工したとされる画像が混在"
 },
 {
 "id": "ana_1750457944",
 "name": "吉澤真彩",
 "images": 108,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-yoshizawa-maya"
 },
 {
 "id": "ana_1784971515",
 "name": "吉積万由里",
 "images": 60,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "取れた画像が5枚で使える画像10枚未満"
 },
 {
 "id": "ana_1795806115",
 "name": "田中みな実",
 "images": 36,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "画像10枚未満（9枚）で、反応が性的な書き込み中心"
 },
 {
 "id": "ana_1751369660",
 "name": "佐々木若葉",
 "images": 2318,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-sasaki-wakaba"
 },
 {
 "id": "ana_1749817401",
 "name": "上田芹莉",
 "images": 62,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-ueda-seri"
 },
 {
 "id": "ana_1710243968",
 "name": "上野愛奈",
 "images": 996,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-ueno-aina"
 },
 {
 "id": "ana_1710761179",
 "name": "大島由香里",
 "images": 92,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "反応が性的な書き込み中心、成人向けサイトのキャプチャが混在"
 },
 {
 "id": "ana_1791794527",
 "name": "山本里菜",
 "images": 12,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "画像レス6件で使える画像10枚未満"
 },
 {
 "id": "ana_1792592672",
 "name": "佐久間みなみ",
 "images": 592,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-sakuma-minami"
 },
 {
 "id": "ana_1710376896",
 "name": "渡邉結衣",
 "images": 1750,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-watanabe-yui"
 },
 {
 "id": "ana_1758489426",
 "name": "岡本結子リサ",
 "images": 884,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "反応が性的な書き込み中心、胸の揺れを狙ったgif"
 },
 {
 "id": "ana_1710338773",
 "name": "ヒロド歩美",
 "images": 559,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "取れた画像7枚で使える画像10枚未満（画像の多くが n.picvr.net で消えていた）"
 },
 {
 "id": "ana_1710490823",
 "name": "與猶茉穂",
 "images": 548,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "取れた画像9枚で使える画像10枚未満（画像の多くが n.picvr.net で消えていた）。反応に体・下着の書き込みあり"
 },
 {
 "id": "ana_1757205629",
 "name": "鷲見玲奈",
 "images": 126,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-sumi-reina"
 },
 {
 "id": "ana_1750854942",
 "name": "山内彩加",
 "images": 18,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "画像レス7件（使える画像10枚未満）"
 },
 {
 "id": "ana_1716468935",
 "name": "黒木千晶",
 "images": 192,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-kuroki-chiaki"
 },
 {
 "id": "ana_1791684745",
 "name": "荒井理咲子",
 "images": 38,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-arai-risako"
 },
 {
 "id": "ana_1757818394",
