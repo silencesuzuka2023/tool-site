@@ -3,19 +3,19 @@
  "key": "1797205989",
  "bbs": "news4vip",
  "title": "OPだけ秀逸なアニメ教えてくれ！集めるから",
- "res": 80,
- "ageHours": 6.2,
- "ikioi": 307,
+ "res": 81,
+ "ageHours": 6.7,
+ "ikioi": 291,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797205989/",
  "cat": "anime",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 30,
+ "growth": 2,
  "trend": null,
  "periodic": false,
- "score": 2,
+ "score": 0,
  "images": 1,
- "fetchedAt": "2026-12-14T06:08:36.055Z",
+ "fetchedAt": "2026-12-14T06:35:07.181Z",
  "posts": [
   {
    "no": 1,
@@ -576,6 +576,13 @@
    "date": "2026/12/14(月) 14:59:55.174",
    "id": "+yoOQ9R4M",
    "text": "蟲師のOPってなんか水流れてるてきな感じだった記憶だなぁ\nあんまアニメないような記憶"
+  },
+  {
+   "no": 81,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 15:32:55.896",
+   "id": "b99ipmgK0",
+   "text": "むししは内容悪くないだろｗｗｗ"
   }
  ]
 }

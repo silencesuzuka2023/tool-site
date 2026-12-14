@@ -3,19 +3,19 @@
  "key": "1796684564",
  "bbs": "news4vip",
  "title": "VIPで原神 -GENSHIN INPACTO-",
- "res": 579,
- "ageHours": 151.1,
+ "res": 581,
+ "ageHours": 151.5,
  "ikioi": 92,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1796684564/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 0,
+ "growth": 5,
  "trend": null,
  "periodic": false,
  "score": 0,
  "images": 135,
- "fetchedAt": "2026-12-14T06:08:46.117Z",
+ "fetchedAt": "2026-12-14T06:35:16.649Z",
  "posts": [
   {
    "no": 1,
@@ -4069,6 +4069,20 @@
    "date": "2026/12/14(月) 14:37:39.024",
    "id": "oP7C7a5b0",
    "text": "ワンチャンきてもおかしくない\nhttps://i.imgur.com/Km7he1z.jpeg"
+  },
+  {
+   "no": 580,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 15:19:46.971",
+   "id": "dp87LPFn0",
+   "text": "アナオデ武器どうしようかな\n星4の弓も既に完凸してるし"
+  },
+  {
+   "no": 581,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 15:32:24.467",
+   "id": "4LWmqju30",
+   "text": "新ボスのなんとかかんとかマトリックスって砂漠にも同じような名前のやついなかった？\n砂漠のはばーちゃんがケツに入れるようなトゲトゲで形が全然違うけど"
   }
  ]
 }
