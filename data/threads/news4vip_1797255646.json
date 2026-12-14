@@ -3,20 +3,20 @@
  "key": "1797255646",
  "bbs": "news4vip",
  "title": "生理痛だるいーー",
- "res": 160,
- "ageHours": 2.9,
- "ikioi": 1323,
+ "res": 171,
+ "ageHours": 3.9,
+ "ikioi": 1054,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797255646/",
  "cat": "other",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 104,
+ "growth": 0,
  "trend": null,
  "periodic": false,
  "must": null,
- "score": 6,
+ "score": 4,
  "images": 0,
- "fetchedAt": "2026-12-14T16:38:20.829Z",
+ "fetchedAt": "2026-12-14T17:37:51.379Z",
  "posts": [
   {
    "no": 1,
@@ -1186,6 +1186,34 @@
    "date": "2026/12/15(火) 01:37:19.674",
    "id": "",
    "text": "桃おじ負けてて草"
+  },
+  {
+   "no": 168,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 01:38:22.591",
+   "id": "",
+   "text": ">>167\n今、＄がちと高いよ？"
+  },
+  {
+   "no": 169,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 01:40:38.552",
+   "id": "e/sEfVQm0",
+   "text": "いつの間にか孤独な闘いが始まってたらしい"
+  },
+  {
+   "no": 170,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 01:47:21.057",
+   "id": "",
+   "text": "ぎゃん！笑"
+  },
+  {
+   "no": 171,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 01:50:06.788",
+   "id": "",
+   "text": "https://hayabusa9.5ch.io/test/read.cgi/news4viptasu/1791715417/l50"
   }
  ]
 }
