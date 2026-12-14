@@ -11,11 +11,13 @@
   },
   "article-mid": {
    "label": "記事の途中（通常記事は40%と70%の位置、画像記事は画像約18枚ごと、最大2か所）",
-   "html": ""
+   "html": "<div class=\"admax-ads\" data-admax-id=\"f43112d447ce4c863a84df4e50f7d31f\" style=\"display:inline-block;\"></div><script type=\"text/javascript\">(admaxads = window.admaxads || []).push({admax_id: \"f43112d447ce4c863a84df4e50f7d31f\",type: \"banner\"});</script><script type=\"text/javascript\" charset=\"utf-8\" src=\"https://adm.shinobi.jp/st/t.js\" async></script>",
+   "network": "忍者AdMax"
   },
   "article-bottom": {
    "label": "記事の最後（引用元の下）",
-   "html": ""
+   "html": "<div class=\"admax-ads\" data-admax-id=\"c3a6fcbc71e75b82f1abbce571ea8875\" style=\"display:inline-block;\"></div><script type=\"text/javascript\">(admaxads = window.admaxads || []).push({admax_id: \"c3a6fcbc71e75b82f1abbce571ea8875\",type: \"banner\"});</script><script type=\"text/javascript\" charset=\"utf-8\" src=\"https://adm.shinobi.jp/st/t.js\" async></script>",
+   "network": "忍者AdMax"
   },
   "list-infeed": {
    "label": "一覧の8件ごと",
@@ -23,10 +25,16 @@
   },
   "side-sticky": {
    "label": "PCサイドバー下に追従（300x600を1つ）",
-   "html": ""
+   "html": "<div class=\"admax-ads\" data-admax-id=\"d9ddcc3613e23292834205309bfc3bd9\" style=\"display:inline-block;\"></div><script type=\"text/javascript\">(admaxads = window.admaxads || []).push({admax_id: \"d9ddcc3613e23292834205309bfc3bd9\",type: \"banner\"});</script><script type=\"text/javascript\" charset=\"utf-8\" src=\"https://adm.shinobi.jp/st/t.js\" async></script>",
+   "network": "忍者AdMax"
   },
   "sticky-sp": {
    "label": "スマホ画面下に固定（閉じるボタン付き、高さ100pxまで）",
+   "html": "<div class=\"admax-ads\" data-admax-id=\"cc76b32355e8c2249c6bd8cf299a1830\" style=\"display:inline-block;\"></div><script type=\"text/javascript\">(admaxads = window.admaxads || []).push({admax_id: \"cc76b32355e8c2249c6bd8cf299a1830\",type: \"banner\"});</script><script type=\"text/javascript\" charset=\"utf-8\" src=\"https://adm.shinobi.jp/st/t.js\" async></script>",
+   "network": "忍者AdMax"
+  },
+  "article-mid2": {
+   "label": "記事の途中の2か所目（article-mid と別の広告枠IDが必要）",
    "html": ""
   }
  },
