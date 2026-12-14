@@ -1772,8 +1772,8 @@
    "name": "沢口愛華",
    "images": 308,
    "last": "2026/12/15",
-   "status": "todo",
-   "slug": null,
+   "status": "done",
+   "slug": "20261215-sawaguchi-aika",
    "cat": "idol",
    "kyokyo": true,
    "note": "グラドル（【巨胸】）。18歳以上を確認してから"
@@ -1783,11 +1783,12 @@
    "name": "寺本莉緒",
    "images": 288,
    "last": "2026/12/15",
-   "status": "todo",
+   "status": "skip",
    "slug": null,
    "cat": "idol",
    "kyokyo": true,
-   "note": "グラドル（【巨胸】）。18歳以上を確認してから"
+   "note": "グラドル（【巨胸】）。18歳以上を確認してから",
+   "reason": "荒らしが貼った無関係のアダルト・グロ画像が大半で、本人の画像が10枚未満"
   },
   {
    "id": "idol_1785018655",
@@ -1839,11 +1840,12 @@
    "name": "天木じゅん",
    "images": 268,
    "last": "2026/12/15",
-   "status": "todo",
+   "status": "skip",
    "slug": null,
    "cat": "idol",
    "kyokyo": true,
-   "note": "グラドル（【巨胸】）。18歳以上を確認してから"
+   "note": "グラドル（【巨胸】）。18歳以上を確認してから",
+   "reason": "荒らしが貼った性行為・裸・グロ画像が大半で、本人の画像がほぼない"
   },
   {
    "id": "idol_1731855085",
