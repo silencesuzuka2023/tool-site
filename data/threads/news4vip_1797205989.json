@@ -3,9 +3,9 @@
  "key": "1797205989",
  "bbs": "news4vip",
  "title": "OPだけ秀逸なアニメ教えてくれ！集めるから",
- "res": 81,
- "ageHours": 8.7,
- "ikioi": 222,
+ "res": 83,
+ "ageHours": 9.7,
+ "ikioi": 206,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797205989/",
  "cat": "anime",
  "board": "ニュー速VIP",
@@ -15,7 +15,7 @@
  "periodic": false,
  "score": 0,
  "images": 1,
- "fetchedAt": "2026-12-14T08:38:34.615Z",
+ "fetchedAt": "2026-12-14T09:35:19.228Z",
  "posts": [
   {
    "no": 1,
@@ -583,6 +583,20 @@
    "date": "2026/12/14(月) 15:32:55.896",
    "id": "b99ipmgK0",
    "text": "むししは内容悪くないだろｗｗｗ"
+  },
+  {
+   "no": 82,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 17:53:07.335",
+   "id": "IoBQTHAW0",
+   "text": "魔装機神　opは名曲"
+  },
+  {
+   "no": 83,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 17:55:10.062",
+   "id": "c6H6xL8D0",
+   "text": "ぼくらの"
   }
  ]
 }

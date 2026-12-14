@@ -3,8 +3,8 @@
  "key": "1794780115",
  "bbs": "athletics",
  "title": "サブ4を目指すスレ　Part62",
- "res": 64,
- "ageHours": 683.1,
+ "res": 66,
+ "ageHours": 683.5,
  "ikioi": 2,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1794780115/",
  "cat": "athlete",
@@ -14,7 +14,7 @@
  "periodic": true,
  "score": 0,
  "images": 0,
- "fetchedAt": "2026-12-14T09:10:22.754Z",
+ "fetchedAt": "2026-12-14T09:37:05.421Z",
  "posts": [
   {
    "no": 1,
@@ -463,6 +463,20 @@
    "date": "2026/12/14(月) 17:51:23.98",
    "id": "F5zvIuKy",
    "text": "疲労だよ"
+  },
+  {
+   "no": 65,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/14(月) 18:13:29.20",
+   "id": "QxLBJQq0",
+   "text": "ハーフを35kmだと思って走ってみろ。何も変わらんぞ"
+  },
+  {
+   "no": 66,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/14(月) 18:13:31.66",
+   "id": "OcVX18TP",
+   "text": ">>63\n蓄積疲労"
   }
  ]
 }
