@@ -8,6 +8,7 @@ const DATA = process.env.DATA_DIR || 'data';
 const BOARDS = JSON.parse(await fs.readFile(new URL('../config/boards.json', import.meta.url)));
 const FETCH_TOP = Number(process.env.FETCH_TOP || 30);
 const MIN_RES = 80;
+const INVEST_B = ['market', 'stock', 'stockb', 'money', 'livemarket2', 'cryptocoin', 'livecoin']; // 投資・マネーの板
 const MIN_IKIOI = 20;
 // 転載禁止・実況・性的な話題・嫌儲・晒しは取得しない
 const EXCLUDE = /転載禁止|実況|セックス|ちんこ|まんこ|AV女優|風俗|嫌儲|ワッチョイ|IPあり|晒し|盗撮|ロリ|JC|JK|小学生|中学生|女子高生|児童|[中小][1-6１-６]女子|[中小][1-6１-６]男子|女子中学|女子小学/i;
@@ -147,8 +148,8 @@ const candidates = all
   .filter((t) => !(t.bbs === 'mj' && /【プロ麻雀リーグ】Mリーグ Part/.test(t.title)))
   .filter((t) => t.bbs === 'mj' ? (MLEAGUER.test(t.title) ? (t.res >= 30 && (t.growth ?? 0) >= 1) : (t.res >= 80 && (t.growth ?? 0) >= 10)) : true)
   // 投資・マネー（2026-12-14 運営者の指示）：投資系の板は200レス以上を目安に、短くない限りまとめる
-  .filter((t) => !['market', 'stock', 'stockb', 'money', 'livemarket2', 'cryptocoin', 'livecoin'].includes(t.bbs) || t.res >= 200)
-  .filter((t) => ['market', 'stock', 'stockb', 'money', 'livemarket2', 'cryptocoin', 'livecoin'].includes(t.bbs) || t.bbs === 'mj' || ['ana', 'idol', 'nogizaka', 'keyakizaka46', 'morningcoffee', 'idolplus', 'volley', 'skate', 'athletics', 'gymnastics', 'pingpong', 'voiceactor', 'voice'].includes(t.bbs) ? (t.res >= 50 && (t.growth ?? 0) >= 3) : (t.res >= MIN_RES && t.ikioi >= MIN_IKIOI && (!t.periodic || (t.growth ?? 0) >= 150)))
+  .filter((t) => !INVEST_B.includes(t.bbs) || t.res >= 200)
+  .filter((t) => INVEST_B.includes(t.bbs) || (t.bbs === 'mj' || ['ana', 'idol', 'nogizaka', 'keyakizaka46', 'morningcoffee', 'idolplus', 'volley', 'skate', 'athletics', 'gymnastics', 'pingpong', 'voiceactor', 'voice'].includes(t.bbs) ? (t.res >= 50 && (t.growth ?? 0) >= 3) : (t.res >= MIN_RES && t.ikioi >= MIN_IKIOI && (!t.periodic || (t.growth ?? 0) >= 150))))
   .map((t) => ({ ...t, score: score(t) }))
   .sort((a, b) => b.score - a.score || b.ikioi - a.ikioi);
 
