@@ -202,7 +202,7 @@
  },
  {
   "n": 40,
-  "url": "https://i.imgur.com/6Waut4s.jpeg",
+  "url": "https://pbs.twimg.com/media/HTmCfjgaQAA4BfV.jpg",
   "file": "review/img/0040"
  },
  {
@@ -214,5 +214,10 @@
   "n": 42,
   "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
   "file": "review/img/0042"
+ },
+ {
+  "n": 43,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000061-dal-000-13-view.jpg?exp=10800",
+  "file": "review/img/0043"
  }
 ]
