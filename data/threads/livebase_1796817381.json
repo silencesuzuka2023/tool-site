@@ -3,18 +3,18 @@
  "key": "1796817381",
  "bbs": "livebase",
  "title": "西武線",
- "res": 780,
- "ageHours": 115.7,
+ "res": 784,
+ "ageHours": 116.2,
  "ikioi": 162,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1796817381/",
  "cat": "baseball",
  "board": "野球",
- "growth": 0,
+ "growth": 8,
  "trend": null,
  "periodic": false,
  "score": 0,
  "images": 14,
- "fetchedAt": "2026-12-14T07:39:15.048Z",
+ "fetchedAt": "2026-12-14T08:09:13.502Z",
  "posts": [
   {
    "no": 1,
@@ -5489,6 +5489,20 @@
    "date": "2026/12/14(月) 16:38:52.05",
    "id": "zG3TSiyF0",
    "text": ">>780\nフライデーされてんの六本木だよな\nOPSで持ち帰り可不可きまるのも港区女子じゃなかったけw"
+  },
+  {
+   "no": 783,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/14(月) 16:41:02.57",
+   "id": "a7QKTG1L0",
+   "text": ">>781\n私的訓練ｷﾀｰ"
+  },
+  {
+   "no": 784,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/14(月) 16:54:43.46",
+   "id": "W1Wb3gtx0",
+   "text": ">>782\n早々にシーズン成績良くなかった人は\n持ち帰れなかったとか記事になってた\n誰か忘れたが"
   }
  ]
 }
