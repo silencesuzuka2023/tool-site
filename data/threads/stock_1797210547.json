@@ -3,9 +3,9 @@
  "key": "1797210547",
  "bbs": "stock",
  "title": "楽天証券 part229",
- "res": 206,
- "ageHours": 12.2,
- "ikioi": 406,
+ "res": 208,
+ "ageHours": 12.5,
+ "ikioi": 400,
  "url": "https://egg.5ch.io/test/read.cgi/stock/1797210547/",
  "cat": "invest",
  "board": "株式",
@@ -15,7 +15,7 @@
  "must": null,
  "score": 2,
  "images": 4,
- "fetchedAt": "2026-12-14T13:22:45.524Z",
+ "fetchedAt": "2026-12-14T13:41:14.246Z",
  "posts": [
   {
    "no": 1,
@@ -1465,6 +1465,13 @@
    "date": "2026/12/14(月) 22:20:40.46",
    "id": "UoCOBFbA",
    "text": "牧野弁護士のほう、もうマイページ出来たとさ"
+  },
+  {
+   "no": 208,
+   "name": "山師さん",
+   "date": "2026/12/14(月) 22:29:02.04",
+   "id": "OB5mxLmj",
+   "text": "牧野って子供みたいな弁護士で大丈夫なのか？\n申し込んだが、何の連絡も来ないぞ"
   }
  ]
 }

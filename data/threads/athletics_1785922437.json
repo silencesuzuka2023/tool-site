@@ -3,8 +3,8 @@
  "key": "1785922437",
  "bbs": "athletics",
  "title": "日本女子短距離・フィールド総合part65",
- "res": 658,
- "ageHours": 3135,
+ "res": 661,
+ "ageHours": 3148.1,
  "ikioi": 5,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1785922437/",
  "cat": "athlete",
@@ -12,9 +12,10 @@
  "growth": 4,
  "trend": null,
  "periodic": true,
+ "must": null,
  "score": 0,
  "images": 7,
- "fetchedAt": "2026-12-14T00:36:26.421Z",
+ "fetchedAt": "2026-12-14T13:41:05.108Z",
  "posts": [
   {
    "no": 1,
@@ -4621,6 +4622,27 @@
    "date": "2026/12/14(月) 09:34:42.58",
    "id": "FWQwVujl",
    "text": "青学泣けた"
+  },
+  {
+   "no": 659,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/14(月) 12:45:44.60",
+   "id": "f300WwrO",
+   "text": "ラグビー\n現役の男揃えてずるい"
+  },
+  {
+   "no": 660,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/14(月) 21:03:17.10",
+   "id": "f300WwrO",
+   "text": "青学佐藤さんは競技続けるみたいだな"
+  },
+  {
+   "no": 661,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/14(月) 22:36:23.07",
+   "id": "2Wv5/b80",
+   "text": "https://video.twimg.com/amplify_video/2131937396078034945/vid/avc1/1128x2034/L7VDcIbMTeCkGnHk.mp4"
   }
  ]
 }

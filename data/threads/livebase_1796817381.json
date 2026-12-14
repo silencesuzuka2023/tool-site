@@ -3,19 +3,19 @@
  "key": "1796817381",
  "bbs": "livebase",
  "title": "西武線",
- "res": 846,
- "ageHours": 121.6,
+ "res": 847,
+ "ageHours": 121.7,
  "ikioi": 167,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1796817381/",
  "cat": "baseball",
  "board": "野球",
- "growth": 0,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 14,
- "fetchedAt": "2026-12-14T13:36:38.563Z",
+ "fetchedAt": "2026-12-14T13:40:20.602Z",
  "posts": [
   {
    "no": 1,
@@ -5938,6 +5938,13 @@
    "date": "2026/12/14(月) 22:19:28.29",
    "id": "GXsFvtA80",
    "text": ">>845\n取引終了になってるから無事届いたみたい"
+  },
+  {
+   "no": 847,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/14(月) 22:37:07.49",
+   "id": "gthBQxty0",
+   "text": ">>846\nよかった😮‍💨\nとんでもないものが届いシリーズ\nthreadsでネタになっているのでw"
   }
  ]
 }
