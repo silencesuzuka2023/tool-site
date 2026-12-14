@@ -42,12 +42,12 @@
    "id": "kitaaa",
    "name": "キター！アンテナ",
    "url": "https://kitaaa.net/",
-   "rss": "",
+   "rss": "https://kitaaa.net/feed01.xml",
    "g": [
     "general"
    ],
-   "active": false,
-   "status": "今日申請（相互RSS募集中から）。RSS URLは申請後に確認"
+   "active": true,
+   "status": "2026-12-14 21:30 相互RSS（2ch・VIP・ニュース feed01）とリンクを設置して自動登録申請"
   }
  ]
 }
