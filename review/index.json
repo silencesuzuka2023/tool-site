@@ -202,57 +202,47 @@
  },
  {
   "n": 40,
-  "url": "https://i.imgur.com/OujGFbE.jpeg",
+  "url": "https://i.imgur.com/UhbC5HQ.jpg",
   "file": "review/img/0040"
  },
  {
   "n": 41,
-  "url": "https://jpeg.men/1OnI2ISuopd.jpg",
-  "file": "review/img/0041"
+  "url": "https://gzo.ai/i/c6OkiBo.jpg",
+  "error": "HTTP Error 404: Not Found"
  },
  {
   "n": 42,
-  "url": "https://newsdig.ismcdn.jp/mwimgs/4/1/750w/img_410bcd935e9b0d0f9965f333c5ce56a2705258.jpg",
+  "url": "https://i.imgur.com/pDB4K2X.jpeg",
   "file": "review/img/0042"
  },
  {
   "n": 43,
-  "url": "https://i.imgur.com/9MlNvJb.jpeg",
+  "url": "https://i.imgur.com/Ighmdn1.jpeg",
   "file": "review/img/0043"
  },
  {
   "n": 44,
-  "url": "https://i.imgur.com/IDNH3qW.jpeg",
+  "url": "https://s.yimg.jp/images/news-web/versions/20261214-e697200/all/images/ogp_default.png",
   "file": "review/img/0044"
  },
  {
   "n": 45,
-  "url": "https://i.imgur.com/fNqkmZC.jpeg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
   "file": "review/img/0045"
  },
  {
   "n": 46,
-  "url": "https://i.imgur.com/kYz5L1h.jpeg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000323-spnannex-000-4-view.jpg?exp=10800",
   "file": "review/img/0046"
  },
  {
   "n": 47,
-  "url": "https://yamada.sailog.jp/.service/smartphone/thumb/photos/uncategorized/2015/04/18/shinjyuku1960.jpg?alt=/weblog/images/2015/04/18/shinjyuku1960.jpg",
-  "file": "review/img/0047"
+  "url": "https://www.sankei.com/resizer/v2/USBEWHCORVLNNHLCBORTFZ7PIE.jpg?auth=9a9fd2277df99db00b242df9bbed30b03021891bc3a15e7659d6a6627379fe43&amp;quality=50&amp;smart=true&amp;width=1200&amp;height=675",
+  "error": "HTTP Error 400: Bad Request"
  },
  {
   "n": 48,
-  "url": "https://s.yimg.jp/images/news-web/versions/20261214-e697200/all/images/ogp_default.png",
+  "url": "https://contents.oricon.co.jp/upimg/news/2500000/2499267/20210531_141107_p_o_5208.jpg",
   "file": "review/img/0048"
- },
- {
-  "n": 49,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
-  "file": "review/img/0049"
- },
- {
-  "n": 50,
-  "url": "https://news.web.nhk/senkyo-data/shijiritsu/ogp/shijiritsu_thumb.jpg",
-  "file": "review/img/0050"
  }
 ]
