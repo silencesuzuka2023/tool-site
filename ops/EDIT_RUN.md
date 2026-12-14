@@ -72,7 +72,7 @@
   1. 対象スレを取得：`gh api -X POST repos/silencesuzuka2023/tool-site/actions/workflows/fetch5ch.yml/dispatches -f ref=main -f 'inputs[threads]=URL,URL,...' -f 'inputs[cat]=ana'`（URLは data ブランチ `data/gallery_backlog.json` の id から引く）
   2. `GALLERY=1 node scripts/autopick.mjs data/threads/<id>.json` → 新しい方から約60枚の画像レスと反応
   3. 反応レスを全部読み、ops/SELECTION.md 3.6 の「外すのは次だけ」に当たるものだけ外す。容姿をけなすレス・悪口は残す
-  4. 題名：キニ速の型で（ops/SELECTION.md 3.7。「スレ民」は使わない）、末尾に【過去画像あり】。tags に人名・局名・番組名・競技名。thumb は本人がよく写った1枚（グラフ・商品・スクショは不可）
+  4. 題名：キニ速の型で（ops/SELECTION.md 3.7。「スレ民」は使わない）、先頭に【画像多数】（【過去画像あり】は付けない）。tags に人名・局名・番組名・競技名。thumb は本人がよく写った1枚（グラフ・商品・スクショは不可）
   5. image-review → シートを見て、ops/SELECTION.md 3.6 の「外すのは次だけ」に当たる画像だけ rejectedImages に。残りは全部 approvedImages に（Claude の好みで外さない）
   - スポーツ選手（cat athlete）は記事にする前に本人の生年月日を検索し、18歳未満なら skip（reason に年齢）。チーム・ペアのスレは主な選手が18歳以上か確かめる。高校・ジュニアのスレは扱わない
   - スポーツ選手の取得は `inputs[cat]=athlete`
