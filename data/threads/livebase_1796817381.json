@@ -4,8 +4,8 @@
  "bbs": "livebase",
  "title": "西武線",
  "res": 765,
- "ageHours": 112.7,
- "ikioi": 163,
+ "ageHours": 113.2,
+ "ikioi": 162,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1796817381/",
  "cat": "baseball",
  "board": "野球",
@@ -14,7 +14,7 @@
  "periodic": false,
  "score": 0,
  "images": 10,
- "fetchedAt": "2026-12-14T04:39:07.687Z",
+ "fetchedAt": "2026-12-14T05:09:05.575Z",
  "posts": [
   {
    "no": 1,

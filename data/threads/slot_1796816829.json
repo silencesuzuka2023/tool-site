@@ -3,18 +3,18 @@
  "key": "1796816829",
  "bbs": "slot",
  "title": "【飯】ガリぞう103  【種】",
- "res": 149,
- "ageHours": 112.8,
+ "res": 151,
+ "ageHours": 113.3,
  "ikioi": 32,
  "url": "https://medaka.5ch.io/test/read.cgi/slot/1796816829/",
  "cat": "slot",
  "board": "スロット",
- "growth": 0,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "score": 0,
  "images": 23,
- "fetchedAt": "2026-12-14T04:38:58.961Z",
+ "fetchedAt": "2026-12-14T05:08:57.055Z",
  "posts": [
   {
    "no": 1,
@@ -1058,6 +1058,20 @@
    "date": "2026/12/14(月) 12:59:39.76",
    "id": "C2CSO9lP0",
    "text": ">>145\nそんな自分の食い扶持減らすマネするかね？\nその辺は抜かりなくやりそうではあるが"
+  },
+  {
+   "no": 150,
+   "name": "(　´∀｀)ノ７７７７さん",
+   "date": "2026/12/14(月) 13:42:33.15",
+   "id": "r0M+7Hhr0",
+   "text": "https://www.pscube.jp/h/a718738/cgi-bin/nc-v05-011.php?cd_ps=2&bai=21.7&nmk_kisyu=%25EF%25BE%258F%25EF%25BD%25B2%25EF%25BD%25BC%25EF%25BE%259E%25EF%25BD%25AC%25EF%25BD%25B8%25EF%25BE%259E%25EF%25BE%2597%25EF%25BD%25B0VI#20;0;20261214;0;cd_dai;1;0;3324"
+  },
+  {
+   "no": 151,
+   "name": "(　´∀｀)ノ７７７７さん",
+   "date": "2026/12/14(月) 13:43:49.81",
+   "id": "r0M+7Hhr0",
+   "text": "当日のデータURLね\nなんで米でマイジャグ示唆なんだ？"
   }
  ]
 }
