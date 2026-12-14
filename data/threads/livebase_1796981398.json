@@ -3,19 +3,19 @@
  "key": "1796981398",
  "bbs": "livebase",
  "title": "〓たかせん〓",
- "res": 927,
- "ageHours": 77.6,
- "ikioi": 287,
+ "res": 929,
+ "ageHours": 78.1,
+ "ikioi": 286,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1796981398/",
  "cat": "baseball",
  "board": "野球",
- "growth": 7,
+ "growth": 5,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 12,
- "fetchedAt": "2026-12-14T15:09:42.268Z",
+ "fetchedAt": "2026-12-14T15:36:03.602Z",
  "posts": [
   {
    "no": 1,
@@ -6512,6 +6512,13 @@
    "date": "2026/12/15(火) 00:08:06.41",
    "id": "rGRc9GOt0",
    "text": "山本祐大複数年契約で本当に良かったわ。FA でもしたら阪神とかオリックスが絶対声かけてくるからな。地元の大阪でとか言って"
+  },
+  {
+   "no": 929,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/15(火) 00:30:48.60",
+   "id": "8Q2TF6aA0",
+   "text": "比較的相性悪かった楽天との戦績、来季は大分改善されそう\n甲斐さんのおかけで"
   }
  ]
 }

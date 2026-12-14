@@ -3,20 +3,20 @@
  "key": "1796684564",
  "bbs": "news4vip",
  "title": "VIPで原神 -GENSHIN INPACTO-",
- "res": 619,
- "ageHours": 160.1,
+ "res": 623,
+ "ageHours": 160.5,
  "ikioi": 93,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1796684564/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 0,
+ "growth": 9,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
- "images": 146,
- "fetchedAt": "2026-12-14T15:09:24.908Z",
+ "images": 147,
+ "fetchedAt": "2026-12-14T15:35:47.201Z",
  "posts": [
   {
    "no": 1,
@@ -4350,6 +4350,34 @@
    "date": "2026/12/14(月) 23:33:52.326",
    "id": "ooKK/q6E0",
    "text": "白銀の城やる元気がない"
+  },
+  {
+   "no": 620,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 00:21:15.981",
+   "id": "QMpgTZrk0",
+   "text": "おしりいたいよう"
+  },
+  {
+   "no": 621,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 00:26:37.250",
+   "id": "MWNugLa/0",
+   "text": "https://i.imgur.com/RSdqo4Z.png"
+  },
+  {
+   "no": 622,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 00:30:09.195",
+   "id": "TPm/9+QO0",
+   "text": "元気ないから白銀の城配信見てたけど\n原神のグラがちょっと悲しくなった\n何とかしてよフォンテの神"
+  },
+  {
+   "no": 623,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 00:32:58.100",
+   "id": "jioWQaIy0",
+   "text": "ヴォジャ見ておちつ毛"
   }
  ]
 }

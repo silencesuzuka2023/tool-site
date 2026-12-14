@@ -3,19 +3,19 @@
  "key": "1796272536",
  "bbs": "slot",
  "title": "ウチさぁ、スロットあんだけど…打ってかない？481",
- "res": 642,
- "ageHours": 274.5,
+ "res": 643,
+ "ageHours": 275,
  "ikioi": 56,
  "url": "https://medaka.5ch.io/test/read.cgi/slot/1796272536/",
  "cat": "slot",
  "board": "スロット",
- "growth": 3,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 19,
- "fetchedAt": "2026-12-14T15:09:27.457Z",
+ "fetchedAt": "2026-12-14T15:35:49.640Z",
  "posts": [
   {
    "no": 1,
@@ -4510,6 +4510,13 @@
    "date": "2026/12/14(月) 23:58:13.42",
    "id": "yldXt2Oe0",
    "text": "EURKっぽい、SKRTISNじゃない？\n指摘されたら恥ずかしいから企画されて無さそう\nもっとホモガキに擦り寄ってこーい"
+  },
+  {
+   "no": 643,
+   "name": "(　´∀｀)ノ７７７７さん",
+   "date": "2026/12/15(火) 00:27:01.90",
+   "id": "VETbB+Bq0",
+   "text": "東映版ダーマとかどうすか"
   }
  ]
 }

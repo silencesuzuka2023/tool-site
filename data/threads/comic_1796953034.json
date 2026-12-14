@@ -3,19 +3,19 @@
  "key": "1796953034",
  "bbs": "comic",
  "title": "【灘神影流】TOUGH 第二章 【猿渡哲也】441 Round",
- "res": 578,
- "ageHours": 85.5,
+ "res": 579,
+ "ageHours": 86,
  "ikioi": 162,
  "url": "https://fate.5ch.io/test/read.cgi/comic/1796953034/",
  "cat": "anime",
  "board": "漫画",
- "growth": 3,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
- "images": 29,
- "fetchedAt": "2026-12-14T15:09:10.503Z",
+ "images": 30,
+ "fetchedAt": "2026-12-14T15:35:37.872Z",
  "posts": [
   {
    "no": 1,
@@ -4062,6 +4062,13 @@
    "date": "2026/12/14(月) 23:55:40.88",
    "id": "PpeDyAbu0",
    "text": "おじさんがタフくん大好きなだけで優希ちゃんにはあまり興味ないのウケるんだよね"
+  },
+  {
+   "no": 579,
+   "name": "名無しんぼ＠お腹いっぱい",
+   "date": "2026/12/15(火) 00:16:16.77",
+   "id": "aQSm2Kyq0",
+   "text": "格闘技イベントの実態\nhttps://pbs.twimg.com/media/Fs3dWcwacAU5ahI.jpg"
   }
  ]
 }
