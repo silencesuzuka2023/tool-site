@@ -163,3 +163,6 @@ main{min-width:0}
 /* 動画（2026-12-14） */
 .vid{display:block;margin:6px 0}.vid video{display:block;width:100%;max-width:640px;max-height:80vh;background:#000;border-radius:8px}.vid-src{display:block;font-size:.72rem;color:#868E96;word-break:break-all;margin-top:2px}
 .yt{display:block;position:relative;max-width:640px;aspect-ratio:16/9;margin:6px 0}.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:8px}
+
+/* その瞬間の公式映像（clips） */
+.clip{margin:10px 0 14px;padding:10px 12px;border-left:4px solid #16C21C;background:#F4FBF4;border-radius:6px}.clip-h{margin:0 0 6px;font-weight:800;font-size:.85rem;color:#0B7A10}

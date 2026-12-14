@@ -164,11 +164,13 @@ for (const a of arts) {
     const REJECTED = new Set(a.rejectedImages || []);
     const visible = a.posts.filter((p) => ![...REJECTED].some((u) => p.text.includes(u)) && !(a.source && p.no === 1));
     const ordered = threadOrder(visible);
+    // その瞬間の公式映像（a.clips = [{after: レス番号, url: X の投稿 or YouTube, note: 一言}]）。麻雀の実況まとめなどで、山場のレスの直後に差し込む（2026-12-15 運営者の指示）
+    const sceneOf = (no) => (a.clips || []).filter((c) => c.after === no).map((c) => `<div class="clip"><p class="clip-h">▶ この瞬間${c.note ? '：' + esc(c.note) : ''}</p>${linkify(c.url)}</div>`).join('');
     // 広告の位置：3レス目の後／途中2か所（画像記事は画像約18枚ごと、通常記事は40%・70%）
     const isGal = GAL.includes(a.cat); const cut = new Set();
     if (isGal) { let n = 0, k = 0; ordered.forEach((p, i) => { n += (p.text.match(/h?ttps?:\/\/\S+\.(?:jpe?g|png|gif|webp)/gi) || []).length; if (n >= 18 * (k + 1) && k < 2 && i < ordered.length - 3) { cut.add(i + 1); k++; } }); }
     else if (ordered.length >= 15) { cut.add(Math.floor(ordered.length * 0.4)); cut.add(Math.floor(ordered.length * 0.7)); }
-    const posts = ordered.map((p, i) => (i === 3 && !ad('5ch-required') ? ad('article-early') : '') + (cut.has(i) ? ad(i === Math.min(...cut) ? 'article-mid' : 'article-mid2') : '') + `<div class="res" id="r${p.no}"><div class="rh">${p.no}：<span class="nm">${esc(p.name)}</span> ：${esc(p.date)} ID:${esc(p.id)}</div><div class="rb${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div></div>`).join('\n');
+    const posts = ordered.map((p, i) => (i === 3 && !ad('5ch-required') ? ad('article-early') : '') + (cut.has(i) ? ad(i === Math.min(...cut) ? 'article-mid' : 'article-mid2') : '') + `<div class="res" id="r${p.no}"><div class="rh">${p.no}：<span class="nm">${esc(p.name)}</span> ：${esc(p.date)} ID:${esc(p.id)}</div><div class="rb${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div></div>` + sceneOf(p.no)).join('\n');
     main = `${head}${src}${news}${ad('5ch-required')}<div class="thread">${sourceBox(a, a.source?.p1)}${posts}</div>${src}${ad('article-bottom')}${shopBox(a)}${commentBox(a)}${/twitter-tweet/.test(posts) ? '<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>' : ''}`;
   } else {
     const body = a.sections.map((s) => `<h2>${esc(s.h)}</h2>${s.items ? `<ul>${s.items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : ''}${s.text ? `<p>${esc(s.text)}</p>` : ''}`).join('');
