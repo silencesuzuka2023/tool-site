@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T15:08:27.209Z",
+ "at": "2026-12-14T15:47:29.959Z",
  "min": 10,
  "threads": [
   {
@@ -24214,17 +24214,6 @@
    "rank": 19
   },
   {
-   "id": "cosplayer_1608474939",
-   "bbs": "cosplayer",
-   "cat": "idol",
-   "url": "https://krsw.5ch.io/test/read.cgi/cosplayer/1608474939/",
-   "title": "【コスプレイヤー】秋津穂乃果【老害BBA】",
-   "res": 591,
-   "images": 10,
-   "lastPostAt": "2026/12/14 15:04",
-   "rank": 20
-  },
-  {
    "id": "cosplayer_1708496452",
    "bbs": "cosplayer",
    "cat": "idol",
@@ -24346,17 +24335,6 @@
    "rank": 53
   },
   {
-   "id": "cosplayer_1557036638",
-   "bbs": "cosplayer",
-   "cat": "idol",
-   "url": "https://krsw.5ch.io/test/read.cgi/cosplayer/1557036638/",
-   "title": "自意識過剰すぎて可哀想なレイヤーを晒すスレ",
-   "res": 324,
-   "images": 48,
-   "lastPostAt": "2026/10/06 22:03",
-   "rank": 56
-  },
-  {
    "id": "cosplayer_1524486805",
    "bbs": "cosplayer",
    "cat": "idol",
@@ -24412,37 +24390,15 @@
    "rank": 128
   },
   {
-   "id": "cosplayer_1680906742",
+   "id": "cosplayer_1546129006",
    "bbs": "cosplayer",
    "cat": "idol",
-   "url": "https://krsw.5ch.io/test/read.cgi/cosplayer/1680906742/",
-   "title": "【PSO2 NGS】生きるに値しないゴミ一覧【キチガイ】",
-   "res": 121,
-   "images": 20,
-   "lastPostAt": "2026/05/01 09:49",
-   "rank": 129
-  },
-  {
-   "id": "cosplayer_1718238567",
-   "bbs": "cosplayer",
-   "cat": "idol",
-   "url": "https://krsw.5ch.io/test/read.cgi/cosplayer/1718238567/",
-   "title": "プリキュアレイヤー＆プリキュア界隈痛い奴スレ5",
-   "res": 102,
-   "images": 20,
-   "lastPostAt": "2026/04/28 09:41",
-   "rank": 130
-  },
-  {
-   "id": "cosplayer_1577422069",
-   "bbs": "cosplayer",
-   "cat": "idol",
-   "url": "https://krsw.5ch.io/test/read.cgi/cosplayer/1577422069/",
-   "title": "コスプレイヤー嫌い",
-   "res": 68,
-   "images": 10,
-   "lastPostAt": "2025/11/20 07:05",
-   "rank": 165
+   "url": "https://krsw.5ch.io/test/read.cgi/cosplayer/1546129006/",
+   "title": "スクール水着好き",
+   "res": 30,
+   "images": 34,
+   "lastPostAt": "2026/03/17 18:46",
+   "rank": 141
   },
   {
    "id": "cosplayer_1574343778",
@@ -24478,39 +24434,6 @@
    "rank": 190
   },
   {
-   "id": "cosplayer_1579865786",
-   "bbs": "cosplayer",
-   "cat": "idol",
-   "url": "https://krsw.5ch.io/test/read.cgi/cosplayer/1579865786/",
-   "title": "【ブサ可愛いい】二佐Nisa【中国レイヤー】",
-   "res": 100,
-   "images": 18,
-   "lastPostAt": "2025/10/04 20:45",
-   "rank": 192
-  },
-  {
-   "id": "cosplayer_1509701391",
-   "bbs": "cosplayer",
-   "cat": "idol",
-   "url": "https://krsw.5ch.io/test/read.cgi/cosplayer/1509701391/",
-   "title": "ブサイクなのに何故か有名なレイヤーと言えば？",
-   "res": 63,
-   "images": 26,
-   "lastPostAt": "2025/10/04 15:14",
-   "rank": 239
-  },
-  {
-   "id": "cosplayer_1664636322",
-   "bbs": "cosplayer",
-   "cat": "idol",
-   "url": "https://krsw.5ch.io/test/read.cgi/cosplayer/1664636322/",
-   "title": "コスプレイヤーって性格終わってるよね",
-   "res": 56,
-   "images": 12,
-   "lastPostAt": "2025/10/04 15:11",
-   "rank": 242
-  },
-  {
    "id": "cosplayer_1644497923",
    "bbs": "cosplayer",
    "cat": "idol",
@@ -24520,17 +24443,6 @@
    "images": 96,
    "lastPostAt": "2025/10/04 12:09",
    "rank": 292
-  },
-  {
-   "id": "cosplayer_1546485853",
-   "bbs": "cosplayer",
-   "cat": "idol",
-   "url": "https://krsw.5ch.io/test/read.cgi/cosplayer/1546485853/",
-   "title": "コスプレイヤーの剥ぎコラスレ",
-   "res": 33,
-   "images": 24,
-   "lastPostAt": "2024/09/26 18:33",
-   "rank": 304
   }
  ]
 }
