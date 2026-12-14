@@ -18,8 +18,15 @@
  "board": "麻雀・他",
  "ikioi": 0,
  "res": 1012,
- "publishedAt": "2026-12-15T00:30:00+09:00",
- "approvedImages": [],
+ "publishedAt": "2026-12-14T23:58:00+09:00",
+ "approvedImages": [
+  "https://i.imgur.com/hD1q82L.jpeg",
+  "https://pbs.twimg.com/media/HZaZwnbacAAHDo6.jpg",
+  "https://pbs.twimg.com/media/HZeCQVabsAAGgi2.jpg",
+  "https://i.imgur.com/ZAVLUD7.jpeg",
+  "https://i.imgur.com/hFGlsk0.jpeg",
+  "https://i.imgur.com/m8WDNtk.jpeg"
+ ],
  "rejectedImages": [],
  "shop": {
   "items": [
@@ -6971,5 +6978,6 @@
    "id": "9AO1OX8P0",
    "text": "みずにゃん限界突破"
   }
- ]
+ ],
+ "thumb": "https://i.imgur.com/hD1q82L.jpeg"
 }

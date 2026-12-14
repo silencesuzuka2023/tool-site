@@ -17,9 +17,27 @@
  "board": "麻雀・他",
  "ikioi": 0,
  "res": 1061,
- "publishedAt": "2026-12-15T00:30:00+09:00",
- "approvedImages": [],
- "rejectedImages": [],
+ "publishedAt": "2026-12-14T23:58:00+09:00",
+ "approvedImages": [
+  "https://video.twimg.com/amplify_video/2132441523921031168/vid/avc1/1920x1080/CYM0ZZcDE6kvJ0Pd.mp4",
+  "https://i.imgur.com/bBSEwq7.jpeg",
+  "https://i.imgur.com/UA5vP5V.jpeg",
+  "https://pbs.twimg.com/media/HZfsWKYbYAAYHNI.jpg",
+  "https://i.imgur.com/4zyUa28.jpeg",
+  "https://i.imgur.com/z6YQJg1.jpeg",
+  "https://i.imgur.com/JvqMoFx.jpeg",
+  "https://pbs.twimg.com/media/HZf2Eg8aAAAMhSK.jpg",
+  "https://video.twimg.com/amplify_video/2132451543295336448/vid/avc1/1280x720/jsGu5EVMHl94DOBP.mp4",
+  "https://video.twimg.com/amplify_video/2132451513381638144/vid/avc1/1280x720/_7AB8hGGF6zlpe9C.mp4",
+  "https://pbs.twimg.com/media/HZf9W-WbcAAqdRT.jpg",
+  "https://pbs.twimg.com/media/HZf5lo7acAAvhAM.jpg",
+  "https://pbs.twimg.com/media/HZf5loqa0AAnR-0.jpg"
+ ],
+ "rejectedImages": [
+  "https://pbs.twimg.com/media/FNYJI7vaUAEf15x.jpg",
+  "https://pbs.twimg.com/media/FNYJI7racAI0PiU.jpg",
+  "https://pbs.twimg.com/media/FNYJI7rakAAFGAD.jpg"
+ ],
  "shop": {
   "items": [
    {
@@ -7218,5 +7236,6 @@
    "text": ">>1026\n顔芸四天王\nハギー\nルギー\n多井\n東城\n中田\n佐野",
    "style": "orange"
   }
- ]
+ ],
+ "thumb": "https://pbs.twimg.com/media/HZf2Eg8aAAAMhSK.jpg"
 }

@@ -17,8 +17,14 @@
  "board": "麻雀・他",
  "ikioi": 0,
  "res": 165,
- "publishedAt": "2026-12-15T00:30:00+09:00",
- "approvedImages": [],
+ "publishedAt": "2026-12-14T23:58:00+09:00",
+ "approvedImages": [
+  "https://i.imgur.com/gMd3x2G.jpeg",
+  "https://i.imgur.com/89QYCJw.jpeg",
+  "https://video.twimg.com/amplify_video/2132478309418291200/vid/avc1/1280x720/C3E-ZmY28aA-YLtN.mp4",
+  "https://i.imgur.com/fJO3wWU.jpeg",
+  "https://pbs.twimg.com/media/HZgYR7NboAAbRbz.jpg"
+ ],
  "rejectedImages": [],
  "shop": {
   "items": [
@@ -1188,5 +1194,6 @@
    "id": "UN7smY+g0",
    "text": "パンダ収益化止まって草\n\nhttps://youtube.com/post/UgkxgN0lxJHfMgMdCfckWBF_X3uUkvLYC6I-?si=dXszmncSeRkpcQJ2"
   }
- ]
+ ],
+ "thumb": "https://pbs.twimg.com/media/HZgYR7NboAAbRbz.jpg"
 }

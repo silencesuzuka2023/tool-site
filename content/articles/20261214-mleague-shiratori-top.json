@@ -17,8 +17,30 @@
  "board": "麻雀・他",
  "ikioi": 0,
  "res": 1002,
- "publishedAt": "2026-12-15T00:30:00+09:00",
- "approvedImages": [],
+ "publishedAt": "2026-12-14T23:58:00+09:00",
+ "approvedImages": [
+  "https://video.twimg.com/amplify_video/2132456374705758208/vid/avc1/1280x720/GTUXKk06NDSMPMcY.mp4",
+  "https://pbs.twimg.com/media/HZgCSHYa0AA0-aA.jpg",
+  "https://i.imgur.com/H565w6k.jpeg",
+  "https://video.twimg.com/amplify_video/2132456374705758208/vid/avc1/1920x1080/LRWdPVdXgiioCE9_.mp4",
+  "https://video.twimg.com/amplify_video/2132457455103909888/vid/avc1/1280x720/D_af61L9d2lLIYZP.mp4",
+  "https://video.twimg.com/amplify_video/2132458307424251905/vid/avc1/1280x720/ddwiXqHwBKu8Wxu3.mp4",
+  "https://video.twimg.com/amplify_video/2132458307424251905/vid/avc1/1920x1080/9baqSs7iJewip3pj.mp4",
+  "https://i.imgur.com/Hhv3yDt.jpeg",
+  "https://jpeg.men/1OnIqJyMICK.jpg",
+  "https://i.imgur.com/k9FRWAw.jpeg",
+  "https://video.twimg.com/amplify_video/2132460614580916224/vid/avc1/1280x720/bZz5UzU6RljsSjZC.mp4",
+  "https://video.twimg.com/amplify_video/2132461854526246912/vid/avc1/1280x720/BZYYrLG9HnTA9_iC.mp4",
+  "https://video.twimg.com/amplify_video/2132465047582720000/vid/avc1/1280x720/gX3XzHBbCVIhdbX4.mp4",
+  "https://jpeg.men/1OnJs4ia2WP.jpg",
+  "https://video.twimg.com/amplify_video/2132465968668676096/vid/avc1/1280x720/L4_cn6Xn8GCcmXtj.mp4",
+  "https://video.twimg.com/amplify_video/2132470745859309569/vid/avc1/1280x720/V862Z22m5MaQOgTB.mp4",
+  "https://pbs.twimg.com/media/HZf5lo7acAAvhAM.jpg",
+  "https://pbs.twimg.com/media/HZf5loqa0AAnR-0.jpg",
+  "https://video.twimg.com/amplify_video/2132473630856728576/vid/avc1/1280x720/lLPWqBbp08EZKBSi.mp4",
+  "https://i.imgur.com/gMd3x2G.jpeg",
+  "https://i.imgur.com/89QYCJw.jpeg"
+ ],
  "rejectedImages": [],
  "shop": {
   "items": [
@@ -7211,5 +7233,6 @@
    "id": "cWWQDrfq0",
    "text": ">>945\n雑なテンパイ組んでるケースが多いよ"
   }
- ]
+ ],
+ "thumb": "https://pbs.twimg.com/media/HZgCSHYa0AA0-aA.jpg"
 }

@@ -17,8 +17,14 @@
  "board": "麻雀・他",
  "ikioi": 0,
  "res": 1016,
- "publishedAt": "2026-12-15T00:30:00+09:00",
- "approvedImages": [],
+ "publishedAt": "2026-12-14T23:58:00+09:00",
+ "approvedImages": [
+  "https://i.imgur.com/9u3T8vj.jpeg",
+  "https://video.twimg.com/amplify_video/2132436982802575360/vid/avc1/1920x1080/zpQh0CFHE5kdYACi.mp4",
+  "https://pbs.twimg.com/media/HZfyO6Ib0AAdE_d.jpg",
+  "https://pbs.twimg.com/media/HZfy-fBaEAAQ1ci.jpg",
+  "https://video.twimg.com/amplify_video/2132441523921031168/vid/avc1/1920x1080/CYM0ZZcDE6kvJ0Pd.mp4"
+ ],
  "rejectedImages": [],
  "shop": {
   "items": [
@@ -7306,5 +7312,6 @@
    "text": ">>1006\nほんまや\n普通に間違えたわw",
    "style": "orange"
   }
- ]
+ ],
+ "thumb": "https://pbs.twimg.com/media/HZfyO6Ib0AAdE_d.jpg"
 }
