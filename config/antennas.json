@@ -29,7 +29,7 @@
    "id": "omatome",
    "name": "おまとめ",
    "url": "https://0matome.com/",
-   "rss": "https://0matome.com/feed/index.xml",
+   "rss": "https://0matome.com/feed/matome.xml",
    "g": [
     "general",
     "anime",
