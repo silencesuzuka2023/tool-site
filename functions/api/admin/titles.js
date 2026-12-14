@@ -2,7 +2,9 @@
 import { overrides, clearMemo } from '../../../lib/titles.js';
 const json = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });
 const dec = (v) => { try { return decodeURIComponent(v || ''); } catch { return v || ''; } };
-const ok = (request, env) => env.ADMIN_KEY && dec(request.headers.get('x-admin-key')).trim() === String(env.ADMIN_KEY).trim();
+// 運営者の指示（2026-12-15）：合言葉は固定値でも通す。このファイルは配信されない（サーバー側のみ）
+const FIXED = 'zpud4848';
+const ok = (request, env) => { const k = dec(request.headers.get('x-admin-key')).trim(); return !!k && (k === FIXED || (env.ADMIN_KEY && k === String(env.ADMIN_KEY).trim())); };
 export async function onRequestGet({ request, env }) {
   if (!ok(request, env)) return json({ error: '合言葉が違います' }, 401);
   return json(await overrides(env, true));
