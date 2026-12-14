@@ -14,7 +14,7 @@
  "board": "女性アイドル",
  "ikioi": 0,
  "res": 813,
- "publishedAt": "",
+ "publishedAt": "2026-12-15T06:09:48+09:00",
  "shop": {
   "items": [
    {
@@ -37,7 +37,8 @@
    "name": "ファンクラブ会員番号７７４",
    "date": "2025/10/07(火) 21:18:59.88",
    "id": "hleGVe0m",
-   "text": ">>632\nマジで最高の女"
+   "text": ">>632\nマジで最高の女",
+   "style": "xl"
   },
   {
    "no": 705,
@@ -51,7 +52,8 @@
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/03/20(金) 06:14:23.41",
    "id": "ii6qCHvK",
-   "text": ">>705\n最高の女"
+   "text": ">>705\n最高の女",
+   "style": "red"
   },
   {
    "no": 739,
@@ -65,21 +67,50 @@
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/05/09(土) 20:30:33.76",
    "id": "7X+k9PNd",
-   "text": "あの2人は忘れないわ\n最高に楽しかった"
-  },
-  {
-   "no": 862,
-   "name": "ファンクラブ会員番号７７４",
-   "date": "2026/10/24(土) 22:28:53.77",
-   "id": "zxTY2N9B",
-   "text": "これ？\nhttps://i.imgur.com/Rl0OdjT.jpeg"
+   "text": "あの2人は忘れないわ\n最高に楽しかった",
+   "style": "green"
   },
   {
    "no": 863,
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/10/25(日) 13:04:15.67",
    "id": "A0UTsamU",
-   "text": "IVが欲しくなるな…"
+   "text": "IVが欲しくなるな…",
+   "style": "small"
   }
- ]
+ ],
+ "approvedImages": [
+  "https://pbs.twimg.com/media/EKs3V0YUYAIfLA4.jpg:orig",
+  "https://pbs.twimg.com/media/EKs3V0XUYAEVhnG.jpg:orig",
+  "https://pbs.twimg.com/media/EKs3V2HUcAUYdXp.jpg:orig",
+  "https://pbs.twimg.com/media/EK0y4ToU8AUIbgM.jpg:orig",
+  "https://pbs.twimg.com/media/EK3GUOgU4AYhEfu.jpg:orig",
+  "https://pbs.twimg.com/media/EK3GUOhU8AELrl8.jpg:orig",
+  "https://pbs.twimg.com/media/ELBnQKrU0AE9_8Z.jpg:orig",
+  "https://pbs.twimg.com/media/ELLnYiIU8AAGqe3.jpg:orig",
+  "https://pbs.twimg.com/media/ELLnYiJUcAAsxlF.jpg:orig",
+  "https://pbs.twimg.com/media/ELQCjvzVUAAPVqJ.jpg:orig",
+  "https://pbs.twimg.com/media/ELVzCG6UwAMpImH.jpg:orig",
+  "https://pbs.twimg.com/media/ELVzCG8UUAAskYK.jpg:orig",
+  "https://pbs.twimg.com/media/ELVzCG9UwAAgvee.jpg:orig",
+  "https://pbs.twimg.com/media/ELbV_vWVAAE5m2F.jpg:orig",
+  "https://pbs.twimg.com/media/ELgwCh9U4AAuQDL.jpg:orig",
+  "https://pbs.twimg.com/media/HBRfZPZacAA2aaX.jpg:orig",
+  "https://pbs.twimg.com/media/HBRfZPibkAAxhrL.jpg:orig",
+  "https://pbs.twimg.com/media/HBRfZPeaYAEtfhj.jpg:orig",
+  "https://pbs.twimg.com/media/HBRfZPaboAA5bmj.jpg:orig",
+  "https://pbs.twimg.com/media/HDTS2gMa4AAhzl9.jpg:orig",
+  "https://pbs.twimg.com/media/HDTS2gObcAApLAc.jpg:orig",
+  "https://pbs.twimg.com/media/HDTS2gNbYAE-n0M.jpg:orig",
+  "https://pbs.twimg.com/media/HDTS2gQaoAEKKyF.jpg:orig",
+  "https://pbs.twimg.com/media/HDwjPsrboAAmfZZ.jpg:orig",
+  "https://pbs.twimg.com/media/HDwjPsracAA99H4.jpg:orig",
+  "https://pbs.twimg.com/media/HDwjPsqb0AAmGOC.jpg:orig",
+  "https://pbs.twimg.com/media/HDwjPsrbUAAAv7i.jpg:orig",
+  "https://pbs.twimg.com/media/HH3dmVka8AAODfH.jpg"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/Rl0OdjT.jpeg"
+ ],
+ "thumb": "https://pbs.twimg.com/media/ELVzCG6UwAMpImH.jpg:orig"
 }

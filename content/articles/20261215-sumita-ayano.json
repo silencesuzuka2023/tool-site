@@ -13,7 +13,7 @@
  "board": "女性アイドル",
  "ikioi": 0,
  "res": 738,
- "publishedAt": "",
+ "publishedAt": "2026-12-15T06:09:48+09:00",
  "shop": {
   "items": [
    {
@@ -36,7 +36,8 @@
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/11/12(木) 12:05:19.28",
    "id": "WevwzIA7",
-   "text": "またimgur"
+   "text": "またimgur",
+   "style": "orange"
   },
   {
    "no": 644,
@@ -64,7 +65,8 @@
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/11/21(土) 20:16:34.04",
    "id": "IEDg3geN",
-   "text": "毎度素晴らしい"
+   "text": "毎度素晴らしい",
+   "style": "xl"
   },
   {
    "no": 671,
@@ -78,7 +80,8 @@
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/11/21(土) 21:02:57.07",
    "id": "m7P9ADjq",
-   "text": ">>671\nでも綾乃が語ってた恋愛トーク聞くと男運ないようだよ\n浮気されまくったらしい"
+   "text": ">>671\nでも綾乃が語ってた恋愛トーク聞くと男運ないようだよ\n浮気されまくったらしい",
+   "style": "purple"
   },
   {
    "no": 680,
@@ -92,14 +95,16 @@
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/11/25(水) 06:29:35.08",
    "id": "KfdejprD",
-   "text": "もうええよimgurは"
+   "text": "もうええよimgurは",
+   "style": "blue"
   },
   {
    "no": 687,
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/11/26(木) 16:28:15.83",
    "id": "Aw0qOvsh",
-   "text": ">>680\nやっぱこの子は7枚目みたいな母性のある柔和な表情がいい"
+   "text": ">>680\nやっぱこの子は7枚目みたいな母性のある柔和な表情がいい",
+   "style": "green"
   },
   {
    "no": 698,
@@ -114,13 +119,6 @@
    "date": "2026/12/02(水) 10:11:55.24",
    "id": "b53BcxjN",
    "text": "そうだな"
-  },
-  {
-   "no": 707,
-   "name": "ファンクラブ会員番号７７４",
-   "date": "2026/12/05(土) 01:23:39.12",
-   "id": "rdJBl/vN",
-   "text": "https://xxup.org/Pwy9GG8d.jpg\nhttps://xxup.org/wrpz1gbB.jpg\nhttps://xxup.org/tyZJMu0T.jpg\nhttps://xxup.org/qEc6tkvP.jpg\nhttps://xxup.org/w4ZVSxN6.jpg\nhttps://xxup.org/gL77GTmh.jpg\nhttps://xxup.org/1SBUKz6E.jpg"
   },
   {
    "no": 708,
@@ -143,5 +141,40 @@
    "id": "GK8jwaxS",
    "text": ">>707\n1枚目の表情がいいね"
   }
- ]
+ ],
+ "approvedImages": [
+  "https://i.imgur.com/1U1l2E1.jpeg",
+  "https://i.imgur.com/kKT0DKr.jpeg",
+  "https://i.imgur.com/FRbvrTy.jpeg",
+  "https://i.imgur.com/f1Aezsq.jpeg",
+  "https://i.imgur.com/IvnUVif.jpeg",
+  "https://i.imgur.com/GpyNnEI.jpeg",
+  "https://i.imgur.com/bitWR0d.jpeg",
+  "https://i.imgur.com/3ihbiih.jpeg",
+  "https://i.imgur.com/vFZbuY6.jpeg",
+  "https://i.imgur.com/NuiiFM4.jpeg",
+  "https://i.imgur.com/i4zorIR.jpeg",
+  "https://i.imgur.com/EPzN626.jpeg",
+  "https://i.imgur.com/tQUzdjs.jpeg",
+  "https://i.imgur.com/WaJ97jN.jpeg",
+  "https://i.imgur.com/AHBsN8N.jpeg",
+  "https://i.imgur.com/JyqXcty.jpeg",
+  "https://i.imgur.com/CczLpQo.jpeg",
+  "https://i.imgur.com/aFs0GhF.jpeg",
+  "https://i.imgur.com/WJ4RXFZ.jpeg",
+  "https://i.imgur.com/7oFm9iE.jpeg",
+  "https://i.imgur.com/kwPkuAB.jpeg",
+  "https://i.imgur.com/rOrfvlk.jpeg",
+  "https://i.imgur.com/nsOcWmZ.jpeg",
+  "https://i.imgur.com/SdTfcZ8.jpeg",
+  "https://i.imgur.com/DYiNg7U.jpeg",
+  "https://i.imgur.com/WQEM3tt.jpeg",
+  "https://i.imgur.com/Z7k3I2C.jpeg",
+  "https://i.imgur.com/REJE1Gj.jpeg",
+  "https://i.imgur.com/relesJ0.jpeg",
+  "https://i.imgur.com/feUfNw7.jpeg",
+  "https://i.imgur.com/uRiOW0S.jpeg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://i.imgur.com/JyqXcty.jpeg"
 }
