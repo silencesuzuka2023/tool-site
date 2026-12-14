@@ -19,6 +19,8 @@ const rep = {};
 for (const p of posts) for (const a of new Set((p.text.match(/>>(\d+)/g) || []).map((x) => Number(x.slice(2))))) rep[a] = (rep[a] || 0) + 1;
 
 const LAUGH = /(草|ｗ|w|笑|ワロ|わろ|ｸｿﾜﾛ|ンゴ|ﾝｺﾞ)\s*$/i;
+// 画像への短い反応（ドエッ・ｴｯｯ・デッッ・ムホッ等）は積極的に目立たせる（2026-12-14 運営者の指示）
+const REACT = /^(ド?ｴｯ+|ド?エッ+|ド?えっ+|ｴｯﾁ|デッ+|ﾃﾞｯ+|でっ+|デッカ|ﾃﾞｯｶ|でっか|ムホ|ﾑﾎ|むほ|ﾄﾞｴ|ドエ|おほ|オホ|ｵﾎ|ふぅ|ﾌｩ|ﾌｰｯ|たまらん|すこ|しゅき|最高か)/i;
 const QUESTION = /[?？]\s*$|って(何|なに|なんで)|なんで|なぜ|知らなかった|初めて知った|実は|豆知識/;
 const target = Math.round(posts.length * RATIO);
 let styled = posts.filter((p) => p.style).length;
@@ -35,6 +37,7 @@ const decide = (p) => {
   const t = p.text.trim();
   const len = [...t].length;
   const anchored = />>\d+/.test(t);
+  if (REACT.test(t) && len <= 30) { if (red < RED_MAX) { red++; return 'red'; } return 'orange'; }
   if (r >= 4 && xl < XL_MAX) { xl++; return 'xl'; }
   if (r >= 2 && red < RED_MAX) { red++; return 'red'; }
   if (LAUGH.test(t) && len <= 60) return 'orange';
