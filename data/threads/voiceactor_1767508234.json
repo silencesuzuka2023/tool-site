@@ -3,12 +3,19 @@
  "key": "1767508234",
  "bbs": "voiceactor",
  "title": "橘杏咲",
- "res": 958,
+ "res": 960,
+ "ageHours": 8263.6,
+ "ikioi": 3,
  "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1767508234/",
  "cat": "seiyu",
  "board": "声優個人",
+ "growth": 4,
+ "trend": null,
+ "periodic": false,
+ "must": null,
+ "score": 0,
  "images": 189,
- "fetchedAt": "2026-12-14T10:41:03.181Z",
+ "fetchedAt": "2026-12-14T14:11:04.603Z",
  "posts": [
   {
    "no": 1,
@@ -6715,6 +6722,20 @@
    "date": "2026/12/14(月) 14:56:57.49",
    "id": "fJBL09NE0",
    "text": "ソニーの新レーベルだったりして"
+  },
+  {
+   "no": 959,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2026/12/14(月) 22:46:16.79",
+   "id": "z2TfGu9w0",
+   "text": "ラジオやらないほうが人気出るタイプなのは確か"
+  },
+  {
+   "no": 960,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2026/12/14(月) 22:58:20.20",
+   "id": "GXlcpGK30",
+   "text": "ト素がプロ意識のないただの若い女って印象"
   }
  ]
 }

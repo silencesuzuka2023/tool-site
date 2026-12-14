@@ -3,8 +3,8 @@
  "key": "1788321398",
  "bbs": "ana",
  "title": "【テレ朝】田原萌々 Part12【グッド！モーニング】",
- "res": 460,
- "ageHours": 2474.7,
+ "res": 463,
+ "ageHours": 2482.2,
  "ikioi": 4,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1788321398/",
  "cat": "ana",
@@ -12,9 +12,10 @@
  "growth": 4,
  "trend": null,
  "periodic": true,
+ "must": null,
  "score": 0,
  "images": 447,
- "fetchedAt": "2026-12-14T06:39:26.314Z",
+ "fetchedAt": "2026-12-14T14:10:14.492Z",
  "posts": [
   {
    "no": 1,
@@ -3235,6 +3236,27 @@
    "date": "2026/12/14(月) 15:34:51.03",
    "id": "Lkb0bpIx",
    "text": "何の機種かわかる？"
+  },
+  {
+   "no": 461,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/14(月) 16:05:42.36",
+   "id": "EsDZyAk0",
+   "text": "iPhone 15 Proか16 Pro"
+  },
+  {
+   "no": 462,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/14(月) 17:25:11.76",
+   "id": "ZDdkgMKu",
+   "text": "いい腹回りだ"
+  },
+  {
+   "no": 463,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/14(月) 23:03:27.66",
+   "id": "ZnK0G5jn",
+   "text": "サクラと週一でご飯行っているんだってね"
   }
  ]
 }
