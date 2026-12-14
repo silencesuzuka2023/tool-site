@@ -22,7 +22,7 @@ const BOARDS = [
   { bbs: 'voice', cat: 'seiyu', host: 'https://rio2016.5ch.io' },
 ].filter((b) => !process.env.ONLY || process.env.ONLY.split(',').includes(b.bbs));
 // 体・下着が主題のスレ、総合・雑談・荒らしのスレ、男性向けでない用途のスレはリストに入れない
-const SKIP = /おっぱい|お尻|尻|腋|脇|パンチラ|ブラチラ|胸|谷間|太もも|脚|水着|総合|自治|荒らし|暴れる|コテハン|ショップチャンネル|QVC|学生キャスター|内定|アンチ|ヲチ|晒し|男性|男子|ジュニア|着エロ|JC|JK|中学|高校生|小学|ロリ|U-?1[0-7]|1[0-7]歳|盗撮|流出|アンチ/;
+const SKIP = /おっぱい|お尻|尻|腋|脇|パンチラ|ブラチラ|胸|谷間|太もも|脚|水着|総合|自治|荒らし|暴れる|コテハン|ショップチャンネル|QVC|学生キャスター|内定|アンチ|ヲチ|晒し|男性|男子|ジュニア|着エロ|JC|JK|中学|高校生|小学|ロリ|U-?1[0-7]|1[0-7]歳|盗撮|流出|アンチ|無断転載禁止|転載禁止|うp|ｳｐ|名前が知りたい|特定|中出し|抜く|抜ける|叩く|私怨|糞|ババア|晒し|注意を/;
 const UA = 'Mozilla/5.0 (compatible; reco-soku-bot/1.0)';
 const sjis = new TextDecoder('shift_jis');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
