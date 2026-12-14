@@ -7,7 +7,7 @@
   "ウェザーニュース",
   "ウェザーニュースLiVE"
  ],
- "title": "【画像多数】ウェザーニュース戸北美月、1年分のキャプがこちら「ショートカットのがかわいい」",
+ "title": "【画像】ウェザーニュース戸北美月、チャイナ服とトナカイ姿がこちら「ショートカットのがかわいい」",
  "threadTitle": "【ウェザーニュース】戸北美月　Part23【みーちゃん】",
  "lead": "ウェザーニュースのキャスター戸北美月さんのスレから、貼られた画像と反応をまとめました。",
  "threadUrl": "https://medaka.5ch.io/test/read.cgi/ana/1741180116/",
@@ -220,5 +220,19 @@
    "text": "https://youtube.com/shorts/NU0pDyvqOjQ?si=vI2AD_NXfm9b0eAB\nお疲れ様",
    "style": "bold"
   }
- ]
+ ],
+ "approvedImages": [
+  "https://i.imgur.com/p6RJeIh.png",
+  "https://i.imgur.com/ewxSjYF.jpeg",
+  "https://i.imgur.com/OmS1Utl.jpeg",
+  "https://i.imgur.com/ghe1bIH.png",
+  "https://i.imgur.com/bDl0wYb.jpeg",
+  "https://i.imgur.com/EtqQOr5.jpeg",
+  "https://i.imgur.com/LaRHRHn.jpeg",
+  "https://f005.backblazeb2.com/file/boxpush/20260323b.png"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/EU8NZaT.jpg"
+ ],
+ "thumb": "https://i.imgur.com/bDl0wYb.jpeg"
 }
