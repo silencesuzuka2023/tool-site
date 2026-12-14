@@ -4,17 +4,17 @@
  "bbs": "news4vip",
  "title": "VIPでウマ娘",
  "res": 251,
- "ageHours": 14.2,
- "ikioi": 423,
+ "ageHours": 14.3,
+ "ikioi": 422,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797157225/",
  "cat": "game",
  "board": "ニュー速VIP",
- "growth": 8,
+ "growth": 0,
  "trend": null,
  "periodic": false,
  "score": 2,
  "images": 29,
- "fetchedAt": "2026-12-14T00:35:04.332Z",
+ "fetchedAt": "2026-12-14T00:38:39.096Z",
  "posts": [
   {
    "no": 1,
@@ -1772,6 +1772,13 @@
    "date": "2026/12/14(月) 09:20:31.208",
    "id": "Z9cCmbO70",
    "text": "ゲーム内部に何か問題起きて周りがヤバいヤバいって騒いでも精々2～3日で復旧してた例しか見たことなかったから半月も待たされるとかよっぽどなんだなって"
+  },
+  {
+   "no": 252,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 09:38:34.319",
+   "id": "xiJs9Bbj0",
+   "text": "SE的にいうとあの仕事2週間でやるのも無茶"
   }
  ]
 }

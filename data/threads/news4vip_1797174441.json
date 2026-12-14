@@ -3,18 +3,18 @@
  "key": "1797174441",
  "bbs": "news4vip",
  "title": "アマゾンは外国の会社だからヨドバシや楽天使いたい...",
- "res": 82,
- "ageHours": 9.4,
- "ikioi": 208,
+ "res": 83,
+ "ageHours": 9.5,
+ "ikioi": 209,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797174441/",
  "cat": "baseball",
  "board": "ニュー速VIP",
- "growth": 0,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "score": 0,
  "images": 0,
- "fetchedAt": "2026-12-14T00:35:33.252Z",
+ "fetchedAt": "2026-12-14T00:39:08.741Z",
  "posts": [
   {
    "no": 1,
@@ -589,6 +589,13 @@
    "date": "2026/12/14(月) 08:32:47.066",
    "id": "jQF2+S6r0",
    "text": "日本の経済を回すー（笑）"
+  },
+  {
+   "no": 83,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 09:38:03.620",
+   "id": "ZQL/vDo40",
+   "text": "楽天は探しづらい見づらい\nヨドは最近botチェックが多い"
   }
  ]
 }
