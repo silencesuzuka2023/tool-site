@@ -789,80 +789,90 @@
 "name": "宮下遥",
 "images": 16,
 "last": "2026/11/07",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "画像レスが8件で10枚未満"
 },
 {
 "id": "athletics_1710545792",
 "name": "第一生命陸上部",
 "images": 14,
 "last": "2026/12/07",
-"status": "todo",
-"cat": "athlete"
+"status": "skip",
+"cat": "athlete",
+"reason": "画像レスが4件で10枚未満"
 },
 {
 "id": "ana_1771402229",
 "name": "久慈暁子",
 "images": 226,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "画像レスが3件で10枚未満"
 },
 {
 "id": "ana_1717078628",
 "name": "渡辺真理",
 "images": 414,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "反応が性的な書き込みと自宅周辺の話が中心"
 },
 {
 "id": "ana_1767832140",
 "name": "田辺真南葉",
 "images": 16,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "画像レスが6件で10枚未満"
 },
 {
 "id": "ana_1758879454",
 "name": "安藤咲良",
 "images": 20,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "画像レスが3件で10枚未満"
 },
 {
 "id": "ana_1791798986",
 "name": "高橋優菜",
 "images": 388,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-takahashi-yuna"
 },
 {
 "id": "ana_1786003632",
 "name": "中川安奈",
 "images": 80,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "露出の話題と真偽不明の画像が中心で、使える画像10枚未満の見込み"
 },
 {
 "id": "ana_1792330391",
 "name": "齋藤陽",
 "images": 84,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-saito-hinata"
 },
 {
 "id": "ana_1789900259",
 "name": "皆藤愛子",
 "images": 420,
 "last": "2026/12/14",
-"status": "todo",
-"cat": "ana"
+"status": "skip",
+"cat": "ana",
+"reason": "性的な書き込み・成人向け作品の画像・AI画像が中心"
 },
 {
 "id": "ana_1791590031",
