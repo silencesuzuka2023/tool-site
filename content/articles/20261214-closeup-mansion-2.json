@@ -3235,14 +3235,6 @@
    "text": "ペアローン\n離婚してアローン"
   },
   {
-   "no": 551,
-   "name": "公共放送名無しさん",
-   "date": "2026/12/14(月) 19:50:18.18",
-   "id": "cKR6MjY8",
-   "text": "すげぇ\nhttps://i.imgur.com/ivDM9Kk.png",
-   "style": "bold"
-  },
-  {
    "no": 552,
    "name": "公共放送名無しさん",
    "date": "2026/12/14(月) 19:50:18.32",
@@ -6812,5 +6804,15 @@
    "id": "5qJpRoeH",
    "text": "7000万ローン先月完済したわい高みの見物"
   }
- ]
+ ],
+ "approvedImages": [
+  "https://imgur.com/KNigVp0.png",
+  "https://imgur.com/POpU5VQ.png",
+  "https://imgur.com/p7tlwBN.png",
+  "https://imgur.com/DsGGjFA.png"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/ivDM9Kk.png"
+ ],
+ "thumb": "https://imgur.com/KNigVp0.png"
 }
