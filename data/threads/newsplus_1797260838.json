@@ -3,19 +3,19 @@
  "key": "1797260838",
  "bbs": "newsplus",
  "title": "国際サイバー攻撃集団「AKIRA」壊滅へ　日欧警察タッグ、作戦名は「ディストピア」  [少考さん★]",
- "res": 94,
+ "res": 96,
  "ageHours": 1.5,
- "ikioi": 1545,
+ "ikioi": 1513,
  "url": "https://asahi.5ch.io/test/read.cgi/newsplus/1797260838/",
  "cat": "news",
  "board": "ニュース",
- "growth": 29,
+ "growth": 8,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 4,
  "images": 1,
- "fetchedAt": "2026-12-14T16:38:13.315Z",
+ "fetchedAt": "2026-12-14T16:41:51.848Z",
  "posts": [
   {
    "no": 1,
@@ -688,6 +688,13 @@
    "date": "2026/12/15(火) 01:36:51.17",
    "id": "vtRf0igl0",
    "text": "???「おめェもボスになったんだろぉ？ この瓦礫の山でよぉ」"
+  },
+  {
+   "no": 97,
+   "name": "名無しどんぶらこ",
+   "date": "2026/12/15(火) 01:40:23.28",
+   "id": "m4hap0x20",
+   "text": "酸で汚れを落とせよサンポール野郎ぉぉ"
   }
  ]
 }

@@ -10,14 +10,14 @@
  "cat": "anime",
  "board": "芸スポ速報+",
  "autoCat": true,
- "growth": 4,
+ "growth": 0,
  "trend": null,
  "periodic": false,
  "must": null,
  "kyokyo": true,
  "score": 3,
  "images": 3,
- "fetchedAt": "2026-12-14T16:36:17.400Z",
+ "fetchedAt": "2026-12-14T16:40:06.797Z",
  "posts": [
   {
    "no": 1,
