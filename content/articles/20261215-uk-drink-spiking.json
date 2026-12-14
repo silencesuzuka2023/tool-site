@@ -19,8 +19,11 @@
  "board": "ニュース",
  "ikioi": 1112,
  "res": 293,
- "publishedAt": "2026-12-14T20:43:56+00:00",
- "approvedImages": [],
+ "publishedAt": "2026-12-15T05:48:05+09:00",
+ "approvedImages": [
+  "https://i.imgur.com/KnNaeaR.jpeg",
+  "https://i.imgur.com/ExFEx9j.jpeg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -1715,5 +1718,6 @@
    "在日英国大使館は公式Xで",
    "英国人の被害者の多くは歌舞伎町で狙われた"
   ]
- }
+ },
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00010004-newsweek-000-2-view.jpg"
 }

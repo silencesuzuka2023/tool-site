@@ -24,8 +24,10 @@
  "board": "ニュース",
  "ikioi": 705,
  "res": 132,
- "publishedAt": "2026-12-14T20:43:56+00:00",
- "approvedImages": [],
+ "publishedAt": "2026-12-15T05:48:05+09:00",
+ "approvedImages": [
+  "https://i.imgur.com/je8z5Zc.jpeg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -798,5 +800,6 @@
   "bold": [
    "インドのナグマ・モハメド・マリック駐日大使"
   ]
- }
+ },
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000170-san-000-1-view.jpg"
 }
