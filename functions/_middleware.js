@@ -1,10 +1,21 @@
 // 旧ドメイン（副業税金ラボ）で来た人と検索エンジンを、本番 reco-soku.com へ恒久的に移す（301）
 // Googleに「サイトの引っ越し」と伝わり、検索結果も reco-soku.com に置き換わっていく
+// あわせて、運営者が /admin/ で変えた題名をページの中で差し替える（lib/titles.js）
+import { overrides, apply } from '../lib/titles.js';
 const OLD = new Set(['fukugyo-zeikin-lab.com', 'www.fukugyo-zeikin-lab.com', 'www.reco-soku.com']);
-export async function onRequest({ request, next }) {
+export async function onRequest({ request, next, env }) {
   const url = new URL(request.url);
   if (OLD.has(url.hostname)) {
     return Response.redirect('https://reco-soku.com' + url.pathname + url.search, 301);
   }
-  return next();
+  const res = await next();
+  if (url.pathname.startsWith('/api/') || url.pathname.startsWith('/admin')) return res;
+  const ct = res.headers.get('content-type') || '';
+  if (!/text\/html|xml|application\/json/.test(ct)) return res;
+  let list = [];
+  try { list = await overrides(env); } catch { return res; }
+  if (!list.length) return res;
+  const body = apply(await res.text(), list);
+  const h = new Headers(res.headers); h.delete('content-length'); h.delete('etag');
+  return new Response(body, { status: res.status, headers: h });
 }
