@@ -3,19 +3,19 @@
  "key": "1797236921",
  "bbs": "livebase",
  "title": "巨専】",
- "res": 105,
- "ageHours": 4.9,
- "ikioi": 519,
+ "res": 107,
+ "ageHours": 5.1,
+ "ikioi": 504,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1797236921/",
  "cat": "baseball",
  "board": "野球",
- "growth": 4,
+ "growth": 8,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 3,
  "images": 0,
- "fetchedAt": "2026-12-14T13:21:37.261Z",
+ "fetchedAt": "2026-12-14T13:36:30.730Z",
  "posts": [
   {
    "no": 1,
@@ -758,6 +758,13 @@
    "date": "2026/12/14(月) 22:20:23.05",
    "id": "YUzgDHVy0",
    "text": "織田が松坂大輔みたいな三年成績残したら、即メジャーで普通にOK\n松坂大輔の成績はバケモンw"
+  },
+  {
+   "no": 107,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/14(月) 22:28:38.50",
+   "id": "0co0P9ww0",
+   "text": ">>106\nさすがに一年目からは無理　身体が出来てない"
   }
  ]
 }

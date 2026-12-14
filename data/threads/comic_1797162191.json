@@ -3,19 +3,19 @@
  "key": "1797162191",
  "bbs": "comic",
  "title": "【南勝久】ザ・ファブル The Third Secret【ファブル3】65",
- "res": 481,
- "ageHours": 25.6,
- "ikioi": 451,
+ "res": 482,
+ "ageHours": 25.9,
+ "ikioi": 447,
  "url": "https://fate.5ch.io/test/read.cgi/comic/1797162191/",
  "cat": "anime",
  "board": "漫画",
- "growth": 8,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 2,
  "images": 8,
- "fetchedAt": "2026-12-14T13:21:09.803Z",
+ "fetchedAt": "2026-12-14T13:36:01.505Z",
  "posts": [
   {
    "no": 1,
@@ -3383,6 +3383,13 @@
    "date": "2026/12/14(月) 22:19:05.57",
    "id": "ygUdPaCx0",
    "text": "ヨウコがタコと遊んでる間にファブル側全滅したら悲しすぎる"
+  },
+  {
+   "no": 482,
+   "name": "名無しんぼ＠お腹いっぱい",
+   "date": "2026/12/14(月) 22:34:08.00",
+   "id": "CHs96Pkd0",
+   "text": "ギュー特戦隊"
   }
  ]
 }

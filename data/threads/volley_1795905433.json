@@ -3,8 +3,8 @@
  "key": "1795905433",
  "bbs": "volley",
  "title": "東レアローズ滋賀 184",
- "res": 437,
- "ageHours": 372.8,
+ "res": 438,
+ "ageHours": 375,
  "ikioi": 28,
  "url": "https://mao.5ch.io/test/read.cgi/volley/1795905433/",
  "cat": "athlete",
@@ -12,9 +12,10 @@
  "growth": 4,
  "trend": null,
  "periodic": true,
+ "must": null,
  "score": 0,
- "images": 12,
- "fetchedAt": "2026-12-14T11:30:44.441Z",
+ "images": 13,
+ "fetchedAt": "2026-12-14T13:37:31.731Z",
  "posts": [
   {
    "no": 1,
@@ -3074,6 +3075,13 @@
    "date": "2026/12/14(月) 20:26:01.31",
    "id": "++6DL27zH",
    "text": "世界を目指せ松岡May！"
+  },
+  {
+   "no": 438,
+   "name": "名無し＠チャチャチャ",
+   "date": "2026/12/14(月) 22:23:10.19",
+   "id": "AgwavTE/0",
+   "text": ">>437\nhttps://gzo.ai/i/3bQ8kor.jpg"
   }
  ]
 }

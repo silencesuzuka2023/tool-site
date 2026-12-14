@@ -3,20 +3,20 @@
  "key": "1796975922",
  "bbs": "news4vip",
  "title": "VIPでモンハンワイルズアセンダンスOBT",
- "res": 295,
- "ageHours": 77.4,
+ "res": 297,
+ "ageHours": 77.6,
  "ikioi": 92,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1796975922/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 4,
+ "growth": 8,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 2,
- "fetchedAt": "2026-12-14T13:21:23.591Z",
+ "fetchedAt": "2026-12-14T13:36:16.268Z",
  "posts": [
   {
    "no": 1,
@@ -2089,6 +2089,13 @@
    "date": "2026/12/14(月) 22:20:37.965",
    "id": "5iika2jE0",
    "text": "風圧耐性無しでクシャとか絶対やりたくねぇ"
+  },
+  {
+   "no": 297,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 22:22:44.829",
+   "id": "CKCRmoLq0",
+   "text": "閃光耐性つけるのやめてね"
   }
  ]
 }
