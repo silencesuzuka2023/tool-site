@@ -1,0 +1,42 @@
+# 運営者が記事の題名だけをかんたんに変えるためのボタン（2026-12-15）
+# GitHub の Actions →「題名を変える」→ Run workflow で、記事のURLと新しい題名を入れて実行
+name: 題名を変える
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: 記事のURL（例 https://reco-soku.com/a/20261214-iori-moe/ ）
+        required: true
+      title:
+        description: 新しい題名
+        required: true
+permissions:
+  contents: write
+jobs:
+  retitle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: 題名を書き換える
+        env:
+          URL_IN: ${{ inputs.url }}
+          TITLE_IN: ${{ inputs.title }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, sys
+          u = os.environ['URL_IN'].strip(); t = os.environ['TITLE_IN'].strip()
+          m = re.search(r'/a/([a-z0-9-]+)', u) or re.fullmatch(r'([a-z0-9-]+)', u)
+          if not m or not t: sys.exit('URL か題名が読めませんでした')
+          p = f'content/articles/{m.group(1)}.json'
+          if not os.path.exists(p): sys.exit(f'記事が見つかりません: {m.group(1)}')
+          a = json.load(open(p, encoding='utf-8')); old = a['title']; a['title'] = t
+          json.dump(a, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+          print('前:', old); print('後:', t)
+          PY
+      - name: 保存して公開
+        run: |
+          git config user.name "silencesuzuka2023"; git config user.email "silencesuzuka2023@users.noreply.github.com"
+          git commit -am "題名を変更（運営者）" || exit 0
+          for i in 1 2 3 4 5; do git push origin HEAD:main && break; sleep 5; git pull --rebase origin main; done
