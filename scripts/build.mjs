@@ -288,6 +288,22 @@ await fs.writeFile(path.join(OUT, 'rss-gallery.xml'), rssOf(arts.filter((a) => G
 await fs.writeFile(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['/', ...CATS.map((c) => `/c/${c.id}/`), ...TAGS.filter((t) => tagCount(t) >= TAG_MIN).map(tagUrl), ...arts.map((a) => `/a/${a.slug}/`)].map((u) => `<url><loc>${SITE.url}${u}</loc></url>`).join('')}</urlset>`);
 console.log(`built ${arts.length} articles (${threads.length} threads)`);
 
+
+// 題名の管理画面（/admin/）用：女性の画像が載っている記事の印（2026-12-15 運営者の指示「女の画像が2次元3次元問わず載ってたら全部ほしい」）
+{
+  const fan = JSON.parse(await fs.readFile('config/fanservice.json', 'utf8'));
+  const FAN = new RegExp((fan.keywords || []).map((k) => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') || '$^');
+  const WOMAN_CAT = new Set(['ana', 'idol', 'athlete', 'seiyu']);
+  const flags = {};
+  for (const a of arts) {
+    const n = (a.approvedImages || []).length; if (!n) continue;
+    const two = ['anime', 'game'].includes(a.cat) && FAN.test((a.title || '') + (a.threadTitle || ''));
+    if (WOMAN_CAT.has(a.cat) || two) flags[a.slug] = { n, th: a.thumb || (a.approvedImages[0] || ''), d2: two ? 1 : 0 };
+  }
+  await fs.mkdir(path.join(OUT, 'admin'), { recursive: true });
+  await fs.writeFile(path.join(OUT, 'admin', 'flags.json'), JSON.stringify(flags));
+}
+
 // ads.txt（広告ネットワークの指定行）
 // 忍者AdMax の管理画面「ads.txtを取得」の内容そのまま（2026-12-14 設置。AdMax 側で更新されたら貼り直す）
 await fs.copyFile('config/ads.txt', path.join(OUT, 'ads.txt'));

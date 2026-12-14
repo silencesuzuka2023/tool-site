@@ -4,6 +4,7 @@
 body{margin:0;font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:#F1F3F5;color:#212529}
 header{position:sticky;top:0;background:#16C21C;color:#fff;padding:10px 14px;display:flex;gap:8px;align-items:center;z-index:2}
 header b{font-size:1.05rem;flex:none}header input{flex:1;min-width:0;padding:8px 10px;border:0;border-radius:8px;font-size:.95rem}
+#tg{background:#fff;padding:8px 14px;font-size:.92rem;position:sticky;top:52px;z-index:1;border-bottom:1px solid #DEE2E6}#tg input{transform:scale(1.3);margin-right:6px}.r img{width:56px;height:56px;object-fit:cover;border-radius:6px;float:right;margin-left:8px}
 main{padding:8px;max-width:760px;margin:0 auto}#msg{padding:8px 4px;font-size:.85rem;color:#495057}
 .r{background:#fff;border-radius:10px;padding:10px;margin:8px 0}.r small{display:block;color:#868E96;font-size:.72rem;margin-bottom:4px}
 .r textarea{width:100%;box-sizing:border-box;font-size:1rem;line-height:1.45;padding:8px;border:1px solid #CED4DA;border-radius:8px;resize:vertical;min-height:64px;font-family:inherit}
@@ -11,10 +12,11 @@ main{padding:8px;max-width:760px;margin:0 auto}#msg{padding:8px 4px;font-size:.8
 .r button:disabled{background:#ADB5BD}.r .st{font-size:.8rem;color:#2B8A3E}.r a{font-size:.78rem;color:#1C7ED6;margin-left:auto}.r.ch{outline:2px solid #FAB005}
 #login{background:#fff;border-radius:10px;padding:16px;margin:16px 0}#login input{width:100%;box-sizing:border-box;padding:10px;font-size:1rem;border:1px solid #CED4DA;border-radius:8px;margin:8px 0}#login button{width:100%;padding:11px;background:#16C21C;color:#fff;border:0;border-radius:8px;font-weight:700;font-size:1rem}
 </style></head><body>
-<header><b>題名の管理</b><input id="q" placeholder="記事をしぼりこむ"></header>
+<header><b>題名の管理</b><input id="q" placeholder="記事をしぼりこむ"></header><div id="tg"><label><input type="checkbox" id="w"> 女性の画像がある記事だけ</label></div>
 <main><div id="login" hidden><b>合言葉を入れてください</b><input id="key" type="password" autocomplete="current-password"><button id="go">はじめる</button></div><div id="msg"></div><div id="list"></div></main>
 <script>
-var K = '', ART = [], OV = {};
+var K = '', ART = [], OV = {}, FL = {};
+try { $w0 = localStorage.getItem('reco-admin-w') === '1'; } catch (e) {}
 try { K = localStorage.getItem('reco-admin') || ''; } catch (e) {}
 var $ = function (s) { return document.querySelector(s); };
 function api(m, body) { return fetch('/api/admin/titles', { method: m, headers: { 'x-admin-key': encodeURIComponent(K), 'content-type': 'application/json' }, body: body ? JSON.stringify(body) : undefined, cache: 'no-store' }); }
@@ -24,16 +26,16 @@ function start() {
     $('#login').hidden = true; try { localStorage.setItem('reco-admin', K); } catch (e) {}
     ov.forEach(function (o) { OV[o.slug] = o; });
     return fetch('/search/meta.json', { cache: 'no-store' }).then(function (r) { return r.json(); });
-  }).then(function (m) { ART = m.a; draw(); }).catch(function (e) { if (e !== 0) $('#msg').textContent = '読み込みに失敗しました（' + e + '）'; });
+  }).then(function (m) { ART = m.a; return fetch('/admin/flags.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }); }).then(function (f) { FL = f || {}; draw(); }).catch(function (e) { if (e !== 0) $('#msg').textContent = '読み込みに失敗しました（' + e + '）'; });
 }
 function cur(a) { return OV[a.s] ? OV[a.s].new : a.t; }
 function draw() {
   var q = $('#q').value.trim(), n = 0, L = $('#list'); L.innerHTML = '';
   ART.forEach(function (a) {
-    var t = cur(a); if (q && (t + a.t + a.c + (a.g || '')).indexOf(q) < 0) return; if (++n > 200) return;
+    if ($('#w').checked && !FL[a.s]) return; var t = cur(a); if (q && (t + a.t + a.c + (a.g || '')).indexOf(q) < 0) return; if (++n > 200) return;
     var d = document.createElement('div'); d.className = 'r';
     d.innerHTML = '<small></small><textarea rows="2"></textarea><div class="bar"><button>保存</button><span class="st"></span><a target="_blank">記事を見る</a></div>';
-    d.querySelector('small').textContent = a.d + '　' + a.c; var ta = d.querySelector('textarea'); ta.value = t;
+    d.querySelector('small').textContent = a.d + '　' + a.c + (FL[a.s] ? '　画像' + FL[a.s].n + '枚' + (FL[a.s].d2 ? '（2次元）' : '') : ''); if (FL[a.s] && FL[a.s].th) { var im = document.createElement('img'); im.loading = 'lazy'; im.referrerPolicy = 'no-referrer'; im.src = FL[a.s].th; d.insertBefore(im, d.firstChild); } var ta = d.querySelector('textarea'); ta.value = t;
     d.querySelector('a').href = '/a/' + a.s + '/';
     ta.addEventListener('input', function () { d.classList.toggle('ch', ta.value !== cur(a)); d.querySelector('.st').textContent = ''; });
     d.querySelector('button').addEventListener('click', function () {
@@ -48,6 +50,7 @@ function draw() {
   $('#msg').textContent = n + '件' + (n > 200 ? '（上から200件。しぼりこむと探せます）' : '');
 }
 $('#q').addEventListener('input', draw);
+$('#w').checked = !!window.$w0; $('#w').addEventListener('change', function () { try { localStorage.setItem('reco-admin-w', this.checked ? '1' : '0'); } catch (e) {} draw(); });
 $('#go').addEventListener('click', function () { K = $('#key').value; start(); });
 $('#key').addEventListener('keydown', function (e) { if (e.key === 'Enter') { K = $('#key').value; start(); } });
 start();
