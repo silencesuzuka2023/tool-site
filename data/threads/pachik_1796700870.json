@@ -3,18 +3,18 @@
  "key": "1796700870",
  "bbs": "pachik",
  "title": "海物語シリーズ",
- "res": 261,
- "ageHours": 147.6,
+ "res": 262,
+ "ageHours": 148,
  "ikioi": 42,
  "url": "https://medaka.5ch.io/test/read.cgi/pachik/1796700870/",
  "cat": "slot",
  "board": "パチンコ機種",
- "growth": 0,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "score": 0,
  "images": 1,
- "fetchedAt": "2026-12-14T07:08:54.482Z",
+ "fetchedAt": "2026-12-14T07:35:33.968Z",
  "posts": [
   {
    "no": 1,
@@ -1842,6 +1842,13 @@
    "date": "2026/12/14(月) 15:30:21.88",
    "id": "rBJq9Ywc0",
    "text": "ウリンキチ毎日地中海2打ってんのか？"
+  },
+  {
+   "no": 262,
+   "name": "名無しさん＠ドル箱いっぱい",
+   "date": "2026/12/14(月) 16:23:17.67",
+   "id": "KiJkA7GP0",
+   "text": "新台で入った大海5SP\n5kで14回転\nガイジが店長するとこうなるのかよ"
   }
  ]
 }

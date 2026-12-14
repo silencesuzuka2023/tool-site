@@ -3,18 +3,18 @@
  "key": "1796817381",
  "bbs": "livebase",
  "title": "西武線",
- "res": 778,
- "ageHours": 115.2,
+ "res": 780,
+ "ageHours": 115.6,
  "ikioi": 162,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1796817381/",
  "cat": "baseball",
  "board": "野球",
- "growth": 6,
+ "growth": 5,
  "trend": null,
  "periodic": false,
  "score": 0,
  "images": 14,
- "fetchedAt": "2026-12-14T07:09:11.297Z",
+ "fetchedAt": "2026-12-14T07:35:52.467Z",
  "posts": [
   {
    "no": 1,
@@ -5461,6 +5461,20 @@
    "date": "2026/12/14(月) 16:04:37.20",
    "id": "j7wN/cA00",
    "text": "山村は普通に活躍してもおかしくない"
+  },
+  {
+   "no": 779,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/14(月) 16:10:26.98",
+   "id": "zG3TSiyF0",
+   "text": "チーム馴染むのは元山が何とかしてくれるだろ\n森下と夜六本木するくらい大活躍してくれ"
+  },
+  {
+   "no": 780,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/14(月) 16:32:22.79",
+   "id": "n51H18L90",
+   "text": ">>779\nんっ？\n北新地じゃないのか？\nITOGAWAはスルーか？"
   }
  ]
 }
