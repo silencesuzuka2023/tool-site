@@ -124,7 +124,19 @@ for (const a of arts) {
   const c = cat(a.cat);
   const head = `<div class="art-head"><p class="art-meta">${chip(c)}<time>${jst(a.publishedAt)}</time></p><h1>${esc(a.title)}</h1>${tagLinks(a)}<p class="pr-note">※当サイトはアフィリエイト広告を利用しています</p></div>`;
   let main;
-  if (a.type === 'thread') {
+  if (a.type === 'live') {
+    // アニメ実況まとめ：放送の流れどおりの「場面」（画像1枚＋反応最大5件）、頭に盛り上がりグラフ
+    const REJ = new Set(a.rejectedImages || []); const W = '日月火水木金土';
+    const hm = (t) => { const d = new Date(t + 9 * 3600e3); return `${String(d.getUTCHours()).padStart(2, '0')}:${String(d.getUTCMinutes()).padStart(2, '0')}`; };
+    const okP = (p) => !p || ![...REJ].some((u) => p.text.includes(u));
+    const scenes = a.scenes.filter((s) => okP(s.head)).map((s) => ({ ...s, posts: s.posts.filter(okP) }));
+    const max = Math.max(1, ...a.heat); const first = {}; scenes.forEach((s, i) => { const b = Math.floor((s.at - a.start) / 300000); if (first[b] === undefined) first[b] = i; });
+    const chart = `<div class="lv-heat"><p class="lv-heat-t">実況の盛り上がり（5分ごと）</p><div class="lv-bars">${a.heat.map((n, i) => `<a class="lv-bar" ${first[i] !== undefined ? `href="#m${first[i]}"` : ''} title="${i * 5}〜${i * 5 + 5}分 ${n}レス"><i style="height:${Math.round(n / max * 100)}%"></i><span>${i % 2 === 0 ? i * 5 + '分' : ''}</span></a>`).join('')}</div></div>`;
+    const line = (p, cls) => `<div class="lv-r ${cls}"><div class="lv-b${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div><span class="lv-t">${esc((p.date.match(/\d{2}:\d{2}:\d{2}/) || [''])[0])}</span></div>`;
+    const body = scenes.map((s, i) => `<section class="lv-scene" id="m${i}"><p class="lv-at">${hm(s.at)}</p>${s.head ? line(s.head, 'lv-head') : ''}${s.posts.map((p) => line(p, '')).join('')}</section>`).join('');
+    const srcs = `<p class="src">引用元：${(a.parts || [{ url: a.threadUrl, title: a.threadTitle }]).map((x) => `<a href="${x.url}" target="_blank">${esc(x.title)}</a>`).join('、')}（5ちゃんねる ${esc(a.board)}板）</p>`;
+    main = `${head}${srcs}${ad('5ch-required')}${chart}<div class="lv">${body}</div>${srcs}${ad('article-bottom')}${shopBox(a)}${commentBox(a)}${/twitter-tweet/.test(body) ? '<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>' : ''}`;
+  } else if (a.type === 'thread') {
     const news = a.newsUrl && !a.source ? `<p class="src">元記事：<a href="${a.newsUrl}" target="_blank" rel="noopener">${esc(a.newsUrl.replace(/^https?:\/\//, '').slice(0, 40))}…</a></p>` : '';
     const src = `<p class="src">引用元：<a href="${a.threadUrl}" target="_blank">${esc(a.threadTitle || a.title)}</a>（5ちゃんねる ${esc(a.board)}板）</p>`;
     const REJECTED = new Set(a.rejectedImages || []);
@@ -184,7 +196,7 @@ for (const t of TAGS) {
   const meta = arts.map((a) => ({ s: a.slug, t: a.title, c: cat(a.cat).label, k: cat(a.cat).color, d: jst(a.publishedAt), g: (a.tags || []).join(' ') }));
   const shards = []; let cur = [], size = 0;
   for (const a of arts) {
-    const posts = (a.posts || []).map((p) => [p.no, strip(p.text)]).filter((x) => x[1]);
+    const posts = (a.posts || (a.scenes || []).flatMap((sc) => [sc.head, ...sc.posts].filter(Boolean))).map((p) => [p.no, strip(p.text)]).filter((x) => x[1]);
     if (a.source?.text) posts.unshift([1, strip(a.source.title + ' ' + a.source.text)]);
     const item = [a.slug, posts]; const n = JSON.stringify(item).length;
     if (size + n > 1200000 && cur.length) { shards.push(cur); cur = []; size = 0; }
