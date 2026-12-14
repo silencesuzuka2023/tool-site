@@ -3,20 +3,20 @@
  "key": "1797271729",
  "bbs": "news4vip",
  "title": "悲報、ワイこんな時間に辛ラーメンが食べたくなる",
- "res": 172,
- "ageHours": 2.8,
- "ikioi": 1494,
+ "res": 175,
+ "ageHours": 3.4,
+ "ikioi": 1225,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797271729/",
  "cat": "other",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 0,
+ "growth": 7,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 4,
  "images": 1,
- "fetchedAt": "2026-12-14T20:57:45.435Z",
+ "fetchedAt": "2026-12-14T21:37:53.066Z",
  "posts": [
   {
    "no": 1,
@@ -1221,6 +1221,27 @@
    "date": "2026/12/15(火) 05:37:31.159",
    "id": "rDErzDUz0",
    "text": ">>171\nそれはそれは"
+  },
+  {
+   "no": 173,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 06:17:08.815",
+   "id": "bpdPUX0h0",
+   "text": "誰もいなくなってて草"
+  },
+  {
+   "no": 174,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 06:17:25.037",
+   "id": "bpdPUX0h0",
+   "text": "早朝はこんなもんか"
+  },
+  {
+   "no": 175,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 06:19:16.827",
+   "id": "ps8YJFrb0",
+   "text": "いるよ"
   }
  ]
 }

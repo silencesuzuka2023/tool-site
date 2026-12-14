@@ -3,9 +3,9 @@
  "key": "1797157225",
  "bbs": "news4vip",
  "title": "VIPでウマ娘",
- "res": 905,
- "ageHours": 34.8,
- "ikioi": 624,
+ "res": 907,
+ "ageHours": 35.2,
+ "ikioi": 618,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797157225/",
  "cat": "game",
  "board": "ニュー速VIP",
@@ -17,7 +17,7 @@
  "fanservice": true,
  "score": 5,
  "images": 93,
- "fetchedAt": "2026-12-14T21:09:21.110Z",
+ "fetchedAt": "2026-12-14T21:36:06.231Z",
  "posts": [
   {
    "no": 1,
@@ -6353,6 +6353,20 @@
    "date": "2026/12/15(火) 05:56:30.304",
    "id": "462GIH8K0",
    "text": "哩～"
+  },
+  {
+   "no": 906,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 06:18:33.948",
+   "id": "69VCWpyd0",
+   "text": "マヤさん起きろ"
+  },
+  {
+   "no": 907,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 06:20:52.265",
+   "id": "+iRJTQvb0",
+   "text": "はいマヤさん起きました"
   }
  ]
 }

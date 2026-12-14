@@ -3,20 +3,20 @@
  "key": "1796825213",
  "bbs": "gamesm",
  "title": "ウマ娘プリティーダービー無課金・微課金スレpart194",
- "res": 733,
- "ageHours": 127,
- "ikioi": 139,
+ "res": 734,
+ "ageHours": 127.5,
+ "ikioi": 138,
  "url": "https://krsw.5ch.io/test/read.cgi/gamesm/1796825213/",
  "cat": "game",
  "board": "スマホゲーム",
- "growth": 4,
+ "growth": 2,
  "trend": null,
  "periodic": true,
  "must": null,
  "fanservice": true,
  "score": 3,
  "images": 5,
- "fetchedAt": "2026-12-14T21:09:28.216Z",
+ "fetchedAt": "2026-12-14T21:36:16.380Z",
  "posts": [
   {
    "no": 1,
@@ -5148,6 +5148,13 @@
    "date": "2026/12/15(火) 05:56:08.75",
    "id": "k06mGKW00",
    "text": "鯖移転してもDBとかは使えるんかね"
+  },
+  {
+   "no": 734,
+   "name": "名無しですよ、名無し！",
+   "date": "2026/12/15(火) 06:32:08.46",
+   "id": "WUeevRUh0",
+   "text": "余裕でしょ"
   }
  ]
 }
