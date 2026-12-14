@@ -888,32 +888,36 @@
 "name": "笠井美穂",
 "images": 1308,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-kasai-miho"
 },
 {
 "id": "ana_1781434956",
 "name": "黒田みゆ",
 "images": 805,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-kuroda-miyu"
 },
 {
 "id": "ana_1791684993",
 "name": "出水麻衣",
 "images": 210,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-izumi-mai"
 },
 {
 "id": "ana_1782128364",
 "name": "林佑香",
 "images": 859,
 "last": "2026/12/13",
-"status": "todo",
-"cat": "ana"
+"status": "done",
+"cat": "ana",
+"slug": "20261214-hayashi-yuka"
 },
 {
 "id": "ana_1788764270",
