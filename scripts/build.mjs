@@ -13,6 +13,9 @@ const cat = (id) => CATS.find((c) => c.id === id);
 let APPROVED = new Set();
 // 5ch では「ttps://」と h を抜いて貼る人が多いので、h を補って扱う
 const fixUrl = (u) => (u.startsWith('ttp') ? 'h' + u : u);
+// 動画（2026-12-14 運営者の指示：キニ速のように記事内で再生）。画像と同じく確認済み（approvedImages）のものだけプレーヤーにする
+const IS_VID = /\.mp4(\?.*)?$/i;
+const YT = (u) => (u.match(/^https:\/\/(?:www\.|m\.)?(?:youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|live\/)|youtu\.be\/)([\w-]{11})/) || [])[1];
 const IS_IMG = /\.(jpe?g|png|gif|webp)(:(orig|large|medium|small))?(\?.*)?$/i;
 // 画像は自前の保存先（R2、config/site.json の imgBase）から出す。まだ保存されていない・読めないときは元のURL、それもだめなら隠す
 const imgUrl = (u) => { if (!SITE.imgBase) return u; const ext = (u.match(/\.(jpe?g|png|gif|webp)/i) || ['.jpg'])[0].toLowerCase(); return `${SITE.imgBase}/${createHash('sha1').update(u).digest('hex')}${ext}`; };
@@ -20,6 +23,8 @@ const IMG_ERR = `onerror="if(this.dataset.o&&this.src!==this.dataset.o){this.src
 const linkify = (s) => esc(s)
   .replace(/h?ttps?:\/\/(?:(?!h?ttps?:\/\/)[^\s<])+/g, (raw) => { const u = fixUrl(raw); return IS_IMG.test(u) && APPROVED.has(u)
     ? `<a class="img" href="${imgUrl(u)}" target="_blank" rel="noopener ugc"><img src="${imgUrl(u)}" data-o="${u}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" ${IMG_ERR}></a>`
+    : IS_VID.test(u) && APPROVED.has(u) ? `<span class="vid"><video src="${u}" controls playsinline preload="metadata" referrerpolicy="no-referrer"></video><a class="vid-src" href="${u}" target="_blank" rel="noopener ugc">${raw}</a></span>`
+    : YT(u) ? `<span class="yt"><iframe src="https://www.youtube-nocookie.com/embed/${YT(u)}" title="YouTube" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></span>`
     : IS_IMG.test(u) ? `` : /^https:\/\/(x|twitter)\.com\/[A-Za-z0-9_]+\/status\/\d+/.test(u) ? `<blockquote class="twitter-tweet" data-lang="ja" data-dnt="true"><a href="${u.replace(/\?.*$/, '').replace('://x.com', '://twitter.com')}">${raw}</a></blockquote>` : `<a href="${u}" target="_blank" rel="noopener ugc">${raw}</a>`; })
   .replace(/&gt;&gt;(\d+)/g, '<a class="anc" href="#r$1">&gt;&gt;$1</a>')
   .replace(/\n/g, '<br>');
