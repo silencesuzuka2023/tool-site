@@ -3,19 +3,19 @@
  "key": "1796684564",
  "bbs": "news4vip",
  "title": "VIPで原神 -GENSHIN INPACTO-",
- "res": 595,
- "ageHours": 154.6,
- "ikioi": 92,
+ "res": 600,
+ "ageHours": 155.1,
+ "ikioi": 93,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1796684564/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 4,
+ "growth": 10,
  "trend": null,
  "periodic": false,
  "score": 0,
- "images": 139,
- "fetchedAt": "2026-12-14T09:38:44.109Z",
+ "images": 141,
+ "fetchedAt": "2026-12-14T10:08:50.462Z",
  "posts": [
   {
    "no": 1,
@@ -4181,6 +4181,41 @@
    "date": "2026/12/14(月) 18:37:55.821",
    "id": "HOIst5KO0",
    "text": "パシーフ！"
+  },
+  {
+   "no": 596,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 18:39:40.478",
+   "id": "mCo5G+iw0",
+   "text": "https://i.imgur.com/HiAptOz.jpeg"
+  },
+  {
+   "no": 597,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 18:39:44.168",
+   "id": "dp87LPFn0",
+   "text": "メリュジーヌ♥"
+  },
+  {
+   "no": 598,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 18:42:11.295",
+   "id": "O2PZAgX50",
+   "text": "あちしはぷりゅりゅーね♡"
+  },
+  {
+   "no": 599,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 18:43:51.715",
+   "id": "mCo5G+iw0",
+   "text": "https://i.imgur.com/2tf0L0N.jpeg"
+  },
+  {
+   "no": 600,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 19:03:03.867",
+   "id": "BWAC+2li0",
+   "text": "カチーナちゃん"
   }
  ]
 }
