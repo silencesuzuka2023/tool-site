@@ -3,19 +3,19 @@
  "key": "1797244193",
  "bbs": "livemarket2",
  "title": "【USD/JPY】新ドル円27882【雑談禁コテ禁IP無】",
- "res": 533,
+ "res": 535,
  "ageHours": 7.1,
- "ikioi": 1808,
+ "ikioi": 1798,
  "url": "https://hayabusa9.5ch.io/test/read.cgi/livemarket2/1797244193/",
  "cat": "invest",
  "board": "市況2",
- "growth": 54,
+ "growth": 8,
  "trend": null,
  "periodic": true,
  "must": null,
- "score": 5,
+ "score": 3,
  "images": 5,
- "fetchedAt": "2026-12-14T17:37:18.632Z",
+ "fetchedAt": "2026-12-14T17:41:05.967Z",
  "posts": [
   {
    "no": 1,
@@ -3761,6 +3761,13 @@
    "date": "2026/12/15(火) 02:35:25.26",
    "id": "CjfTNkca0",
    "text": "ショートでは勝てないようになってるな"
+  },
+  {
+   "no": 536,
+   "name": "Trader＠Live!",
+   "date": "2026/12/15(火) 02:39:36.13",
+   "id": "G2AJxff70",
+   "text": ">>534\nんいやいや\n４時間足のチャートでTL使ってエリオットぽくしてって感じの仕上がり\nこのあと調整をどう処理するかが見どころ\nAIでもなんでもぶち抜くようなチャートにしたら今度は相場のほうが動かないのなんか\n今年下半期で証明されてる"
   }
  ]
 }

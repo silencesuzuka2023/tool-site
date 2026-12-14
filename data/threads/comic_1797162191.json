@@ -3,19 +3,19 @@
  "key": "1797162191",
  "bbs": "comic",
  "title": "【南勝久】ザ・ファブル The Third Secret【ファブル3】65",
- "res": 570,
+ "res": 571,
  "ageHours": 29.9,
  "ikioi": 458,
  "url": "https://fate.5ch.io/test/read.cgi/comic/1797162191/",
  "cat": "anime",
  "board": "漫画",
- "growth": 2,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 2,
  "images": 10,
- "fetchedAt": "2026-12-14T17:35:55.221Z",
+ "fetchedAt": "2026-12-14T17:39:40.894Z",
  "posts": [
   {
    "no": 1,
@@ -4006,6 +4006,13 @@
    "date": "2026/12/15(火) 02:14:19.02",
    "id": "rW1EKFmV0",
    "text": "ファブルが序盤に鈴木にやられてた殺し屋レベルになった"
+  },
+  {
+   "no": 571,
+   "name": "名無しんぼ＠お腹いっぱい",
+   "date": "2026/12/15(火) 02:36:49.16",
+   "id": "w0l9DOjt0",
+   "text": ">>568\n運転手の最後のコマ、めちゃ強者感があるから期待してるわ"
   }
  ]
 }

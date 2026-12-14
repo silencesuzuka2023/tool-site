@@ -3,19 +3,19 @@
  "key": "1797253571",
  "bbs": "livemarket2",
  "title": "金・銀⭐︎2742",
- "res": 273,
+ "res": 274,
  "ageHours": 4.5,
- "ikioi": 1465,
+ "ikioi": 1450,
  "url": "https://hayabusa9.5ch.io/test/read.cgi/livemarket2/1797253571/",
  "cat": "invest",
  "board": "市況2",
- "growth": 36,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 4,
  "images": 1,
- "fetchedAt": "2026-12-14T17:37:21.019Z",
+ "fetchedAt": "2026-12-14T17:41:03.529Z",
  "posts": [
   {
    "no": 1,
@@ -1927,6 +1927,13 @@
    "date": "2026/12/15(火) 02:30:57.14",
    "id": "2KsKiUE/0",
    "text": "FXなんて9割運\n頭の良さで勝てるなら高学歴は皆勝てることになるからね"
+  },
+  {
+   "no": 274,
+   "name": "Trader＠Live!",
+   "date": "2026/12/15(火) 02:37:46.27",
+   "id": "oXkpH+BG0",
+   "text": ">>273\n違う。運でないです。理論・・\n高学歴とかはあまり関係なく負けますよ。"
   }
  ]
 }

@@ -10,13 +10,13 @@
  "cat": "idol",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 5,
+ "growth": 0,
  "trend": "誕生日",
  "periodic": false,
  "must": null,
  "score": 5,
  "images": 98,
- "fetchedAt": "2026-12-14T17:37:11.115Z",
+ "fetchedAt": "2026-12-14T17:40:56.390Z",
  "posts": [
   {
    "no": 1,
