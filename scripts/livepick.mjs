@@ -32,6 +32,10 @@ threads.forEach((t, part) => {
   for (const p of t.posts) { if (p.no === 1) continue; all.push({ ...p, part, t: tm(p.date), rep: rep[p.no] || 0 }); }
 });
 all = all.filter((p) => !isNaN(p.t)).sort((a, b) => a.t - b.t);
+// 複数の番組をまとめて実況するスレ（例：TOKYO MXアニメ実況）は、放送時間で切り出す：FROM="2026/12/14 23:30" TO="2026/12/15 00:00"
+const parseJ = (s) => { const m = (s || '').match(/(\d{4})\/(\d{1,2})\/(\d{1,2})\s+(\d{1,2}):(\d{2})/); return m ? Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4] - 9, +m[5]) : null; };
+const F = parseJ(process.env.FROM), T = parseJ(process.env.TO);
+if (F) all = all.filter((p) => p.t >= F - 60000); if (T) all = all.filter((p) => p.t <= T + 180000);
 const ok = (p) => p.text.trim() && p.text.length <= 300 && !NG.some((re) => re.test(noUrl(p.text) || p.text));
 const start = all[0]?.t || 0;
 // 盛り上がり（5分ごとの書き込み数）
