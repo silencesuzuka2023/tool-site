@@ -3,19 +3,19 @@
  "key": "1796817381",
  "bbs": "livebase",
  "title": "西武線",
- "res": 886,
- "ageHours": 129.7,
+ "res": 889,
+ "ageHours": 130.2,
  "ikioi": 164,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1796817381/",
  "cat": "baseball",
  "board": "野球",
- "growth": 0,
+ "growth": 6,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 14,
- "fetchedAt": "2026-12-14T21:40:08.864Z",
+ "fetchedAt": "2026-12-14T22:09:53.191Z",
  "posts": [
   {
    "no": 1,
@@ -6225,6 +6225,20 @@
    "date": "2026/12/15(火) 06:39:45.63",
    "id": "Z6sSJwgg0",
    "text": ">>879\nFAは即戦力を得るところではねえよ\n1位なら即戦力になり得るけど2位以下はな、まぁ2位なら順番によればハズレ1位クラスのが残ってるから即戦力になり得るが運ゲーすぎるし"
+  },
+  {
+   "no": 888,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/15(火) 06:45:31.49",
+   "id": "3DL4pfOYM",
+   "text": "ウィットリー　鷹に獲られたぞ\nどうすんの"
+  },
+  {
+   "no": 889,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/15(火) 06:52:43.65",
+   "id": "oiug+J5V0",
+   "text": "元々そういう話出てたやん"
   }
  ]
 }
