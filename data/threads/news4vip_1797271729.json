@@ -3,20 +3,20 @@
  "key": "1797271729",
  "bbs": "news4vip",
  "title": "悲報、ワイこんな時間に辛ラーメンが食べたくなる",
- "res": 170,
- "ageHours": 2.4,
- "ikioi": 1682,
+ "res": 172,
+ "ageHours": 2.5,
+ "ikioi": 1661,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797271729/",
  "cat": "other",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 20,
+ "growth": 8,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 4,
  "images": 1,
- "fetchedAt": "2026-12-14T20:37:30.257Z",
+ "fetchedAt": "2026-12-14T20:41:20.032Z",
  "posts": [
   {
    "no": 1,
@@ -1214,6 +1214,13 @@
    "date": "2026/12/15(火) 05:35:46.576",
    "id": "ps8YJFrb0",
    "text": ">>170\nたまにレスを見失ってしまうんだよ"
+  },
+  {
+   "no": 172,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 05:37:31.159",
+   "id": "rDErzDUz0",
+   "text": ">>171\nそれはそれは"
   }
  ]
 }

@@ -3,8 +3,8 @@
  "key": "1791494476",
  "bbs": "athletics",
  "title": "【2026】ランニング・ジョギング報告スレ61【令和八年】",
- "res": 674,
- "ageHours": 1598.2,
+ "res": 675,
+ "ageHours": 1607.3,
  "ikioi": 10,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1791494476/",
  "cat": "athlete",
@@ -12,9 +12,10 @@
  "growth": 4,
  "trend": null,
  "periodic": false,
+ "must": null,
  "score": 0,
  "images": 0,
- "fetchedAt": "2026-12-14T11:34:30.402Z",
+ "fetchedAt": "2026-12-14T20:40:39.442Z",
  "posts": [
   {
    "no": 1,
@@ -4733,6 +4734,13 @@
    "date": "2026/12/14(月) 20:29:54.69",
    "id": "liK0sN00",
    "text": ">>672\n1本目と2本目のペースが逆だった"
+  },
+  {
+   "no": 675,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/15(火) 05:35:13.33",
+   "id": "O8p1HSDe",
+   "text": "10kmジョグ60min"
   }
  ]
 }
