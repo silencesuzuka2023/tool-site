@@ -7,7 +7,7 @@
     try {
       const { items } = await fetch(`/api/others?g=${sec.dataset.g}`).then((r) => r.json());
       if (!items || !items.length) return;
-      sec.querySelector('ul').innerHTML = items.map((x) => `<li class="row"><a href="/go?p=${encodeURIComponent(x.p)}&u=${encodeURIComponent(x.u)}" rel="nofollow noopener" target="_blank">${x.img ? `<img class="th" src="${esc(x.img)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ''}<span class="rt"><span class="ttl">${esc(x.t)}</span><span class="meta">${esc(x.site)}（外部サイト）</span></span></a></li>`).join('');
+      sec.querySelector('ul').innerHTML = items.map((x) => `<li class="row"><a href="/go?p=${encodeURIComponent(x.p)}&c=${sec.dataset.g}&u=${encodeURIComponent(x.u)}" rel="nofollow noopener" target="_blank">${x.img ? `<img class="th" src="${esc(x.img)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ''}<span class="rt"><span class="ttl">${esc(x.t)}</span><span class="meta">${esc(x.site)}（外部サイト）</span></span></a></li>`).join('');
       sec.hidden = false;
     } catch {}
   }, { rootMargin: '400px' }).observe(sec);

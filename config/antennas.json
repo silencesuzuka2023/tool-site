@@ -1,4 +1,53 @@
 {
  "_note": "記事下『他のまとめサイトの新着』に出す提携先（アンテナ・相互RSS）。active が true のものだけ使う。g は general（話題）/ gallery（画像系）/ anime（アニメ・ゲーム）。登録の進み具合は ops/ANTENNA.md",
- "partners": []
+ "partners": [
+  {
+   "id": "tubeco",
+   "name": "つべこアンテナ",
+   "url": "https://twobeko.com/",
+   "rss": "https://twobeko.com/rss/index.xml",
+   "g": [
+    "general",
+    "anime"
+   ],
+   "active": true,
+   "status": "今日申請"
+  },
+  {
+   "id": "5chmap",
+   "name": "5chまとめMAP",
+   "url": "https://vip.5chmap.com/",
+   "rss": "https://vip.5chmap.com/index.xml",
+   "g": [
+    "general",
+    "anime"
+   ],
+   "active": true,
+   "status": "1週間送出してから申請（https://vip.5chmap.com/?p=concern、一般系フィードのみ）"
+  },
+  {
+   "id": "omatome",
+   "name": "おまとめ",
+   "url": "https://0matome.com/",
+   "rss": "https://0matome.com/feed/index.xml",
+   "g": [
+    "general",
+    "anime",
+    "gallery"
+   ],
+   "active": true,
+   "status": "今日申請（https://0matome.com/guide.html）"
+  },
+  {
+   "id": "kitaaa",
+   "name": "キター！アンテナ",
+   "url": "https://kitaaa.net/",
+   "rss": "",
+   "g": [
+    "general"
+   ],
+   "active": false,
+   "status": "今日申請（相互RSS募集中から）。RSS URLは申請後に確認"
+  }
+ ]
 }
