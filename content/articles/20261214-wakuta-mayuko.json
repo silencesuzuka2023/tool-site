@@ -98,5 +98,21 @@
  ],
  "threadUrl": "https://medaka.5ch.io/test/read.cgi/ana/1791791054/",
  "res": 59,
- "ikioi": 0
+ "ikioi": 0,
+ "approvedImages": [
+  "https://i.imgx.site/dlkyvFx.jpg",
+  "https://i.imgur.com/UmynTqZ.jpeg",
+  "https://i.imgur.com/AVM4ERB.jpeg",
+  "https://i.imgur.com/os7Lnqd.jpeg",
+  "https://i.imgur.com/Ald1sJs.jpeg",
+  "https://i.imgur.com/5KvZ4QO.jpeg",
+  "https://i.imgur.com/whIoc5c.jpeg",
+  "https://i.imgur.com/nLEXwEO.jpeg",
+  "https://i.imgur.com/nGtK3Lu.jpeg",
+  "https://i.imgur.com/ViSefUN.jpeg",
+  "https://i.imgur.com/Xl1Md8H.jpeg",
+  "https://i.imgur.com/8za6dJV.jpeg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://i.imgur.com/os7Lnqd.jpeg"
 }

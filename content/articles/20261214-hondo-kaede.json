@@ -193,5 +193,23 @@
  ],
  "threadUrl": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1794671341/",
  "res": 122,
- "ikioi": 0
+ "ikioi": 0,
+ "approvedImages": [
+  "https://i.imgur.com/x0NpHCf.jpeg",
+  "https://i.imgur.com/FtRyHYj.jpeg",
+  "https://i.imgur.com/iFWQFqc.jpeg",
+  "https://i.imgur.com/96NSovg.jpg",
+  "https://i.imgur.com/HCaAqhl.jpeg",
+  "https://pbs.twimg.com/media/HYSH5Yxb0AA7i_X.jpg#large.jpg",
+  "https://i.imgur.com/HDYNC33.jpeg",
+  "https://i.imgur.com/AOl5auD.jpeg",
+  "https://i.imgur.com/rFoDnZL.jpeg",
+  "https://i.imgur.com/pmUJ1wA.jpeg",
+  "https://i.imgur.com/gmh0LH6.jpeg",
+  "https://i.imgur.com/6G5iGIg.jpeg",
+  "https://i.imgur.com/M4zfM8E.jpeg",
+  "https://i.imgur.com/TWEsHvc.jpeg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://pbs.twimg.com/media/HYSH5Yxb0AA7i_X.jpg#large.jpg"
 }

@@ -1438,90 +1438,100 @@
    "name": "本渡楓",
    "images": 28,
    "last": "2026/12/14",
-   "status": "todo",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1794671341/",
-   "title": "本渡楓 part131"
+   "title": "本渡楓 part131",
+   "slug": "20261214-hondo-kaede"
   },
   {
    "id": "ana_1791983928",
    "name": "虎谷温子",
    "images": 148,
    "last": "2026/12/12",
-   "status": "todo",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261214-toraya-atsuko"
   },
   {
    "id": "voiceactor_1784179154",
    "name": "水橋かおり",
    "images": 12,
    "last": "2026/12/14",
-   "status": "todo",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1784179154/",
-   "title": "水橋かおりってみんな知ってる? Part99"
+   "title": "水橋かおりってみんな知ってる? Part99",
+   "reason": "画像6枚"
   },
   {
    "id": "ana_1793104458",
    "name": "松岡朱里",
    "images": 294,
    "last": "2026/12/13",
-   "status": "todo",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "胸の話題と体を狙ったキャプチャ・AI加工の疑いのある画像が中心"
   },
   {
    "id": "voiceactor_1783349210",
    "name": "小倉唯",
    "images": 108,
    "last": "2026/12/14",
-   "status": "todo",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1783349210/",
-   "title": "小倉唯 Part178"
+   "title": "小倉唯 Part178",
+   "slug": "20261214-ogura-yui"
   },
   {
    "id": "ana_1791791392",
    "name": "三田友梨佳",
    "images": 12,
    "last": "2026/12/13",
-   "status": "todo",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "取得したスレに画像なし"
   },
   {
    "id": "voiceactor_1783514195",
    "name": "悠木碧",
    "images": 28,
    "last": "2026/12/14",
-   "status": "todo",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1783514195/",
-   "title": "悠木碧ちゃんを応援しよう 103"
+   "title": "悠木碧ちゃんを応援しよう 103",
+   "reason": "子役時代の写真と性的な反応を外すと画像10枚未満"
   },
   {
    "id": "ana_1776157348",
    "name": "足立夏保",
    "images": 80,
    "last": "2026/12/12",
-   "status": "todo",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "後ろ姿を狙ったキャプチャを外すと画像8枚"
   },
   {
    "id": "voiceactor_1703329519",
    "name": "井澤詩織",
    "images": 140,
    "last": "2026/12/14",
-   "status": "todo",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1703329519/",
-   "title": "井澤詩織 #61"
+   "title": "井澤詩織 #61",
+   "slug": "20261214-izawa-shiori"
   },
   {
    "id": "ana_1791791054",
    "name": "和久田麻由子",
    "images": 24,
    "last": "2026/12/12",
-   "status": "todo",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261214-wakuta-mayuko"
   },
   {
    "id": "voiceactor_1780785064",

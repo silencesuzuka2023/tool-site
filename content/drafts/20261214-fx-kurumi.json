@@ -1147,5 +1147,13 @@
  ],
  "threadUrl": "https://pug.5ch.io/test/read.cgi/anime/1797157876/",
  "res": 176,
- "ikioi": 150
+ "ikioi": 150,
+ "approvedImages": [
+  "https://i.imgur.com/4jiOVPn.jpeg",
+  "https://i.imgur.com/sLgZWJV.jpeg",
+  "https://i.imgur.com/RyUHzKh.jpeg"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/BQqy2yf.jpeg"
+ ]
 }
