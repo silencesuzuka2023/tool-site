@@ -3,18 +3,18 @@
  "key": "1797157225",
  "bbs": "news4vip",
  "title": "VIPでウマ娘",
- "res": 263,
- "ageHours": 15.2,
+ "res": 264,
+ "ageHours": 15.3,
  "ikioi": 414,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797157225/",
  "cat": "game",
  "board": "ニュー速VIP",
- "growth": 5,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "score": 2,
  "images": 31,
- "fetchedAt": "2026-12-14T01:35:12.329Z",
+ "fetchedAt": "2026-12-14T01:38:32.602Z",
  "posts": [
   {
    "no": 1,
@@ -1856,6 +1856,13 @@
    "date": "2026/12/14(月) 10:31:50.430",
    "id": "Zo0tsnunM",
    "text": "ウラサー…ってなんだっけ…\nhttps://i.imgur.com/Rh3NLhl.png"
+  },
+  {
+   "no": 264,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 10:36:15.721",
+   "id": "Ygd3j3ft0",
+   "text": "ララのぬーどるストッパーが出てた\n取ってくるか"
   }
  ]
 }
