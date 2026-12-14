@@ -278,4 +278,5 @@ await fs.writeFile(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding=
 console.log(`built ${arts.length} articles (${threads.length} threads)`);
 
 // ads.txt（広告ネットワークの指定行）
-if ((ADS.adsTxt || []).length) await fs.writeFile(path.join(OUT, 'ads.txt'), ADS.adsTxt.join('\n') + '\n');
+// 忍者AdMax の管理画面「ads.txtを取得」の内容そのまま（2026-12-14 設置。AdMax 側で更新されたら貼り直す）
+await fs.copyFile('config/ads.txt', path.join(OUT, 'ads.txt'));
