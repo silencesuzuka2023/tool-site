@@ -3,19 +3,19 @@
  "key": "1797209524",
  "bbs": "news4vip",
  "title": "フリーレンって何であんなに人気出たんだ？",
- "res": 152,
- "ageHours": 1.7,
- "ikioi": 2137,
+ "res": 154,
+ "ageHours": 1.8,
+ "ikioi": 2097,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797209524/",
  "cat": "other",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 23,
+ "growth": 8,
  "trend": null,
  "periodic": false,
  "score": 4,
  "images": 0,
- "fetchedAt": "2026-12-14T02:36:46.785Z",
+ "fetchedAt": "2026-12-14T02:40:05.030Z",
  "posts": [
   {
    "no": 1,
@@ -1087,6 +1087,13 @@
    "date": "2026/12/14(月) 11:36:42.186",
    "id": "el/D/VS00",
    "text": "伊集院光が絶賛してた"
+  },
+  {
+   "no": 154,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 11:37:15.148",
+   "id": "el/D/VS00",
+   "text": "岡田斗司夫かもわからんどっちか"
   }
  ]
 }

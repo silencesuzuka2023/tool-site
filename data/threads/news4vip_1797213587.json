@@ -10,12 +10,12 @@
  "cat": "other",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 149,
+ "growth": 0,
  "trend": null,
  "periodic": false,
- "score": 6,
+ "score": 4,
  "images": 1,
- "fetchedAt": "2026-12-14T02:36:44.663Z",
+ "fetchedAt": "2026-12-14T02:40:02.722Z",
  "posts": [
   {
    "no": 1,
