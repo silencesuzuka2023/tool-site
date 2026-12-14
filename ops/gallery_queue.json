@@ -2230,10 +2230,11 @@
    "name": "今井麻美",
    "images": 14,
    "last": "2026/12/14",
-   "status": "todo",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1780785064/",
-   "title": "今井麻美(ミンゴス)を語るスレ Part164"
+   "title": "今井麻美(ミンゴス)を語るスレ Part164",
+   "reason": "新しい方の画像が1枚だけ（17歳当時の写真と、それへの性的な書き込み）"
   },
   {
    "id": "ana_1710417860",
@@ -2248,10 +2249,11 @@
    "name": "雨宮天",
    "images": 62,
    "last": "2026/12/14",
-   "status": "todo",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1757460799/",
-   "title": "雨宮天 Part101"
+   "title": "雨宮天 Part101",
+   "slug": "20261215-amamiya-sora"
   },
   {
    "id": "ana_1774868878",

@@ -18,13 +18,6 @@
  "publishedAt": "2026-12-15T08:40:27+09:00",
  "posts": [
   {
-   "no": 73,
-   "name": "名無しさん＠お腹いっぱい。",
-   "date": "2025/10/27(月) 04:06:48.97",
-   "id": "tBLejsKjr",
-   "text": "完全に千鶴\nhttps://i.imgur.com/4m40p3q.jpeg"
-  },
-  {
    "no": 74,
    "name": "名無しさん＠お腹いっぱい。",
    "date": "2025/10/28(火) 17:00:39.80",
@@ -239,13 +232,6 @@
    "text": "雨宮天よお前はもう俺しか愛せない魔法を掛けた。"
   },
   {
-   "no": 374,
-   "name": "名無しさん＠お腹いっぱい。",
-   "date": "2026/06/29(月) 02:16:11.64",
-   "id": "b/Ab8ixz0",
-   "text": "https://image-tm.s2mr.jp/i/original/1782666957847.jpeg"
-  },
-  {
    "no": 375,
    "name": "名無しさん＠お腹いっぱい。",
    "date": "2026/06/29(月) 04:24:40.78",
@@ -273,13 +259,6 @@
    "date": "2026/06/29(月) 06:35:54.62",
    "id": "DKSn9+mDr",
    "text": ">>374\n連れ歩きたい"
-  },
-  {
-   "no": 440,
-   "name": "名無しさん＠お腹いっぱい。",
-   "date": "2026/07/16(木) 10:06:30.40",
-   "id": "z9vQN/OR0",
-   "text": "https://i.imgur.com/HoFcmRK.png"
   },
   {
    "no": 443,
@@ -537,5 +516,37 @@
     "k": "deep"
    }
   ]
- }
+ },
+ "approvedImages": [
+  "https://i.imgur.com/I9T2ixj.png",
+  "https://i.imgur.com/Ouc3vhr.jpeg",
+  "https://i.imgur.com/NfWZzz4.jpeg",
+  "https://i.imgur.com/Vx3sfIj.png",
+  "https://i.imgur.com/QR3mVbH.jpeg",
+  "https://i.imgur.com/nby1T3I.jpeg",
+  "https://i.imgur.com/OWVCCJW.jpeg",
+  "https://i.imgur.com/uamNuds.png",
+  "https://i.imgur.com/m7t5Bei.png",
+  "https://pbs.twimg.com/media/HJj6Ywua4AEH26_.jpg",
+  "https://pbs.twimg.com/media/HJ4Nx6HbMAAcbLo.jpg?name=orig",
+  "https://www.edgeline-tokyo.com/wp-content/uploads/2026/06/20260609lisani0024.jpg",
+  "https://pbs.twimg.com/media/HOJ86Q3a4AA4Yoj.jpg",
+  "https://i.imgur.com/7lJmKL1.jpeg",
+  "https://i.imgur.com/VEV0p4O.jpeg",
+  "https://i.imgur.com/5VOYWrQ.jpeg",
+  "https://i.imgur.com/03uj7JC.jpeg",
+  "https://i.imgur.com/UD13LRH.jpeg",
+  "https://i.imgur.com/s72KXRP.jpeg",
+  "https://pbs.twimg.com/media/HWWk4wUa4AAqD1Y.jpg",
+  "https://i.imgur.com/5qwGYne.jpeg",
+  "https://pbs.twimg.com/media/HYM6P0paAAAenaM.jpg",
+  "https://pbs.twimg.com/media/HYM29vuaEAA4nJ6.jpg",
+  "https://i.imgur.com/MeNsCF1.jpeg"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/4m40p3q.jpeg",
+  "https://image-tm.s2mr.jp/i/original/1782666957847.jpeg",
+  "https://i.imgur.com/HoFcmRK.png"
+ ],
+ "thumb": "https://i.imgur.com/UD13LRH.jpeg"
 }
