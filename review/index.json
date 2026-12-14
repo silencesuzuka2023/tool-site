@@ -171,22 +171,12 @@
  },
  {
   "n": 34,
-  "url": "https://i.imgur.com/iY5K10p.jpeg",
-  "file": "review/img/0034"
- },
- {
-  "n": 35,
   "url": "https://n.picvr.net/2512270311267811.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 36,
+  "n": 35,
   "url": "https://s.yimg.jp/images/news-web/versions/20261214-b2cf770/all/images/ogp_default.png",
-  "file": "review/img/0036"
- },
- {
-  "n": 37,
-  "url": "https://cdn.clipkit.co/tenants/219/articles/images/000/020/766/large/c62f95ee-ec04-4fc5-8c21-326a1f2b59ef.jpg?1797210054",
-  "file": "review/img/0037"
+  "file": "review/img/0035"
  }
 ]
