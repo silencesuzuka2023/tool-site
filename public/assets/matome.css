@@ -166,3 +166,4 @@ main{min-width:0}
 
 /* その瞬間の公式映像（clips） */
 .clip{margin:10px 0 14px;padding:10px 12px;border-left:4px solid #16C21C;background:#F4FBF4;border-radius:6px}.clip-h{margin:0 0 6px;font-weight:800;font-size:.85rem;color:#0B7A10}
+.cm-l{color:#868E96;font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:2px}.cm-l.has{color:#E8590C}.cm-l b{font-weight:700}

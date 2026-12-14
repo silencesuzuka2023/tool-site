@@ -115,7 +115,7 @@ const shopBox = (a) => {
 };
 const commentBox = (a) => `<section class="cmts" id="comments" data-slug="${a.slug}"><h2 class="sec">コメント<span class="cm-cnt"></span></h2><div class="cm-top"></div><div class="cm-list"><p class="cm-empty">読み込み中…</p></div>
 <form class="cm-form" autocomplete="off"><h3 class="cm-sub">コメントを書く</h3><input name="nm" maxlength="20" placeholder="名前（空欄で「名無しのレコ速民」）"><textarea name="body" maxlength="1000" rows="4" required placeholder="コメント（1000文字まで）。>>番号 で返信できます"></textarea><input name="website" class="cm-hp" tabindex="-1" aria-hidden="true"><div class="cm-row"><button type="submit">書き込む</button><span class="cm-msg" aria-live="polite"></span></div><p class="cm-rule">URL・殺害予告・差別語・個人情報を含む書き込みはできません。通報が3件集まったコメントは自動で非表示になります。</p></form></section><script src="/assets/comments.js?v=${CSSV}" defer></script>`;
-const row = (a) => `<li class="row"><a href="/a/${a.slug}/">${thumb(a)}<span class="rt"><span class="ttl">${esc(a.title)}</span><span class="meta">${jst(a.publishedAt)}<i style="--c:${cat(a.cat).color}">${esc(cat(a.cat).label)}</i></span></span></a></li>`;
+const row = (a) => `<li class="row"><a href="/a/${a.slug}/">${thumb(a)}<span class="rt"><span class="ttl">${esc(a.title)}</span><span class="meta">${jst(a.publishedAt)}<i style="--c:${cat(a.cat).color}">${esc(cat(a.cat).label)}</i><span class="cm-l" data-s="${a.slug}" role="link">コメント(<b>0</b>)</span></span></span></a></li>`;
 
 const PARTNERS = JSON.parse(await fs.readFile('config/antennas.json', 'utf8')).partners.filter((p) => p.active || p.link);
 const sidebar = () => `<aside class="side">
@@ -136,7 +136,7 @@ const layout = ({ title, desc, canonical, body, active, wide, noindex }) => `<!D
 <nav class="gnav"><div class="wrap"><a href="/" class="${active === 'top' ? 'on' : ''}">新着</a>${CATS.map((c) => `<a href="/c/${c.id}/" style="--c:${c.color}" class="${active === c.id ? 'on' : ''}">${esc(c.label)}</a>`).join('')}</div></nav></header>
 <div class="wrap grid${wide ? ' wide' : ''}"><main>${body}</main>${sidebar()}</div>
 <footer class="ft"><div class="wrap"><a class="logo small" href="/">レコ速</a><nav><a href="/about/">運営者情報・削除依頼</a><a href="/privacy/">プライバシーポリシー</a><a href="/rss.xml">RSS</a></nav>
-<p>まとめ記事は5ちゃんねるのスレッドを、書き込みを改変せずに引用元を明記して掲載しています。削除のご依頼は運営者情報のページからお送りください。当サイトはアフィリエイト広告（Amazonアソシエイト含む）を利用しています。Amazonのアソシエイトとして、レコ速は適格販売により収入を得ています。</p></div></footer>${ad('sticky-sp') ? `<div class="sticky-sp" id="stsp"><button class="stsp-x" aria-label="広告を閉じる" onclick="this.parentNode.remove()">×</button>${ad('sticky-sp')}</div>` : ''}</body></html>`;
+<p>まとめ記事は5ちゃんねるのスレッドを、書き込みを改変せずに引用元を明記して掲載しています。削除のご依頼は運営者情報のページからお送りください。当サイトはアフィリエイト広告（Amazonアソシエイト含む）を利用しています。Amazonのアソシエイトとして、レコ速は適格販売により収入を得ています。</p></div></footer>${ad('sticky-sp') ? `<div class="sticky-sp" id="stsp"><button class="stsp-x" aria-label="広告を閉じる" onclick="this.parentNode.remove()">×</button>${ad('sticky-sp')}</div>` : ''}${/class="cm-l"/.test(body) ? `<script src="/assets/counts.js?v=${CSSV}" defer></script>` : ''}</body></html>`;
 
 async function write(p, html) { const f = path.join(OUT, p, 'index.html'); await fs.mkdir(path.dirname(f), { recursive: true }); await fs.writeFile(f, html); }
 
