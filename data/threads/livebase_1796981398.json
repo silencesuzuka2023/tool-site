@@ -3,19 +3,19 @@
  "key": "1796981398",
  "bbs": "livebase",
  "title": "〓たかせん〓",
- "res": 918,
- "ageHours": 75.7,
+ "res": 919,
+ "ageHours": 75.8,
  "ikioi": 291,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1796981398/",
  "cat": "baseball",
  "board": "野球",
- "growth": 0,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 12,
- "fetchedAt": "2026-12-14T13:13:38.558Z",
+ "fetchedAt": "2026-12-14T13:17:34.992Z",
  "posts": [
   {
    "no": 1,
@@ -6442,6 +6442,13 @@
    "date": "2026/12/14(月) 21:51:26.10",
    "id": "7MN8W1/H0",
    "text": "来年の開幕はケータ期待できないなら石塚に期待するか\n\nこいせんでは石塚人気ありそうだったな"
+  },
+  {
+   "no": 919,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/14(月) 22:14:24.55",
+   "id": "7hHI1dom0",
+   "text": ">>917\nあれはそろそろオリスレに帰らんのかな\n完全に頭がおかしいだろ"
   }
  ]
 }

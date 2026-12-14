@@ -3,18 +3,19 @@
  "key": "1797239400",
  "bbs": "morningcoffee",
  "title": "日産が新型スカイライン発表wwwwwwwwwwwwwwwwwwwwwwwwwwwwww",
- "res": 195,
- "ageHours": 4,
- "ikioi": 1180,
+ "res": 196,
+ "ageHours": 4.1,
+ "ikioi": 1148,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1797239400/",
  "cat": "idol",
  "board": "モ娘（狼）",
- "growth": 8,
+ "growth": 4,
  "trend": null,
  "periodic": false,
+ "must": null,
  "score": 4,
  "images": 10,
- "fetchedAt": "2026-12-14T13:10:01.889Z",
+ "fetchedAt": "2026-12-14T13:18:18.175Z",
  "posts": [
   {
    "no": 1,
@@ -1380,6 +1381,13 @@
    "date": "2026/12/14(月) 22:04:49.10",
    "id": "",
    "text": "百歩譲ってGTRは既存のベース車を無理やりホイールアーチ切り貼りしてオバフェン貼っつけたデザインブチ壊し突貫工事的に仕立てた迫力があったとして\n最初からデザインしてのコレじゃとは思うw\nオマージュで悦ぶのかもしれんが"
+  },
+  {
+   "no": 196,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/14(月) 22:11:33.23",
+   "id": "",
+   "text": "フロントマスクが惜しい\nグリルは幅があった方がいいしライトが丸目4灯だったらなおいい"
   }
  ]
 }

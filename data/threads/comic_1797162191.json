@@ -3,19 +3,19 @@
  "key": "1797162191",
  "bbs": "comic",
  "title": "【南勝久】ザ・ファブル The Third Secret【ファブル3】65",
- "res": 477,
+ "res": 479,
  "ageHours": 25.5,
  "ikioi": 450,
  "url": "https://fate.5ch.io/test/read.cgi/comic/1797162191/",
  "cat": "anime",
  "board": "漫画",
- "growth": 4,
+ "growth": 8,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 2,
  "images": 8,
- "fetchedAt": "2026-12-14T13:13:05.480Z",
+ "fetchedAt": "2026-12-14T13:17:03.141Z",
  "posts": [
   {
    "no": 1,
@@ -3362,6 +3362,13 @@
    "date": "2026/12/14(月) 22:12:56.40",
    "id": "syFn8xvb0",
    "text": "もしかしてファブルの組織って既出のメンバーしかいないのでは…"
+  },
+  {
+   "no": 479,
+   "name": "名無しんぼ＠お腹いっぱい",
+   "date": "2026/12/14(月) 22:13:35.02",
+   "id": "ltq+7zG70",
+   "text": "ファブル全体に指令があって台本通りに動いてる状況"
   }
  ]
 }
