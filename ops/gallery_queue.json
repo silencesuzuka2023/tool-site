@@ -1249,26 +1249,29 @@
    "name": "青原桃香",
    "images": 26,
    "last": "2026/12/10",
-   "status": "todo",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "画像の大半が2017年の親善大使時代の写真で当時の年齢を確かめられず、今の画像は1枚"
   },
   {
    "id": "voiceactor_1701197158",
    "name": "天海由梨奈",
    "images": 16,
    "last": "2026/12/14",
-   "status": "todo",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1701197158/",
-   "title": "天海由梨奈 part21"
+   "title": "天海由梨奈 part21",
+   "reason": "画像8枚"
   },
   {
    "id": "ana_1791700356",
    "name": "バーンズ恵麻",
    "images": 350,
    "last": "2026/12/13",
-   "status": "todo",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261214-barnes-ema"
   },
   {
    "id": "voiceactor_1794219359",
