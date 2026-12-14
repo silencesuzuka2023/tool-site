@@ -16,7 +16,9 @@
  "ikioi": 726,
  "res": 96,
  "publishedAt": "2026-12-15T04:10:00+09:00",
- "approvedImages": [],
+ "approvedImages": [
+  "https://pbs.twimg.com/media/HTmCfjgaQAA4BfV.jpg"
+ ],
  "rejectedImages": [],
  "shop": {
   "items": [
@@ -696,5 +698,6 @@
    "私にとって三度目の漫画連載であり、漫画人生を懸けて取り組んだ本当にた大切な作品でした"
   ]
  },
- "newsUrl": "https://hayabusa9.5ch.io/test/read.cgi/mnewsplus/1797221908/"
+ "newsUrl": "https://hayabusa9.5ch.io/test/read.cgi/mnewsplus/1797221908/",
+ "thumb": "https://pbs.twimg.com/media/HTmCfjgaQAA4BfV.jpg"
 }
