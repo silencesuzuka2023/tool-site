@@ -14,8 +14,13 @@
  "threadUrl": "https://asahi.5ch.io/test/read.cgi/newsplus/1797238298/",
  "board": "ニュース",
  "res": 246,
- "publishedAt": "2026-12-14T19:39:39+09:00",
- "approvedImages": [],
+ "publishedAt": "2026-12-14T19:49:00+09:00",
+ "approvedImages": [
+  "https://i.imgur.com/mINB3kg.jpeg",
+  "https://pbs.twimg.com/media/HGVHvJ6a0AA7Ani.png",
+  "https://gzo.ai/i/Vi1IskH.jpg",
+  "https://imgur.com/eQOncIt.jpeg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -1642,11 +1647,15 @@
   "text": "消費減税関連法の成立を受けて木原官房長官は、財政の持続可能性や市場の信認を確保するため、2年後には税率を元に戻すと強調しました。\n\n木原官房長官\n\n「政府として財政の持続可能性を実現し、市場の信認を確保していく観点からも、2年後には確実に税率を元に戻すこととしております」\n\n木原長官は、減税は2029年度に支援金を本格導入するまでの「つなぎ」だと改めて説明しました。\n\nそのうえで、消費税率を8％に戻す際には支援金を拡充することで、対象者の大半は減税の効果を上回る支援を受けられるとの見通しを示しました。\n\nまた、支援金によって恒久的に負担を軽減するため、税率を元に戻す際の経済全体への影響も「相当程度、緩和される」との認識を示しました。\n\n一方、参議院の特別委員会で否決された関連法が本会議で一転して可決・成立したことについては、「政府の立場でコメントすることは差し控える」と述べるにとどめました。\n\n[テレ朝NEWS]\n\n2026/12/14(月) 17:38",
   "url": "https://news.yahoo.co.jp/articles/1feaf933e34a45522c5701199235ca43df5dcb5f",
   "red": [
-   "「相当程度、緩和される」"
+   "2年後には確実に税率を元に戻すこととしております",
+   "「つなぎ」",
+   "対象者の大半は減税の効果を上回る支援を受けられる"
   ],
   "bold": [
-   "消費減税関連法の成立を受けて木原官房長官は、財政の持続可能性や市場の信認を確保するため、2年後には税率を元に戻すと強調し"
+   "「政府の立場でコメントすることは差し控える」",
+   "2029年度に支援金を本格導入"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/1feaf933e34a45522c5701199235ca43df5dcb5f"
+ "newsUrl": "https://news.yahoo.co.jp/articles/1feaf933e34a45522c5701199235ca43df5dcb5f",
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000056-ann-000-3-view.jpg"
 }

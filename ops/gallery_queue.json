@@ -1309,18 +1309,20 @@
    "name": "新貝まゆ",
    "images": 10,
    "last": "2026/12/12",
-   "status": "todo",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "画像レス4件・画像6枚で10枚未満"
   },
   {
    "id": "voiceactor_1781874377",
    "name": "高野麻里佳",
    "images": 861,
    "last": "2026/12/14",
-   "status": "todo",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1781874377/",
-   "title": "高野麻里佳 Part33"
+   "title": "高野麻里佳 Part33",
+   "slug": "20261214-takano-marika"
   },
   {
    "id": "ana_1791757792",
@@ -1336,36 +1338,40 @@
    "name": "大西沙織",
    "images": 245,
    "last": "2026/12/14",
-   "status": "todo",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1785996563/",
-   "title": "大西沙織 Part65"
+   "title": "大西沙織 Part65",
+   "reason": "反応が性的な書き込み中心・成人向け作品の画像が中心"
   },
   {
    "id": "ana_1791668601",
    "name": "谷胡桃",
    "images": 236,
    "last": "2026/12/12",
-   "status": "todo",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261214-tani-kurumi"
   },
   {
    "id": "voiceactor_1767508234",
    "name": "橘杏咲",
    "images": 378,
    "last": "2026/12/14",
-   "status": "todo",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1767508234/",
-   "title": "橘杏咲"
+   "title": "橘杏咲",
+   "reason": "生年月日を確かめられず（18歳以上か不明）"
   },
   {
    "id": "ana_1717505726",
    "name": "川田裕美",
    "images": 40,
    "last": "2026/12/12",
-   "status": "todo",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261214-kawata-hiromi"
   },
   {
    "id": "voiceactor_1775425014",

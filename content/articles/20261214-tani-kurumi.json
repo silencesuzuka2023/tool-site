@@ -13,9 +13,31 @@
  "threadUrl": "https://medaka.5ch.io/test/read.cgi/ana/1791668601/",
  "board": "アナウンサー",
  "res": 273,
- "publishedAt": "2026-12-14T19:44:33+09:00",
- "approvedImages": [],
- "rejectedImages": [],
+ "publishedAt": "2026-12-14T19:49:00+09:00",
+ "approvedImages": [
+  "https://i.imgur.com/4Mp9txj.jpeg",
+  "https://i.imgur.com/9SzZdpX.jpeg",
+  "https://i.imgur.com/zvxsT9c.jpeg",
+  "https://i.imgur.com/72QplyK.jpeg",
+  "https://i.imgur.com/mwh8rtI.jpeg",
+  "https://i.imgur.com/0MUPy9J.jpeg",
+  "https://i.imgur.com/zZHHaQc.jpeg",
+  "https://i.imgur.com/6inHVBW.jpeg",
+  "https://i.imgur.com/fFT946w.jpeg",
+  "https://i.imgur.com/HcHdUMg.jpeg",
+  "https://i.imgur.com/FNQhq5B.jpeg",
+  "https://i.imgur.com/XeSQz8A.jpeg",
+  "https://i.imgur.com/XmsC0SP.jpg",
+  "https://pbs.twimg.com/media/HUv0bwDWMAAHC7F.jpg?name=orig",
+  "https://i.imgur.com/nYCoZUv.jpg",
+  "https://pbs.twimg.com/media/HVTp2vpWsAA4FRU.jpg?name=orig",
+  "https://j-ba.or.jp/news/files/DSC_2003%5B1%5D_RG_600.jpg",
+  "https://j-ba.or.jp/news/files/DSC_2210%5B1%5D_TG_600.jpg",
+  "https://pbs.twimg.com/media/HW6XRNKbUAABlzn.jpg"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/9NE1NgA.jpg"
+ ],
  "posts": [
   {
    "no": 2,
@@ -98,13 +120,6 @@
    "style": "orange"
   },
   {
-   "no": 50,
-   "name": "名無しがお伝えします",
-   "date": "2026/10/16(金) 21:33:27.78",
-   "id": "0Jx5BKn0",
-   "text": "642 名無しステーション  2026/10/16(金) 21:14:40.90 ID:ThNuat4z0\nhttps://livetest.net/load/20261016-211440-226.jpg\nhttps://livetest.net/load/20261016-211443-069.jpg\nhttps://livetest.net/load/20261016-211451-198.jpg\nhttps://livetest.net/load/20261016-211504-765.jpg\n\nhttps://livetest.net/load/20261016-212601-385.jpg\nhttps://livetest.net/load/20261016-212641-777.jpg\nhttps://livetest.net/load/20261016-212757-336.jpg"
-  },
-  {
    "no": 51,
    "name": "名無しがお伝えします",
    "date": "2026/10/16(金) 21:36:56.07",
@@ -117,13 +132,6 @@
    "date": "2026/10/16(金) 21:49:58.19",
    "id": "DOqMU3GD",
    "text": "朝日放送のローカルに出てたのか\n気付かなかった"
-  },
-  {
-   "no": 57,
-   "name": "名無しがお伝えします",
-   "date": "2026/10/16(金) 21:54:29.51",
-   "id": "0Jx5BKn0",
-   "text": "605 名無しステーション  2026/10/16(金) 21:48:39.75 ID:ThNuat4z0\nhttps://livetest.net/load/20261016-214830-628.jpg\nhttps://livetest.net/load/20261016-214837-122.jpg"
   },
   {
    "no": 58,
@@ -232,13 +240,6 @@
    "style": "small"
   },
   {
-   "no": 147,
-   "name": "名無しがお伝えします",
-   "date": "2026/10/23(金) 21:16:32.41",
-   "id": "Ry/cGcSV",
-   "text": "761 名無しステーション sage 2026/10/23(金) 20:12:12.08 ID:HB35+MZj0\nhttps://n.picvr.net/2610232012020312.jpg\nhttps://n.picvr.net/2610232012024490.jpg\nhttps://n.picvr.net/2610232012028796.jpg\nhttps://n.picvr.net/2610232012033968.jpg\nhttps://n.picvr.net/2610232012039716.jpg"
-  },
-  {
    "no": 149,
    "name": "名無しがお伝えします",
    "date": "2026/10/23(金) 21:58:31.55",
@@ -310,5 +311,6 @@
    "id": "9cPTFA2u",
    "text": ">>231\nアナは全員同じ控室なんだな"
   }
- ]
+ ],
+ "thumb": "https://pbs.twimg.com/media/HUv0bwDWMAAHC7F.jpg?name=orig"
 }

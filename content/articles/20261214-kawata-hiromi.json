@@ -13,9 +13,27 @@
  "threadUrl": "https://medaka.5ch.io/test/read.cgi/ana/1717505726/",
  "board": "アナウンサー",
  "res": 202,
- "publishedAt": "2026-12-14T19:44:33+09:00",
- "approvedImages": [],
- "rejectedImages": [],
+ "publishedAt": "2026-12-14T19:49:00+09:00",
+ "approvedImages": [
+  "https://funakamome.com/i/BPoCAbO.jpg",
+  "https://funakamome.com/i/EDT0Fev.jpg",
+  "https://funakamome.com/i/1bCDXOY.jpg",
+  "https://funakamome.com/i/D1bPzpu.jpg",
+  "https://funakamome.com/i/1atzLnj.jpg",
+  "https://funakamome.com/i/Hc8lsIX.jpg",
+  "https://funakamome.com/i/IUvgf30.jpg",
+  "https://funakamome.com/i/zwE9RUS.jpg",
+  "https://funakamome.com/i/fkiu1k0.jpg",
+  "https://funakamome.com/i/7SDeaKX.jpg",
+  "https://funakamome.com/i/q7mhwBM.jpg",
+  "https://funakamome.com/i/glVjfkp.jpg",
+  "https://pbs.twimg.com/media/HWon3zQaUAA_1bi.jpg"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/Zc5hyZF.jpeg",
+  "https://i.imgur.com/uVoBrIP.jpeg",
+  "https://i.imgur.com/1cW4oOu.jpeg"
+ ],
  "posts": [
   {
    "no": 164,
@@ -83,14 +101,6 @@
    "text": "newsおかえり　卒業"
   },
   {
-   "no": 174,
-   "name": "名無しがお伝えします",
-   "date": "2026/09/07(月) 08:42:34.23",
-   "id": "t5AoXaM2",
-   "text": "あずみん夏休みで川田裕美さんセンター！👏\nhttps://n.picvr.net/2609070525294901.jpg",
-   "style": "red"
-  },
-  {
    "no": 175,
    "name": "名無しがお伝えします",
    "date": "2026/09/07(月) 15:12:04.04",
@@ -111,20 +121,7 @@
    "date": "2026/11/26(木) 18:32:28.44",
    "id": "LO3TFsUV",
    "text": "ten.に出とる"
-  },
-  {
-   "no": 201,
-   "name": "名無しがお伝えします",
-   "date": "2026/12/12(土) 19:26:16.29",
-   "id": "H3+Tk4HJ",
-   "text": "https://i.imgur.com/Zc5hyZF.jpeg"
-  },
-  {
-   "no": 202,
-   "name": "名無しがお伝えします",
-   "date": "2026/12/12(土) 19:31:56.86",
-   "id": "H3+Tk4HJ",
-   "text": "https://i.imgur.com/uVoBrIP.jpeg\nhttps://i.imgur.com/1cW4oOu.jpeg"
   }
- ]
+ ],
+ "thumb": "https://funakamome.com/i/zwE9RUS.jpg"
 }
