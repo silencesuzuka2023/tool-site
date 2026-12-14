@@ -2,6 +2,7 @@
 // 出力先は DATA_DIR（GitHub Actions では data ブランチ）
 import fs from 'node:fs/promises';
 import path from 'node:path';
+const MLEAGUER = /二階堂亜樹|勝又健志|永井孝典|内川幸太郎|佐々木寿人|高宮まり|伊達朱里紗|滝沢和典|萩原聖人|瀬戸熊直樹|黒沢咲|本田朋広|鈴木大介|中田花奈|下石戟|東城りお|茅森早香|醍醐大|竹内元太|佐野ひなこ|園田賢|鈴木たろう|浅見真紀|渡辺太|多井隆晴|白鳥翔|松本吉弘|日向藍子|瑞原明奈|鈴木優|仲林圭|朝倉康心|岡田紗佳|堀慎吾|阿久津翔太|尻無濱航|石井一馬|三浦智博|逢川恵夢|HIRO柴田|風林火山|格闘倶楽部|雷電|RAIDEN|BEAST|下石|フェニックス|ドリブンズ|ABEMAS|アベマズ|Pirates|パイレーツ|サクラナイツ|EARTH|JETS|ジェッツ|Mリーグ|Ｍリーグ|Mリーガー/;
 
 const DATA = process.env.DATA_DIR || 'data';
 const BOARDS = JSON.parse(await fs.readFile(new URL('../config/boards.json', import.meta.url)));
@@ -154,7 +155,6 @@ const tdir = path.join(DATA, 'threads');
 await fs.mkdir(tdir, { recursive: true });
 const fetched = [];
 // カテゴリごとに上位を選ぶ（ニュース板は勢いの桁が違うため）
-const MLEAGUER = /二階堂亜樹|勝又健志|永井孝典|内川幸太郎|佐々木寿人|高宮まり|伊達朱里紗|滝沢和典|萩原聖人|瀬戸熊直樹|黒沢咲|本田朋広|鈴木大介|中田花奈|下石戟|東城りお|茅森早香|醍醐大|竹内元太|佐野ひなこ|園田賢|鈴木たろう|浅見真紀|渡辺太|多井隆晴|白鳥翔|松本吉弘|日向藍子|瑞原明奈|鈴木優|仲林圭|朝倉康心|岡田紗佳|堀慎吾|阿久津翔太|尻無濱航|石井一馬|三浦智博|逢川恵夢|HIRO柴田|風林火山|格闘倶楽部|雷電|RAIDEN|BEAST|下石|フェニックス|ドリブンズ|ABEMAS|アベマズ|Pirates|パイレーツ|サクラナイツ|EARTH|JETS|ジェッツ|Mリーグ|Ｍリーグ|Mリーガー/;
 const CATS_ALL = ['anime', 'game', 'slot', 'baseball', 'mahjong', 'ana', 'idol', 'athlete', 'seiyu', 'news', 'other'];
 // 女子アナ・アイドルは「画像がたっぷり貼られたスレ」だけを記事にするので、本文を多めに取って画像の数を数える
 const PER_GAL = Number(process.env.PER_GAL || 10);
