@@ -95,10 +95,11 @@ const commentBox = (a) => `<section class="cmts" id="comments" data-slug="${a.sl
 <form class="cm-form" autocomplete="off"><h3 class="cm-sub">コメントを書く</h3><input name="nm" maxlength="20" placeholder="名前（空欄で「名無しのレコ速民」）"><textarea name="body" maxlength="1000" rows="4" required placeholder="コメント（1000文字まで）。>>番号 で返信できます"></textarea><input name="website" class="cm-hp" tabindex="-1" aria-hidden="true"><div class="cm-row"><button type="submit">書き込む</button><span class="cm-msg" aria-live="polite"></span></div><p class="cm-rule">URL・殺害予告・差別語・個人情報を含む書き込みはできません。通報が3件集まったコメントは自動で非表示になります。</p></form></section><script src="/assets/comments.js?v=${CSSV}" defer></script>`;
 const row = (a) => `<li class="row"><a href="/a/${a.slug}/">${thumb(a)}<span class="rt"><span class="ttl">${esc(a.title)}</span><span class="meta">${jst(a.publishedAt)}<i style="--c:${cat(a.cat).color}">${esc(cat(a.cat).label)}</i></span></span></a></li>`;
 
+const PARTNERS = JSON.parse(await fs.readFile('config/antennas.json', 'utf8')).partners.filter((p) => p.active || p.link);
 const sidebar = () => `<aside class="side">
 <section class="box"><h2>人気のスレ</h2>${hot.length ? `<ol class="rank">${hot.map((a) => `<li><a href="/a/${a.slug}/"><span>${esc(a.title)}</span></a></li>`).join('')}</ol>` : '<p class="muted">まとめ記事の公開後に表示します。</p>'}</section>
 <section class="box"><h2>カテゴリ</h2><ul class="cats">${CATS.map((c) => `<li><a href="/c/${c.id}/" style="--c:${c.color}">${esc(c.label)}<span>${arts.filter((a) => a.cat === c.id).length}</span></a></li>`).join('')}</ul></section>
-<section class="box"><h2>更新情報</h2><p class="muted">新着記事は RSS で受け取れます：<a href="/rss.xml">すべて</a>／<a href="/rss-general.xml">話題</a>／<a href="/rss-gallery.xml">女子アナ・アイドル・スポーツ</a></p></section>
+${PARTNERS.length ? `<section class="box"><h2>相互リンク</h2><ul class="cats">${PARTNERS.map((p) => `<li><a href="${p.url}" target="_blank" rel="noopener">${esc(p.name)}</a></li>`).join('')}</ul></section>` : ''}<section class="box"><h2>更新情報</h2><p class="muted">新着記事は RSS で受け取れます：<a href="/rss.xml">すべて</a>／<a href="/rss-general.xml">話題</a>／<a href="/rss-gallery.xml">女子アナ・アイドル・スポーツ</a></p></section>
 ${ad('side-sticky') ? `<div class="side-sticky">${ad('side-sticky')}</div>` : ''}</aside>`;
 
 const layout = ({ title, desc, canonical, body, active, wide }) => `<!DOCTYPE html>
