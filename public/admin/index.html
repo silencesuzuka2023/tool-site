@@ -24,7 +24,7 @@ function start() {
     $('#login').hidden = true; try { localStorage.setItem('reco-admin', K); } catch (e) {}
     ov.forEach(function (o) { OV[o.slug] = o; });
     return fetch('/search/meta.json', { cache: 'no-store' }).then(function (r) { return r.json(); });
-  }).then(function (m) { ART = m.a; draw(); }).catch(function () {});
+  }).then(function (m) { ART = m.a; draw(); }).catch(function (e) { if (e !== 0) $('#msg').textContent = '読み込みに失敗しました。もう一度「はじめる」を押してください'; });
 }
 function cur(a) { return OV[a.s] ? OV[a.s].new : a.t; }
 function draw() {
