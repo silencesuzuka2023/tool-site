@@ -3,18 +3,18 @@
  "key": "1796817381",
  "bbs": "livebase",
  "title": "西武線",
- "res": 784,
- "ageHours": 116.2,
+ "res": 785,
+ "ageHours": 116.6,
  "ikioi": 162,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1796817381/",
  "cat": "baseball",
  "board": "野球",
- "growth": 8,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "score": 0,
  "images": 14,
- "fetchedAt": "2026-12-14T08:09:13.502Z",
+ "fetchedAt": "2026-12-14T08:36:08.212Z",
  "posts": [
   {
    "no": 1,
@@ -5503,6 +5503,13 @@
    "date": "2026/12/14(月) 16:54:43.46",
    "id": "W1Wb3gtx0",
    "text": ">>782\n早々にシーズン成績良くなかった人は\n持ち帰れなかったとか記事になってた\n誰か忘れたが"
+  },
+  {
+   "no": 785,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/14(月) 17:18:31.97",
+   "id": "zG3TSiyF0",
+   "text": ">>784\nそうそう、その選手は手繋ぎまででサトテル森下はいけたってヤツ"
   }
  ]
 }

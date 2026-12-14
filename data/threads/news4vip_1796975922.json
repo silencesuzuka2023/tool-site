@@ -3,19 +3,19 @@
  "key": "1796975922",
  "bbs": "news4vip",
  "title": "VIPでモンハンワイルズアセンダンスOBT",
- "res": 262,
- "ageHours": 72.2,
+ "res": 263,
+ "ageHours": 72.6,
  "ikioi": 87,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1796975922/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 0,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "score": 0,
  "images": 2,
- "fetchedAt": "2026-12-14T08:08:47.625Z",
+ "fetchedAt": "2026-12-14T08:35:41.862Z",
  "posts": [
   {
    "no": 1,
@@ -1850,6 +1850,20 @@
    "date": "2026/12/14(月) 16:18:38.200",
    "id": "419eUAAZ0",
    "text": "どこにいってしまったんだろう"
+  },
+  {
+   "no": 263,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 17:23:26.826",
+   "id": "Mr3ijQLO0",
+   "text": "発売日はよ"
+  },
+  {
+   "no": 264,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 17:35:31.237",
+   "id": "EAB+zrZ50",
+   "text": "もう春くらい発売でいいよ"
   }
  ]
 }
