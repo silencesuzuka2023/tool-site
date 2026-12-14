@@ -55,4 +55,4 @@
 - 2026-12-14 18:00：DMMアフィリエイト申請完了（ID recosoku、承認は通常3営業日）。承認後、リンク用ID（recosoku-xxx）を config/ads.json の dmmAffiliateId に入れる
 - もしも：メディア「レコ速」登録済み、楽天市場の商品購入と提携、Amazon は申請中（他サイトの情報だけのサイト・芸能人画像は不可と明記されており、否認の可能性が高い）
 - i-mobile：個人の登録ページが見当たらない（問い合わせ経由の可能性）。保留
-- 残り：運営者情報の削除依頼窓口が「準備中」→ contact@reco-soku.com（Cloudflare メール転送）を作る
+- 削除依頼窓口：contact@reco-soku.com（Cloudflare メール転送 → nakajimaitaru7@gmail.com）。運営者情報ページに掲載、原則24時間以内対応
