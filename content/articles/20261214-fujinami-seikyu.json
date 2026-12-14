@@ -1548,5 +1548,11 @@
    "やらないはずがないじゃないですか"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/0a37c5c6208a7b92fd2b61798a9ec4e258f16855?page=1"
+ "newsUrl": "https://news.yahoo.co.jp/articles/0a37c5c6208a7b92fd2b61798a9ec4e258f16855?page=1",
+ "approvedImages": [
+  "https://i.imgur.com/tE3j9P4.jpg",
+  "https://i.imgur.com/M2Y7nJy.jpg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000004-friday-000-2-view.jpg"
 }

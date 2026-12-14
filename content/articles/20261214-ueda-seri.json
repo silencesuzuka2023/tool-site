@@ -485,13 +485,6 @@
    "text": "スタジオのサブMCかと思ったら　クマ目撃情報の天橋立でリポーター"
   },
   {
-   "no": 572,
-   "name": "名無しがお伝えします",
-   "date": "2026/06/28(日) 07:42:23.01",
-   "id": "b/TQm19n",
-   "text": "https://gzo.ai/i/yuj5pp8.jpg\nわろた"
-  },
-  {
    "no": 573,
    "name": "名無しがお伝えします",
    "date": "2026/07/01(水) 16:05:03.30",
@@ -594,5 +587,36 @@
    "id": "cVj/3JKk",
    "text": "番組の趣旨が分からん\n専門学校の生徒の部活か？"
   }
- ]
+ ],
+ "approvedImages": [
+  "https://i.imgur.com/ffLYlbZ.jpeg",
+  "https://i.imgur.com/sDRKaAk.jpeg",
+  "https://i.imgur.com/arZTQWN.jpeg",
+  "https://pbs.twimg.com/media/Gx0G3glakAAiEaV.jpg",
+  "https://i.imgur.com/jFZmmAJ.jpeg",
+  "https://pbs.twimg.com/media/Gyj-N1magAAC1mH.jpg",
+  "https://pbs.twimg.com/media/GyYXXs3agAAhLVO.jpg",
+  "https://i.imgur.com/jXCNcjA.jpeg",
+  "https://i.imgur.com/J0RY4i4.jpeg",
+  "https://pbs.twimg.com/media/G30HzMdXYAAvJd7.jpg",
+  "https://i.imgur.com/Gcn53h1.jpeg",
+  "https://pbs.twimg.com/media/G8Wi41kbYAApG8T.jpg",
+  "https://i.imgur.com/xckjG56.jpeg",
+  "https://pbs.twimg.com/media/G869YuBacAAmTpD.jpg",
+  "https://pbs.twimg.com/media/G9nk0OkaMAENxsI.jpg",
+  "https://pbs.twimg.com/media/HBhGMi9a0AALd9s.jpg",
+  "https://pbs.twimg.com/media/HCpUfW1a4AE5PlV.jpg",
+  "https://pbs.twimg.com/media/HDCJA7LaMAAYYP6.jpg",
+  "https://pbs.twimg.com/media/HHXrLaRbEAAtS8f.jpg",
+  "https://pbs.twimg.com/media/HKezc5hbgAAqHwS.jpg",
+  "https://i.imgur.com/BcWNz2k.jpeg",
+  "https://i.imgur.com/eyMp0nS.jpeg",
+  "https://i.imgur.com/lct6F5A.jpeg",
+  "https://i.imgur.com/4riDO0V.jpeg",
+  "https://pbs.twimg.com/media/HWLCroubAAAtAxI.jpg",
+  "https://pbs.twimg.com/media/HWb-C_oa8AAyYMF.jpg",
+  "https://pbs.twimg.com/media/HWh3LzvagAER87Q.jpg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://pbs.twimg.com/media/Gx0G3glakAAiEaV.jpg"
 }
