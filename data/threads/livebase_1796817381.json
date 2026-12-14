@@ -3,18 +3,18 @@
  "key": "1796817381",
  "bbs": "livebase",
  "title": "西武線",
- "res": 815,
- "ageHours": 118.2,
+ "res": 816,
+ "ageHours": 118.6,
  "ikioi": 165,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1796817381/",
  "cat": "baseball",
  "board": "野球",
- "growth": 16,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "score": 0,
  "images": 14,
- "fetchedAt": "2026-12-14T10:09:12.637Z",
+ "fetchedAt": "2026-12-14T10:35:07.466Z",
  "posts": [
   {
    "no": 1,
@@ -5720,6 +5720,13 @@
    "date": "2026/12/14(月) 19:07:19.35",
    "id": "W2NxhDjW0",
    "text": "なかみは来年勝負だな\n蛭間とか高松はもう無理やろな"
+  },
+  {
+   "no": 816,
+   "name": "西武ヲタ",
+   "date": "2026/12/14(月) 19:26:49.81",
+   "id": "krOBTh1c0",
+   "text": "2016年\n本塁打王\nカニザレス選手（福岡ソフトバンク）\n陽川尚将選手（阪神）：14本　←\n打点王\n陽川尚将選手（阪神）：62点　←\n\n2017年\n本塁打王\n陽川尚将選手（阪神）　←\nバティスタ選手（広島）：21本\n打点王\n陽川尚将選手（阪神）：91点　←"
   }
  ]
 }

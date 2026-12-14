@@ -3,19 +3,19 @@
  "key": "1796975922",
  "bbs": "news4vip",
  "title": "VIPでモンハンワイルズアセンダンスOBT",
- "res": 265,
- "ageHours": 74.2,
- "ikioi": 86,
+ "res": 269,
+ "ageHours": 74.6,
+ "ikioi": 87,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1796975922/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 0,
+ "growth": 9,
  "trend": null,
  "periodic": false,
  "score": 0,
  "images": 2,
- "fetchedAt": "2026-12-14T10:08:52.730Z",
+ "fetchedAt": "2026-12-14T10:34:48.735Z",
  "posts": [
   {
    "no": 1,
@@ -1871,6 +1871,34 @@
    "date": "2026/12/14(月) 18:31:40.780",
    "id": "bL6E9JUl0",
    "text": "ご飯食べたらやるぞ"
+  },
+  {
+   "no": 266,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 19:09:39.425",
+   "id": "Ya0W4ui40",
+   "text": "OBTで集めたアイテム引き継がせて欲しい..."
+  },
+  {
+   "no": 267,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 19:25:44.918",
+   "id": "RCWvCrkd0",
+   "text": "飯食べたらイグッッッッ♡"
+  },
+  {
+   "no": 268,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 19:27:13.607",
+   "id": "BLY0xCgr0",
+   "text": "QV5WF7VF\n建てた"
+  },
+  {
+   "no": 269,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/14(月) 19:27:37.141",
+   "id": "bL6E9JUl0",
+   "text": "行く"
   }
  ]
 }
