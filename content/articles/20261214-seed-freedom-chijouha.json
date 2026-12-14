@@ -16,7 +16,13 @@
  "ikioi": null,
  "res": 385,
  "publishedAt": "2026-12-14T22:11:00+09:00",
- "approvedImages": [],
+ "approvedImages": [
+  "https://cdn.snsimg.carview.co.jp/minkara/userstorage/000/053/832/559/06a2ac7038.jpg",
+  "https://i.imgur.com/vGSBP75.jpeg",
+  "https://i.imgur.com/jC3bR1h.jpeg",
+  "https://i.imgur.com/guXP35I.jpeg",
+  "https://i.imgur.com/0vyPm3M.jpeg"
+ ],
  "rejectedImages": [],
  "shop": {
   "items": [
@@ -2805,5 +2811,6 @@
    "「分身はこうやるんだぁぁっ！」"
   ]
  },
- "newsUrl": "https://natalie.mu/comic/news/702075"
+ "newsUrl": "https://natalie.mu/comic/news/702075",
+ "thumb": "https://i.imgur.com/vGSBP75.jpeg"
 }

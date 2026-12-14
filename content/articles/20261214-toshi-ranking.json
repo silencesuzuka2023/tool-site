@@ -17,7 +17,10 @@
  "ikioi": null,
  "res": 242,
  "publishedAt": "2026-12-14T22:02:00+09:00",
- "approvedImages": [],
+ "approvedImages": [
+  "https://gzo.ai/i/SK4BEyp.png",
+  "https://i.imgur.com/4aXxYeE.jpeg"
+ ],
  "rejectedImages": [],
  "shop": {
   "items": [
@@ -1491,5 +1494,6 @@
    "48の都市を6つの分野から72の指標で評価"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/ccc73ed6e73df6eab4400f48422906d28af27181"
+ "newsUrl": "https://news.yahoo.co.jp/articles/ccc73ed6e73df6eab4400f48422906d28af27181",
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000039-ann-000-7-thumb.jpg"
 }

@@ -14,7 +14,23 @@
  "ikioi": null,
  "res": 605,
  "publishedAt": "2026-12-14T22:15:00+09:00",
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/H0WLnLV.jpeg",
+  "https://pbs.twimg.com/media/HJ8i_NXaQAICtjJ.jpg",
+  "https://pbs.twimg.com/media/HP_HGZgasAAKSLF.jpg",
+  "https://3d.skr.jp/3d/src/1788956304274.jpg",
+  "https://3d.skr.jp/3d/src/1788962317009.jpg",
+  "https://i.imgur.com/SJJooUn.png",
+  "https://3d.skr.jp/3d/src/1791456661666.jpg",
+  "https://i.imgur.com/oLgS42n.jpeg",
+  "https://i.imgur.com/HFxxOLH.jpeg",
+  "https://i.imgur.com/KWM682B.jpeg",
+  "https://i.imgur.com/oenn7BX.jpeg",
+  "https://pbs.twimg.com/media/HU4_AmaaYAAR52R.jpg",
+  "https://pbs.twimg.com/media/HU5QdtqbMAApbXq.jpg",
+  "https://zatsuyofuyo-pr.com/wp/wp-content/themes/theme/images/chara-pic10.webp",
+  "https://i.imgur.com/2LvcJRr.jpg"
+ ],
  "rejectedImages": [],
  "shop": {
   "none": true
@@ -114,13 +130,6 @@
    "id": "8AQMjAbx",
    "text": ">>416\nデレマスライブの奈津美はマジヤバイ",
    "style": "red"
-  },
-  {
-   "no": 421,
-   "name": "名無しさん＠お腹いっぱい。",
-   "date": "2026/09/28(月) 15:52:18.93",
-   "id": "8AQMjAbx",
-   "text": "奈津美可愛いよ奈津美\nhttps://i.imgur.com/hObt0e0.jpeg\nhttps://i.imgur.com/lkBCKCa.jpeg\nhttps://i.imgur.com/7dwV9yq.jpeg\nhttps://i.imgur.com/OZ9FRGH.jpeg"
   },
   {
    "no": 423,
@@ -270,5 +279,6 @@
    "text": "なちゅみと同級生になりたかった",
    "style": "bold"
   }
- ]
+ ],
+ "thumb": "https://i.imgur.com/H0WLnLV.jpeg"
 }

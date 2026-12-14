@@ -1378,18 +1378,20 @@
    "name": "高森奈津美",
    "images": 32,
    "last": "2026/12/14",
-   "status": "todo",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1775425014/",
-   "title": "高森奈津美 part72"
+   "title": "高森奈津美 part72",
+   "slug": "20261214-takamori-natsumi"
   },
   {
    "id": "ana_1710277703",
    "name": "塩田真弓",
    "images": 492,
    "last": "2026/12/12",
-   "status": "todo",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261214-shioda-mayumi"
   },
   {
    "id": "voiceactor_1786808811",
@@ -1407,26 +1409,29 @@
    "name": "岩田絵里奈",
    "images": 84,
    "last": "2026/12/12",
-   "status": "todo",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "子ども時代（幼少期・中学・高校）の写真を外すと、それを含むレスごと非表示になり、使える画像が8枚で10枚未満（2026-12-14 22時）"
   },
   {
    "id": "voiceactor_1790587399",
    "name": "東山奈央",
    "images": 407,
    "last": "2026/12/14",
-   "status": "todo",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1790587399/",
-   "title": "東山奈央 part71 (ﾜｯﾁｮｲ)"
+   "title": "東山奈央 part71 (ﾜｯﾁｮｲ)",
+   "slug": "20261214-touyama-nao"
   },
   {
    "id": "ana_1710293708",
    "name": "國本未華",
    "images": 32,
    "last": "2026/12/12",
-   "status": "todo",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "取れた画像が6枚（残りは元が消えていた。グロ画像・子どもの写真もあり）で10枚未満（2026-12-14 22時）"
   },
   {
    "id": "voiceactor_1794671341",

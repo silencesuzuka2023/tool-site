@@ -17,7 +17,11 @@
  "ikioi": 1495,
  "res": 115,
  "publishedAt": "2026-12-14T21:58:00+09:00",
- "approvedImages": [],
+ "approvedImages": [
+  "https://pbs.twimg.com/media/HVXDuC4aAAAOQZY.jpg",
+  "https://assets.st-note.com/production/uploads/images/83969166/picture_pc_5b45eb38882b7140112da1962c8144e5.png",
+  "https://i.imgur.com/JZzIWRL.jpeg"
+ ],
  "rejectedImages": [],
  "shop": {
   "none": true
@@ -830,5 +834,6 @@
    "『新オバケのQ太郎』ドロンパ役"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/1b6e016ccad1302a039f7e65b1fa8644f12d0b2b"
+ "newsUrl": "https://news.yahoo.co.jp/articles/1b6e016ccad1302a039f7e65b1fa8644f12d0b2b",
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000008-pseven-000-2-view.jpg"
 }
