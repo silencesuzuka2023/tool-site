@@ -13,8 +13,10 @@ async function feed(p, ctx) {
     const it = m[0]; const link = unesc(pick(it, 'link') || (it.match(/<link[^>]+href="([^"]+)"/) || [])[1] || '');
     const img = (it.match(/<enclosure[^>]+url="([^"]+)"/) || it.match(/<media:thumbnail[^>]+url="([^"]+)"/) || it.match(/<img[^>]+src="([^"]+)"/) || [])[1] || '';
     return { t: unesc(pick(it, 'title')).slice(0, 80), u: link, img: unesc(img), p: p.id, site: p.name };
-  }).filter((x) => x.t && /^https?:\/\//.test(x.u));
+  }).filter((x) => x.t && /^https?:\/\//.test(x.u) && !NG.test(x.t)).map((x) => ({ ...x, img: '' }));
 }
+// 他サイトの見出しで、性的なもの・未成年を性的に扱うもの・アダルト・賭博は出さない（サムネも出さない）
+const NG = /[（(]1[0-7][）)]|1[0-7]歳|JK|JC|女子高生|女子中学生|中学生|小学生|少女|エロ|エッ[チッ]|おっぱい|乳|谷間|パンツ|パンチラ|下着|水着|グラビア|セクシー|際どい|格好|裸|AV|風俗|ソープ|カジノ|オンカジ|出会い/i;
 export async function onRequestGet({ request, waitUntil }) {
   const g = new URL(request.url).searchParams.get('g') || 'general';
   const list = (partners.partners || []).filter((p) => p.active && (p.g || ['general']).includes(g));
