@@ -3,21 +3,21 @@
  "key": "1797157225",
  "bbs": "news4vip",
  "title": "VIPでウマ娘",
- "res": 947,
- "ageHours": 36.8,
- "ikioi": 618,
+ "res": 949,
+ "ageHours": 37.3,
+ "ikioi": 611,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797157225/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 20,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "fanservice": true,
  "score": 5,
  "images": 93,
- "fetchedAt": "2026-12-14T23:09:15.665Z",
+ "fetchedAt": "2026-12-14T23:39:18.301Z",
  "posts": [
   {
    "no": 1,
@@ -6647,6 +6647,20 @@
    "date": "2026/12/15(火) 07:56:13.929",
    "id": "vruFtCmG0",
    "text": "マックイーンがトプロにクンニしようとしたアニメ"
+  },
+  {
+   "no": 948,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 08:20:52.438",
+   "id": "kf7kv89q0",
+   "text": "オクトバーさんってガンダムにいた"
+  },
+  {
+   "no": 949,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 08:22:25.959",
+   "id": "1mbvCZ4E0",
+   "text": "わたなれまだ見れてないウマ娘できないし見ようかな"
   }
  ]
 }

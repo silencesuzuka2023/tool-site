@@ -3,21 +3,21 @@
  "key": "1796375034",
  "bbs": "news4vip",
  "title": "ふゆの季節のアイドルマスターシャイニーカラーズシャニソンシャニマススレ",
- "res": 948,
- "ageHours": 254.1,
- "ikioi": 90,
+ "res": 949,
+ "ageHours": 254.6,
+ "ikioi": 89,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1796375034/",
  "cat": "idol",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 4,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
  "fanservice": true,
  "score": 3,
  "images": 179,
- "fetchedAt": "2026-12-14T23:10:19.819Z",
+ "fetchedAt": "2026-12-14T23:40:30.670Z",
  "posts": [
   {
    "no": 1,
@@ -6654,6 +6654,13 @@
    "date": "2026/12/15(火) 08:00:48.850",
    "id": "MxHkJWXq0",
    "text": "あ゛ー！"
+  },
+  {
+   "no": 949,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 08:30:29.788",
+   "id": "yEjYCLNP0",
+   "text": "ぴゃっ"
   }
  ]
 }
