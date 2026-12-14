@@ -138,7 +138,8 @@ const candidates = all
   .filter((t) => t.res < 1002 && !EXCLUDE.test(t.title) && !published.has(t.id))
   .filter((t) => !((t.cat === 'ana' || REAL.test(t.title)) && BODY.test(t.title)))
   // アナウンサー板は流れがゆっくりで、ほぼ全部が個人ごとの続きスレ。1時間に10レス以上伸びていれば候補にする
-  .filter((t) => ['ana', 'idol', 'nogizaka', 'keyakizaka46', 'morningcoffee', 'idolplus', 'volley', 'skate', 'athletics', 'gymnastics', 'pingpong'].includes(t.bbs) ? (t.res >= 50 && (t.growth ?? 0) >= 3) : (t.res >= MIN_RES && t.ikioi >= MIN_IKIOI && (!t.periodic || (t.growth ?? 0) >= 150)))
+  .filter((t) => t.bbs === 'mj' ? (t.res >= 80 && (t.growth ?? 0) >= 10) : true)
+  .filter((t) => t.bbs === 'mj' || ['ana', 'idol', 'nogizaka', 'keyakizaka46', 'morningcoffee', 'idolplus', 'volley', 'skate', 'athletics', 'gymnastics', 'pingpong'].includes(t.bbs) ? (t.res >= 50 && (t.growth ?? 0) >= 3) : (t.res >= MIN_RES && t.ikioi >= MIN_IKIOI && (!t.periodic || (t.growth ?? 0) >= 150)))
   .map((t) => ({ ...t, score: score(t) }))
   .sort((a, b) => b.score - a.score || b.ikioi - a.ikioi);
 
@@ -147,7 +148,7 @@ const tdir = path.join(DATA, 'threads');
 await fs.mkdir(tdir, { recursive: true });
 const fetched = [];
 // カテゴリごとに上位を選ぶ（ニュース板は勢いの桁が違うため）
-const CATS_ALL = ['anime', 'game', 'slot', 'baseball', 'ana', 'idol', 'athlete', 'news', 'other'];
+const CATS_ALL = ['anime', 'game', 'slot', 'baseball', 'mahjong', 'ana', 'idol', 'athlete', 'news', 'other'];
 // 女子アナ・アイドルは「画像がたっぷり貼られたスレ」だけを記事にするので、本文を多めに取って画像の数を数える
 const PER_GAL = Number(process.env.PER_GAL || 10);
 const PER_CAT = Number(process.env.PER_CAT || 5);

@@ -113,5 +113,10 @@
   "cat": "athlete",
   "label": "卓球",
   "url": "https://mao.5ch.io/pingpong/"
+ },
+ {
+  "cat": "mahjong",
+  "label": "麻雀・他",
+  "url": "https://egg.5ch.io/mj/"
  }
 ]
