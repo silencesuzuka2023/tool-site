@@ -3,19 +3,19 @@
  "key": "1795806115",
  "bbs": "ana",
  "title": "田中みな実♪Part102 フリーだよん♪",
- "res": 113,
- "ageHours": 403.8,
+ "res": 115,
+ "ageHours": 409.9,
  "ikioi": 7,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1795806115/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 8,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
  "score": 0,
  "images": 18,
- "fetchedAt": "2026-12-14T14:52:52.424Z",
+ "fetchedAt": "2026-12-14T20:56:55.668Z",
  "posts": [
   {
    "no": 1,
@@ -807,6 +807,20 @@
    "date": "2026/12/14(月) 23:46:20.51",
    "id": "yCILPJX5",
    "text": "もうガバガバだよ"
+  },
+  {
+   "no": 114,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/15(火) 05:20:11.92",
+   "id": "aHfHWxvU",
+   "text": "地元のお医者さん、もうゆるしてください"
+  },
+  {
+   "no": 115,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/15(火) 05:42:12.20",
+   "id": "aHfHWxvU",
+   "text": "実家から8km圏内"
   }
  ]
 }
