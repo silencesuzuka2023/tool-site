@@ -25,6 +25,7 @@ for (const u of urls) {
   if (++n > MAX) break;
   try {
     const res = await fetch(u, { headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36' }, signal: AbortSignal.timeout(15000) });
+    if (/removed\.png/.test(res.url)) { failed[key] = 3; continue; }  // imgur の削除済み画像
     const buf = Buffer.from(await res.arrayBuffer());
     // 画像そのものか確かめる（404のHTMLを画像として保存しない）
     const isImg = res.ok && buf.length > 500 && (buf[0] === 0xff && buf[1] === 0xd8 || buf.slice(1, 4).toString() === 'PNG' || buf.slice(0, 3).toString() === 'GIF' || buf.slice(8, 12).toString() === 'WEBP');
