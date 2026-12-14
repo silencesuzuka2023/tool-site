@@ -4,18 +4,18 @@
  "bbs": "livebase",
  "title": "西武線",
  "res": 885,
- "ageHours": 127.7,
+ "ageHours": 128.2,
  "ikioi": 166,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1796817381/",
  "cat": "baseball",
  "board": "野球",
- "growth": 2,
+ "growth": 0,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 14,
- "fetchedAt": "2026-12-14T19:39:57.835Z",
+ "fetchedAt": "2026-12-14T20:09:54.935Z",
  "posts": [
   {
    "no": 1,
@@ -6211,6 +6211,13 @@
    "date": "2026/12/15(火) 04:28:58.25",
    "id": "rU+03CTM0",
    "text": "メルカリのはおそらくキャンペーン当選品だね\nボール付きだからわかりやすいw\n\nttps://jp.mercari.com/item/m80754776580?utm_medium=share&source_location=share&utm_source=ios\n\nttps://www.seibulions.jp/news/detail/202600689374.html#seiburail"
+  },
+  {
+   "no": 886,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/15(火) 05:09:00.29",
+   "id": "Il9QDt6t0",
+   "text": "仮に25,000円スタートでメルカリオークションにかけていたらどこらへんで落ちただろうか\n買った人がどう出るか…"
   }
  ]
 }
