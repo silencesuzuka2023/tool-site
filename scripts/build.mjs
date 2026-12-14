@@ -144,7 +144,8 @@ async function write(p, html) { const f = path.join(OUT, p, 'index.html'); await
 for (const a of arts) {
   APPROVED = new Set(a.approvedImages || []);
   const c = cat(a.cat);
-  const head = `<div class="art-head"><p class="art-meta">${chip(c)}<time>${jst(a.publishedAt)}</time></p><h1>${esc(a.title)}</h1>${tagLinks(a)}<p class="pr-note">※当サイトはアフィリエイト広告を利用しています</p></div>`;
+  const head = `<div class="art-head"><p class="art-meta">${chip(c)}<time>${jst(a.publishedAt)}</time></p><h1>${esc(a.title)}</h1>${tagLinks(a)}</div>`;
+  const prNote = '<p class="pr-note">※当サイトはアフィリエイト広告を利用しています</p>';
   let main;
   if (a.type === 'live') {
     // アニメ実況まとめ：放送の流れどおりの「場面」（画像1枚＋反応最大5件）、頭に盛り上がりグラフ
@@ -157,7 +158,7 @@ for (const a of arts) {
     const line = (p, cls) => `<div class="lv-r ${cls}"><div class="lv-b${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div><span class="lv-t">${esc((p.date.match(/\d{2}:\d{2}:\d{2}/) || [''])[0])}</span></div>`;
     const body = scenes.map((s, i) => `<section class="lv-scene" id="m${i}"><p class="lv-at">${hm(s.at)}</p>${s.head ? line(s.head, 'lv-head') : ''}${s.posts.map((p) => line(p, '')).join('')}</section>`).join('');
     const srcs = `<p class="src">引用元：${(a.parts || [{ url: a.threadUrl, title: a.threadTitle }]).map((x) => `<a href="${x.url}" target="_blank">${esc(x.title)}</a>`).join('、')}（5ちゃんねる ${esc(a.board)}板）</p>`;
-    main = `${head}${srcs}${ad('5ch-required')}${chart}<div class="lv">${body}</div>${srcs}${ad('article-bottom')}${shopBox(a)}${commentBox(a)}${/twitter-tweet/.test(body) ? '<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>' : ''}`;
+    main = `${head}${ad('5ch-required')}${chart}<div class="lv">${body}</div>${srcs}${prNote}${ad('article-bottom')}${shopBox(a)}${commentBox(a)}${/twitter-tweet/.test(body) ? '<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>' : ''}`;
   } else if (a.type === 'thread') {
     const news = a.newsUrl && !a.source ? `<p class="src">元記事：<a href="${a.newsUrl}" target="_blank" rel="noopener">${esc(a.newsUrl.replace(/^https?:\/\//, '').slice(0, 40))}…</a></p>` : '';
     const src = `<p class="src">引用元：<a href="${a.threadUrl}" target="_blank">${esc(a.threadTitle || a.title)}</a>（5ちゃんねる ${esc(a.board)}板）</p>`;
@@ -171,7 +172,7 @@ for (const a of arts) {
     if (isGal) { let n = 0, k = 0; ordered.forEach((p, i) => { n += (p.text.match(/h?ttps?:\/\/\S+\.(?:jpe?g|png|gif|webp)/gi) || []).length; if (n >= 18 * (k + 1) && k < 2 && i < ordered.length - 3) { cut.add(i + 1); k++; } }); }
     else if (ordered.length >= 15) { cut.add(Math.floor(ordered.length * 0.4)); cut.add(Math.floor(ordered.length * 0.7)); }
     const posts = ordered.map((p, i) => (i === 3 && !ad('5ch-required') ? ad('article-early') : '') + (cut.has(i) ? ad(i === Math.min(...cut) ? 'article-mid' : 'article-mid2') : '') + `<div class="res" id="r${p.no}"><div class="rh">${p.no}：<span class="nm">${esc(p.name)}</span> ：${esc(p.date)} ID:${esc(p.id)}</div><div class="rb${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div></div>` + sceneOf(p.no)).join('\n');
-    main = `${head}${src}${news}${ad('5ch-required')}<div class="thread">${sourceBox(a, a.source?.p1)}${posts}</div>${src}${ad('article-bottom')}${shopBox(a)}${commentBox(a)}${/twitter-tweet/.test(posts) ? '<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>' : ''}`;
+    main = `${head}${news}${ad('5ch-required')}<div class="thread">${sourceBox(a, a.source?.p1)}${posts}</div>${src}${prNote}${ad('article-bottom')}${shopBox(a)}${commentBox(a)}${/twitter-tweet/.test(posts) ? '<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>' : ''}`;
   } else {
     const body = a.sections.map((s) => `<h2>${esc(s.h)}</h2>${s.items ? `<ul>${s.items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : ''}${s.text ? `<p>${esc(s.text)}</p>` : ''}`).join('');
     main = `${head}<div class="orig-body">${body}<div class="sources"><h2>情報元</h2><ul>${a.sources.map((s) => `<li><a href="${s.url}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join('')}</ul></div></div>`;
