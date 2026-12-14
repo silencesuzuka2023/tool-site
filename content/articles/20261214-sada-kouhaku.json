@@ -931,5 +931,20 @@
  "rejectedImages": [
   "https://i.imgur.com/NpOV3lg.jpeg"
  ],
- "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000131-spnannex-000-13-view.jpg"
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000131-spnannex-000-13-view.jpg",
+ "shop": {
+  "title": "北の国からをもう一度",
+  "items": [
+   {
+    "t": "北の国から DVD",
+    "q": "北の国から DVD",
+    "k": "deep"
+   },
+   {
+    "t": "さだまさし ベスト",
+    "q": "さだまさし ベスト CD",
+    "k": "deep"
+   }
+  ]
+ }
 }

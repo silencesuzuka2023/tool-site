@@ -1208,5 +1208,20 @@
   ]
  },
  "newsUrl": "https://www.sponichi.co.jp/entertainment/news/2026/12/14/articles/20261115s00041000291000c.html",
- "thumb": "https://www.sponichi.co.jp/entertainment/news/2026/12/14/jpeg/20261213s10041000372000p_view.webp"
+ "thumb": "https://www.sponichi.co.jp/entertainment/news/2026/12/14/jpeg/20261213s10041000372000p_view.webp",
+ "shop": {
+  "title": "豊臣兄弟をもう一度",
+  "items": [
+   {
+    "t": "豊臣兄弟！ Blu-ray",
+    "q": "豊臣兄弟 Blu-ray",
+    "k": "deep"
+   },
+   {
+    "t": "戦国時代の本",
+    "q": "戦国時代 本",
+    "k": "deep"
+   }
+  ]
+ }
 }

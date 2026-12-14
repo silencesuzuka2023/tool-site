@@ -2584,5 +2584,20 @@
    "京都・清水寺で発表"
   ]
  },
- "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000190-spnannex-000-2-view.jpg"
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000190-spnannex-000-2-view.jpg",
+ "shop": {
+  "title": "嵐を聴き直すなら",
+  "items": [
+   {
+    "t": "嵐 ベストアルバム",
+    "q": "嵐 5×20 All the BEST",
+    "k": "deep"
+   },
+   {
+    "t": "漢字検定 問題集",
+    "q": "漢字検定 問題集",
+    "k": "thread"
+   }
+  ]
+ }
 }

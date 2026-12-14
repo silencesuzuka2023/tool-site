@@ -711,5 +711,20 @@
  "approvedImages": [
   "https://i.imgur.com/vXh8F95.jpeg"
  ],
- "rejectedImages": []
+ "rejectedImages": [],
+ "shop": {
+  "title": "声優ライブに行くなら",
+  "items": [
+   {
+    "t": "ペンライト",
+    "q": "ペンライト 15色",
+    "k": "staple"
+   },
+   {
+    "t": "ライブ用 双眼鏡",
+    "q": "双眼鏡 ライブ 防振",
+    "k": "staple"
+   }
+  ]
+ }
 }

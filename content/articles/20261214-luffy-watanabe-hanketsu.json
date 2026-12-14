@@ -4857,5 +4857,8 @@
   ]
  },
  "newsUrl": "https://newsdig.tbs.co.jp/articles/-/3155483?display=1",
- "thumb": "https://newsdig.ismcdn.jp/mwimgs/7/9/1200w/img_7955ae1cf303ef77325f3c5f83a5c698239401.jpg"
+ "thumb": "https://newsdig.ismcdn.jp/mwimgs/7/9/1200w/img_7955ae1cf303ef77325f3c5f83a5c698239401.jpg",
+ "shop": {
+  "none": true
+ }
 }

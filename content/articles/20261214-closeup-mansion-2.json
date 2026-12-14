@@ -6814,5 +6814,20 @@
  "rejectedImages": [
   "https://i.imgur.com/ivDM9Kk.png"
  ],
- "thumb": "https://imgur.com/KNigVp0.png"
+ "thumb": "https://imgur.com/KNigVp0.png",
+ "shop": {
+  "title": "住宅が気になった人へ",
+  "items": [
+   {
+    "t": "中古マンション購入の本",
+    "q": "中古マンション 購入 本",
+    "k": "solve"
+   },
+   {
+    "t": "住宅ローンの本",
+    "q": "住宅ローン 本",
+    "k": "solve"
+   }
+  ]
+ }
 }

@@ -1302,5 +1302,20 @@
    "学校もなくなる可能性が大きくなってきた"
   ]
  },
- "thumb": "https://img.sportsbull.jp/raw/2026121215265822777f.jpg"
+ "thumb": "https://img.sportsbull.jp/raw/2026121215265822777f.jpg",
+ "shop": {
+  "title": "高校野球好きへ",
+  "items": [
+   {
+    "t": "PL学園の本",
+    "q": "PL学園 本",
+    "k": "deep"
+   },
+   {
+    "t": "桑田真澄の本",
+    "q": "桑田真澄 本",
+    "k": "deep"
+   }
+  ]
+ }
 }

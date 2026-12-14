@@ -1094,5 +1094,20 @@
  ],
  "approvedImages": [],
  "rejectedImages": [],
- "thumb": "https://frieren-anime.jp/wp-content/themes/frieren_2023/assets/og/ogp9.jpg"
+ "thumb": "https://frieren-anime.jp/wp-content/themes/frieren_2023/assets/og/ogp9.jpg",
+ "shop": {
+  "title": "フリーレンを読むなら",
+  "items": [
+   {
+    "t": "葬送のフリーレン コミック",
+    "q": "葬送のフリーレン 漫画 セット",
+    "k": "deep"
+   },
+   {
+    "t": "フリーレン Blu-ray",
+    "q": "葬送のフリーレン Blu-ray",
+    "k": "deep"
+   }
+  ]
+ }
 }

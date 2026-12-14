@@ -753,5 +753,20 @@
   ]
  },
  "newsUrl": "https://news.yahoo.co.jp/articles/942f76e5664f461052c5936f927082c643b057c5",
- "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000273-spnannex-000-4-view.jpg"
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000273-spnannex-000-4-view.jpg",
+ "shop": {
+  "title": "ヒカキンが気になった人へ",
+  "items": [
+   {
+    "t": "HIKAKIN の本",
+    "q": "HIKAKIN 本",
+    "k": "deep"
+   },
+   {
+    "t": "みそきん",
+    "q": "みそきん",
+    "k": "thread"
+   }
+  ]
+ }
 }

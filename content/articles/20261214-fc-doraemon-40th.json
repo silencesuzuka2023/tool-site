@@ -1174,5 +1174,20 @@
   ]
  },
  "newsUrl": "https://news.yahoo.co.jp/articles/5d082d940e3e5b8d9925e1ba6503e7fd7493418b",
- "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00015001-famitsu-000-1-view.jpg"
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00015001-famitsu-000-1-view.jpg",
+ "shop": {
+  "title": "ファミコン世代へ",
+  "items": [
+   {
+    "t": "ファミコン互換機",
+    "q": "ファミコン互換機",
+    "k": "thread"
+   },
+   {
+    "t": "ドラえもん 大長編",
+    "q": "大長編ドラえもん 海底鬼岩城",
+    "k": "thread"
+   }
+  ]
+ }
 }

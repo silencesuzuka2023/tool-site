@@ -1554,5 +1554,25 @@
   "https://i.imgur.com/M2Y7nJy.jpg"
  ],
  "rejectedImages": [],
- "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000004-friday-000-2-view.jpg"
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000004-friday-000-2-view.jpg",
+ "shop": {
+  "title": "制球難が気になった人へ",
+  "items": [
+   {
+    "t": "メンタルトレーニングの本",
+    "q": "スポーツ メンタルトレーニング 本",
+    "k": "solve"
+   },
+   {
+    "t": "ピッチング練習ネット",
+    "q": "ピッチング 練習 ネット ストライクゾーン",
+    "k": "solve"
+   },
+   {
+    "t": "パワプロ",
+    "q": "eBASEBALLパワフルプロ野球",
+    "k": "staple"
+   }
+  ]
+ }
 }

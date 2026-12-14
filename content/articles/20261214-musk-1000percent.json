@@ -1838,5 +1838,20 @@
    "この国は実際には完全に破滅するだろう"
   ]
  },
- "thumb": "https://s.yimg.com/lo/mysterio/api/7f572d9c0f1fc2f84f889ec0dacefbf1e4b1a3cfa2d3681d1282bc5df85988a9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmoneywise_ecomm_711%2Ffc68810f1e879910c1e4ced2b85d2d3f.jpg"
+ "thumb": "https://s.yimg.com/lo/mysterio/api/7f572d9c0f1fc2f84f889ec0dacefbf1e4b1a3cfa2d3681d1282bc5df85988a9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmoneywise_ecomm_711%2Ffc68810f1e879910c1e4ced2b85d2d3f.jpg",
+ "shop": {
+  "title": "お金の不安に備えるなら",
+  "items": [
+   {
+    "t": "新NISAの入門書",
+    "q": "新NISA 入門 本",
+    "k": "solve"
+   },
+   {
+    "t": "イーロン・マスク 伝記",
+    "q": "イーロン・マスク 本",
+    "k": "deep"
+   }
+  ]
+ }
 }

@@ -882,5 +882,20 @@
  "newsUrl": "https://www.famitsu.com/article/202612/96628",
  "approvedImages": [],
  "rejectedImages": [],
- "thumb": "https://cimg.kgl-systems.io/camion/files/96628/ogp_lZeT.png?x=1280"
+ "thumb": "https://cimg.kgl-systems.io/camion/files/96628/ogp_lZeT.png?x=1280",
+ "shop": {
+  "title": "ツイン・ピークスが気になった人へ",
+  "items": [
+   {
+    "t": "ツイン・ピークス Blu-ray",
+    "q": "ツイン・ピークス Blu-ray",
+    "k": "deep"
+   },
+   {
+    "t": "チェリーパイ",
+    "q": "チェリーパイ",
+    "k": "thread"
+   }
+  ]
+ }
 }

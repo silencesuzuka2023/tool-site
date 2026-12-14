@@ -1115,5 +1115,20 @@
  "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-90206591-ann-000-2-view.jpg",
  "approvedImages": [
   "https://i.imgur.com/qXLswjE.jpeg"
- ]
+ ],
+ "shop": {
+  "title": "ピラミッドが気になった人へ",
+  "items": [
+   {
+    "t": "エジプト旅行ガイド",
+    "q": "地球の歩き方 エジプト",
+    "k": "thread"
+   },
+   {
+    "t": "古代エジプトの本",
+    "q": "古代エジプト 本",
+    "k": "deep"
+   }
+  ]
+ }
 }

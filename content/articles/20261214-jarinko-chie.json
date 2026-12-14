@@ -628,5 +628,20 @@
    "text": ">>76\nあー"
   }
  ],
- "thumb": "https://i.imgur.com/YPWhP01.jpeg"
+ "thumb": "https://i.imgur.com/YPWhP01.jpeg",
+ "shop": {
+  "title": "じゃりン子チエを読むなら",
+  "items": [
+   {
+    "t": "じゃりン子チエ コミック",
+    "q": "じゃりン子チエ 漫画",
+    "k": "deep"
+   },
+   {
+    "t": "じゃりン子チエ アニメ DVD",
+    "q": "じゃりン子チエ DVD",
+    "k": "deep"
+   }
+  ]
+ }
 }

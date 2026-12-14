@@ -794,5 +794,20 @@
  "newsUrl": "https://www.oricon.co.jp/news/2499143/full/",
  "approvedImages": [],
  "rejectedImages": [],
- "thumb": "https://contents.oricon.co.jp/upimg/news/2500000/2499143/20261211_185820_p_o_73237871.jpg"
+ "thumb": "https://contents.oricon.co.jp/upimg/news/2500000/2499143/20261211_185820_p_o_73237871.jpg",
+ "shop": {
+  "title": "鬼滅のフィギュアが欲しい人へ",
+  "items": [
+   {
+    "t": "鬼滅の刃 フィギュア",
+    "q": "鬼滅の刃 フィギュア",
+    "k": "thread"
+   },
+   {
+    "t": "鬼滅の刃 コミック",
+    "q": "鬼滅の刃 全巻",
+    "k": "deep"
+   }
+  ]
+ }
 }

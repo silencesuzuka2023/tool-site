@@ -5394,5 +5394,20 @@
   ]
  },
  "newsUrl": "https://news.yahoo.co.jp/articles/cb42c2ec2f525ebc17eed2f5407e72585a22d913",
- "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-00000213-spnannex-000-7-view.jpg"
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-00000213-spnannex-000-7-view.jpg",
+ "shop": {
+  "title": "ものまね・フィギュア好きへ",
+  "items": [
+   {
+    "t": "フィギュアスケート 写真集",
+    "q": "フィギュアスケート 写真集",
+    "k": "thread"
+   },
+   {
+    "t": "キンタロー。の本",
+    "q": "キンタロー。 本",
+    "k": "deep"
+   }
+  ]
+ }
 }

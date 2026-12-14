@@ -3539,5 +3539,20 @@
    "「20年前、彼らはビデオゲームが暴力を引き起こすと言っていたのに（笑）」"
   ]
  },
- "thumb": "https://trafficnews.jp/wp-content/uploads/2027/12/261202_no_01.jpg"
+ "thumb": "https://trafficnews.jp/wp-content/uploads/2027/12/261202_no_01.jpg",
+ "shop": {
+  "title": "GTA6を遊ぶなら",
+  "items": [
+   {
+    "t": "GTA6（PS5）",
+    "q": "グランド・セフト・オートVI PS5",
+    "k": "thread"
+   },
+   {
+    "t": "PS5 本体",
+    "q": "PlayStation5 本体",
+    "k": "staple"
+   }
+  ]
+ }
 }

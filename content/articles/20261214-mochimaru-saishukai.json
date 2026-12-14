@@ -1401,5 +1401,20 @@
   "https://i.imgur.com/BVCi1WG.jpeg",
   "https://www.nikkansports.com/entertainment/news/img/202612140000247-w500_0.jpg"
  ],
- "thumb": "https://www.nikkansports.com/entertainment/news/img/202612140000247-w500_0.jpg"
+ "thumb": "https://www.nikkansports.com/entertainment/news/img/202612140000247-w500_0.jpg",
+ "shop": {
+  "title": "もちまるが気になった人へ",
+  "items": [
+   {
+    "t": "もちまる日記 グッズ",
+    "q": "もちまる日記",
+    "k": "thread"
+   },
+   {
+    "t": "猫用 おもちゃ",
+    "q": "猫 おもちゃ 人気",
+    "k": "staple"
+   }
+  ]
+ }
 }

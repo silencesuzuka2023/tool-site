@@ -1736,5 +1736,8 @@
   ]
  },
  "newsUrl": "https://news.yahoo.co.jp/articles/68ae7d2b0d09fdb48b98537aa4e7c8d3f04ad951",
- "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00045231-jprime-000-2-view.jpg"
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00045231-jprime-000-2-view.jpg",
+ "shop": {
+  "none": true
+ }
 }

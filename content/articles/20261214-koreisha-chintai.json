@@ -864,5 +864,20 @@
   ]
  },
  "newsUrl": "https://news.yahoo.co.jp/articles/5cd6a64e68a0d25325c61a77258596c84a186040",
- "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000025-san-000-5-view.jpg"
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000025-san-000-5-view.jpg",
+ "shop": {
+  "title": "老後の住まいが気になる人へ",
+  "items": [
+   {
+    "t": "老後のお金の本",
+    "q": "老後 お金 本",
+    "k": "solve"
+   },
+   {
+    "t": "エンディングノート",
+    "q": "エンディングノート",
+    "k": "solve"
+   }
+  ]
+ }
 }

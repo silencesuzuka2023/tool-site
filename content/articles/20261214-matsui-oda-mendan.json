@@ -2359,5 +2359,20 @@
   ]
  },
  "newsUrl": "https://www.nikkei.com/article/DGXZQODH141X20U6A211C2000000/",
- "thumb": "https://i.imgur.com/1OnGoVs.jpeg"
+ "thumb": "https://i.imgur.com/1OnGoVs.jpeg",
+ "shop": {
+  "title": "松井秀喜が気になった人へ",
+  "items": [
+   {
+    "t": "松井秀喜の本",
+    "q": "松井秀喜 本",
+    "k": "deep"
+   },
+   {
+    "t": "巨人 グッズ",
+    "q": "読売ジャイアンツ グッズ",
+    "k": "staple"
+   }
+  ]
+ }
 }

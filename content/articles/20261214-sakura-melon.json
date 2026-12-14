@@ -1446,5 +1446,20 @@
   "https://i.imgur.com/p1P5VsJ.jpeg"
  ],
  "rejectedImages": [],
- "thumb": "https://www.sponichi.co.jp/entertainment/news/2026/12/14/jpeg/20261214s10041000041000p_view.webp"
+ "thumb": "https://www.sponichi.co.jp/entertainment/news/2026/12/14/jpeg/20261214s10041000041000p_view.webp",
+ "shop": {
+  "title": "ちびまる子ちゃんを読むなら",
+  "items": [
+   {
+    "t": "ちびまる子ちゃん コミック",
+    "q": "ちびまる子ちゃん 漫画",
+    "k": "deep"
+   },
+   {
+    "t": "さくらももこ エッセイ",
+    "q": "さくらももこ エッセイ",
+    "k": "deep"
+   }
+  ]
+ }
 }

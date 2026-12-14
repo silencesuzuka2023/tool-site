@@ -2134,5 +2134,20 @@
   ]
  },
  "newsUrl": "https://bunshun.jp/articles/-/94401",
- "thumb": "https://bunshun.jp/mwimgs/2/f/1200wm/img_2f83fee2c7aa747e4341481689d4bdf9121005.jpg"
+ "thumb": "https://bunshun.jp/mwimgs/2/f/1200wm/img_2f83fee2c7aa747e4341481689d4bdf9121005.jpg",
+ "shop": {
+  "title": "大衆酒場派の人へ",
+  "items": [
+   {
+    "t": "大衆酒場の本",
+    "q": "大衆酒場 本",
+    "k": "thread"
+   },
+   {
+    "t": "東村アキコ コミック",
+    "q": "東村アキコ 漫画",
+    "k": "deep"
+   }
+  ]
+ }
 }

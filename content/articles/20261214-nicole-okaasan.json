@@ -889,5 +889,20 @@
   "https://i.imgur.com/2IvEpqz.jpeg",
   "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-42140265-nksports-000-2-view.jpg"
  ],
- "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-42140265-nksports-000-2-view.jpg"
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-42140265-nksports-000-2-view.jpg",
+ "shop": {
+  "title": "子育て中の人へ",
+  "items": [
+   {
+    "t": "子育てがラクになる本",
+    "q": "子育て 本 ベストセラー",
+    "k": "solve"
+   },
+   {
+    "t": "藤田ニコルの本",
+    "q": "藤田ニコル 本",
+    "k": "deep"
+   }
+  ]
+ }
 }

@@ -1590,5 +1590,20 @@
   ]
  },
  "newsUrl": "https://news.infoseek.co.jp/article/independent_1504133533774119595/",
- "thumb": "https://media.image.infoseek.co.jp/isnews/photos/independent/independent_1504133533774119595_0-enlarge.jpg"
+ "thumb": "https://media.image.infoseek.co.jp/isnews/photos/independent/independent_1504133533774119595_0-enlarge.jpg",
+ "shop": {
+  "title": "ChatGPTを使いこなすなら",
+  "items": [
+   {
+    "t": "ChatGPT 活用本",
+    "q": "ChatGPT 活用 本",
+    "k": "deep"
+   },
+   {
+    "t": "血圧計",
+    "q": "血圧計 上腕式",
+    "k": "solve"
+   }
+  ]
+ }
 }

@@ -699,5 +699,20 @@
   "https://imgur.com/NPxNNds.jpg"
  ],
  "rejectedImages": [],
- "thumb": "https://imgur.com/NPxNNds.jpg"
+ "thumb": "https://imgur.com/NPxNNds.jpg",
+ "shop": {
+  "title": "スバリストへ",
+  "items": [
+   {
+    "t": "スバル グッズ",
+    "q": "スバル グッズ",
+    "k": "thread"
+   },
+   {
+    "t": "エンジンオイル",
+    "q": "エンジンオイル 5W-30",
+    "k": "thread"
+   }
+  ]
+ }
 }

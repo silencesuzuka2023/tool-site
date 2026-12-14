@@ -898,5 +898,20 @@
   "bold": [
    "2026年12月13日 21:00\n\n5月2日に東京・日本武道館で開催されるhideのトリビュートライブ「hide Me"
   ]
+ },
+ "shop": {
+  "title": "hideを聴き直すなら",
+  "items": [
+   {
+    "t": "hide ベスト",
+    "q": "hide ベスト CD",
+    "k": "deep"
+   },
+   {
+    "t": "X JAPAN",
+    "q": "X JAPAN CD",
+    "k": "deep"
+   }
+  ]
  }
 }

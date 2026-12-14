@@ -2172,5 +2172,20 @@
   "https://pbs.twimg.com/media/HZa3YwsbIAADkKD.jpg",
   "https://pbs.twimg.com/media/HZa3YwwbUAA0UeE.jpg"
  ],
- "thumb": "https://i.imgur.com/dujNK42.jpeg"
+ "thumb": "https://i.imgur.com/dujNK42.jpeg",
+ "shop": {
+  "title": "Mリーグ好きの定番",
+  "items": [
+   {
+    "t": "麻雀 戦術本",
+    "q": "麻雀 戦術 本",
+    "k": "staple"
+   },
+   {
+    "t": "全自動麻雀卓",
+    "q": "全自動麻雀卓",
+    "k": "staple"
+   }
+  ]
+ }
 }

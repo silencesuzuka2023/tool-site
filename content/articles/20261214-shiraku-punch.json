@@ -1244,5 +1244,8 @@
   ]
  },
  "newsUrl": "https://news.yahoo.co.jp/articles/6d31a9177bedae521ab4eb026a19adc5b292fa98",
- "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000430-oric-000-14-view.jpg"
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000430-oric-000-14-view.jpg",
+ "shop": {
+  "none": true
+ }
 }

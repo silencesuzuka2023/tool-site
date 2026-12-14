@@ -1113,5 +1113,20 @@
   "https://i.imgur.com/LsjuX2n.jpeg"
  ],
  "rejectedImages": [],
- "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-42130731-nksports-000-5-view.jpg"
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-42130731-nksports-000-5-view.jpg",
+ "shop": {
+  "title": "たけしが気になった人へ",
+  "items": [
+   {
+    "t": "ビートたけしの本",
+    "q": "ビートたけし 本",
+    "k": "deep"
+   },
+   {
+    "t": "北野武 映画",
+    "q": "北野武 Blu-ray",
+    "k": "deep"
+   }
+  ]
+ }
 }

@@ -1300,5 +1300,20 @@
    "心よりお詫び申し上げます"
   ]
  },
- "thumb": "https://i.imgur.com/UzfVbaM.jpeg"
+ "thumb": "https://i.imgur.com/UzfVbaM.jpeg",
+ "shop": {
+  "title": "なかよし好きの人へ",
+  "items": [
+   {
+    "t": "なかよし 最新号",
+    "q": "なかよし 雑誌",
+    "k": "thread"
+   },
+   {
+    "t": "少女漫画 名作",
+    "q": "少女漫画 名作 セット",
+    "k": "staple"
+   }
+  ]
+ }
 }

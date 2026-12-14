@@ -1392,5 +1392,20 @@
   ]
  },
  "newsUrl": "https://news.yahoo.co.jp/articles/5006183371b062d9c02b9c54745364f4cded6119",
- "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000225-spnannex-000-4-view.jpg"
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000225-spnannex-000-4-view.jpg",
+ "shop": {
+  "title": "ひろゆきの本",
+  "items": [
+   {
+    "t": "ひろゆき 著書",
+    "q": "ひろゆき 本",
+    "k": "deep"
+   },
+   {
+    "t": "婚活の本",
+    "q": "婚活 本",
+    "k": "solve"
+   }
+  ]
+ }
 }

@@ -7711,5 +7711,20 @@
   "https://i.imgur.com/uMHwtF3.jpeg"
  ],
  "rejectedImages": [],
- "threadTitle": "俺連日奇跡の負け方してる 622嵌り"
+ "threadTitle": "俺連日奇跡の負け方してる 622嵌り",
+ "shop": {
+  "title": "負けを取り戻したい人へ",
+  "items": [
+   {
+    "t": "家計簿ノート",
+    "q": "家計簿 ノート",
+    "k": "solve"
+   },
+   {
+    "t": "ギャンブル依存の本",
+    "q": "ギャンブル依存症 本",
+    "k": "solve"
+   }
+  ]
+ }
 }

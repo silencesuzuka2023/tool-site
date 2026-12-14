@@ -735,5 +735,20 @@
    "一番ダメージが大きかったのはこの瞬間だ"
   ]
  },
- "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000010-gbr-000-2-view.jpg"
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000010-gbr-000-2-view.jpg",
+ "shop": {
+  "title": "ボクシング好きの定番",
+  "items": [
+   {
+    "t": "ボクシンググローブ",
+    "q": "ボクシンググローブ",
+    "k": "staple"
+   },
+   {
+    "t": "パンチングミット",
+    "q": "パンチングミット",
+    "k": "staple"
+   }
+  ]
+ }
 }

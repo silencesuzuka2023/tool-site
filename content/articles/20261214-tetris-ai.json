@@ -1077,5 +1077,20 @@
  "thumb": "https://www.techno-edge.net/imgs/ogp_f/36726.jpg",
  "approvedImages": [
   "https://i.imgur.com/g9upzZr.jpeg"
- ]
+ ],
+ "shop": {
+  "title": "テトリスを遊ぶなら",
+  "items": [
+   {
+    "t": "テトリス（Switch）",
+    "q": "テトリス Switch",
+    "k": "thread"
+   },
+   {
+    "t": "テトリス 映画",
+    "q": "テトリス 映画 Blu-ray",
+    "k": "deep"
+   }
+  ]
+ }
 }

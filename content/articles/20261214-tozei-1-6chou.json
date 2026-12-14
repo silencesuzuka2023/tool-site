@@ -2577,5 +2577,8 @@
   "https://i.imgur.com/o8hPNzw.jpeg",
   "https://i.imgur.com/MUfYIWR.jpeg"
  ],
- "thumb": "https://i.imgur.com/o8hPNzw.jpeg"
+ "thumb": "https://i.imgur.com/o8hPNzw.jpeg",
+ "shop": {
+  "none": true
+ }
 }

@@ -1402,5 +1402,8 @@
    "問題となった元投稿はすでに削除されている"
   ]
  },
- "thumb": "https://i.imgur.com/EoIFKEB.jpeg"
+ "thumb": "https://i.imgur.com/EoIFKEB.jpeg",
+ "shop": {
+  "none": true
+ }
 }

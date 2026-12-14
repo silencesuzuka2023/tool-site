@@ -1312,5 +1312,20 @@
  "approvedImages": [
   "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-01115803-encount-000-4-view.jpg?exp=10800"
  ],
- "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-01115803-encount-000-4-view.jpg"
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-01115803-encount-000-4-view.jpg",
+ "shop": {
+  "title": "のびない麺が欲しい人へ",
+  "items": [
+   {
+    "t": "お取り寄せ 油そば",
+    "q": "油そば お取り寄せ",
+    "k": "thread"
+   },
+   {
+    "t": "お取り寄せラーメン",
+    "q": "ラーメン お取り寄せ 有名店",
+    "k": "thread"
+   }
+  ]
+ }
 }

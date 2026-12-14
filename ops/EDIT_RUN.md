@@ -82,3 +82,6 @@
   6. 画像確認で外した・取れなかった画像しかない画像レスは記事から消す。残った画像が10枚未満なら記事にしない（skip）
   7. 作ったら queue の status を done（slug も記録）。男性だった、画像がほぼ体を狙ったものだった等で作らないときは skip と reason
 - `data/gallery_backlog.json` は毎日4時に作り直される（scan-gallery）。リストにない新しいスレで画像10枚以上のものは queue の末尾に足す
+
+## 物販ボックス（毎記事）
+- 記事JSONを保存する前に `shop` を書く（ops/SELECTION.md 5.5）。人名＋関連商品はやめる。事件・訃報・政治は `{"none": true}`

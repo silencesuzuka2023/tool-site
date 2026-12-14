@@ -1657,5 +1657,20 @@
   ]
  },
  "newsUrl": "https://news.yahoo.co.jp/articles/1feaf933e34a45522c5701199235ca43df5dcb5f",
- "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000056-ann-000-3-view.jpg"
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000056-ann-000-3-view.jpg",
+ "shop": {
+  "title": "減税の前に家計を見直すなら",
+  "items": [
+   {
+    "t": "家計簿ノート",
+    "q": "家計簿 ノート",
+    "k": "solve"
+   },
+   {
+    "t": "節約の本",
+    "q": "節約 本",
+    "k": "solve"
+   }
+  ]
+ }
 }

@@ -634,5 +634,20 @@
    "さまざまな声が寄せられている"
   ]
  },
- "thumb": "https://cdn.clipkit.co/tenants/219/articles/images/000/020/766/large/c62f95ee-ec04-4fc5-8c21-326a1f2b59ef.jpg?1797210054"
+ "thumb": "https://cdn.clipkit.co/tenants/219/articles/images/000/020/766/large/c62f95ee-ec04-4fc5-8c21-326a1f2b59ef.jpg?1797210054",
+ "shop": {
+  "title": "EVが気になった人へ",
+  "items": [
+   {
+    "t": "EV・電気自動車の本",
+    "q": "電気自動車 本",
+    "k": "deep"
+   },
+   {
+    "t": "ポータブル電源",
+    "q": "ポータブル電源",
+    "k": "thread"
+   }
+  ]
+ }
 }

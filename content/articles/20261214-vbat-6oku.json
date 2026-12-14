@@ -2356,5 +2356,20 @@
   ]
  },
  "newsUrl": "https://news.yahoo.co.jp/articles/7d0dc54c9f7af44f6f280352c86106a8ff71a1a8",
- "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-23156407-rccv-000-3-view.jpg"
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-23156407-rccv-000-3-view.jpg",
+ "shop": {
+  "title": "ドローンが気になった人へ",
+  "items": [
+   {
+    "t": "ドローン（初心者向け）",
+    "q": "ドローン 初心者",
+    "k": "thread"
+   },
+   {
+    "t": "ドローン 入門書",
+    "q": "ドローン 本",
+    "k": "deep"
+   }
+  ]
+ }
 }

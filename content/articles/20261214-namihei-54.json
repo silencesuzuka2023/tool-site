@@ -700,5 +700,20 @@
    "「うーん、７６歳ぐらい」"
   ]
  },
- "newsUrl": "https://hayabusa9.5ch.io/test/read.cgi/mnewsplus/1774026425/"
+ "newsUrl": "https://hayabusa9.5ch.io/test/read.cgi/mnewsplus/1774026425/",
+ "shop": {
+  "title": "サザエさんを読み返すなら",
+  "items": [
+   {
+    "t": "サザエさん コミック",
+    "q": "サザエさん 文庫",
+    "k": "deep"
+   },
+   {
+    "t": "サザエさん DVD",
+    "q": "サザエさん DVD",
+    "k": "deep"
+   }
+  ]
+ }
 }
