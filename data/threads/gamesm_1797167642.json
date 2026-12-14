@@ -3,20 +3,20 @@
  "key": "1797167642",
  "bbs": "gamesm",
  "title": "【シノネク】シノビNEXUS –閃乱カグラ– Part25",
- "res": 634,
- "ageHours": 32.9,
- "ikioi": 463,
+ "res": 635,
+ "ageHours": 33.4,
+ "ikioi": 456,
  "url": "https://krsw.5ch.io/test/read.cgi/gamesm/1797167642/",
  "cat": "game",
  "board": "スマホゲーム",
- "growth": 0,
+ "growth": 2,
  "trend": null,
  "periodic": true,
  "must": null,
  "fanservice": true,
  "score": 5,
  "images": 32,
- "fetchedAt": "2026-12-14T22:09:24.905Z",
+ "fetchedAt": "2026-12-14T22:39:22.005Z",
  "posts": [
   {
    "no": 1,
@@ -4455,6 +4455,20 @@
    "date": "2026/12/15(火) 06:34:26.53",
    "id": "7QjLJeKN0",
    "text": ">>528\nここまで揃えるのどれくらい時間かかるの？"
+  },
+  {
+   "no": 635,
+   "name": "名無しですよ、名無し！",
+   "date": "2026/12/15(火) 07:16:54.49",
+   "id": "YWax+Ye/0",
+   "text": "今回せるの25回位か？\n5枚引く確率で言えば約1,300分の1位てとこか\nしかも割と有能な面子だからものすげー運使ってんね"
+  },
+  {
+   "no": 636,
+   "name": "名無しですよ、名無し！",
+   "date": "2026/12/15(火) 07:39:08.77",
+   "id": "PhTA0Eva0",
+   "text": "敵硬すぎていうと防御力と思ってしまう\nHPが多い敵を硬いって言うんだね\n知らなかった"
   }
  ]
 }
