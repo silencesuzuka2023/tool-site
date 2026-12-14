@@ -16,7 +16,9 @@
  "ikioi": 0,
  "res": 261,
  "publishedAt": "2026-12-14T19:20:00+09:00",
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/QqbUqm3.jpeg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -1733,5 +1735,6 @@
    "オランママ"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/68ae7d2b0d09fdb48b98537aa4e7c8d3f04ad951"
+ "newsUrl": "https://news.yahoo.co.jp/articles/68ae7d2b0d09fdb48b98537aa4e7c8d3f04ad951",
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00045231-jprime-000-2-view.jpg"
 }
