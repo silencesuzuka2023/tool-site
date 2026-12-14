@@ -3,19 +3,19 @@
  "key": "1797253571",
  "bbs": "livemarket2",
  "title": "金・銀⭐︎2742",
- "res": 320,
- "ageHours": 7.8,
- "ikioi": 984,
+ "res": 323,
+ "ageHours": 8,
+ "ikioi": 966,
  "url": "https://hayabusa9.5ch.io/test/read.cgi/livemarket2/1797253571/",
  "cat": "invest",
  "board": "市況2",
- "growth": 22,
+ "growth": 12,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 2,
  "images": 13,
- "fetchedAt": "2026-12-14T20:57:29.152Z",
+ "fetchedAt": "2026-12-14T21:10:52.364Z",
  "posts": [
   {
    "no": 1,
@@ -2263,6 +2263,20 @@
    "date": "2026/12/15(火) 05:56:50.54",
    "id": "KBi5Tnoy0",
    "text": "ナス逝ってもた"
+  },
+  {
+   "no": 322,
+   "name": "Trader＠Live!",
+   "date": "2026/12/15(火) 06:03:29.91",
+   "id": "7RxXovXR0",
+   "text": "ダウやナスは紐づいてるデリバティブ商品多いから、引け前に上がってれば更に上がり、下がってれば更に下がるようになってる"
+  },
+  {
+   "no": 323,
+   "name": "Trader＠Live!",
+   "date": "2026/12/15(火) 06:05:09.32",
+   "id": "KBi5Tnoy0",
+   "text": "まあ決算も控えてるし\nナス影響でよるかな"
   }
  ]
 }

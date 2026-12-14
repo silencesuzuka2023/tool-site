@@ -3,20 +3,20 @@
  "key": "1797167642",
  "bbs": "gamesm",
  "title": "【シノネク】シノビNEXUS –閃乱カグラ– Part25",
- "res": 629,
- "ageHours": 31.7,
- "ikioi": 477,
+ "res": 630,
+ "ageHours": 31.9,
+ "ikioi": 474,
  "url": "https://krsw.5ch.io/test/read.cgi/gamesm/1797167642/",
  "cat": "game",
  "board": "スマホゲーム",
- "growth": 0,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
  "fanservice": true,
  "score": 5,
  "images": 32,
- "fetchedAt": "2026-12-14T20:56:07.815Z",
+ "fetchedAt": "2026-12-14T21:09:23.555Z",
  "posts": [
   {
    "no": 1,
@@ -4420,6 +4420,13 @@
    "date": "2026/12/15(火) 05:37:55.73",
    "id": "Ak5RHYLA0",
    "text": "今日も絶級スキップできて報酬旨い\nありがたいわ"
+  },
+  {
+   "no": 630,
+   "name": "名無しですよ、名無し！",
+   "date": "2026/12/15(火) 06:00:04.87",
+   "id": "gmlAMYTp0",
+   "text": "もっとSSR増えてサブ差しまで出来るようになってからようやく戦力的に満足いくようになる感じ"
   }
  ]
 }
