@@ -91,6 +91,8 @@ const shopBox = (a) => { // 最大2件（Museとの相談）
   if (AFF.dmmAffiliateId && ['anime', 'game', 'seiyu', 'idol'].includes(a.cat)) links.push(['DMMで探す', `https://al.dmm.com/?lurl=${encodeURIComponent('https://www.dmm.com/search/=/searchstr=' + e + '/')}&af_id=${AFF.dmmAffiliateId}&ch=link_tool&ch_id=text`, 'dm']);
   links.splice(2); return links.length ? `<section class="shop"><h2 class="sec">「${esc(key)}」の関連商品<span class="pr">PR</span></h2><div class="shop-btns">${links.map(([t, u, c, px]) => `<a class="sb sb-${c}" href="${u}" target="_blank" rel="sponsored noopener">${t}</a>${px || ''}`).join('')}</div></section>` : '';
 };
+const commentBox = (a) => `<section class="cmts" id="comments" data-slug="${a.slug}"><h2 class="sec">コメント<span class="cm-cnt"></span></h2><div class="cm-top"></div><div class="cm-list"><p class="cm-empty">読み込み中…</p></div>
+<form class="cm-form" autocomplete="off"><h3 class="cm-sub">コメントを書く</h3><input name="nm" maxlength="20" placeholder="名前（空欄で「名無しのレコ速民」）"><textarea name="body" maxlength="1000" rows="4" required placeholder="コメント（1000文字まで）。>>番号 で返信できます"></textarea><input name="website" class="cm-hp" tabindex="-1" aria-hidden="true"><div class="cm-row"><button type="submit">書き込む</button><span class="cm-msg" aria-live="polite"></span></div><p class="cm-rule">URL・殺害予告・差別語・個人情報を含む書き込みはできません。通報が3件集まったコメントは自動で非表示になります。</p></form></section><script src="/assets/comments.js?v=${CSSV}" defer></script>`;
 const row = (a) => `<li class="row"><a href="/a/${a.slug}/">${thumb(a)}<span class="rt"><span class="ttl">${esc(a.title)}</span><span class="meta">${jst(a.publishedAt)}<i style="--c:${cat(a.cat).color}">${esc(cat(a.cat).label)}</i></span></span></a></li>`;
 
 const sidebar = () => `<aside class="side">
@@ -132,7 +134,7 @@ for (const a of arts) {
     if (isGal) { let n = 0, k = 0; ordered.forEach((p, i) => { n += (p.text.match(/h?ttps?:\/\/\S+\.(?:jpe?g|png|gif|webp)/gi) || []).length; if (n >= 18 * (k + 1) && k < 2 && i < ordered.length - 3) { cut.add(i + 1); k++; } }); }
     else if (ordered.length >= 15) { cut.add(Math.floor(ordered.length * 0.4)); cut.add(Math.floor(ordered.length * 0.7)); }
     const posts = ordered.map((p, i) => (i === 3 && !ad('5ch-required') ? ad('article-early') : '') + (cut.has(i) ? ad(i === Math.min(...cut) ? 'article-mid' : 'article-mid2') : '') + `<div class="res" id="r${p.no}"><div class="rh">${p.no}：<span class="nm">${esc(p.name)}</span> ：${esc(p.date)} ID:${esc(p.id)}</div><div class="rb${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div></div>`).join('\n');
-    main = `${head}${src}${news}${ad('5ch-required')}<div class="thread">${sourceBox(a, a.source?.p1)}${posts}</div>${src}${ad('article-bottom')}${shopBox(a)}`;
+    main = `${head}${src}${news}${ad('5ch-required')}<div class="thread">${sourceBox(a, a.source?.p1)}${posts}</div>${src}${ad('article-bottom')}${shopBox(a)}${commentBox(a)}`;
   } else {
     const body = a.sections.map((s) => `<h2>${esc(s.h)}</h2>${s.items ? `<ul>${s.items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : ''}${s.text ? `<p>${esc(s.text)}</p>` : ''}`).join('');
     main = `${head}<div class="orig-body">${body}<div class="sources"><h2>情報元</h2><ul>${a.sources.map((s) => `<li><a href="${s.url}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join('')}</ul></div></div>`;
