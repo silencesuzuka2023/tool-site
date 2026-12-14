@@ -1,7 +1,8 @@
 // 題名の管理（/admin/ から）。合言葉は Cloudflare Pages の環境変数 ADMIN_KEY（運営者が決めて貼る。Claude は値を見ない）
 import { overrides, clearMemo } from '../../../lib/titles.js';
 const json = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });
-const ok = (request, env) => env.ADMIN_KEY && request.headers.get('x-admin-key') === env.ADMIN_KEY;
+const dec = (v) => { try { return decodeURIComponent(v || ''); } catch { return v || ''; } };
+const ok = (request, env) => env.ADMIN_KEY && dec(request.headers.get('x-admin-key')).trim() === String(env.ADMIN_KEY).trim();
 export async function onRequestGet({ request, env }) {
   if (!ok(request, env)) return json({ error: '合言葉が違います' }, 401);
   return json(await overrides(env, true));

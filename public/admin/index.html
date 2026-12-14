@@ -17,14 +17,14 @@ main{padding:8px;max-width:760px;margin:0 auto}#msg{padding:8px 4px;font-size:.8
 var K = '', ART = [], OV = {};
 try { K = localStorage.getItem('reco-admin') || ''; } catch (e) {}
 var $ = function (s) { return document.querySelector(s); };
-function api(m, body) { return fetch('/api/admin/titles', { method: m, headers: { 'x-admin-key': K, 'content-type': 'application/json' }, body: body ? JSON.stringify(body) : undefined, cache: 'no-store' }); }
+function api(m, body) { return fetch('/api/admin/titles', { method: m, headers: { 'x-admin-key': encodeURIComponent(K), 'content-type': 'application/json' }, body: body ? JSON.stringify(body) : undefined, cache: 'no-store' }); }
 function start() {
   $('#msg').textContent = '読み込み中…';
   api('GET').then(function (r) { if (r.status === 401) { $('#login').hidden = false; $('#msg').textContent = K ? '合言葉が違います' : ''; throw 0; } return r.json(); }).then(function (ov) {
     $('#login').hidden = true; try { localStorage.setItem('reco-admin', K); } catch (e) {}
     ov.forEach(function (o) { OV[o.slug] = o; });
     return fetch('/search/meta.json', { cache: 'no-store' }).then(function (r) { return r.json(); });
-  }).then(function (m) { ART = m.a; draw(); }).catch(function (e) { if (e !== 0) $('#msg').textContent = '読み込みに失敗しました。もう一度「はじめる」を押してください'; });
+  }).then(function (m) { ART = m.a; draw(); }).catch(function (e) { if (e !== 0) $('#msg').textContent = '読み込みに失敗しました（' + e + '）'; });
 }
 function cur(a) { return OV[a.s] ? OV[a.s].new : a.t; }
 function draw() {
