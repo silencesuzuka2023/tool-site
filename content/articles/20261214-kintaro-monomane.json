@@ -5375,7 +5375,10 @@
   "https://imgur.com/fLBUd6F.gif",
   "https://i.imgur.com/A2fm1nO.jpeg"
  ],
- "rejectedImages": [],
+ "rejectedImages": [
+  "https://i.imgur.com/Y3PDOdG.mp4",
+  "https://i.imgur.com/fEEgNGA.mp4"
+ ],
  "source": {
   "p1": {
    "name": "",

@@ -3861,5 +3861,8 @@
     "k": "staple"
    }
   ]
- }
+ },
+ "rejectedImages": [
+  "https://i.imgur.com/YUa1fVm.mp4"
+ ]
 }

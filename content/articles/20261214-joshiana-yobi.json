@@ -3506,7 +3506,10 @@
   "https://i.imgur.com/uR86dKu.jpeg",
   "https://i.imgur.com/R7dfZ1Q.jpeg"
  ],
- "rejectedImages": [],
+ "rejectedImages": [
+  "https://i.imgur.com/Pyvbu0Q.mp4",
+  "https://i.imgur.com/Oxow65O.mp4"
+ ],
  "source": {
   "p1": {
    "name": "muffin ★",

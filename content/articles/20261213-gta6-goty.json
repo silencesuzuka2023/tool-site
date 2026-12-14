@@ -3726,5 +3726,9 @@
     "k": "staple"
    }
   ]
- }
+ },
+ "rejectedImages": [
+  "https://i.imgur.com/C263rKV.mp4",
+  "https://i.imgur.com/2xlHuLN.mp4"
+ ]
 }

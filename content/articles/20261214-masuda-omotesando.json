@@ -2254,7 +2254,10 @@
   }
  ],
  "approvedImages": [],
- "rejectedImages": [],
+ "rejectedImages": [
+  "https://i.imgur.com/f6C98GL.mp4",
+  "https://i.imgur.com/dJDILkN.mp4"
+ ],
  "newsUrl": "https://news.yahoo.co.jp/articles/23ec6bcc128114b21b6031e0fab73e62f1dbf9f2",
  "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-12011402-sph-000-2-view.jpg",
  "source": {

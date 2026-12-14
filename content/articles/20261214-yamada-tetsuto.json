@@ -5994,7 +5994,9 @@
   "https://i.imgur.com/RSxllmq.jpeg",
   "https://i.imgur.com/vVNWDcq.jpeg"
  ],
- "rejectedImages": [],
+ "rejectedImages": [
+  "https://i.imgur.com/SuJLhiP.mp4"
+ ],
  "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00000085-dal-000-13-view.jpg",
  "source": {
   "p1": {

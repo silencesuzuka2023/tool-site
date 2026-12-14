@@ -679,7 +679,9 @@
  "approvedImages": [
   "https://pbs.twimg.com/media/D3UB4XOUIAA5sjo.jpg"
  ],
- "rejectedImages": [],
+ "rejectedImages": [
+  "https://i.imgur.com/a1XVDhq.mp4"
+ ],
  "source": {
   "p1": {
    "name": "少考さん ★",

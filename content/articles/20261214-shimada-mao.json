@@ -3408,7 +3408,9 @@
   "https://i.imgur.com/17u6WnN.png",
   "https://i.imgur.com/FiWjHDY.jpeg"
  ],
- "rejectedImages": [],
+ "rejectedImages": [
+  "https://i.imgur.com/vaYPgfH.mp4"
+ ],
  "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00764094-theanswer-000-6-view.jpg",
  "source": {
   "p1": {

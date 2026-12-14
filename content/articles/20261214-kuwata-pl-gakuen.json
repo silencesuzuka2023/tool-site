@@ -16,7 +16,9 @@
  "res": 215,
  "publishedAt": "2026-12-14T19:30:00+09:00",
  "approvedImages": [],
- "rejectedImages": [],
+ "rejectedImages": [
+  "https://i.imgur.com/sKp0TlA.mp4"
+ ],
  "posts": [
   {
    "no": 2,

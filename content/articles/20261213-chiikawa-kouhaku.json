@@ -3426,5 +3426,9 @@
     "k": "deep"
    }
   ]
- }
+ },
+ "rejectedImages": [
+  "https://i.imgur.com/9Qa1lA5.mp4",
+  "https://i.imgur.com/vjq9hNg.mp4"
+ ]
 }

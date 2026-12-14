@@ -6486,7 +6486,9 @@
   "https://i.ytimg.com/vi/sD4BxnUSmdA/sddefault.jpg",
   "https://i.imgur.com/gEkinnH.jpeg"
  ],
- "rejectedImages": [],
+ "rejectedImages": [
+  "https://i.imgur.com/0iyI2AT.mp4"
+ ],
  "source": {
   "p1": {
    "name": "muffin ★",

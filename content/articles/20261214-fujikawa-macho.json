@@ -5980,7 +5980,9 @@
   "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261121-00410661-tospoweb-000-6-view.jpg",
   "https://static.thedigestweb.com/v=1752391205/files/topics/99300_ext_04_0_L.jpg"
  ],
- "rejectedImages": [],
+ "rejectedImages": [
+  "https://i.imgur.com/VAvcNEo.mp4"
+ ],
  "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261208-00045043-jprime-000-1-view.jpg",
  "source": {
   "p1": {

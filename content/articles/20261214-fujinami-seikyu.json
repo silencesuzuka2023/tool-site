@@ -1553,7 +1553,9 @@
   "https://i.imgur.com/tE3j9P4.jpg",
   "https://i.imgur.com/M2Y7nJy.jpg"
  ],
- "rejectedImages": [],
+ "rejectedImages": [
+  "https://i.imgur.com/vW4uIYI.mp4"
+ ],
  "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000004-friday-000-2-view.jpg",
  "shop": {
   "title": "制球難が気になった人へ",
