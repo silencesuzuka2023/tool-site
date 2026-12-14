@@ -19,7 +19,12 @@
  "ikioi": 2042,
  "res": 381,
  "publishedAt": "2026-12-15T00:41:50+09:00",
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/OujGFbE.jpeg",
+  "https://jpeg.men/1OnI2ISuopd.jpg",
+  "https://newsdig.ismcdn.jp/mwimgs/4/1/750w/img_410bcd935e9b0d0f9965f333c5ce56a2705258.jpg",
+  "https://i.imgur.com/9MlNvJb.jpeg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -2416,5 +2421,6 @@
    "「政策に期待が持てないから」が43%"
   ]
  },
- "newsUrl": "https://news.web.nhk/senkyo/shijiritsu/"
+ "newsUrl": "https://news.web.nhk/senkyo/shijiritsu/",
+ "thumb": "https://news.web.nhk/senkyo-data/shijiritsu/ogp/shijiritsu_thumb.jpg"
 }

@@ -30,7 +30,12 @@
  "ikioi": 1094,
  "res": 187,
  "publishedAt": "2026-12-15T00:41:37+09:00",
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/IDNH3qW.jpeg",
+  "https://i.imgur.com/fNqkmZC.jpeg",
+  "https://i.imgur.com/kYz5L1h.jpeg",
+  "https://yamada.sailog.jp/.service/smartphone/thumb/photos/uncategorized/2015/04/18/shinjyuku1960.jpg?alt=/weblog/images/2015/04/18/shinjyuku1960.jpg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -1293,5 +1298,5 @@
   ]
  },
  "newsUrl": "https://times.abema.tv/articles/-/10297307",
- "thumb": "https://times-abema.ismcdn.jp/mwimgs/2/b/750w/img_2b9bddd673c706a361278cae26d9cb7c6045053.png"
+ "thumb": "https://yamada.sailog.jp/.service/smartphone/thumb/photos/uncategorized/2015/04/18/shinjyuku1960.jpg?alt=/weblog/images/2015/04/18/shinjyuku1960.jpg"
 }
