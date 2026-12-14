@@ -14,7 +14,7 @@
  "board": "コスプレイヤー",
  "ikioi": 1,
  "res": 115,
- "publishedAt": "",
+ "publishedAt": "2026-12-15T06:04:56+09:00",
  "shop": {
   "items": [
    {
@@ -25,13 +25,6 @@
   ]
  },
  "posts": [
-  {
-   "no": 17,
-   "name": "中の人は名無し",
-   "date": "2026/08/21(金) 20:08:17.58",
-   "id": "1ZxmaioG0",
-   "text": "マジかよ！\nhttps://i.imgur.com/zNQK7bD.jpeg"
-  },
   {
    "no": 18,
    "name": "中の人は名無し",
@@ -51,21 +44,24 @@
    "name": "中の人は名無し",
    "date": "2026/08/24(月) 10:44:30.51",
    "id": "D2tFbt5k0",
-   "text": "昔\nhttps://imgur.com/Uamtnov.jpg\nhttps://imgur.com/yHoVgEQ.jpg\nちょっと前\nhttps://imgur.com/wj0SXui.png\nいま\nhttps://imgur.com/L1XZ8l6.png\nhttps://imgur.com/DSD8lpn.jpg\nえいみ穴\nhttps://imgur.com/Jcr6gFf.jpg\nhttps://imgur.com/uOhBK6G.jpg"
+   "text": "昔\nhttps://imgur.com/Uamtnov.jpg\nhttps://imgur.com/yHoVgEQ.jpg\nちょっと前\nhttps://imgur.com/wj0SXui.png\nいま\nhttps://imgur.com/L1XZ8l6.png\nhttps://imgur.com/DSD8lpn.jpg\nえいみ穴\nhttps://imgur.com/Jcr6gFf.jpg\nhttps://imgur.com/uOhBK6G.jpg",
+   "style": "bold"
   },
   {
    "no": 97,
    "name": "中の人は名無し",
    "date": "2026/11/08(日) 13:58:42.18",
    "id": "Pm4NXXtR0",
-   "text": "加工しすぎて顔歪んでて草"
+   "text": "加工しすぎて顔歪んでて草",
+   "style": "orange"
   },
   {
    "no": 98,
    "name": "中の人は名無し",
    "date": "2026/11/13(金) 07:46:39.64",
    "id": "Oq9rBrWz0",
-   "text": "今日は「いい膝の日」だってよ\nえなこちゃんの膝を愛でろ！\nhttps://i.imgur.com/abgVhkU.jpeg\nhttps://i.imgur.com/VdpyCrm.jpeg\nhttps://i.imgur.com/oq7bAiO.jpeg\nhttps://i.imgur.com/nVlnoW4.jpeg\nhttps://i.imgur.com/LS50XU1.jpeg\nhttps://i.imgur.com/iuDlC7f.jpeg"
+   "text": "今日は「いい膝の日」だってよ\nえなこちゃんの膝を愛でろ！\nhttps://i.imgur.com/abgVhkU.jpeg\nhttps://i.imgur.com/VdpyCrm.jpeg\nhttps://i.imgur.com/oq7bAiO.jpeg\nhttps://i.imgur.com/nVlnoW4.jpeg\nhttps://i.imgur.com/LS50XU1.jpeg\nhttps://i.imgur.com/iuDlC7f.jpeg",
+   "style": "xl"
   },
   {
    "no": 99,
@@ -80,13 +76,26 @@
    "date": "2026/11/22(日) 19:31:01.51",
    "id": "FLXtvEBs0",
    "text": ">>94\n>>98\nグロ"
-  },
-  {
-   "no": 114,
-   "name": "名無し",
-   "date": "2026/12/06(日) 19:06:34.49",
-   "id": "PrIPNpvL0",
-   "text": "https://i.imgur.com/VcvPLOH.jpg"
   }
- ]
+ ],
+ "approvedImages": [
+  "https://imgur.com/Uamtnov.jpg",
+  "https://imgur.com/yHoVgEQ.jpg",
+  "https://imgur.com/wj0SXui.png",
+  "https://imgur.com/L1XZ8l6.png",
+  "https://imgur.com/DSD8lpn.jpg",
+  "https://imgur.com/uOhBK6G.jpg",
+  "https://i.imgur.com/abgVhkU.jpeg",
+  "https://i.imgur.com/VdpyCrm.jpeg",
+  "https://i.imgur.com/oq7bAiO.jpeg",
+  "https://i.imgur.com/nVlnoW4.jpeg",
+  "https://i.imgur.com/LS50XU1.jpeg",
+  "https://i.imgur.com/iuDlC7f.jpeg"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/zNQK7bD.jpeg",
+  "https://imgur.com/Jcr6gFf.jpg",
+  "https://i.imgur.com/VcvPLOH.jpg"
+ ],
+ "thumb": "https://imgur.com/DSD8lpn.jpg"
 }

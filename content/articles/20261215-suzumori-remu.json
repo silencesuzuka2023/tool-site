@@ -13,7 +13,7 @@
  "board": "女性アイドル",
  "ikioi": 1,
  "res": 172,
- "publishedAt": "",
+ "publishedAt": "2026-12-15T06:04:56+09:00",
  "shop": {
   "items": [
    {
@@ -30,13 +30,6 @@
    "date": "2026/09/06(日) 16:28:37.14",
    "id": "oUua95RR",
    "text": "トレガル学園文化祭2026 2026.09.05\nhttps://pbs.twimg.com/media/HRgtc4tbYAAfYv7.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HRgtc4vbAAA2fmc.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HRgtc4sbMAA04L9.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HRgtc4zaYAA4SIp.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HRguKjiakAAQ6IU.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HRguKjHagAAM7__.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HRguKjibEAAv0sa.jpg:orig#.jpg"
-  },
-  {
-   "no": 139,
-   "name": "ファンクラブ会員番号７７４",
-   "date": "2026/09/06(日) 21:10:14.70",
-   "id": "oUua95RR",
-   "text": "https://pbs.twimg.com/media/HRiEIzSboAAXs8d.jpg:orig#.jpg"
   },
   {
    "no": 140,
@@ -106,7 +99,8 @@
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/09/28(月) 23:26:59.29",
    "id": "r4usbi/I",
-   "text": "涼森れむ@remu19971203\nhttps://x.com/remu19971203/status/2103846576569667646\nhttps://pbs.twimg.com/media/HTJb58SaQAADBhi.jpg\n\n北海道イベント1日目ありがとうございました🤍\n\n明日も安市太平店さんで13:00～よろしくお願いします🫶🏻✨\n\n2026年9月26日 22:58"
+   "text": "涼森れむ@remu19971203\nhttps://x.com/remu19971203/status/2103846576569667646\nhttps://pbs.twimg.com/media/HTJb58SaQAADBhi.jpg\n\n北海道イベント1日目ありがとうございました🤍\n\n明日も安市太平店さんで13:00～よろしくお願いします🫶🏻✨\n\n2026年9月26日 22:58",
+   "style": "green"
   },
   {
    "no": 151,
@@ -114,13 +108,6 @@
    "date": "2026/09/28(月) 23:28:07.91",
    "id": "r4usbi/I",
    "text": "涼森れむ@remu19971203\nhttps://x.com/remu19971203/status/2104219583360180557\nhttps://pbs.twimg.com/media/HTOwjYJaIAAOI8z.jpg:orig#.jpg\n\n北海道イベント2日間ありがとうございました🩵\n\n久しぶりの北海道で、たくさんの方が会いにきてくれて嬉しかったです🥹🫶🏻\n\n2026年9月27日 23:40"
-  },
-  {
-   "no": 152,
-   "name": "ファンクラブ会員番号７７４",
-   "date": "2026/10/10(土) 11:26:50.29",
-   "id": "TlH9Reyz",
-   "text": "https://pbs.twimg.com/media/HUBxU9Ma8AAwftP.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HUBxU9LbcAAZUh1.jpg:orig#.jpg"
   },
   {
    "no": 153,
@@ -148,14 +135,16 @@
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/10/13(火) 14:12:46.79",
    "id": "xVCbiGbE",
-   "text": "可愛いからいいか"
+   "text": "可愛いからいいか",
+   "style": "red"
   },
   {
    "no": 157,
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/10/14(水) 02:13:01.83",
    "id": "tsOMbzES",
-   "text": "この人はタレントになれたんじゃね"
+   "text": "この人はタレントになれたんじゃね",
+   "style": "xl"
   },
   {
    "no": 159,
@@ -176,14 +165,16 @@
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/10/25(日) 23:53:11.28",
    "id": "woSOVqui",
-   "text": "涼森れむ@remu19971203\nhttps://x.com/remu19971203/status/2114363444216684742\nhttps://pbs.twimg.com/media/HVe6WHubEAAg3tp.jpg:orig#.jpg\n\n買取りまっくす姫路店さんでのイベントありがとうございました！🤍\n\n岡山・姫路の2日間、たくさんの方が会いにきてくれて嬉しかったです🥹✨\n\n2026年10月25日 23:28"
+   "text": "涼森れむ@remu19971203\nhttps://x.com/remu19971203/status/2114363444216684742\nhttps://pbs.twimg.com/media/HVe6WHubEAAg3tp.jpg:orig#.jpg\n\n買取りまっくす姫路店さんでのイベントありがとうございました！🤍\n\n岡山・姫路の2日間、たくさんの方が会いにきてくれて嬉しかったです🥹✨\n\n2026年10月25日 23:28",
+   "style": "bold"
   },
   {
    "no": 163,
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/10/26(月) 00:03:23.06",
    "id": "6uSAi87+",
-   "text": "https://pbs.twimg.com/media/HUd6nMSWIAEX5Lb.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HU1twuha4AAGel0.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HU1twuvbsAAPm56.jpg:orig#.jpg"
+   "text": "https://pbs.twimg.com/media/HUd6nMSWIAEX5Lb.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HU1twuha4AAGel0.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HU1twuvbsAAPm56.jpg:orig#.jpg",
+   "style": "green"
   },
   {
    "no": 164,
@@ -204,14 +195,16 @@
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/10/29(木) 22:53:52.14",
    "id": "ZcjlxTox",
-   "text": "紅深き"
+   "text": "紅深き",
+   "style": "small"
   },
   {
    "no": 168,
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/11/04(水) 21:15:13.42",
    "id": "EKEZ4DRv",
-   "text": ">>163\n可愛い"
+   "text": ">>163\n可愛い",
+   "style": "orange"
   },
   {
    "no": 171,
@@ -225,7 +218,73 @@
    "name": "ファンクラブ会員番号７７４",
    "date": "2026/12/10(木) 06:55:24.19",
    "id": "+J+H+u2D",
-   "text": "AVじゃね？"
+   "text": "AVじゃね？",
+   "style": "blue"
   }
- ]
+ ],
+ "approvedImages": [
+  "https://pbs.twimg.com/media/HRgtc4tbYAAfYv7.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HRgtc4vbAAA2fmc.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HRgtc4sbMAA04L9.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HRgtc4zaYAA4SIp.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HRguKjiakAAQ6IU.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HRguKjHagAAM7__.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HRguKjibEAAv0sa.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HRgbe1IaAAAkeOW.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HRgbe09bgAAOmS1.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HRhddvsbEAAl6l3.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HRhtfPNaMAAAgI0.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HRhtfP2asAA5XM3.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HRk9enEa8AAeIv3.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HRk9gc8a4AAbm0l.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HRk9gdNbUAAA7gL.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HRmRBgYa0AEf8Nh.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HRmSES9a8AAHVre.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HRmR35caMAAEk13.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HRmR35Xb0AA-GhE.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HRmXUrtboAAqk4y.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HRmXUrtbcAAfzP9.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HRmmoHsaMAAUCrW.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HRmmoHoa8AEWm6L.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HRmm9DabAAA9qId.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HRmm9DkbgAAG0sM.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HRpoeb1bEAAV7Qp.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HRpod-ca4AA8TTm.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HRpoiz7awAAraVB.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HRpoiaOaEAEffiP.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HRnbEnlbUAAbJOW.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HRnbE6UaAAAMX6b.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HSLkMlgbAAAG59G.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HSLkOFfaMAEtifv.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HSLkPombcAAVg7a.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HSLkRdZb0AAckCB.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HSGyMAmbsAAFDAe.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HSGyOHbbUAAKZCf.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HSGyOHqb0AEHyum.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HSGyPdubMAAJbXy.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HSGgqvjasAA-njW.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HSGgqvhaIAAaizS.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HSGgqvmbUAAHR9f.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HSGgqvkaEAE5eaX.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HTNtzSKbEAE-1EU.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HTNtzS4bUAA149J.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HTJb58SaQAADBhi.jpg",
+  "https://pbs.twimg.com/media/HTOwjYJaIAAOI8z.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HUNZpDvbcAAHFwN.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HUNZpDua4AAqjPm.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HUMfgkFbAAAq1ro.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HVZaRNYbIAE113x.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HU9iHNNaAAAQ2Cv.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HU9iHNYagAA8zMx.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HU9iHNQacAAzWOk.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HU9iHNaaAAAsrfc.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HVe6WHubEAAg3tp.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HUd6nMSWIAEX5Lb.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HU1twuha4AAGel0.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HU1twuvbsAAPm56.jpg:orig#.jpg",
+  "https://i.imgur.com/gx3y0Gn.jpeg",
+  "https://i.imgur.com/8XmeTTB.jpeg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://pbs.twimg.com/media/HRhddvsbEAAl6l3.jpg:orig#.jpg"
 }
