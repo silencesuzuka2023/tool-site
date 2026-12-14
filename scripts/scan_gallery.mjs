@@ -23,6 +23,9 @@ const BOARDS = [
 ].filter((b) => !process.env.ONLY || process.env.ONLY.split(',').includes(b.bbs));
 // 体・下着が主題のスレ、総合・雑談・荒らしのスレ、男性向けでない用途のスレはリストに入れない
 const SKIP = /おっぱい|お尻|尻|腋|脇|パンチラ|ブラチラ|胸|谷間|太もも|脚|水着|総合|自治|荒らし|暴れる|コテハン|ショップチャンネル|QVC|学生キャスター|内定|アンチ|ヲチ|晒し|男性|男子|ジュニア|着エロ|JC|JK|中学|高校生|小学|ロリ|U-?1[0-7]|1[0-7]歳|盗撮|流出|アンチ|無断転載禁止|転載禁止|うp|ｳｐ|名前が知りたい|特定|中出し|抜く|抜ける|叩く|私怨|糞|ババア|晒し|注意を|剥ぎ|コラ|ゴミ|キチガイ|痛い|嫌い|ブサ|BBA|老害|性格|可哀想|エロ/;
+const GRAV_B = ['gidol', 'cosplayer'];
+const SKIP_ALWAYS = /パンチラ|ブラチラ|下着|透け|盗撮|流出|ジュニア|着エロ|JC|JK|中学|高校生|小学|ロリ|U-?1[0-7]|1[0-7]歳|剥ぎ|コラ|無断転載禁止|転載禁止|うp|ｳｐ|名前が知りたい|特定|中出し|抜く|抜ける|晒し|アンチ/;
+const SKIP_BOARD = /総合|自治|荒らし|叩く|私怨|糞|ババア|ゴミ|キチガイ|痛い|嫌い|ブサ|BBA|老害|性格|可哀想|注意を/;
 const UA = 'Mozilla/5.0 (compatible; reco-soku-bot/1.0)';
 const sjis = new TextDecoder('shift_jis');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -44,7 +47,9 @@ for (const b of BOARDS) {
   let rank = 0;
   for (const t of list) {
     rank++;
-    if (SKIP.test(t.title) || t.res < 30) continue;
+    // グラビア・コスプレの板では、胸・水着・脚の題名は普通なので外さない（2026-12-15 運営者の指示：巨胸の話題は極限まで拾う）。下着・盗撮・流出・未成年などはどの板でも外す
+    const skip = GRAV_B.includes(b.bbs) ? (SKIP_ALWAYS.test(t.title) || SKIP_BOARD.test(t.title)) : SKIP.test(t.title);
+    if (skip || t.res < 30) continue;
     try {
       const html = await get(`${b.host}/test/read.cgi/${b.bbs}/${t.key}/`);
       const imgs = new Set((html.match(IMG) || []).map((u) => (u.startsWith('ttp') ? 'h' + u : u)));

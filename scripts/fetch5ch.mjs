@@ -140,10 +140,13 @@ for (const b of BOARDS) {
 // 体の話題（胸・脚）の画像スレ（2026-12-14 運営者の指示：キニ速のように積極的に取る。ops/SELECTION.md 3.58）。下着・パンチラ・透け・盗撮の話題は取らない
 const BODY_TOPIC = /巨乳|爆乳|おっぱい|谷間|美脚|脚|太もも|ふともも|むっちり|ムチムチ|スタイル|美尻|くびれ/;
 const BODY_NG = /パンチラ|パンツ|下着|透け|盗撮|逆さ|ハミ|乳首|ノーブラ/;
+const GRAV_RX = new RegExp(JSON.parse(await fs.readFile(new URL('../config/keywords.json', import.meta.url))).gravure.join('|'));
 const isBodyPic = (t) => BODY_TOPIC.test(t.title) && !BODY_NG.test(t.title) && /画像|ｶﾞｿﾞｳ|貼って|貼れ|うｐ/.test(t.title);
 const score = (t) => {
   let s = 0;
   if (isBodyPic(t)) s += 3;
+  // グラドル・コスプレイヤーの名前やグラビアの話題（【巨胸】の対象。2026-12-15 運営者の指示）
+  if (GRAV_RX.test(t.title) && !BODY_NG.test(t.title)) { s += 3; t.kyokyo = true; }
   if (t.ikioi >= 3000) s += 4; else if (t.ikioi >= 1000) s += 3; else if (t.ikioi >= 300) s += 2;
   if (t.growth >= 150) s += 3; else if (t.growth >= 50) s += 2;
   if (t.trend) s += 3;
