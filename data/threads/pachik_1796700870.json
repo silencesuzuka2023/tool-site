@@ -9,12 +9,13 @@
  "url": "https://medaka.5ch.io/test/read.cgi/pachik/1796700870/",
  "cat": "slot",
  "board": "パチンコ機種",
- "growth": 6,
+ "growth": 0,
  "trend": null,
  "periodic": false,
+ "must": null,
  "score": 0,
  "images": 1,
- "fetchedAt": "2026-12-14T13:09:02.117Z",
+ "fetchedAt": "2026-12-14T13:13:25.782Z",
  "posts": [
   {
    "no": 1,

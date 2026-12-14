@@ -10,12 +10,13 @@
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 2,
+ "growth": 0,
  "trend": null,
  "periodic": false,
+ "must": null,
  "score": 0,
  "images": 145,
- "fetchedAt": "2026-12-14T13:08:54.758Z",
+ "fetchedAt": "2026-12-14T13:13:18.394Z",
  "posts": [
   {
    "no": 1,

@@ -3,8 +3,8 @@
  "key": "1795479036",
  "bbs": "voiceactor",
  "title": "中村悠一 Part119",
- "res": 263,
- "ageHours": 491.4,
+ "res": 264,
+ "ageHours": 493,
  "ikioi": 13,
  "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1795479036/",
  "cat": "seiyu",
@@ -12,9 +12,10 @@
  "growth": 4,
  "trend": null,
  "periodic": true,
+ "must": null,
  "score": 0,
  "images": 0,
- "fetchedAt": "2026-12-14T11:34:34.839Z",
+ "fetchedAt": "2026-12-14T13:14:28.354Z",
  "posts": [
   {
    "no": 1,
@@ -1856,6 +1857,13 @@
    "date": "2026/12/14(月) 20:30:48.29",
    "id": "4gtujj3d0",
    "text": "ストグラで一緒にやってて今更知らんとか言われましてもって\n感はあるけどなw"
+  },
+  {
+   "no": 264,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2026/12/14(月) 22:08:22.63",
+   "id": "c3bmpZfl0",
+   "text": "今日なさそうだから雄馬くんのアーカイブみるわ"
   }
  ]
 }

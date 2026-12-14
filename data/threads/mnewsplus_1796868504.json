@@ -13,9 +13,10 @@
  "growth": 0,
  "trend": null,
  "periodic": false,
+ "must": null,
  "score": 0,
  "images": 6,
- "fetchedAt": "2026-12-14T13:09:38.987Z",
+ "fetchedAt": "2026-12-14T13:14:01.703Z",
  "posts": [
   {
    "no": 1,

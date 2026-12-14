@@ -9,12 +9,13 @@
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1796817381/",
  "cat": "baseball",
  "board": "野球",
- "growth": 22,
+ "growth": 0,
  "trend": null,
  "periodic": false,
+ "must": null,
  "score": 0,
  "images": 14,
- "fetchedAt": "2026-12-14T13:09:16.930Z",
+ "fetchedAt": "2026-12-14T13:13:41.403Z",
  "posts": [
   {
    "no": 1,
