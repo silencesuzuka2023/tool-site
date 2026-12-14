@@ -3,19 +3,19 @@
  "key": "1796272536",
  "bbs": "slot",
  "title": "ウチさぁ、スロットあんだけど…打ってかない？481",
- "res": 646,
- "ageHours": 277,
+ "res": 647,
+ "ageHours": 277.5,
  "ikioi": 56,
  "url": "https://medaka.5ch.io/test/read.cgi/slot/1796272536/",
  "cat": "slot",
  "board": "スロット",
- "growth": 0,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 22,
- "fetchedAt": "2026-12-14T17:40:04.053Z",
+ "fetchedAt": "2026-12-14T18:09:57.553Z",
  "posts": [
   {
    "no": 1,
@@ -4538,6 +4538,13 @@
    "date": "2026/12/15(火) 02:18:45.47",
    "id": "pY//EeeV0",
    "text": "スジがなくなってるやん！どうしてくれんのこれ"
+  },
+  {
+   "no": 647,
+   "name": "(　´∀｀)ノ７７７７さん",
+   "date": "2026/12/15(火) 02:44:09.92",
+   "id": "7u5hVhNp0",
+   "text": "カズヤ(非レ)すき"
   }
  ]
 }
