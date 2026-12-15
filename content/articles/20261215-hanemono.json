@@ -6973,5 +6973,18 @@
     "k": "staple"
    }
   ]
- }
+ },
+ "approvedImages": [
+  "https://i.imgur.com/Uvs9o7y.jpeg",
+  "https://i.imgur.com/POIerbW.jpeg",
+  "https://i.imgur.com/nUekwwl.jpeg",
+  "https://i.imgur.com/gnaBqBd.jpeg",
+  "https://i.imgur.com/kXb8rMo.jpeg",
+  "https://i.imgur.com/A9carvO.jpeg",
+  "https://i.imgur.com/lRVhzpU.jpeg",
+  "https://i.imgur.com/d1HTlK5.jpeg",
+  "https://i.imgur.com/BSv4U5w.jpeg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://i.imgur.com/POIerbW.jpeg"
 }
