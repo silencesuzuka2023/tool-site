@@ -3,18 +3,19 @@
  "key": "1793764454",
  "bbs": "athletics",
  "title": "日本男子短距離・フィールド総合297",
- "res": 372,
- "ageHours": 957.7,
+ "res": 379,
+ "ageHours": 986.2,
  "ikioi": 9,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1793764454/",
  "cat": "athlete",
  "board": "陸上競技",
- "growth": 5,
+ "growth": 4,
  "trend": null,
  "periodic": true,
+ "must": null,
  "score": 0,
- "images": 2,
- "fetchedAt": "2026-12-14T01:36:36.902Z",
+ "images": 3,
+ "fetchedAt": "2026-12-15T06:10:38.225Z",
  "posts": [
   {
    "no": 1,
@@ -2619,6 +2620,55 @@
    "date": "2026/12/14(月) 10:31:22.89",
    "id": "2Wv5/b80",
    "text": "https://video.twimg.com/amplify_video/2132064969944625152/vid/avc1/720x1280/Br9AYbVNMYcFlH-w.mp4"
+  },
+  {
+   "no": 373,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/14(月) 12:31:51.88",
+   "id": "OeguMo3Z",
+   "text": "焼き豚くんがショットガンタッチに未練タラタラで笑ってしまったよ\n室伏バルサンから必死に逃げまくってようやく見つけた安息の地だったもんね\n「やきう選手が得意なのは運動センス（笑）が高いからだ！」カサカサとはしゃぎ回るその姿、\n数日ぶりに食べカスにありつけた例の黒光り昆虫そのものである\n\nま、なにを言っても全員まとめて球技未経験の後半型おじさんに完敗したんだけどね\n球技お得意の「後天的ごまかし」動作を盛り込んだインチキ10m走ですらこのザマ\n陸上をやらせたところで、中国人やタイ人はおろか後半型おじさんの足元にも及ばない\nそれどころか現時点のライダーキック後藤にも負けると思う\n数だけは多い雑魚の集まりなんて、モブキャラのショッカー軍団と同じようなもんだからね"
+  },
+  {
+   "no": 374,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/14(月) 13:22:58.05",
+   "id": "2Wv5/b80",
+   "text": "https://video.twimg.com/amplify_video/2113648695287963648/vid/avc1/1280x720/g_j4qQdgQj6FW9-l.mp4"
+  },
+  {
+   "no": 375,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/14(月) 20:51:03.74",
+   "id": "UvBrj/yM",
+   "text": "おいよゴキを階段の上からキック"
+  },
+  {
+   "no": 376,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/14(月) 21:15:13.91",
+   "id": "2Wv5/b80",
+   "text": "https://i.imgur.com/5RjaENb.jpeg"
+  },
+  {
+   "no": 377,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/15(火) 13:59:55.23",
+   "id": "+ivwM8Hl",
+   "text": "https://video.twimg.com/amplify_video/2128895576293134336/vid/avc1/1080x1920/BECms1OGZIKH_e-K.mp4"
+  },
+  {
+   "no": 378,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/15(火) 14:51:53.06",
+   "id": "+ivwM8Hl",
+   "text": "https://video.twimg.com/ext_tw_video/2132669975978717184/pu/vid/avc1/1262x710/Rp9IJQ5VUaAR9Sqq.mp4"
+  },
+  {
+   "no": 379,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/15(火) 14:58:36.46",
+   "id": "+ivwM8Hl",
+   "text": "https://video.twimg.com/amplify_video/2132166223756464128/vid/avc1/1440x2560/t1YSu0iWQ6swT9dX.mp4?tag=29"
   }
  ]
 }
