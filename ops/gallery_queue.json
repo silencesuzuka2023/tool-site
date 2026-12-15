@@ -4235,10 +4235,11 @@
    "name": "石川由依",
    "images": 24,
    "last": "2026/11/27",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1781419960/",
-   "title": "石川由依 Part18"
+   "title": "石川由依 Part18",
+   "reason": "画像10枚未満（キャラ画像中心で、第三者の晒し>>70・放火をほのめかす>>76を外すと9枚以下）"
   },
   {
    "id": "ana_1710709403",
@@ -4331,10 +4332,11 @@
    "name": "礒部花凜",
    "images": 90,
    "last": "2026/11/23",
-   "status": "wip",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1706090851/",
-   "title": "礒部花凜 part7"
+   "title": "礒部花凜 part7",
+   "slug": "20261215-isobe-karin"
   },
   {
    "id": "ana_1753169771",
@@ -4350,10 +4352,11 @@
    "name": "久保ユリカ",
    "images": 176,
    "last": "2026/11/22",
-   "status": "wip",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1704669415/",
-   "title": "【シカコ】久保ユリカ part57【奈良】"
+   "title": "【シカコ】久保ユリカ part57【奈良】",
+   "slug": "20261215-kubo-yurika"
   },
   {
    "id": "ana_1710518695",
@@ -4414,10 +4417,11 @@
    "name": "進藤あまね",
    "images": 26,
    "last": "2026/11/08",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1760488554/",
-   "title": "進藤あまね Part6"
+   "title": "進藤あまね Part6",
+   "reason": "取れた画像9枚（imgur 2枚消失、性的な書き込みの>>53を外す）＝10枚未満"
   },
   {
    "id": "ana_1710690981",
@@ -4605,10 +4609,11 @@
    "name": "林鼓子",
    "images": 30,
    "last": "2026/07/29",
-   "status": "wip",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1778772815/",
-   "title": "林鼓子 part1"
+   "title": "林鼓子 part1",
+   "slug": "20261215-hayashi-coco"
   },
   {
    "id": "ana_1791640102",
@@ -4624,10 +4629,11 @@
    "name": "長月あおい",
    "images": 20,
    "last": "2026/09/01",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1778678326/",
-   "title": "長月あおい part1"
+   "title": "長月あおい part1",
+   "reason": "生年非公表でスレの推定のみ＝18歳以上を確認できない線（画像も10枚）"
   },
   {
    "id": "ana_1710300137",
