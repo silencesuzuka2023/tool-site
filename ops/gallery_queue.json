@@ -2235,10 +2235,11 @@
    "id": "cosplayer_1659801114",
    "images": 14,
    "cat": "idol",
-   "status": "todo",
+   "status": "wip",
    "name": "霧宮てん",
    "last": "2026/12/15",
-   "slug": null
+   "slug": null,
+   "by": "19:35回"
   },
   {
    "id": "voiceactor_1780785064",
@@ -2856,18 +2857,20 @@
    "name": "麻倉もも",
    "images": 52,
    "last": "2026/12/14",
-   "status": "todo",
+   "status": "wip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1790945009/",
-   "title": "麻倉もも　Part26"
+   "title": "麻倉もも　Part26",
+   "by": "19:35回"
   },
   {
    "id": "ana_1792815039",
    "name": "坂口愛美",
    "images": 126,
    "last": "2026/12/11",
-   "status": "todo",
-   "cat": "ana"
+   "status": "wip",
+   "cat": "ana",
+   "by": "19:35回"
   },
   {
    "id": "voiceactor_1790752324",
@@ -2992,8 +2995,9 @@
    "name": "堤礼実",
    "images": 128,
    "last": "2026/12/11",
-   "status": "todo",
-   "cat": "ana"
+   "status": "wip",
+   "cat": "ana",
+   "by": "19:35回"
   },
   {
    "id": "voiceactor_1775733986",
@@ -3072,10 +3076,11 @@
    "name": "鬼頭明里",
    "images": 16,
    "last": "2026/12/12",
-   "status": "todo",
+   "status": "wip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1781391187/",
-   "title": "鬼頭明里 Part33"
+   "title": "鬼頭明里 Part33",
+   "by": "19:35回"
   },
   {
    "id": "ana_1715158826",
@@ -3090,10 +3095,11 @@
    "name": "花澤香菜",
    "images": 10,
    "last": "2026/12/13",
-   "status": "todo",
+   "status": "wip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1791544904/",
-   "title": "花澤香菜 Part156"
+   "title": "花澤香菜 Part156",
+   "by": "19:35回"
   },
   {
    "id": "ana_1773583140",
