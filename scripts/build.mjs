@@ -91,7 +91,7 @@ const heroOf = (a) => {
   return best || a.thumb || (a.approvedImages || [])[0] || (a.clips || []).flatMap((c) => c.img || [])[0] || null;
 };
 const thumbWord = (a) => a.thumbText || (a.tags || [])[0] || a.title.replace(/【[^】]*】/g, '').split(/[、。「」！？!?→←\s　…]/).filter(Boolean)[0]?.slice(0, 10) || '';
-const thumb = (a) => { const img = a.thumb || (a.approvedImages || [])[0]; const c = cat(a.cat); const w = esc(thumbWord(a));
+const thumb = (a) => { const img = heroOf(a); const c = cat(a.cat); const w = esc(thumbWord(a));
   return img ? `<span class="th" style="--c:${c.color}" data-w="${w}"><img src="${imgUrl(img)}" data-o="${img}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="if(this.dataset.o&&this.src!==this.dataset.o){this.src=this.dataset.o}else{this.parentNode.classList.add('th-word');this.remove()}"></span>`
     : `<span class="th th-word" style="--c:${c.color}" data-w="${w}"></span>`; };
 // 広告枠：config/ads.json の html が空なら何も出さない
@@ -299,7 +299,7 @@ const capFeed = (list, [hour, night, day]) => { const ch = {}, cd = {}, last = {
   if ((ch[hk] || 0) >= (hh < 6 ? night : hour) || (cd[dk] || 0) >= day) return false;
   if (k && last[k] && Math.abs(last[k] - t) < 3 * 3600e3) return false;
   ch[hk] = (ch[hk] || 0) + 1; cd[dk] = (cd[dk] || 0) + 1; if (k) last[k] = t; return true; }); };
-const rssOf = (list0, title, lim = [4, 2, 60]) => { const list = capFeed(list0, lim); return `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>${esc(title)}</title><link>${SITE.url}/</link><description>${esc(SITE.tagline)}</description>${list.slice(0, 30).map((a) => `<item><title>${esc(a.title)}</title><link>${SITE.url}/a/${a.slug}/</link><guid>${SITE.url}/a/${a.slug}/</guid><pubDate>${new Date(a.publishedAt).toUTCString()}</pubDate><category>${esc(cat(a.cat).label)}</category>${(a.thumb || (a.approvedImages || [])[0]) ? `<enclosure url="${esc(imgUrl(a.thumb || a.approvedImages[0]))}" type="image/jpeg" length="0"/>` : ''}<description>${esc(`${a.threadTitle || ''}（5ちゃんねる ${a.board || ''}板）`)}</description></item>`).join('')}</channel></rss>`; };
+const rssOf = (list0, title, lim = [4, 2, 60]) => { const list = capFeed(list0, lim); return `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>${esc(title)}</title><link>${SITE.url}/</link><description>${esc(SITE.tagline)}</description>${list.slice(0, 30).map((a) => `<item><title>${esc(a.title)}</title><link>${SITE.url}/a/${a.slug}/</link><guid>${SITE.url}/a/${a.slug}/</guid><pubDate>${new Date(a.publishedAt).toUTCString()}</pubDate><category>${esc(cat(a.cat).label)}</category>${heroOf(a) ? `<enclosure url="${esc(imgUrl(heroOf(a)))}" type="image/jpeg" length="0"/>` : ''}<description>${esc(`${a.threadTitle || ''}（5ちゃんねる ${a.board || ''}板）`)}</description></item>`).join('')}</channel></rss>`; };
 await fs.writeFile(path.join(OUT, 'rss.xml'), rssOf(arts, SITE.name));
 await fs.writeFile(path.join(OUT, 'rss-general.xml'), rssOf(arts.filter((a) => !GAL.includes(a.cat)), `${SITE.name}（話題）`, [2, 1, 30]));
 await fs.writeFile(path.join(OUT, 'rss-gallery.xml'), rssOf(arts.filter((a) => GAL.includes(a.cat)), `${SITE.name}（女子アナ・アイドル・スポーツ選手・声優）`, [1, 1, 12]));
@@ -316,7 +316,7 @@ console.log(`built ${arts.length} articles (${threads.length} threads)`);
   for (const a of arts) {
     const n = (a.approvedImages || []).length; if (!n) continue;
     const two = ['anime', 'game'].includes(a.cat) && FAN.test((a.title || '') + (a.threadTitle || ''));
-    if (WOMAN_CAT.has(a.cat) || two) flags[a.slug] = { n, th: a.thumb || (a.approvedImages[0] || ''), d2: two ? 1 : 0 };
+    if (WOMAN_CAT.has(a.cat) || two) flags[a.slug] = { n, th: heroOf(a) || '', d2: two ? 1 : 0 };
   }
   await fs.mkdir(path.join(OUT, 'admin'), { recursive: true });
   await fs.writeFile(path.join(OUT, 'admin', 'flags.json'), JSON.stringify(flags));
