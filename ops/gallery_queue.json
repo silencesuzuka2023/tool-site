@@ -2756,90 +2756,100 @@
    "name": "上田麗奈",
    "images": 114,
    "last": "2026/12/13",
-   "status": "wip",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1792062552/",
-   "title": "上田麗奈 Part97"
+   "title": "上田麗奈 Part97",
+   "slug": "20261215-ueda-reina"
   },
   {
    "id": "ana_1791700600",
    "name": "田中友梨奈",
    "images": 44,
    "last": "2026/12/11",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-tanaka-yurina"
   },
   {
    "id": "voiceactor_1704242304",
    "name": "能登麻美子",
    "images": 22,
    "last": "2026/12/13",
-   "status": "wip",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1704242304/",
-   "title": "能登麻美子177"
+   "title": "能登麻美子177",
+   "slug": "20261215-noto-mamiko"
   },
   {
    "id": "ana_1767016781",
    "name": "小室瑛莉子",
    "images": 54,
    "last": "2026/12/11",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "取れた画像9枚"
   },
   {
    "id": "voiceactor_1784634934",
    "name": "鈴木みのり",
    "images": 12,
    "last": "2026/12/13",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1784634934/",
-   "title": "鈴木みのり Part19"
+   "title": "鈴木みのり Part19",
+   "reason": "画像はアニメのキャラデザ中心で7枚"
   },
   {
    "id": "ana_1791774854",
    "name": "片渕茜",
    "images": 32,
    "last": "2026/12/14",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-katafuchi-akane"
   },
   {
    "id": "voiceactor_1700732572",
    "name": "花井美春",
    "images": 14,
    "last": "2026/12/13",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1700732572/",
-   "title": "花井美春 スレ20"
+   "title": "花井美春 スレ20",
+   "reason": "画像3枚"
   },
   {
    "id": "ana_1710425330",
    "name": "杉原千尋",
    "images": 136,
    "last": "2026/12/11",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-sugihara-chihiro"
   },
   {
    "id": "voiceactor_1773575833",
    "name": "前田佳織里",
    "images": 208,
    "last": "2026/12/13",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1773575833/",
-   "title": "前田佳織里 痰壺78個目"
+   "title": "前田佳織里 痰壺78個目",
+   "reason": "本人への性的な書き込みの連投が中心の叩きスレ、画像は成人向け作品・無関係な画像が多い"
   },
   {
    "id": "ana_1717330673",
    "name": "神田愛花",
    "images": 114,
    "last": "2026/12/11",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-kanda-aika"
   },
   {
    "id": "voiceactor_1790945009",
