@@ -4810,32 +4810,36 @@
    "name": "松澤亜海",
    "images": 598,
    "last": "2026/11/22",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-matsuzawa-ami"
   },
   {
    "id": "ana_1710384146",
    "name": "尾崎里紗",
    "images": 14,
    "last": "2026/11/19",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "新しい方の画像7枚＝10枚未満"
   },
   {
    "id": "ana_1712066567",
    "name": "林美桜",
    "images": 60,
    "last": "2026/11/18",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-hayashi-mio"
   },
   {
    "id": "ana_1714695632",
    "name": "西川あやの",
    "images": 48,
    "last": "2026/11/15",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-nishikawa-ayano"
   },
   {
    "id": "ana_1710457379",
@@ -4851,8 +4855,9 @@
    "name": "永島優美",
    "images": 206,
    "last": "2026/11/10",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "週刊ポストの画像は消えていて、残りは他のアナのストーリー等で本人の画像10枚未満"
   },
   {
    "id": "ana_1716293959",
@@ -4958,40 +4963,45 @@
    "name": "久野静香",
    "images": 18,
    "last": "2026/10/27",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "画像9枚＝10枚未満"
   },
   {
    "id": "ana_1710325869",
    "name": "山田幸美",
    "images": 10,
    "last": "2026/10/27",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "画像3枚＝10枚未満"
   },
   {
    "id": "ana_1748912502",
    "name": "友廣南実",
    "images": 10,
    "last": "2026/10/26",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "画像5枚＝10枚未満"
   },
   {
    "id": "ana_1725451207",
    "name": "長瀬萌々子",
    "images": 696,
    "last": "2026/10/26",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "新しい方の画像約50枚がすべて消えていた（imgur）＝10枚未満"
   },
   {
    "id": "ana_1717506166",
    "name": "八木亜希子",
    "images": 30,
    "last": "2026/12/08",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "本人の画像11枚の投稿に子どもの頃の写真2枚が含まれ、外すと10枚未満"
   },
   {
    "id": "ana_1711510949",
