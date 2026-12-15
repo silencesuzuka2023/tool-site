@@ -2626,28 +2626,31 @@
    "name": "山崎エリイ",
    "images": 22,
    "last": "2026/12/13",
-   "status": "todo",
+   "status": "wip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1704982913/",
-   "title": "山崎エリイ Part53"
+   "title": "山崎エリイ Part53",
+   "wip": "2026-12-15 19:46 JST"
   },
   {
    "id": "ana_1745746779",
    "name": "鷲尾千尋",
    "images": 170,
    "last": "2026/12/11",
-   "status": "todo",
-   "cat": "ana"
+   "status": "wip",
+   "cat": "ana",
+   "wip": "2026-12-15 19:46 JST"
   },
   {
    "id": "voiceactor_1717623867",
    "name": "高橋李依",
    "images": 62,
    "last": "2026/12/13",
-   "status": "todo",
+   "status": "wip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1717623867/",
-   "title": "高橋李依 Part17"
+   "title": "高橋李依 Part17",
+   "wip": "2026-12-15 19:46 JST"
   },
   {
    "id": "ana_1711180639",
