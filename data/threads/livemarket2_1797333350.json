@@ -3,19 +3,19 @@
  "key": "1797333350",
  "bbs": "livemarket2",
  "title": "金・銀⭐︎2743",
- "res": 558,
+ "res": 559,
  "ageHours": 7.4,
- "ikioi": 1817,
+ "ikioi": 1805,
  "url": "https://hayabusa9.5ch.io/test/read.cgi/livemarket2/1797333350/",
  "cat": "invest",
  "board": "市況2",
- "growth": 33,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 3,
  "images": 21,
- "fetchedAt": "2026-12-15T18:40:58.433Z",
+ "fetchedAt": "2026-12-15T18:44:20.227Z",
  "posts": [
   {
    "no": 1,
@@ -3922,6 +3922,34 @@
    "date": "2026/12/16(水) 03:30:19.99",
    "id": "BIb0bY720",
    "text": "いくなら垂れてからやろ\nまあ垂れたら勢いなくなりそうやけど\nナス全もか\nよかった"
+  },
+  {
+   "no": 559,
+   "name": "Trader＠Live!",
+   "date": "2026/12/16(水) 03:41:01.20",
+   "id": "8a7W60Pw0",
+   "text": "いいとこだったのに中折れかよ"
+  },
+  {
+   "no": 560,
+   "name": "Trader＠Live!",
+   "date": "2026/12/16(水) 03:42:42.25",
+   "id": "j01xGmFo0",
+   "text": "よし令天げっと\nたんまりs仕込んだ"
+  },
+  {
+   "no": 561,
+   "name": "Trader＠Live!",
+   "date": "2026/12/16(水) 03:43:10.60",
+   "id": "j01xGmFo0",
+   "text": "リミは2536"
+  },
+  {
+   "no": 562,
+   "name": "Trader＠Live!",
+   "date": "2026/12/16(水) 03:43:36.92",
+   "id": "8a7W60Pw0",
+   "text": ">>556\n3時間上がるとトレンドなんです？わ"
   }
  ]
 }
