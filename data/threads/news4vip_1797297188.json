@@ -3,20 +3,20 @@
  "key": "1797297188",
  "bbs": "news4vip",
  "title": "育さんおめやいねのアイドルマスターミリオンライブシアターデイズアイマスミリマスグリマスミリシタスレ",
- "res": 302,
- "ageHours": 19.4,
- "ikioi": 373,
+ "res": 303,
+ "ageHours": 19.9,
+ "ikioi": 365,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797297188/",
  "cat": "idol",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 0,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 2,
  "images": 10,
- "fetchedAt": "2026-12-15T20:41:09.321Z",
+ "fetchedAt": "2026-12-15T21:10:13.826Z",
  "posts": [
   {
    "no": 1,
@@ -2131,6 +2131,13 @@
    "date": "2026/12/16(水) 04:43:26.330",
    "id": "gD8uOd8Y0",
    "text": "朝やいねええええええええ"
+  },
+  {
+   "no": 303,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/16(水) 06:04:53.004",
+   "id": "gD8uOd8Y0",
+   "text": "ではうちはねうので"
   }
  ]
 }

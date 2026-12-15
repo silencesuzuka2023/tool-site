@@ -3,21 +3,21 @@
  "key": "1797298862",
  "bbs": "news4vip",
  "title": "VIPでウマ娘",
- "res": 612,
- "ageHours": 19,
- "ikioi": 774,
+ "res": 615,
+ "ageHours": 19.4,
+ "ikioi": 759,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797298862/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 0,
+ "growth": 6,
  "trend": null,
  "periodic": false,
  "must": null,
  "fanservice": true,
  "score": 5,
  "images": 130,
- "fetchedAt": "2026-12-15T20:40:21.883Z",
+ "fetchedAt": "2026-12-15T21:09:19.237Z",
  "posts": [
   {
    "no": 1,
@@ -4302,6 +4302,27 @@
    "date": "2026/12/16(水) 04:48:16.155",
    "id": "a8Zb1uwm0",
    "text": "目が覚めちゃった"
+  },
+  {
+   "no": 613,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/16(水) 05:42:36.776",
+   "id": "SXX430KR0",
+   "text": "まだ目覚める時ではない"
+  },
+  {
+   "no": 614,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/16(水) 05:54:22.155",
+   "id": "AssBwzUk0",
+   "text": "おはようララ\n今日も寒いね"
+  },
+  {
+   "no": 615,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/16(水) 06:00:57.326",
+   "id": "6Kajry++0",
+   "text": "なんでボクまだ起きてるんだろ\nお仕事イヤすぎる"
   }
  ]
 }

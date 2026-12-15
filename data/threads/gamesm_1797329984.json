@@ -3,20 +3,20 @@
  "key": "1797329984",
  "bbs": "gamesm",
  "title": "【シノネク】シノビNEXUS –閃乱カグラ– Part26",
- "res": 188,
- "ageHours": 10.3,
- "ikioi": 437,
+ "res": 190,
+ "ageHours": 10.8,
+ "ikioi": 422,
  "url": "https://krsw.5ch.io/test/read.cgi/gamesm/1797329984/",
  "cat": "game",
  "board": "スマホゲーム",
- "growth": 0,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
  "fanservice": true,
  "score": 5,
  "images": 16,
- "fetchedAt": "2026-12-15T20:40:24.115Z",
+ "fetchedAt": "2026-12-15T21:09:21.496Z",
  "posts": [
   {
    "no": 1,
@@ -1333,6 +1333,20 @@
    "date": "2026/12/16(水) 05:28:06.70",
    "id": "z1yERU5B0",
    "text": "目はわかりやすいよな\n髪色で答え合わせもできる"
+  },
+  {
+   "no": 189,
+   "name": "名無しですよ、名無し！",
+   "date": "2026/12/16(水) 05:45:54.13",
+   "id": "1+LT8Bxs0",
+   "text": "いやあぁ！ついにリリースから遊んでたフレ3人のうち1人が昨日からログインしなくなった...耐えられなかったか..."
+  },
+  {
+   "no": 190,
+   "name": "名無しですよ、名無し！",
+   "date": "2026/12/16(水) 05:51:49.91",
+   "id": "DlUEmh7E0",
+   "text": "離脱するにしてもなんで今"
   }
  ]
 }

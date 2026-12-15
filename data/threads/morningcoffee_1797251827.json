@@ -3,19 +3,19 @@
  "key": "1797251827",
  "bbs": "morningcoffee",
  "title": "巨人ゴジラ26",
- "res": 472,
- "ageHours": 32,
- "ikioi": 354,
+ "res": 474,
+ "ageHours": 32.5,
+ "ikioi": 350,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1797251827/",
  "cat": "idol",
  "board": "モ娘（狼）",
- "growth": 9,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 2,
  "images": 16,
- "fetchedAt": "2026-12-15T20:37:53.855Z",
+ "fetchedAt": "2026-12-15T21:10:16.131Z",
  "posts": [
   {
    "no": 1,
@@ -3320,6 +3320,20 @@
    "date": "2026/12/16(水) 05:28:50.10",
    "id": "",
    "text": "阪神　オリックス＆ロッテにプロテクト名簿提出　ＦＡの中川圭と小島獲得で　上林含むＦＡ３選手と佐藤輝はプロテクトに含まれず\nhttps://news.yahoo.co.jp/articles/fa011c9111bce1278c12442840554707ef74c9c4"
+  },
+  {
+   "no": 473,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/16(水) 05:54:44.85",
+   "id": "",
+   "text": "狙い目は石黒"
+  },
+  {
+   "no": 474,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/16(水) 06:07:50.29",
+   "id": "",
+   "text": "糸原と木浪で許して"
   }
  ]
 }
