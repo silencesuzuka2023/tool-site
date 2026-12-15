@@ -3,12 +3,21 @@
  "key": "1715211310",
  "bbs": "idol",
  "title": "★篠見星奈★4",
- "res": 752,
+ "res": 789,
+ "ageHours": 22821.8,
+ "ikioi": 1,
  "url": "https://fate.5ch.io/test/read.cgi/idol/1715211310/",
  "cat": "idol",
  "board": "女性アイドル",
- "images": 85,
- "fetchedAt": "2026-12-15T01:38:36.752Z",
+ "growth": 3,
+ "trend": null,
+ "periodic": true,
+ "must": null,
+ "kyokyo": true,
+ "score": 3,
+ "images": 86,
+ "reactions": 30,
+ "fetchedAt": "2026-12-15T21:28:45.341Z",
  "posts": [
   {
    "no": 1,
@@ -5273,6 +5282,13 @@
    "date": "2026/12/14(月) 18:04:11.97",
    "id": "yDBQeZlm",
    "text": "https://stat.ameba.jp/user_images/20100917/12/h-belieblog/c4/f4/j/t02200391_0768136610752014701.jpg"
+  },
+  {
+   "no": 789,
+   "name": "ファンクラブ会員番号７７４",
+   "date": "2026/12/16(水) 06:13:55.97",
+   "id": "5NCacaKJ",
+   "text": "https://stat.ameba.jp/user_images/20100917/12/h-belieblog/54/72/j/t02200391_0768136610752057196.jpg"
   }
  ]
 }

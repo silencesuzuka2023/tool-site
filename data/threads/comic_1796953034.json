@@ -3,19 +3,20 @@
  "key": "1796953034",
  "bbs": "comic",
  "title": "【灘神影流】TOUGH 第二章 【猿渡哲也】441 Round",
- "res": 715,
- "ageHours": 115.5,
- "ikioi": 149,
+ "res": 716,
+ "ageHours": 115.8,
+ "ikioi": 148,
  "url": "https://fate.5ch.io/test/read.cgi/comic/1796953034/",
  "cat": "anime",
  "board": "漫画",
- "growth": 0,
+ "growth": 3,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 32,
- "fetchedAt": "2026-12-15T21:09:09.695Z",
+ "reactions": 13,
+ "fetchedAt": "2026-12-15T21:27:57.492Z",
  "posts": [
   {
    "no": 1,
@@ -5021,6 +5022,13 @@
    "date": "2026/12/16(水) 04:22:15.32",
    "id": "GFAKGK+60",
    "text": "取り決めはオトンとキー坊だけだと思われる。"
+  },
+  {
+   "no": 716,
+   "name": "名無しんぼ＠お腹いっぱい",
+   "date": "2026/12/16(水) 06:19:27.88",
+   "id": "0AmdegJd0",
+   "text": "最近は先生も編集も狙って猿展開にしているような気がしないでもない事もないかもしれない"
   }
  ]
 }

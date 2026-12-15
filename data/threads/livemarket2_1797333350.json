@@ -3,19 +3,20 @@
  "key": "1797333350",
  "bbs": "livemarket2",
  "title": "金・銀⭐︎2743",
- "res": 631,
- "ageHours": 9.9,
- "ikioi": 1534,
+ "res": 632,
+ "ageHours": 10.2,
+ "ikioi": 1491,
  "url": "https://hayabusa9.5ch.io/test/read.cgi/livemarket2/1797333350/",
  "cat": "invest",
  "board": "市況2",
- "growth": 4,
+ "growth": 3,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 3,
  "images": 22,
- "fetchedAt": "2026-12-15T21:10:25.522Z",
+ "reactions": 15,
+ "fetchedAt": "2026-12-15T21:29:14.983Z",
  "posts": [
   {
    "no": 1,
@@ -4433,6 +4434,13 @@
    "date": "2026/12/16(水) 06:02:19.89",
    "id": "aopGL3Om0",
    "text": ">>619\n美しい？お前の出てる損失が？わら\nだから周りからバカにされんだよ わら"
+  },
+  {
+   "no": 632,
+   "name": "Trader＠Live!",
+   "date": "2026/12/16(水) 06:13:01.01",
+   "id": "kux/N7sL0",
+   "text": ">>494\nおい早く出てこいへたくそ\n頭引っぱたいて教育してやる\nまあ叩いたとこでお前の損失は減らないけどな わら"
   }
  ]
 }

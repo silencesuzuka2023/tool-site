@@ -3,19 +3,20 @@
  "key": "1795905433",
  "bbs": "volley",
  "title": "東レアローズ滋賀 184",
- "res": 443,
- "ageHours": 406.5,
+ "res": 444,
+ "ageHours": 406.8,
  "ikioi": 26,
  "url": "https://mao.5ch.io/test/read.cgi/volley/1795905433/",
  "cat": "athlete",
  "board": "バレーボール",
- "growth": 4,
+ "growth": 3,
  "trend": null,
  "periodic": true,
  "must": null,
  "score": 0,
  "images": 13,
- "fetchedAt": "2026-12-15T21:10:20.638Z",
+ "reactions": 3,
+ "fetchedAt": "2026-12-15T21:29:00.051Z",
  "posts": [
   {
    "no": 1,
@@ -3117,6 +3118,13 @@
    "date": "2026/12/16(水) 06:00:50.78",
    "id": "MGmKBgyH0",
    "text": ">>437\n身体能力的にはトップリベロと差はないと思いますので、\nあとはヒッターリード、サーバーリード、コートリード、リーディングの部分ですね"
+  },
+  {
+   "no": 444,
+   "name": "名無し＠チャチャチャ",
+   "date": "2026/12/16(水) 06:21:45.19",
+   "id": "LEWO+ozd0",
+   "text": "全部やん"
   }
  ]
 }

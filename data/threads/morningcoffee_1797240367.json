@@ -3,19 +3,20 @@
  "key": "1797240367",
  "bbs": "morningcoffee",
  "title": "★清水アキラがモノマネして激怒された有名人５選 売上議論21969★",
- "res": 892,
- "ageHours": 35.7,
- "ikioi": 600,
+ "res": 893,
+ "ageHours": 36,
+ "ikioi": 595,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1797240367/",
  "cat": "idol",
  "board": "モ娘（狼）",
- "growth": 15,
+ "growth": 3,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 2,
- "images": 87,
- "fetchedAt": "2026-12-15T21:10:07.231Z",
+ "images": 88,
+ "reactions": 21,
+ "fetchedAt": "2026-12-15T21:28:48.046Z",
  "posts": [
   {
    "no": 1,
@@ -6260,6 +6261,20 @@
    "date": "2026/12/16(水) 06:07:04.91",
    "id": "",
    "text": "おはようごりらの民よ"
+  },
+  {
+   "no": 893,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/16(水) 06:22:47.49",
+   "id": "",
+   "text": "https://pbs.twimg.com/media/HZkD1B-aoAA4Ra-.jpg?name=orig"
+  },
+  {
+   "no": 894,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/16(水) 06:28:33.92",
+   "id": "",
+   "text": "シコシコ"
   }
  ]
 }

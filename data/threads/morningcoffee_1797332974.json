@@ -3,19 +3,20 @@
  "key": "1797332974",
  "bbs": "morningcoffee",
  "title": "豫風瑠乃「さんま御殿に出るけど、みんな見てください！でも見ないでほしい。自分で考えてから見てください 」",
- "res": 223,
- "ageHours": 9.4,
- "ikioi": 567,
+ "res": 224,
+ "ageHours": 10.3,
+ "ikioi": 523,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1797332974/",
  "cat": "idol",
  "board": "モ娘（狼）",
- "growth": 4,
+ "growth": 3,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 2,
  "images": 24,
- "fetchedAt": "2026-12-15T20:37:46.665Z",
+ "reactions": 9,
+ "fetchedAt": "2026-12-15T21:28:50.348Z",
  "posts": [
   {
    "no": 1,
@@ -1577,6 +1578,20 @@
    "date": "2026/12/16(水) 05:31:31.69",
    "id": "",
    "text": "覚悟が違う\n五百城の完勝"
+  },
+  {
+   "no": 224,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/16(水) 06:10:27.82",
+   "id": "",
+   "text": ">>126\n昔は村田に似てたんだな"
+  },
+  {
+   "no": 225,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/16(水) 06:27:30.23",
+   "id": "",
+   "text": "誰も聞いてないのに500とか言う人の話する人かわいそう"
   }
  ]
 }
