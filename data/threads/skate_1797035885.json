@@ -3,19 +3,19 @@
  "key": "1797035885",
  "bbs": "skate",
  "title": "フィギュアスケート男子シングル(羽生以外)Part60",
- "res": 286,
- "ageHours": 75,
+ "res": 290,
+ "ageHours": 75.5,
  "ikioi": 92,
  "url": "https://mevius.5ch.io/test/read.cgi/skate/1797035885/",
  "cat": "athlete",
  "board": "スケート",
- "growth": 4,
+ "growth": 8,
  "trend": null,
  "periodic": true,
  "must": null,
  "score": 0,
  "images": 0,
- "fetchedAt": "2026-12-15T03:40:39.531Z",
+ "fetchedAt": "2026-12-15T04:10:43.330Z",
  "posts": [
   {
    "no": 1,
@@ -2025,6 +2025,27 @@
    "date": "2026/12/15(火) 12:38:46.96",
    "id": "NWYubFXX0",
    "text": ">>284\nロシア大嫌いな奴集まれ！\nhttps://mevius.5ch.io/test/read.cgi/skate/1645674810/"
+  },
+  {
+   "no": 288,
+   "name": "氷上の名無しさん＠実況厳禁",
+   "date": "2026/12/15(火) 12:45:15.41",
+   "id": "0TVlVfaN0",
+   "text": "ジパングってすぐそれ貼るよね\nズレジパなの？"
+  },
+  {
+   "no": 289,
+   "name": "氷上の名無しさん＠実況厳禁",
+   "date": "2026/12/15(火) 12:53:03.48",
+   "id": "Y2Hyd0FF0",
+   "text": "ロシアオタなんじゃね"
+  },
+  {
+   "no": 290,
+   "name": "氷上の名無しさん＠実況厳禁",
+   "date": "2026/12/15(火) 12:54:07.73",
+   "id": "GoVt7VpQ0",
+   "text": "何のスレに来たかと思った"
   }
  ]
 }
