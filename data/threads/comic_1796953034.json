@@ -3,19 +3,19 @@
  "key": "1796953034",
  "bbs": "comic",
  "title": "【灘神影流】TOUGH 第二章 【猿渡哲也】441 Round",
- "res": 704,
- "ageHours": 108.5,
- "ikioi": 156,
+ "res": 705,
+ "ageHours": 109,
+ "ikioi": 155,
  "url": "https://fate.5ch.io/test/read.cgi/comic/1796953034/",
  "cat": "anime",
  "board": "漫画",
- "growth": 6,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 32,
- "fetchedAt": "2026-12-15T14:09:06.828Z",
+ "fetchedAt": "2026-12-15T14:37:14.830Z",
  "posts": [
   {
    "no": 1,
@@ -4944,6 +4944,13 @@
    "date": "2026/12/15(火) 23:01:09.07",
    "id": "xa/p+iRF0",
    "text": "そういやデゴイチどこ行ったんですかね\nちゃんと散歩とかしてもらってるか心配なんだ"
+  },
+  {
+   "no": 705,
+   "name": "名無しんぼ＠お腹いっぱい",
+   "date": "2026/12/15(火) 23:23:49.62",
+   "id": "MyFX5SOK0",
+   "text": ">>690\nそのうちエルフの格闘家が魔法で戦ったりするのかあっ"
   }
  ]
 }
