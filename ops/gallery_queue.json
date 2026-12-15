@@ -2361,90 +2361,100 @@
    "name": "鈴木芹里乃",
    "images": 643,
    "last": "2026/12/13",
-   "status": "todo",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-suzuki-serino"
   },
   {
    "id": "voiceactor_1795824374",
    "name": "青木陽菜",
    "images": 10,
    "last": "2026/12/14",
-   "status": "todo",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1795824374/",
-   "title": "青木陽菜 part.5"
+   "title": "青木陽菜 part.5",
+   "reason": "新しい方の画像が4枚だけ（10枚未満）"
   },
   {
    "id": "ana_1710272778",
    "name": "小澤陽子",
    "images": 1328,
    "last": "2026/12/12",
-   "status": "todo",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-ozawa-yoko"
   },
   {
    "id": "voiceactor_1706586552",
    "name": "楠木ともり",
    "images": 14,
    "last": "2026/12/14",
-   "status": "todo",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1706586552/",
-   "title": "楠木ともり part20 (ﾜｯﾁｮｲIPなし)"
+   "title": "楠木ともり part20 (ﾜｯﾁｮｲIPなし)",
+   "reason": "画像5枚で、妊娠の憶測・本人への性的な書き込み・殺害予告の話題が中心"
   },
   {
    "id": "ana_1710395145",
    "name": "大下容子",
    "images": 367,
    "last": "2026/12/12",
-   "status": "todo",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "本人への性的な書き込み（体の部位・行為）と成人向け作品へのリンクが中心"
   },
   {
    "id": "voiceactor_1700732644",
    "name": "小清水亜美",
    "images": 83,
    "last": "2026/12/14",
-   "status": "todo",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1700732644/",
-   "title": "小清水亜美 part7"
+   "title": "小清水亜美 part7",
+   "slug": "20261215-koshimizu-ami"
   },
   {
    "id": "ana_1751473268",
    "name": "松本真央",
    "images": 1686,
    "last": "2026/12/13",
-   "status": "todo",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-matsumoto-mao"
   },
   {
    "id": "voiceactor_1701461454",
    "name": "前島亜美",
    "images": 46,
    "last": "2026/12/14",
-   "status": "todo",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1701461454/",
-   "title": "前島亜美 #64"
+   "title": "前島亜美 #64",
+   "reason": "荒らしの無関係な画像（裸の写真等）が多く、残る本人の画像が8枚（10枚未満）"
   },
   {
    "id": "ana_1782375172",
    "name": "北川莉央",
    "images": 280,
    "last": "2026/12/13",
-   "status": "todo",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-kitagawa-rio"
   },
   {
    "id": "voiceactor_1795360093",
    "name": "佐々木李子",
    "images": 22,
    "last": "2026/12/14",
-   "status": "todo",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1795360093/",
-   "title": "佐々木李子 Part.3"
+   "title": "佐々木李子 Part.3",
+   "reason": "新しい方の画像が8枚だけ（10枚未満）。画像レスに体についての書き込み"
   },
   {
    "id": "ana_1717331137",
