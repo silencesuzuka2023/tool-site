@@ -2205,41 +2205,40 @@
    "id": "cosplayer_1708496452",
    "images": 44,
    "cat": "idol",
-   "status": "wip",
+   "status": "skip",
    "name": "サク",
    "last": "2026/12/15",
    "slug": null,
-   "reason": "2026-12-15 18:20 の回が処理中"
+   "reason": "18歳以上を確認できる資料が見つからず（年齢不明は記事にしない）"
   },
   {
    "id": "cosplayer_1620912166",
    "images": 41,
    "cat": "idol",
-   "status": "wip",
+   "status": "skip",
    "name": "霜月めあ",
    "last": "2026/12/15",
    "slug": null,
-   "reason": "2026-12-15 18:20 の回が処理中"
+   "reason": "中身が交際の噂・叩き（アンチ）中心で、本人の写真は数枚（SELECTION 3.59 の晒し・叩き）"
   },
   {
    "id": "cosplayer_1587841152",
    "images": 20,
    "cat": "idol",
-   "status": "wip",
+   "status": "skip",
    "name": "九条ねぎ",
    "last": "2026/12/15",
    "slug": null,
-   "reason": "2026-12-15 18:20 の回が処理中"
+   "reason": "画像レス1件（9枚）で10枚未満、年齢も確認できず"
   },
   {
    "id": "cosplayer_1659801114",
    "images": 14,
    "cat": "idol",
-   "status": "wip",
+   "status": "todo",
    "name": "霧宮てん",
    "last": "2026/12/15",
-   "slug": null,
-   "reason": "2026-12-15 18:20 の回が処理中"
+   "slug": null
   },
   {
    "id": "voiceactor_1780785064",
@@ -2497,20 +2496,20 @@
    "name": "石渡花菜",
    "images": 20,
    "last": "2026/12/12",
-   "status": "wip",
+   "status": "skip",
    "cat": "ana",
-   "reason": "2026-12-15 18:20 の回が処理中"
+   "reason": "新しい方の画像5枚（10枚未満）"
   },
   {
    "id": "voiceactor_1725655815",
    "name": "三森すずこ",
    "images": 14,
    "last": "2026/12/14",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1725655815/",
    "title": "三森すずこ Part182",
-   "reason": "2026-12-15 18:20 の回が処理中"
+   "reason": "画像6枚（10枚未満）"
   },
   {
    "id": "ana_1791600176",
@@ -2526,11 +2525,11 @@
    "name": "稲垣好",
    "images": 36,
    "last": "2026/12/14",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1717897548/",
    "title": "稲垣好さんが好きなんだが",
-   "reason": "2026-12-15 18:20 の回が処理中"
+   "reason": "同じgif・画像の貼り直しが大半で、固有の画像10枚未満"
   },
   {
    "id": "ana_1710341467",
