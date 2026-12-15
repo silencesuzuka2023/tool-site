@@ -2967,36 +2967,40 @@
    "name": "市村紗弥香",
    "images": 47,
    "last": "2026/12/11",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-ichimura-sayaka"
   },
   {
    "id": "voiceactor_1702568477",
    "name": "芹澤優",
    "images": 149,
    "last": "2026/12/12",
-   "status": "wip",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1702568477/",
-   "title": "芹澤優 part21"
+   "title": "芹澤優 part21",
+   "slug": "20261215-serizawa-yu"
   },
   {
    "id": "ana_1710366837",
    "name": "舘山聖奈",
    "images": 92,
    "last": "2026/12/10",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-tateyama-seina"
   },
   {
    "id": "voiceactor_1746176372",
    "name": "立花日菜",
    "images": 18,
    "last": "2026/12/12",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1746176372/",
-   "title": "立花日菜 Part3"
+   "title": "立花日菜 Part3",
+   "reason": "画像3枚＝10枚未満の線"
   },
   {
    "id": "ana_1792419073",
@@ -3012,54 +3016,60 @@
    "name": "大久保瑠美",
    "images": 38,
    "last": "2026/12/12",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1775733986/",
-   "title": "大久保瑠美 Part45"
+   "title": "大久保瑠美 Part45",
+   "reason": "確認できた画像9枚（脇を狙った画像・AI画像・消えた画像を除く）＝10枚未満の線"
   },
   {
    "id": "ana_1757929241",
    "name": "尾形杏奈",
    "images": 928,
    "last": "2026/12/10",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-ogata-anna"
   },
   {
    "id": "voiceactor_1702622122",
    "name": "伊藤彩沙",
    "images": 186,
    "last": "2026/12/12",
-   "status": "wip",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1702622122/",
-   "title": "伊藤彩沙 vol.18"
+   "title": "伊藤彩沙 vol.18",
+   "slug": "20261215-ito-ayasa"
   },
   {
    "id": "ana_1775726027",
    "name": "草野満代",
    "images": 26,
    "last": "2026/12/09",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "貼られた画像13枚がすべて消えている＝10枚未満の線"
   },
   {
    "id": "voiceactor_1704079503",
    "name": "日高里菜",
    "images": 22,
    "last": "2026/12/12",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1704079503/",
-   "title": "日高里菜Part42"
+   "title": "日高里菜Part42",
+   "reason": "固有の画像9枚（同じ画像の貼り直しが大半）＝10枚未満の線"
   },
   {
    "id": "ana_1791643914",
    "name": "齊藤美雅",
    "images": 706,
    "last": "2026/12/12",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-saito-miga"
   },
   {
    "id": "voiceactor_1787752483",
