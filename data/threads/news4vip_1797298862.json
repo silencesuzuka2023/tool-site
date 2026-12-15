@@ -3,21 +3,21 @@
  "key": "1797298862",
  "bbs": "news4vip",
  "title": "VIPでウマ娘",
- "res": 397,
- "ageHours": 8.9,
- "ikioi": 1071,
+ "res": 400,
+ "ageHours": 9,
+ "ikioi": 1072,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797298862/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 89,
+ "growth": 12,
  "trend": null,
  "periodic": false,
  "must": null,
  "fanservice": true,
- "score": 8,
+ "score": 6,
  "images": 43,
- "fetchedAt": "2026-12-15T10:36:21.675Z",
+ "fetchedAt": "2026-12-15T10:39:52.838Z",
  "posts": [
   {
    "no": 1,
@@ -2804,6 +2804,27 @@
    "date": "2026/12/15(火) 19:35:33.524",
    "id": "2QWbeLqL0",
    "text": "んたま"
+  },
+  {
+   "no": 399,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 19:36:57.652",
+   "id": "FQE90jGL0",
+   "text": "そろそろネイチャ"
+  },
+  {
+   "no": 400,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 19:37:34.793",
+   "id": "2QWbeLqL0",
+   "text": "んこ鍋"
+  },
+  {
+   "no": 401,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 19:38:50.930",
+   "id": "a8nWr65I0",
+   "text": ">>396\nナニモンそのままじゃん…"
   }
  ]
 }

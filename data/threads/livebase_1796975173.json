@@ -3,19 +3,19 @@
  "key": "1796975173",
  "bbs": "livebase",
  "title": "巨専",
- "res": 340,
- "ageHours": 98.8,
+ "res": 342,
+ "ageHours": 98.9,
  "ikioi": 83,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1796975173/",
  "cat": "baseball",
  "board": "野球",
- "growth": 16,
+ "growth": 8,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 8,
- "fetchedAt": "2026-12-15T10:36:53.576Z",
+ "fetchedAt": "2026-12-15T10:40:24.898Z",
  "posts": [
   {
    "no": 1,
@@ -2403,6 +2403,20 @@
    "date": "2026/12/15(火) 19:36:39.36",
    "id": "aEQeeSih0",
    "text": "陸ちゃんビールの売り子もやってたのね🍺"
+  },
+  {
+   "no": 342,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/15(火) 19:37:29.14",
+   "id": "NpBSOROc0",
+   "text": "松井は織田君の夢を邪魔するな\n織田君はロックアウト明けを待つべき\n巨人はポス認めないから7億円でMLBと契約すべき\n米国大学進学の手続きを進めるべき\n\n\nアンチの人って織田君がどうなろうと巨人入団さえ阻止できればなんでも良いの？"
+  },
+  {
+   "no": 343,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/15(火) 19:39:25.08",
+   "id": "XLcX0wWe0",
+   "text": "そらそうでしょう"
   }
  ]
 }
