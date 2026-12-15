@@ -4868,80 +4868,90 @@
    "name": "水原恵理",
    "images": 878,
    "last": "2026/11/09",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-mizuhara-eri"
   },
   {
    "id": "ana_1714975575",
    "name": "檜垣すみれ",
    "images": 12,
    "last": "2026/11/07",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "確認できた画像6枚＝10枚未満"
   },
   {
    "id": "ana_1710578968",
    "name": "藤井由依",
    "images": 1258,
    "last": "2026/11/03",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-fujii-yui"
   },
   {
    "id": "ana_1710310711",
    "name": "外山惠理",
    "images": 52,
    "last": "2026/11/03",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-toyama-eri"
   },
   {
    "id": "ana_1710500085",
    "name": "佐々木明子",
    "images": 44,
    "last": "2026/12/11",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-sasaki-akiko"
   },
   {
    "id": "ana_1715673757",
    "name": "加藤シルビア",
    "images": 10,
    "last": "2026/10/29",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "画像5枚＝10枚未満"
   },
   {
    "id": "ana_1762035822",
    "name": "大島璃音",
    "images": 32,
    "last": "2026/10/29",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "確認できた本人の画像9枚＝10枚未満"
   },
   {
    "id": "ana_1722177297",
    "name": "山内泉",
    "images": 18,
    "last": "2026/10/28",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "画像9枚＝10枚未満"
   },
   {
    "id": "ana_1711813826",
    "name": "松村未央",
    "images": 44,
    "last": "2026/10/27",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "新しい方の画像レスは他のアナ（遠藤玲子・本田朋子）の画像2件のみ＝10枚未満"
   },
   {
    "id": "ana_1717825507",
    "name": "高山奈々",
    "images": 56,
    "last": "2026/10/27",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "子どもが写った写真を除くと確認できた画像6枚＝10枚未満"
   },
   {
    "id": "ana_1710489124",
