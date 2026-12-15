@@ -204,7 +204,9 @@ const CATS_ALL = ['anime', 'game', 'slot', 'baseball', 'mahjong', 'ana', 'idol',
 const PER_GAL = Number(process.env.PER_GAL || 10);
 const PER_CAT = Number(process.env.PER_CAT || 5);
 const ERO_N = Number(process.env.ERO_N || 15);
-const eroCands = candidates.filter((t) => t.ero || t.fanservice || t.bodypic).slice(0, ERO_N);
+// 事件・事故のニュース（「女性死亡」「勤務中にアダルト動画で減給」等）はエロ系の枠に入れない
+const ERO_NEWS_NG = /死亡|死去|逮捕|容疑|書類送検|減給|懲戒|事故|滑落|殺|被害|判決/;
+const eroCands = candidates.filter((t) => (t.ero || t.fanservice || t.bodypic) && !ERO_NEWS_NG.test(t.title)).slice(0, ERO_N);
 const toFetch = [...mustCands, ...eroCands, ...CATS_ALL.flatMap((c) => candidates.filter((t) => t.cat === c).slice(0, ['ana', 'idol', 'athlete', 'seiyu'].includes(c) ? PER_GAL : PER_CAT))].filter((t, i, a) => a.findIndex((x) => x.id === t.id) === i);
 for (const t of toFetch.slice(0, FETCH_TOP + PER_GAL * 2 + mustCands.length + eroCands.length)) {
   await sleep(2000);
