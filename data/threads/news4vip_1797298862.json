@@ -3,21 +3,21 @@
  "key": "1797298862",
  "bbs": "news4vip",
  "title": "VIPでウマ娘",
- "res": 218,
- "ageHours": 3.9,
- "ikioi": 1342,
+ "res": 220,
+ "ageHours": 4,
+ "ikioi": 1335,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797298862/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 40,
+ "growth": 8,
  "trend": null,
  "periodic": false,
  "must": null,
  "fanservice": true,
  "score": 7,
  "images": 8,
- "fetchedAt": "2026-12-15T05:36:13.837Z",
+ "fetchedAt": "2026-12-15T05:39:44.416Z",
  "posts": [
   {
    "no": 1,
@@ -1558,6 +1558,13 @@
    "date": "2026/12/15(火) 14:35:19.320",
    "id": "MQsaJJQ90",
    "text": ">>219\nテイオー学"
+  },
+  {
+   "no": 221,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 14:39:38.248",
+   "id": "FZMzdouT0",
+   "text": "ｸｱｰ ﾍﾞﾝｷｮｰｼﾀｸﾅｲﾖｰ"
   }
  ]
 }
