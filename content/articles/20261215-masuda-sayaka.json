@@ -152,7 +152,8 @@
    "name": "",
    "date": "2024/07/07(日) 10:40:52.49",
    "id": "1zjkMsZs",
-   "text": "https://i.imgur.com/rksBDdQ.jpeg\nhttps://i.imgur.com/aBX3oAW.jpeg"
+   "text": "https://i.imgur.com/rksBDdQ.jpeg\nhttps://i.imgur.com/aBX3oAW.jpeg",
+   "style": "bold"
   },
   {
    "no": 165,
@@ -203,13 +204,6 @@
    "date": "2025/01/01(水) 00:45:43.13",
    "id": "PvKX1suE",
    "text": "あんなに燃えてるけど、これが妬みレスのオンパレ。"
-  },
-  {
-   "no": 234,
-   "name": "名無しがお伝えします",
-   "date": "2025/01/05(日) 16:59:55.06",
-   "id": "4GMMOb3P",
-   "text": "ウンコて\nhttps://i.imgur.com/MWcGw9A.png"
   },
   {
    "no": 236,
@@ -280,14 +274,6 @@
    "style": "red"
   },
   {
-   "no": 284,
-   "name": "名無しがお伝えします",
-   "date": "2025/11/08(土) 22:58:58.01",
-   "id": "bHNKmV+8",
-   "text": "https://n.picvr.net/2511082254461630.jpg\nhttps://n.picvr.net/2511082254471545.jpg",
-   "style": "bold"
-  },
-  {
    "no": 286,
    "name": "名無しがお伝えします",
    "date": "2025/11/15(土) 22:01:28.46",
@@ -300,14 +286,6 @@
    "date": "2025/12/10(水) 00:50:33.88",
    "id": "XoGtDeru",
    "text": "スタイリストさんよ、木こりみたいな格好させないでほしい"
-  },
-  {
-   "no": 309,
-   "name": "名無しがお伝えします",
-   "date": "2026/03/18(水) 00:30:00.70",
-   "id": "Pdfjg0j5",
-   "text": "https://n.picvr.net/2603160943054618.jpg\nhttps://n.picvr.net/2603160943057421.jpg\nhttps://n.picvr.net/2603170943040625.jpg\nhttps://n.picvr.net/2603170943042558.jpg\nhttps://n.picvr.net/2603170943044097.jpg",
-   "style": "green"
   },
   {
    "no": 310,
@@ -338,5 +316,41 @@
    "text": "https://i.imgur.com/ExoVs5s.jpg\nhttps://i.imgur.com/KuqtiEp.jpg\nhttps://i.imgur.com/KqYtn1L.jpg\nhttps://i.imgur.com/D9fjb47.jpg\nhttps://i.imgur.com/3RR9oa9.jpg\nhttps://i.imgur.com/x36n7qH.jpg",
    "style": "green"
   }
- ]
+ ],
+ "approvedImages": [
+  "https://i.imgur.com/YmKGViv.jpg",
+  "https://i.imgur.com/gm58rx7.jpg",
+  "https://i.imgur.com/k6FWhaA.jpg",
+  "https://i.imgur.com/pTA0Fvv.jpg",
+  "https://i.imgur.com/xWxhIkd.jpg",
+  "https://i.imgur.com/cS68k7l.jpg",
+  "https://i.imgur.com/0MTsUbk.jpg",
+  "https://i.imgur.com/LG6zfi5.jpg",
+  "https://i.imgur.com/pYL35YB.jpg",
+  "https://i.imgur.com/jZ1Q9fg.jpg",
+  "https://i.imgur.com/9sYLnnX.jpg",
+  "https://i.imgur.com/o2fR2rL.jpeg",
+  "https://i.imgur.com/GlBXgv2.jpeg",
+  "https://i.imgur.com/U7zA6gS.jpeg",
+  "https://i.imgur.com/rksBDdQ.jpeg",
+  "https://i.imgur.com/aBX3oAW.jpeg",
+  "https://i.imgur.com/9OZiSu6.jpeg",
+  "https://i.imgur.com/Qf502GR.png",
+  "https://i.imgur.com/5rG8xpg.gif",
+  "https://i.imgur.com/fVgmES1.gif",
+  "https://i.imgur.com/a4QJxki.gif",
+  "https://i.imgur.com/sgEcZlx.jpg",
+  "https://i.imgur.com/KJEfV54.jpg",
+  "https://i.imgur.com/dMpYo6x.jpg",
+  "https://i.imgur.com/ExoVs5s.jpg",
+  "https://i.imgur.com/KuqtiEp.jpg",
+  "https://i.imgur.com/KqYtn1L.jpg",
+  "https://i.imgur.com/D9fjb47.jpg",
+  "https://i.imgur.com/3RR9oa9.jpg",
+  "https://i.imgur.com/x36n7qH.jpg"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/MWcGw9A.png"
+ ],
+ "thumb": "https://i.imgur.com/YmKGViv.jpg"
 }

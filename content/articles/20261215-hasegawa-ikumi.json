@@ -97,13 +97,6 @@
    "text": "てんびんいつのまにかフォロワー数増えててびっくり　ジャンや対ありよりいる"
   },
   {
-   "no": 284,
-   "name": "名無しさん＠お腹いっぱい。",
-   "date": "2026/09/16(水) 01:16:02.52",
-   "id": "+16SvWcX0",
-   "text": "https://i.imgur.com/NWLavHS.png"
-  },
-  {
    "no": 287,
    "name": "名無しさん＠お腹いっぱい。",
    "date": "2026/09/16(水) 08:47:36.67",
@@ -214,5 +207,21 @@
     "k": "thread"
    }
   ]
- }
+ },
+ "approvedImages": [
+  "https://pbs.twimg.com/media/HPu_EQOaoAAxlHQ.jpg?name=orig",
+  "https://pbs.twimg.com/media/HPvol3fakAAZqer.jpg?name=orig",
+  "https://cimg.kgl-systems.io/camion/files/famitsu/87354/a94fd002691ba852ad6bd17100f8ae9cd.jpg",
+  "https://i.imgur.com/iTRSLgv.jpeg",
+  "https://i0.wp.com/nitiasa8.net/wp-content/uploads/2026/09/HR5a5plbwAAjggq.jpg",
+  "https://i.imgur.com/obIiGNI.jpeg",
+  "https://i.imgur.com/LFZBpR8.jpeg",
+  "https://i.imgur.com/I6IV8rz.png",
+  "https://i.imgur.com/zRd4bso.png",
+  "https://pbs.twimg.com/media/HVJ2ABAbYAAOHYE.jpg"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/NWLavHS.png"
+ ],
+ "thumb": "https://pbs.twimg.com/media/HPu_EQOaoAAxlHQ.jpg?name=orig"
 }
