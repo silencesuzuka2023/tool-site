@@ -37,7 +37,208 @@
    }
   ]
  },
- "clips": [],
+ "clips": [
+  {
+   "after": 4,
+   "url": "https://x.com/MochaPuer/status/2132821752762040371",
+   "note": "@MochaPuer"
+  },
+  {
+   "after": 4,
+   "url": "https://x.com/mleague_results/status/2132821935562326362",
+   "note": "@mleague_results"
+  },
+  {
+   "after": 6,
+   "url": "https://x.com/sanukichi_ml/status/2132821900426653814",
+   "note": "@sanukichi_ml"
+  },
+  {
+   "after": 6,
+   "url": "https://x.com/t_yoko6dan/status/2132821927425450245",
+   "note": "@t_yoko6dan"
+  },
+  {
+   "after": 7,
+   "url": "https://x.com/mjnewsnet/status/2132822218526872004",
+   "note": "@mjnewsnet"
+  },
+  {
+   "after": 7,
+   "url": "https://x.com/nIIwhBFcTStE7Pv/status/2132822058505806207",
+   "note": "@nIIwhBFcTStE7Pv"
+  },
+  {
+   "after": 8,
+   "url": "https://x.com/takemi00001222/status/2132822194027979168",
+   "note": "@takemi00001222"
+  },
+  {
+   "after": 8,
+   "url": "https://x.com/SEGASAMMY_PNX/status/2132822295970480488",
+   "note": "@SEGASAMMY_PNX"
+  },
+  {
+   "after": 9,
+   "url": "https://x.com/yaginumatakao/status/2132822404590350377",
+   "note": "●2026-27 レギュラー ●2026年12月15日（火）"
+  },
+  {
+   "after": 9,
+   "url": "https://x.com/curesaint5292/status/2132822503118807540",
+   "note": "@curesaint5292"
+  },
+  {
+   "after": 11,
+   "url": "https://x.com/hidekurorin87/status/2132822594126856248",
+   "note": "@hidekurorin87"
+  },
+  {
+   "after": 11,
+   "url": "https://x.com/mleague_results/status/2132822598673457467",
+   "note": "@mleague_results"
+  },
+  {
+   "after": 12,
+   "url": "https://x.com/satori_ss48/status/2132822574514208806",
+   "note": "@satori_ss48"
+  },
+  {
+   "after": 12,
+   "url": "https://x.com/shotime1994/status/2132822587663327411",
+   "note": "@shotime1994"
+  },
+  {
+   "after": 13,
+   "url": "https://x.com/shotime1994/status/2132822685013200899",
+   "note": "@shotime1994"
+  },
+  {
+   "after": 13,
+   "url": "https://x.com/sanukichi_ml/status/2132822927460741163",
+   "note": "@sanukichi_ml"
+  },
+  {
+   "after": 14,
+   "url": "https://x.com/shotime1994/status/2132822826499571816",
+   "note": "@shotime1994"
+  },
+  {
+   "after": 14,
+   "url": "https://x.com/yaginumatakao/status/2132823509508477261",
+   "note": "●東1局 0本場 ★ロン 尻無濱←浅見 ★一気通貫・赤1（3"
+  },
+  {
+   "after": 31,
+   "url": "https://x.com/yaginumatakao/status/2132825361369186333",
+   "note": "●東2局 0本場 ★ロン 尻無濱←本田 ★中（30符1翻）"
+  },
+  {
+   "after": 53,
+   "url": "https://x.com/SEGASAMMY_PNX/status/2132826188687241405",
+   "note": "@SEGASAMMY_PNX"
+  },
+  {
+   "after": 65,
+   "url": "https://x.com/yaginumatakao/status/2132826873382285746",
+   "note": "●東2局 1本場 ★ツモ 浅見 ★中（30符1翻）"
+  },
+  {
+   "after": 90,
+   "url": "https://x.com/MLEAGUE_GAHO/status/2132828144180896151",
+   "note": "@MLEAGUE_GAHO"
+  },
+  {
+   "after": 104,
+   "url": "https://x.com/yaginumatakao/status/2132828292323606901",
+   "note": "●東3局 0本場 ★ロン 浅見←尻無濱 ★ダブ東・赤1（30"
+  },
+  {
+   "after": 136,
+   "url": "https://x.com/MLEAGUE_GAHO/status/2132829537696375136",
+   "note": "@MLEAGUE_GAHO"
+  },
+  {
+   "after": 142,
+   "url": "https://x.com/yaginumatakao/status/2132830108432134650",
+   "note": "●東3局 1本場 ★ツモ 本田 ★タンヤオ・赤2・ドラ1（4"
+  },
+  {
+   "after": 247,
+   "url": "https://x.com/m_league_jikkyo/status/2132832222818558434",
+   "note": "@m_league_jikkyo"
+  },
+  {
+   "after": 251,
+   "url": "https://x.com/m_league_jikkyo/status/2132832526339338305",
+   "note": "@m_league_jikkyo"
+  },
+  {
+   "after": 259,
+   "url": "https://x.com/yaginumatakao/status/2132832654072684973",
+   "note": "●東3局 0本場 ★ロン 浅見←本田 ★ダブ東・赤1（30符"
+  },
+  {
+   "after": 267,
+   "url": "https://x.com/yaginumatakao/status/2132832850009567631",
+   "note": "●東3局 1本場 ★ツモ 本田 ★タンヤオ・赤2・ドラ1（4"
+  },
+  {
+   "after": 267,
+   "url": "https://x.com/yaginumatakao/status/2132832978065899568",
+   "note": "●東4局 0本場 ★ロン 本田←白鳥 ★リーチ・七対子・赤1"
+  },
+  {
+   "after": 284,
+   "url": "https://x.com/yaginumatakao/status/2132833457290224018",
+   "note": "●南1局 0本場 ★ロン 浅見←尻無濱 ★タンヤオ・ドラ1（"
+  },
+  {
+   "after": 346,
+   "url": "https://x.com/yaginumatakao/status/2132834896100155616",
+   "note": "●南2局 0本場 ★ツモ 尻無濱 ★リーチ・ツモ・ドラ2（4"
+  },
+  {
+   "after": 410,
+   "url": "https://x.com/yaginumatakao/status/2132836834799722815",
+   "note": "●南2局 1本場 ★ロン 尻無濱←浅見 ★東・赤2（30符3"
+  },
+  {
+   "after": 469,
+   "url": "https://x.com/yaginumatakao/status/2132838729014493587",
+   "note": "●南2局 2本場 ★ロン 浅見←本田 ★ダブ南（30符2翻）"
+  },
+  {
+   "after": 595,
+   "url": "https://x.com/yaginumatakao/status/2132841772787396818",
+   "note": "●南3局 0本場 ★流局"
+  },
+  {
+   "after": 633,
+   "url": "https://x.com/yaginumatakao/status/2132843614904725626",
+   "note": "●南3局 1本場 ★ツモ 尻無濱 ★混一色・赤1・ドラ2（5"
+  },
+  {
+   "after": 761,
+   "url": "https://x.com/yaginumatakao/status/2132846332947963947",
+   "note": "●2026-27 レギュラー ●2026年12月15日（火）"
+  },
+  {
+   "after": 782,
+   "url": "https://x.com/yaginumatakao/status/2132846634769981881",
+   "note": "第2戦 結果"
+  },
+  {
+   "after": 798,
+   "url": "https://x.com/yaginumatakao/status/2132846746002985258",
+   "note": "●南4局 0本場 ★ロン 浅見←本田 ★タンヤオ・赤2（30"
+  },
+  {
+   "after": 807,
+   "url": "https://x.com/mleague_results/status/2132846958192833001",
+   "note": "@mleague_results"
+  }
+ ],
  "posts": [
   {
    "no": 4,
