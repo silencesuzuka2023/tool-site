@@ -3,19 +3,19 @@
  "key": "1791423647",
  "bbs": "athletics",
  "title": "【市民】マラソン＆ロードレース238レース目【総合】",
- "res": 738,
- "ageHours": 1642.7,
+ "res": 740,
+ "ageHours": 1643,
  "ikioi": 11,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1791423647/",
  "cat": "athlete",
  "board": "陸上競技",
- "growth": 4,
+ "growth": 8,
  "trend": null,
  "periodic": true,
  "must": null,
  "score": 0,
  "images": 8,
- "fetchedAt": "2026-12-15T12:27:22.594Z",
+ "fetchedAt": "2026-12-15T12:40:58.153Z",
  "posts": [
   {
    "no": 1,
@@ -5189,6 +5189,13 @@
    "date": "2026/12/15(火) 21:26:12.25",
    "id": "b/K0YPIn",
    "text": "そうなるとサブスリーはちょっと大変かも\nでもどんどん成長を楽しめると思うよ"
+  },
+  {
+   "no": 740,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/15(火) 21:32:42.89",
+   "id": "zWyFyjL9",
+   "text": "アオタイ雨だったのに松阪も雨かよ\n二週連続の雨は初めてで凹むわ"
   }
  ]
 }

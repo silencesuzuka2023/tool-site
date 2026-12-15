@@ -3,19 +3,19 @@
  "key": "1795151658",
  "bbs": "mj",
  "title": "セガサミーフェニックスv(^_^)  Part18",
- "res": 397,
- "ageHours": 606.5,
+ "res": 399,
+ "ageHours": 607.4,
  "ikioi": 16,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1795151658/",
  "cat": "mahjong",
  "board": "麻雀・他",
- "growth": 4,
+ "growth": 8,
  "trend": null,
  "periodic": true,
  "must": null,
  "score": 0,
  "images": 6,
- "fetchedAt": "2026-12-15T11:48:57.578Z",
+ "fetchedAt": "2026-12-15T12:40:01.867Z",
  "posts": [
   {
    "no": 1,
@@ -2795,6 +2795,20 @@
    "date": "2026/12/15(火) 20:46:18.37",
    "id": "zsWOPWcj0",
    "text": "日吉に振り込み担当の茅森とか言われたぞ"
+  },
+  {
+   "no": 398,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/15(火) 21:34:05.74",
+   "id": "euBFEtfy0",
+   "text": "モブみうまた負けてるのか"
+  },
+  {
+   "no": 399,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/15(火) 21:35:00.43",
+   "id": "euBFEtfy0",
+   "text": "間違えました"
   }
  ]
 }

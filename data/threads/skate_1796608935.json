@@ -3,19 +3,19 @@
  "key": "1796608935",
  "bbs": "skate",
  "title": "日本のアイスダンス Part171",
- "res": 915,
- "ageHours": 202.4,
+ "res": 917,
+ "ageHours": 202.6,
  "ikioi": 109,
  "url": "https://mevius.5ch.io/test/read.cgi/skate/1796608935/",
  "cat": "athlete",
  "board": "スケート",
- "growth": 11,
+ "growth": 8,
  "trend": null,
  "periodic": true,
  "must": null,
  "score": 0,
  "images": 0,
- "fetchedAt": "2026-12-15T12:27:12.577Z",
+ "fetchedAt": "2026-12-15T12:40:45.406Z",
  "posts": [
   {
    "no": 1,
@@ -6428,6 +6428,13 @@
    "date": "2026/12/15(火) 21:24:56.26",
    "id": "ZFDOZea60",
    "text": "N杯では点差開いたけどノーミスとも限らないし、りかしんが短期間でどこかしら対処してることも考えられるし\n差は始まってみなきゃ今のとこわからんとは思う"
+  },
+  {
+   "no": 917,
+   "name": "氷上の名無しさん＠実況厳禁",
+   "date": "2026/12/15(火) 21:36:51.92",
+   "id": "ytOx+V1D0",
+   "text": "双方が大きなミスなく滑れば、RDでは拮抗してもFDでいくこうが上に立つと思うが、こればかりは当日の出来次第。"
   }
  ]
 }

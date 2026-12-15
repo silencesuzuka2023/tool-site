@@ -3,21 +3,21 @@
  "key": "1797298862",
  "bbs": "news4vip",
  "title": "VIPでウマ娘",
- "res": 529,
- "ageHours": 10.7,
- "ikioi": 1184,
+ "res": 535,
+ "ageHours": 10.9,
+ "ikioi": 1173,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797298862/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 18,
+ "growth": 24,
  "trend": null,
  "periodic": false,
  "must": null,
  "fanservice": true,
  "score": 6,
- "images": 118,
- "fetchedAt": "2026-12-15T12:25:52.663Z",
+ "images": 119,
+ "fetchedAt": "2026-12-15T12:39:17.606Z",
  "posts": [
   {
    "no": 1,
@@ -3735,6 +3735,34 @@
    "date": "2026/12/15(火) 21:25:11.676",
    "id": "c0LGqvzU0",
    "text": "なんか打っても出てこないからたどりつけない"
+  },
+  {
+   "no": 532,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 21:25:59.775",
+   "id": "g5idqFE10",
+   "text": "だから滅びた"
+  },
+  {
+   "no": 533,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 21:28:07.548",
+   "id": "b6Fz97WH0",
+   "text": "今年最も精液を搾り取ったウマ娘大賞とかそういうのが知りたいよね"
+  },
+  {
+   "no": 534,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 21:29:57.255",
+   "id": "FGbMYQUp0",
+   "text": "スクショ漁ってたら開始1ターンでやる気下がった記念のスクショあったよ\nhttps://i.imgur.com/1W4mkAa.jpeg"
+  },
+  {
+   "no": 535,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 21:35:25.224",
+   "id": "TPZrZ1ew0",
+   "text": "キンタマシなビル"
   }
  ]
 }

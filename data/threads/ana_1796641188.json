@@ -3,19 +3,19 @@
  "key": "1796641188",
  "bbs": "ana",
  "title": "TBS★山形純菜 Vol.25★Nスタ　木梨の会",
- "res": 87,
- "ageHours": 193.1,
+ "res": 88,
+ "ageHours": 193.6,
  "ikioi": 11,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1796641188/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 3,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
- "images": 29,
- "fetchedAt": "2026-12-15T12:10:14.714Z",
+ "images": 31,
+ "fetchedAt": "2026-12-15T12:40:18.680Z",
  "posts": [
   {
    "no": 1,
@@ -625,6 +625,13 @@
    "date": "2026/12/15(火) 20:50:05.89",
    "id": "qThVYqvj",
    "text": "https://i.imgur.com/tUnaQex.png"
+  },
+  {
+   "no": 88,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/15(火) 21:30:54.07",
+   "id": "P6ttCTuS",
+   "text": "実践友ご来訪\nhttps://i.imgur.com/iBU7aC7.png\nhttps://i.imgur.com/T2VU1ta.jpeg\nhttps://www.instagram.com/yamagata_junna/p/DeBxbDyExuj/"
   }
  ]
 }
