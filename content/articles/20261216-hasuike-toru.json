@@ -3859,5 +3859,16 @@
   ]
  },
  "newsUrl": "https://news.yahoo.co.jp/articles/bf1254a599e38c2603cb0e242cfb0fe47046d190",
- "thumb": "https://gzo.ai/i/HljvnJV.jpg"
+ "approvedImages": [
+  "https://i.imgur.com/bNPyAUM.jpeg",
+  "https://dvs-cover.kodansha.co.jp/0000189672/Z2fjwNN35TdgSjxhdNyLEnN6ZpezROQlUIAaIZcV.jpg",
+  "https://gzo.ai/i/q5YrqM2.png",
+  "https://www.asahicom.jp/imgopt/img/10093a993a/comm/AS20240201003452.jpg",
+  "https://i.imgur.com/hUKKxZO.jpeg"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/cJdM1eL.jpeg",
+  "https://i.imgur.com/fTJZiTT.jpeg"
+ ],
+ "thumb": "https://dvs-cover.kodansha.co.jp/0000189672/Z2fjwNN35TdgSjxhdNyLEnN6ZpezROQlUIAaIZcV.jpg"
 }
