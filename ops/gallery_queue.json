@@ -3446,10 +3446,11 @@
    "name": "平野綾",
    "images": 34,
    "last": "2026/12/14",
-   "status": "wip",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1721012083/",
-   "title": "平野綾 601"
+   "title": "平野綾 601",
+   "slug": "20261215-hirano-aya"
   },
   {
    "id": "ana_1710270823",
@@ -3603,10 +3604,11 @@
    "name": "大橋彩香",
    "images": 22,
    "last": "2026/12/09",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1789903072/",
-   "title": "大橋彩香 61へご"
+   "title": "大橋彩香 61へご",
+   "reason": "autopick後の画像8枚＝10枚未満の線"
   },
   {
    "id": "ana_1788013509",
@@ -3622,18 +3624,20 @@
    "name": "青山吉能",
    "images": 14,
    "last": "2026/12/08",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1756905507/",
-   "title": "青山吉能 Part180"
+   "title": "青山吉能 Part180",
+   "reason": "画像7枚＝10枚未満の線"
   },
   {
    "id": "ana_1761213383",
    "name": "川口ゆり",
    "images": 28,
    "last": "2026/12/07",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "本人への叩き・性的な書き込みと弁護士・第三者のXアカウントの晒しが中心＝性的な書き込み・個人情報の線"
   },
   {
    "id": "voiceactor_1702367006",
@@ -3660,10 +3664,11 @@
    "name": "川口莉奈",
    "images": 60,
    "last": "2026/12/08",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1701650407/",
-   "title": "川口莉奈 part11"
+   "title": "川口莉奈 part11",
+   "reason": "新しい方の画像の大半が荒らしの猫・虫・成人向け作品の画像で本人の画像10枚未満＝10枚未満の線"
   },
   {
    "id": "ana_1783079339",
@@ -3744,8 +3749,9 @@
    "name": "小林由未子",
    "images": 64,
    "last": "2026/12/07",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-kobayashi-yumiko"
   },
   {
    "id": "voiceactor_1769757977",
