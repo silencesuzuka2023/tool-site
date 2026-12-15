@@ -3,19 +3,19 @@
  "key": "1797226788",
  "bbs": "livemarket2",
  "title": "【USD/JPY】ドル円専用スレ Part38329【ﾜｯﾁｮｲ有り】【$\\】",
- "res": 812,
- "ageHours": 20.9,
- "ikioi": 932,
+ "res": 815,
+ "ageHours": 21,
+ "ikioi": 933,
  "url": "https://hayabusa9.5ch.io/test/read.cgi/livemarket2/1797226788/",
  "cat": "invest",
  "board": "市況2",
- "growth": 47,
+ "growth": 12,
  "trend": null,
  "periodic": true,
  "must": null,
  "score": 2,
  "images": 27,
- "fetchedAt": "2026-12-15T02:37:42.454Z",
+ "fetchedAt": "2026-12-15T02:40:56.383Z",
  "posts": [
   {
    "no": 1,
@@ -5707,6 +5707,27 @@
    "date": "2026/12/15(火) 11:36:13.70",
    "id": "QHjWAtaYH",
    "text": ">>810\nパスワードは大丈夫なのかな？"
+  },
+  {
+   "no": 814,
+   "name": "Trader＠Live!",
+   "date": "2026/12/15(火) 11:37:50.52",
+   "id": "bqKDVHha0",
+   "text": "流出が連発したときにクレジット明細確認したけど怪しい引き落としはなかった(´・ω・`)"
+  },
+  {
+   "no": 815,
+   "name": "Trader＠Live!",
+   "date": "2026/12/15(火) 11:38:43.00",
+   "id": "4Lq8Efq00",
+   "text": "ヨドバシは2段階認証導入して欲しい(´・ω・｀)"
+  },
+  {
+   "no": 816,
+   "name": "Trader＠Live!",
+   "date": "2026/12/15(火) 11:40:47.68",
+   "id": "8OVHnclF0",
+   "text": ">>812\n(´・ω・｀)ホモは侮りがたし"
   }
  ]
 }

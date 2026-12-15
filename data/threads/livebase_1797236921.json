@@ -3,19 +3,19 @@
  "key": "1797236921",
  "bbs": "livebase",
  "title": "巨専】",
- "res": 586,
- "ageHours": 18.1,
- "ikioi": 777,
+ "res": 589,
+ "ageHours": 18.2,
+ "ikioi": 778,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1797236921/",
  "cat": "baseball",
  "board": "野球",
- "growth": 29,
+ "growth": 12,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 2,
  "images": 7,
- "fetchedAt": "2026-12-15T02:36:28.346Z",
+ "fetchedAt": "2026-12-15T02:39:56.354Z",
  "posts": [
   {
    "no": 1,
@@ -4139,6 +4139,13 @@
    "date": "2026/12/15(火) 11:36:14.14",
    "id": "v7pcm0hT0",
    "text": "休養日要求ってまじそれならいらなすぎる"
+  },
+  {
+   "no": 590,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/15(火) 11:38:35.78",
+   "id": "QuMV3ah90",
+   "text": "まあ稼働率は大事だな\nでも平良が25億でウィットリー2億だと格安に見えるな"
   }
  ]
 }

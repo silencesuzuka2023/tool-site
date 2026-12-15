@@ -3,19 +3,19 @@
  "key": "1796700870",
  "bbs": "pachik",
  "title": "海物語シリーズ",
- "res": 305,
- "ageHours": 167,
+ "res": 306,
+ "ageHours": 167.1,
  "ikioi": 44,
  "url": "https://medaka.5ch.io/test/read.cgi/pachik/1796700870/",
  "cat": "slot",
  "board": "パチンコ機種",
- "growth": 2,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 1,
- "fetchedAt": "2026-12-15T02:36:18.405Z",
+ "fetchedAt": "2026-12-15T02:39:46.249Z",
  "posts": [
   {
    "no": 1,
@@ -2151,6 +2151,13 @@
    "date": "2026/12/15(火) 11:30:07.84",
    "id": "uHwHcM4S0",
    "text": ">>1\nおはようございます\n今日は15日なのね？\nジュゴン？？？"
+  },
+  {
+   "no": 306,
+   "name": "名無しさん＠ドル箱いっぱい",
+   "date": "2026/12/15(火) 11:36:19.38",
+   "id": "/k2zcaoB0",
+   "text": "15日はジュゴンの日～\n年金年金年金年金"
   }
  ]
 }

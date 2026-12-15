@@ -3,19 +3,19 @@
  "key": "1797290628",
  "bbs": "morningcoffee",
  "title": "さんま御殿に豫風が！",
- "res": 246,
+ "res": 247,
  "ageHours": 3.2,
- "ikioi": 1856,
+ "ikioi": 1830,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1797290628/",
  "cat": "idol",
  "board": "モ娘（狼）",
- "growth": 49,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 4,
  "images": 15,
- "fetchedAt": "2026-12-15T02:37:13.270Z",
+ "fetchedAt": "2026-12-15T02:40:34.590Z",
  "posts": [
   {
    "no": 1,
@@ -1738,6 +1738,13 @@
    "date": "2026/12/15(火) 11:34:41.15",
    "id": "",
    "text": ">>244\n売れるかどうかはコレから先\nりゅうちぇるなんて無名で出てさんま御殿で売れた典型"
+  },
+  {
+   "no": 247,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/15(火) 11:38:23.78",
+   "id": "",
+   "text": ">>241\n同名の別人だ"
   }
  ]
 }
