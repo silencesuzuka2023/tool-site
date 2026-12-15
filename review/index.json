@@ -267,62 +267,100 @@
  },
  {
   "n": 53,
-  "url": "https://i.imgur.com/X6ofdEr.jpeg",
+  "url": "https://i.imgur.com/Uvs9o7y.jpeg",
   "file": "review/img/0053"
  },
  {
   "n": 54,
-  "url": "https://i.imgur.com/J9yje01.jpeg",
+  "url": "https://i.imgur.com/POIerbW.jpeg",
   "file": "review/img/0054"
  },
  {
   "n": 55,
-  "url": "https://i.imgur.com/Vn9z5EF.jpeg",
+  "url": "https://i.imgur.com/nUekwwl.jpeg",
   "file": "review/img/0055"
  },
  {
   "n": 56,
-  "url": "https://i.imgur.com/Xfe3AUh.jpeg",
+  "url": "https://i.imgur.com/gnaBqBd.jpeg",
   "file": "review/img/0056"
  },
  {
   "n": 57,
-  "url": "https://i.imgur.com/xv5Tlr8.jpeg",
+  "url": "https://i.imgur.com/kXb8rMo.jpeg",
   "file": "review/img/0057"
  },
  {
   "n": 58,
-  "url": "https://s.yimg.jp/images/news-web/versions/20261214-e697200/all/images/ogp_default.png",
+  "url": "https://i.imgur.com/A9carvO.jpeg",
   "file": "review/img/0058"
  },
  {
   "n": 59,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+  "url": "https://i.imgur.com/lRVhzpU.jpeg",
   "file": "review/img/0059"
  },
  {
   "n": 60,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261215-00015008-jct-000-2-view.jpg?exp=10800",
+  "url": "https://i.imgur.com/d1HTlK5.jpeg",
   "file": "review/img/0060"
  },
  {
   "n": 61,
-  "url": "https://img.topics.smt.news.goo.ne.jp/picture/otonanswer/m_otonanswer-418232.jpg",
+  "url": "https://i.imgur.com/BSv4U5w.jpeg",
   "file": "review/img/0061"
  },
  {
   "n": 62,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261215-01116546-encount-000-3-view.jpg?exp=10800",
-  "file": "review/img/0062"
+  "url": "https://i.imgur.com/69sndNy.mp4",
+  "file": "review/img/0062.jpg",
+  "video": true
  },
  {
   "n": 63,
-  "url": "https://ascii.jp/img/2026/12/15/4565714/xl/fdbafd0d73d35ecd.jpg?20200122",
-  "file": "review/img/0063"
+  "url": "https://i.imgur.com/CA2CyEF.mp4",
+  "file": "review/img/0063.jpg",
+  "video": true
  },
  {
   "n": 64,
-  "url": "https://www.yomiuri.co.jp/media/2026/12/20261215-GYT1I00184-1.jpg?type=ogp",
+  "url": "https://imgur.com/o6vtw4Y.jpeg",
   "file": "review/img/0064"
+ },
+ {
+  "n": 65,
+  "url": "https://imgur.com/kSsHXwm.jpeg",
+  "file": "review/img/0065"
+ },
+ {
+  "n": 66,
+  "url": "https://i.ibb.co/mr5K5nkV/e5fc5cec7245.jpg",
+  "file": "review/img/0066"
+ },
+ {
+  "n": 67,
+  "url": "https://i.imgur.com/2dmfQ4y.mp4",
+  "file": "review/img/0067.jpg",
+  "video": true
+ },
+ {
+  "n": 68,
+  "url": "https://s.yimg.jp/images/news-web/versions/20261214-e697200/all/images/ogp_default.png",
+  "file": "review/img/0068"
+ },
+ {
+  "n": 69,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+  "file": "review/img/0069"
+ },
+ {
+  "n": 70,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261215-23157103-sbcv-000-3-view.jpg?exp=10800",
+  "file": "review/img/0070"
+ },
+ {
+  "n": 71,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00045208-jprime-000-1-view.jpg?exp=10800",
+  "file": "review/img/0071"
  }
 ]
