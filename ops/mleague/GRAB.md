@@ -19,3 +19,7 @@
 - 「メディア」タブで一気に取る：https://x.com/search?q=(Mリーグ OR %23Mリーグ OR %23Mリーグ速報) since:YYYY-MM-DD&f=media を開き、14回ほどスクロールしながら a[href*="/status/"] の user/status/id を集める（画像つき投稿だけが並ぶ）。
 - 取り出しは出力が千字で切れるので、document.body を <main><article><pre> に置き換えて一覧を書き、get_page_text で読む。
 - id から投稿時刻が出せる（(id>>22)+1288834974657 ミリ秒）。今夜の試合分（19:00 以降）だけ入れる。明らかに麻雀と関係ない（他競技・ポケカ等）アカウントは除く。同じ投稿は1回だけ（重複なし）。
+
+## 記事に入れるとき（2026-12-16 01:58 運営者「相変わらず画像ない」）
+- X の埋め込み（blockquote＋widgets.js）は運営者の環境で表示されない（iframe が高さ0のまま）。clips には必ず `img`（画像URLの配列、最大4）と `by`（投稿者）を入れる。build.mjs は img があれば画像を直接表示し、「出典：@投稿者 の投稿」リンクを付ける（動画は `video: true` でサムネ＋「動画は…で見る」）。
+- 画像URLの取り方：Chrome で https://cdn.syndication.twimg.com/tweet-result?id=20&token=4 を開き、そのページ上の JS で `fetch('/tweet-result?id=<ID>&token=4')` を ID ごとに呼び、mediaDetails の media_url_https を取る（photo はそのまま、video は thumb）。消えた投稿は clips から外す。
