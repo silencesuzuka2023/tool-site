@@ -3438,8 +3438,9 @@
    "name": "唐橋ユミ",
    "images": 702,
    "last": "2026/12/07",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-karahashi-yumi"
   },
   {
    "id": "voiceactor_1717399840",
@@ -3466,10 +3467,11 @@
    "name": "工藤晴香",
    "images": 106,
    "last": "2026/12/09",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1702201612/",
-   "title": "工藤晴香 part9"
+   "title": "工藤晴香 part9",
+   "reason": "スクリプトの荒らしが貼った無関係な画像（ニュース・政治・バンドの集合写真等）が大半で、本人の画像は10枚前後"
   },
   {
    "id": "ana_1783084456",
@@ -3495,8 +3497,9 @@
    "name": "中村秀香",
    "images": 60,
    "last": "2026/12/07",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "取れた画像8枚（残りは消えていた）＝10枚未満の線"
   },
   {
    "id": "voiceactor_1705672511",
@@ -3532,8 +3535,9 @@
    "name": "魚住茉由",
    "images": 74,
    "last": "2026/12/13",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-uozumi-mayu"
   },
   {
    "id": "voiceactor_1789903072",
@@ -3550,8 +3554,9 @@
    "name": "沖田愛加",
    "images": 710,
    "last": "2026/12/13",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "本人のInstagramの書き写しが中心で、画像（picvr）付きの反応のある画像レスが1件だけ"
   },
   {
    "id": "voiceactor_1756905507",
@@ -3586,8 +3591,9 @@
    "name": "下村彩里",
    "images": 402,
    "last": "2026/12/08",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-shimomura-sairi"
   },
   {
    "id": "voiceactor_1701650407",
