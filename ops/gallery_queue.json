@@ -4543,11 +4543,12 @@
    "name": "小澤亜李",
    "images": 12,
    "last": "2026/10/10",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1702564350/",
    "title": "小澤亜李 part7",
-   "by": "22:34リカバリ（後ろ1〜10）"
+   "by": "22:34リカバリ（後ろ1〜10）",
+   "reason": "画像7枚（10枚未満の線）"
   },
   {
    "id": "ana_1741256419",
@@ -4563,11 +4564,12 @@
    "name": "咲々木瞳",
    "images": 10,
    "last": "2026/10/09",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1701085675/",
    "title": "咲々木瞳 part21",
-   "by": "22:34リカバリ（後ろ1〜10）"
+   "by": "22:34リカバリ（後ろ1〜10）",
+   "reason": "画像5枚（10枚未満の線）"
   },
   {
    "id": "ana_1710275272",
@@ -4583,11 +4585,12 @@
    "name": "白石涼子",
    "images": 12,
    "last": "2026/10/04",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1700591254/",
    "title": "白石涼子 その18",
-   "by": "22:34リカバリ（後ろ1〜10）"
+   "by": "22:34リカバリ（後ろ1〜10）",
+   "reason": "画像6枚（10枚未満の線）"
   },
   {
    "id": "ana_1763356157",
@@ -4652,11 +4655,12 @@
    "name": "大谷育江",
    "images": 10,
    "last": "2026/06/15",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1702589608/",
    "title": "大谷育江 vol.34",
-   "by": "22:34リカバリ（後ろ1〜10）"
+   "by": "22:34リカバリ（後ろ1〜10）",
+   "reason": "画像5枚（10枚未満の線）"
   },
   {
    "id": "ana_1710549683",
@@ -4681,20 +4685,22 @@
    "name": "恒松あゆみ",
    "images": 10,
    "last": "2026/05/27",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1701717407/",
    "title": "恒松あゆみ #18",
-   "by": "22:34リカバリ（後ろ1〜10）"
+   "by": "22:34リカバリ（後ろ1〜10）",
+   "reason": "画像5枚（10枚未満の線）"
   },
   {
    "id": "ana_1710308906",
    "name": "石川みなみ",
    "images": 2427,
    "last": "2026/11/28",
-   "status": "wip",
+   "status": "done",
    "cat": "ana",
-   "by": "22:34リカバリ（後ろ1〜10）"
+   "by": "22:34リカバリ（後ろ1〜10）",
+   "slug": "20261215-ishikawa-minami"
   },
   {
    "id": "ana_1743665850",
@@ -4710,11 +4716,12 @@
    "name": "真野美月",
    "images": 10,
    "last": "2026/09/09",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1701643518/",
    "title": "真野美月 part25",
-   "by": "22:34リカバリ（後ろ1〜10）"
+   "by": "22:34リカバリ（後ろ1〜10）",
+   "reason": "画像5枚（10枚未満の線）"
   },
   {
    "id": "ana_1710616107",
@@ -4730,29 +4737,32 @@
    "name": "嶺百花",
    "images": 1150,
    "last": "2026/12/13",
-   "status": "wip",
+   "status": "done",
    "cat": "ana",
-   "by": "22:34リカバリ（後ろ1〜10）"
+   "by": "22:34リカバリ（後ろ1〜10）",
+   "slug": "20261215-mine-momoka"
   },
   {
    "id": "voiceactor_1702290168",
    "name": "津田美波",
    "images": 12,
    "last": "2026/08/27",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1702290168/",
    "title": "津田美波 part17",
-   "by": "22:34リカバリ（後ろ1〜10）"
+   "by": "22:34リカバリ（後ろ1〜10）",
+   "reason": "画像6枚（10枚未満の線）"
   },
   {
    "id": "ana_1755082556",
    "name": "杉本真子",
    "images": 10,
    "last": "2026/11/27",
-   "status": "wip",
+   "status": "skip",
    "cat": "ana",
-   "by": "22:34リカバリ（後ろ1〜10）"
+   "by": "22:34リカバリ（後ろ1〜10）",
+   "reason": "画像5枚（10枚未満の線）"
   },
   {
    "id": "voiceactor_1703726577",
