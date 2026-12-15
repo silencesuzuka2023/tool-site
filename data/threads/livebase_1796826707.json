@@ -3,19 +3,19 @@
  "key": "1796826707",
  "bbs": "livebase",
  "title": "わしせん ﾜｯﾁｮｲ有り",
- "res": 729,
- "ageHours": 136.1,
- "ikioi": 129,
+ "res": 730,
+ "ageHours": 136.6,
+ "ikioi": 128,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1796826707/",
  "cat": "baseball",
  "board": "野球",
- "growth": 0,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 11,
- "fetchedAt": "2026-12-15T06:40:05.668Z",
+ "fetchedAt": "2026-12-15T07:09:43.627Z",
  "posts": [
   {
    "no": 1,
@@ -5119,6 +5119,13 @@
    "date": "2026/12/15(火) 14:47:19.19",
    "id": "MFCEeyTB0",
    "text": "谷繁が今の環境で当時と同じパフォーマンス出せたかは微妙"
+  },
+  {
+   "no": 730,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/15(火) 15:40:52.23",
+   "id": "LC87NQmx0",
+   "text": ">>727\n広島でも打てなくて同じ言い訳してそうだなw\n太田が打てないのは他の捕手がいないのが悪いんだ～ってさ"
   }
  ]
 }

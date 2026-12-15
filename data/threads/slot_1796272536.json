@@ -3,19 +3,19 @@
  "key": "1796272536",
  "bbs": "slot",
  "title": "ウチさぁ、スロットあんだけど…打ってかない？481",
- "res": 683,
- "ageHours": 290,
+ "res": 685,
+ "ageHours": 290.5,
  "ikioi": 57,
  "url": "https://medaka.5ch.io/test/read.cgi/slot/1796272536/",
  "cat": "slot",
  "board": "スロット",
- "growth": 0,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 23,
- "fetchedAt": "2026-12-15T06:39:52.692Z",
+ "fetchedAt": "2026-12-15T07:09:30.945Z",
  "posts": [
   {
    "no": 1,
@@ -4797,6 +4797,20 @@
    "date": "2026/12/15(火) 15:30:38.95",
    "id": "wnAQoVRgM",
    "text": "野獣の眼光目"
+  },
+  {
+   "no": 684,
+   "name": "(　´∀｀)ノ７７７７さん",
+   "date": "2026/12/15(火) 15:43:35.77",
+   "id": "pdDsuspx0",
+   "text": "地下室ステージ（フリーズ高確）移行確定かな？"
+  },
+  {
+   "no": 685,
+   "name": "(　´∀｀)ノ７７７７さん",
+   "date": "2026/12/15(火) 16:05:57.11",
+   "id": "ERS8JXyG0",
+   "text": "WiZ-DR-アイ・オブ・ザ・ビースト\nスルルォ化お待ちしてナス"
   }
  ]
 }
