@@ -77,7 +77,7 @@ const markup = (txt, src) => { let h = esc(txt).replace(/\n/g, '<br>');
   for (const w of src.red || []) if (w) h = h.split(esc(w)).join(`<b class="sr">${esc(w)}</b>`);
   return h; };
 const sourceBox = (a, p1) => !a.source ? '' : `<div class="res" id="r1"><div class="rh">1：<span class="nm">${esc(p1?.name || '名無し')}</span> ：${esc(p1?.date || '')}${p1?.id ? ` ID:${esc(p1.id)}` : ''}</div>
-<div class="srcbox"><p class="st">${esc(a.source.title)}</p><p>${markup(a.source.text, a.source)}</p>${a.source.url ? `<p class="sl">全文はこちら<br><a href="${a.source.url}" target="_blank" rel="noopener">${esc(a.source.url)}</a></p>` : ''}</div></div>`;
+<div class="srcbox"><p class="st">${esc(a.source.title)}</p>${(a.source.images || []).filter((u) => APPROVED.has(u)).map((u) => `<p>${linkify(u)}</p>`).join('')}<p>${markup(a.source.text, a.source)}</p>${a.source.url ? `<p class="sl">全文はこちら<br><a href="${a.source.url}" target="_blank" rel="noopener">${esc(a.source.url)}</a></p>` : ''}</div></div>`;
 const thumbWord = (a) => a.thumbText || (a.tags || [])[0] || a.title.replace(/【[^】]*】/g, '').split(/[、。「」！？!?→←\s　…]/).filter(Boolean)[0]?.slice(0, 10) || '';
 const thumb = (a) => { const img = a.thumb || (a.approvedImages || [])[0]; const c = cat(a.cat); const w = esc(thumbWord(a));
   return img ? `<span class="th" style="--c:${c.color}" data-w="${w}"><img src="${imgUrl(img)}" data-o="${img}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="if(this.dataset.o&&this.src!==this.dataset.o){this.src=this.dataset.o}else{this.parentNode.classList.add('th-word');this.remove()}"></span>`
