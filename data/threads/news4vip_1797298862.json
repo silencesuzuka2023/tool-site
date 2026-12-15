@@ -3,21 +3,21 @@
  "key": "1797298862",
  "bbs": "news4vip",
  "title": "VIPでウマ娘",
- "res": 309,
- "ageHours": 6.9,
- "ikioi": 1075,
+ "res": 310,
+ "ageHours": 7,
+ "ikioi": 1069,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797298862/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 30,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "fanservice": true,
  "score": 6,
- "images": 33,
- "fetchedAt": "2026-12-15T08:36:19.321Z",
+ "images": 35,
+ "fetchedAt": "2026-12-15T08:40:07.429Z",
  "posts": [
   {
    "no": 1,
@@ -2181,6 +2181,27 @@
    "date": "2026/12/15(火) 17:35:07.469",
    "id": "rpmQHszk0",
    "text": ">>240\n空気読めないって事はお前ちゃんとお揃いだね❤"
+  },
+  {
+   "no": 310,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 17:38:35.758",
+   "id": "RuiZ2qx20",
+   "text": "巨大オルフェーヴルぬいぐるみ出るって\nhttps://i.imgur.com/rcBpzG9.jpeg\nhttps://i.imgur.com/zWWSGp7.jpeg"
+  },
+  {
+   "no": 311,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 17:39:23.668",
+   "id": "MQsaJJQ90",
+   "text": "もっちもちかわいい"
+  },
+  {
+   "no": 312,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 17:39:56.607",
+   "id": "LQR9AsPM0",
+   "text": "持てるかな\n僕よりデカそうだけど"
   }
  ]
 }

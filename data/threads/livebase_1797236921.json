@@ -3,19 +3,19 @@
  "key": "1797236921",
  "bbs": "livebase",
  "title": "巨専】",
- "res": 937,
- "ageHours": 24.1,
- "ikioi": 933,
+ "res": 941,
+ "ageHours": 24.2,
+ "ikioi": 934,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1797236921/",
  "cat": "baseball",
  "board": "野球",
- "growth": 59,
+ "growth": 16,
  "trend": null,
  "periodic": false,
  "must": null,
- "score": 4,
+ "score": 2,
  "images": 10,
- "fetchedAt": "2026-12-15T08:36:39.280Z",
+ "fetchedAt": "2026-12-15T08:40:27.682Z",
  "posts": [
   {
    "no": 1,
@@ -6603,6 +6603,13 @@
    "date": "2026/12/15(火) 17:36:00.80",
    "id": "XbPW089a0",
    "text": ">>939\n直近の森木もな"
+  },
+  {
+   "no": 942,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/15(火) 17:39:07.79",
+   "id": "zkfqXa3W0",
+   "text": ">>937\nゲンダイは「菅野、一転日ハム入団へ」って大々的に書いたことあるから報知が出すまでは早まらないほうがいい"
   }
  ]
 }
