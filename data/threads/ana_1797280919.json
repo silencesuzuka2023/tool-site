@@ -3,19 +3,19 @@
  "key": "1797280919",
  "bbs": "ana",
  "title": "田村真子スレ８８",
- "res": 142,
- "ageHours": 14.4,
- "ikioi": 236,
+ "res": 144,
+ "ageHours": 14.5,
+ "ikioi": 238,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1797280919/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 27,
+ "growth": 8,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 0,
- "fetchedAt": "2026-12-15T11:10:06.024Z",
+ "fetchedAt": "2026-12-15T11:14:05.106Z",
  "posts": [
   {
    "no": 1,
@@ -1017,6 +1017,13 @@
    "date": "2026/12/15(火) 20:09:24.11",
    "id": "4Ga+9d1s",
    "text": "大二郎とは釣り合わんな"
+  },
+  {
+   "no": 144,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/15(火) 20:11:32.76",
+   "id": "4Ga+9d1s",
+   "text": "ニットサービスしとるな愛子"
   }
  ]
 }

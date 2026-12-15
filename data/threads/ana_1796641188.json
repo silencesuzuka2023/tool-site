@@ -3,8 +3,8 @@
  "key": "1796641188",
  "bbs": "ana",
  "title": "TBS★山形純菜 Vol.25★Nスタ　木梨の会",
- "res": 81,
- "ageHours": 190.6,
+ "res": 84,
+ "ageHours": 192.2,
  "ikioi": 10,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1796641188/",
  "cat": "ana",
@@ -14,8 +14,8 @@
  "periodic": false,
  "must": null,
  "score": 0,
- "images": 27,
- "fetchedAt": "2026-12-15T09:40:12.894Z",
+ "images": 28,
+ "fetchedAt": "2026-12-15T11:14:14.453Z",
  "posts": [
   {
    "no": 1,
@@ -583,6 +583,27 @@
    "date": "2026/12/15(火) 18:35:15.52",
    "id": "enALY5Eo",
    "text": "天気予報に友達来てたぞ"
+  },
+  {
+   "no": 82,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/15(火) 18:47:45.81",
+   "id": "XmMfnCUc",
+   "text": "職場の人を自然と笑顔にさせるずんなは天使\nhttps://pbs.twimg.com/media/HZKHCU2bQAAjRz3.jpg"
+  },
+  {
+   "no": 83,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/15(火) 19:58:46.13",
+   "id": "7YFHYb89",
+   "text": "ずんなが笑顔になれる良い職場、良いメンバーとも言えるな"
+  },
+  {
+   "no": 84,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/15(火) 20:08:13.57",
+   "id": "qThVYqvj",
+   "text": "日に日に丸みを帯びるずんな"
   }
  ]
 }

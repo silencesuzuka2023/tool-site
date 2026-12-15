@@ -3,9 +3,9 @@
  "key": "1797305838",
  "bbs": "livebase",
  "title": "〓たかせん〓",
- "res": 106,
- "ageHours": 7.5,
- "ikioi": 339,
+ "res": 108,
+ "ageHours": 7.6,
+ "ikioi": 342,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1797305838/",
  "cat": "baseball",
  "board": "野球",
@@ -14,8 +14,8 @@
  "periodic": false,
  "must": null,
  "score": 2,
- "images": 2,
- "fetchedAt": "2026-12-15T11:09:39.906Z",
+ "images": 3,
+ "fetchedAt": "2026-12-15T11:13:40.903Z",
  "posts": [
   {
    "no": 1,
@@ -765,6 +765,20 @@
    "date": "2026/12/15(火) 20:09:37.54",
    "id": "KOiJcYN40",
    "text": "本当だまだ森杉山やってんなww大村って長崎だったんだね\nしかしさんま御殿の小久保娘はどういう繋がりなんだ？以前秋山娘が出てたっけ"
+  },
+  {
+   "no": 108,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/15(火) 20:11:20.68",
+   "id": "J1OTalZL0",
+   "text": "今年のパテレ再生回数トップ5\n1位と3位が周東絡み"
+  },
+  {
+   "no": 109,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/15(火) 20:13:11.39",
+   "id": "KOiJcYN40",
+   "text": "森的中おめ！ww\n\n\nhttps://i.imgur.com/ohWLTsF.jpeg"
   }
  ]
 }

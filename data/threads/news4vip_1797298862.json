@@ -3,21 +3,21 @@
  "key": "1797298862",
  "bbs": "news4vip",
  "title": "VIPでウマ娘",
- "res": 442,
- "ageHours": 9.4,
- "ikioi": 1123,
+ "res": 444,
+ "ageHours": 9.5,
+ "ikioi": 1120,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797298862/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 86,
+ "growth": 8,
  "trend": null,
  "periodic": false,
  "must": null,
  "fanservice": true,
- "score": 8,
+ "score": 6,
  "images": 66,
- "fetchedAt": "2026-12-15T11:09:18.323Z",
+ "fetchedAt": "2026-12-15T11:13:18.827Z",
  "posts": [
   {
    "no": 1,
@@ -3119,6 +3119,27 @@
    "date": "2026/12/15(火) 20:08:39.572",
    "id": "MQsaJJQ90",
    "text": "前のスマンホホがぶっ壊れたせいで大してスクショなかった\nファレシコするね\nhttps://i.imgur.com/jeaBr4A.jpeg\nhttps://i.imgur.com/PzWruDI.jpeg"
+  },
+  {
+   "no": 444,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 20:09:57.091",
+   "id": "4b4wV+me0",
+   "text": "人生って一度きりだから試してみないと損じゃない？って知り合いは言ってた"
+  },
+  {
+   "no": 445,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 20:11:01.810",
+   "id": "MQsaJJQ90",
+   "text": ">>444\n試さない損より試した時の損のが大きそうだから私は遠慮しておきます"
+  },
+  {
+   "no": 446,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 20:13:00.442",
+   "id": "8ragkPr80",
+   "text": "人生一度きりだからとピンサロに行ってみたら\n1週間後におちんちん痛くなって\nクラミジアかも…って震えて過ごしたから\n試した方が損な時もあるよ"
   }
  ]
 }
