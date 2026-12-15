@@ -4183,54 +4183,60 @@
    "name": "高橋友理",
    "images": 42,
    "last": "2026/12/11",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "貼られた画像は荒らしのグロ画像・汚物画像と消えた画像だけ（使える画像0枚）"
   },
   {
    "id": "voiceactor_1702583324",
    "name": "佐藤利奈",
    "images": 25,
    "last": "2026/11/25",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1702583324/",
-   "title": "佐藤利奈 part4"
+   "title": "佐藤利奈 part4",
+   "reason": "画像9枚＝10枚未満"
   },
   {
    "id": "ana_1710303712",
    "name": "田中萌",
    "images": 273,
    "last": "2026/12/04",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-tanaka-moe"
   },
   {
    "id": "voiceactor_1755930007",
    "name": "菱川花菜",
    "images": 28,
    "last": "2026/12/13",
-   "status": "wip",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1755930007/",
-   "title": "【ラクーンドッグ】菱川花菜 その1.1【なのら】"
+   "title": "【ラクーンドッグ】菱川花菜 その1.1【なのら】",
+   "slug": "20261215-hishikawa-hana"
   },
   {
    "id": "ana_1773883271",
    "name": "浦野芽良",
    "images": 62,
    "last": "2026/12/04",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "番組のキャプチャに体を狙った字幕付けのもの・下着の線のキャプチャを除くと7枚＝10枚未満"
   },
   {
    "id": "voiceactor_1759249754",
    "name": "内田真礼",
    "images": 36,
    "last": "2026/11/24",
-   "status": "wip",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1759249754/",
-   "title": "内田真礼 part17"
+   "title": "内田真礼 part17",
+   "slug": "20261215-uchida-maaya"
   },
   {
    "id": "ana_1732932432",
