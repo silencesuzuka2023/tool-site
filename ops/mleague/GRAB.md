@@ -1,0 +1,11 @@
+# Mリーグ X 画像収集の手順（運営者の Chrome、X ログイン済み）
+ツール：mcp__claude-in-chrome__*（使えないときは mcp__claude-device__chrome_*）。自分のタブグループのタブで x.com を開く。X では読むだけ（投稿・いいね・フォローしない）。
+
+1. 検索URL（f=live 最新／ときどき f=top）：
+   https://x.com/search?q=<クエリ>%20filter%3Aimages%20since%3A2026-12-15&f=live
+   クエリ例：#Mリーグ ／ Mリーグ ／ 選手名の OR（内川 OR HIRO柴田 OR 醍醐 OR 鈴木大介 OR 多井 OR 渡辺太 OR 第2試合の選手）／ (跳満 OR 倍満 OR 役満 OR 三倍満) Mリーグ ／ from:mleague_results ／ from:m_league_ ／ from:yaginumatakao（局ごとの速報画像）／ from:MLEAGUE_GAHO ／ チーム公式
+2. 各ページで次の JS を実行（localStorage 'mlx' に貯まる）：
+   var M=JSON.parse(localStorage.getItem('mlx')||'{}');for(let k=0;k<5;k++){[...document.querySelectorAll('article')].forEach(a=>{var l=[...a.querySelectorAll('a[href*="/status/"]')].map(x=>x.getAttribute('href')).find(h=>/^\/\w+\/status\/\d+$/.test(h));var n=a.querySelectorAll('[data-testid=tweetPhoto]').length;if(!l||!n)return;M[l]=[l.slice(1),n,((a.querySelector('time')||{}).dateTime||'').slice(11,16),(a.querySelector('[data-testid=like]')||{innerText:''}).innerText,(a.querySelector('[data-testid=tweetText]')||{innerText:''}).innerText.replace(/\s+/g,' ').slice(0,38)].join('|')});window.scrollBy(0,2500);await new Promise(r=>setTimeout(r,1300));} localStorage.setItem('mlx',JSON.stringify(M)); Object.keys(M).length
+3. 取り出し（出力が切れるので15件ずつ。麻雀に関係ないものは正規表現で除く）：
+   var R=/Mリーグ|M\.League|麻雀|卓|ツモ|ロン|リーチ|翻|満|試合|風林火山|JETS|フェニックス|ABEMAS|サクラナイツ|雷電|Pirates|BEAST|ドリブンズ|格闘倶楽部|選手名…/; Object.values(JSON.parse(localStorage.getItem('mlx'))).filter(s=>R.test(s.split('|')[4])).slice(0,15).join('\n')
+4. ops/mleague/x_YYYY-MM-DD.json の posts に、まだ無いもの（u=https://x.com/<user>/status/<id>, time=JST, n, t=要約, 山場は hot:true）を追記して push。
