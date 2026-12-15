@@ -4,8 +4,8 @@
  "bbs": "livebase",
  "title": "〓たかせん〓",
  "res": 152,
- "ageHours": 16,
- "ikioi": 228,
+ "ageHours": 16.5,
+ "ikioi": 221,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1797305838/",
  "cat": "baseball",
  "board": "野球",
@@ -15,7 +15,7 @@
  "must": null,
  "score": 0,
  "images": 4,
- "fetchedAt": "2026-12-15T19:40:28.863Z",
+ "fetchedAt": "2026-12-15T20:09:45.209Z",
  "posts": [
   {
    "no": 1,
