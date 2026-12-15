@@ -4196,10 +4196,11 @@
    "name": "田中理恵",
    "images": 26,
    "last": "2026/12/10",
-   "status": "wip",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1701062048/",
-   "title": "田中理恵 part28"
+   "title": "田中理恵 part28",
+   "slug": "20261215-tanaka-rie"
   },
   {
    "id": "ana_1711702632",
@@ -4246,18 +4247,20 @@
    "name": "野村真季",
    "images": 1206,
    "last": "2026/12/05",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "取れた画像5枚（新しい方の画像の大半が消えていた）＝10枚未満"
   },
   {
    "id": "voiceactor_1701874799",
    "name": "牧野由依",
    "images": 30,
    "last": "2026/11/26",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1701874799/",
-   "title": "牧野由依さん81"
+   "title": "牧野由依さん81",
+   "reason": "貼られた画像はほぼ荒らしの無関係な画像（旭日旗・漫画・AVのパッケージ等）で本人の画像10枚未満"
   },
   {
    "id": "ana_1710393177",
@@ -4324,8 +4327,9 @@
    "name": "檜山沙耶",
    "images": 14,
    "last": "2026/12/13",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "画像7枚＝10枚未満"
   },
   {
    "id": "voiceactor_1706090851",
@@ -4372,28 +4376,31 @@
    "name": "中村繪里子",
    "images": 18,
    "last": "2026/12/11",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1701639531/",
-   "title": "中村繪里子 part15"
+   "title": "中村繪里子 part15",
+   "reason": "画像9枚＝10枚未満"
   },
   {
    "id": "ana_1710851862",
    "name": "斎藤初音",
    "images": 20,
    "last": "2026/12/03",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "取れた画像9枚＝10枚未満（うち6枚は後ろから体を狙ったキャプチャで外す対象）"
   },
   {
    "id": "voiceactor_1700763774",
    "name": "小泉萌香",
    "images": 10,
    "last": "2026/12/13",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1700763774/",
-   "title": "小泉萌香 #6"
+   "title": "小泉萌香 #6",
+   "reason": "画像5枚＝10枚未満"
   },
   {
    "id": "ana_1711809322",
@@ -4409,8 +4416,9 @@
    "name": "杉原凜",
    "images": 5519,
    "last": "2026/12/03",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-sugihara-rin"
   },
   {
    "id": "voiceactor_1760488554",
@@ -4437,10 +4445,11 @@
    "name": "伊藤かな恵",
    "images": 18,
    "last": "2026/12/10",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1702206945/",
-   "title": "伊藤かな恵 vol.161"
+   "title": "伊藤かな恵 vol.161",
+   "reason": "画像9枚＝10枚未満"
   },
   {
    "id": "ana_1710278968",
@@ -4507,8 +4516,9 @@
    "name": "高安奈緒子",
    "images": 5842,
    "last": "2026/12/02",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-takayasu-naoko"
   },
   {
    "id": "voiceactor_1702638806",
