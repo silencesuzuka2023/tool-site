@@ -12,6 +12,7 @@
 
 ## 効率化（19:25 追加）
 - localStorage 'mlk' に取り込み済みの status ID の配列を入れておき、取り出しでは K.includes(id) のものを除く。取り込んだら mlk に追記する。
+- メディア検索の「user:id」行は `python3 scripts/mlx_ids.py ops/mleague/x_YYYY-MM-DD.json` で追記（時刻・他競技除外は自動）。
 - 追記は `python3 scripts/mlx_merge.py ops/mleague/x_2026-12-15.json` に「user/status/id|枚数|HH:MM(UTC)|いいね|要約」の行を渡すだけ（JST変換・hot 付けは自動）。
 
 ## いちばん取りこぼしが少ないやり方（19:58 運営者「本当に全部取ってる？少ない」を受けて）
