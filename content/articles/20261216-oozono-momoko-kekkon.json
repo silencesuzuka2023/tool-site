@@ -1062,5 +1062,17 @@
    "乃木坂46を卒業するとともに、芸能界を引退した"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/e6c90586d13d5f60ea34530c85c69fd7d33ba65e"
+ "newsUrl": "https://news.yahoo.co.jp/articles/e6c90586d13d5f60ea34530c85c69fd7d33ba65e",
+ "approvedImages": [
+  "https://i.imgur.com/EvBU8tP.jpeg",
+  "https://i.imgur.com/cpzYZqf.jpeg",
+  "https://i.imgur.com/tWWF4ku.png",
+  "https://i.imgur.com/E7foYxc.jpeg",
+  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261215-01116989-encount-000-6-view.jpg"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/9EbahT2.jpeg",
+  "https://i.imgur.com/DZ2nSHX.jpeg"
+ ],
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261215-01116989-encount-000-6-view.jpg"
 }

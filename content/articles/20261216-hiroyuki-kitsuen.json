@@ -893,5 +893,12 @@
    "深夜、青山周辺を散策していた2人は喫煙所を探したものの、なかなか見つからなかった"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/0d2da0ab17d5e6bd3ec23594a0cea9aa92bb5e35"
+ "newsUrl": "https://news.yahoo.co.jp/articles/0d2da0ab17d5e6bd3ec23594a0cea9aa92bb5e35",
+ "approvedImages": [
+  "https://i.imgur.com/9eQsTdK.jpeg",
+  "https://i.imgur.com/ZgfG4Vb.jpeg",
+  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261215-00000314-spnannex-000-4-view.jpg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261215-00000314-spnannex-000-4-view.jpg"
 }
