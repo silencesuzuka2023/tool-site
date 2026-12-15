@@ -1929,19 +1929,20 @@
    "name": "風吹ケイ",
    "images": 228,
    "last": "2026/12/15",
-   "status": "todo",
+   "status": "skip",
    "slug": null,
    "cat": "idol",
    "kyokyo": true,
-   "note": "グラドル（【巨胸】）。18歳以上を確認してから"
+   "note": "グラドル（【巨胸】）。18歳以上を確認してから",
+   "reason": "AV転向の話題と成人向け画像掲示板・AV作品の画像、荒らしの無関係な画像が中心"
   },
   {
    "id": "idol_1751373622",
    "name": "小倉優香",
    "images": 225,
    "last": "2026/12/15",
-   "status": "todo",
-   "slug": null,
+   "status": "done",
+   "slug": "20261215-ogura-yuka",
    "cat": "idol",
    "kyokyo": true,
    "note": "グラドル（【巨胸】）。18歳以上を確認してから"
@@ -1951,8 +1952,8 @@
    "name": "豊島心桜",
    "images": 214,
    "last": "2026/12/15",
-   "status": "todo",
-   "slug": null,
+   "status": "done",
+   "slug": "20261215-toyoshima-kokora",
    "cat": "idol",
    "kyokyo": true,
    "note": "グラドル（【巨胸】）。18歳以上を確認してから"
@@ -1962,8 +1963,8 @@
    "name": "松金洋子",
    "images": 212,
    "last": "2026/12/15",
-   "status": "todo",
-   "slug": null,
+   "status": "done",
+   "slug": "20261215-matsugane-yoko",
    "cat": "idol",
    "kyokyo": true,
    "note": "グラドル（【巨胸】）。18歳以上を確認してから"
@@ -1973,8 +1974,8 @@
    "name": "涼井菜生",
    "images": 210,
    "last": "2026/12/15",
-   "status": "todo",
-   "slug": null,
+   "status": "done",
+   "slug": "20261215-suzui-nao",
    "cat": "idol",
    "kyokyo": true,
    "note": "グラドル（【巨胸】）。18歳以上を確認してから"
@@ -1984,41 +1985,44 @@
    "name": "一ノ瀬瑠菜",
    "images": 210,
    "last": "2026/12/15",
-   "status": "todo",
+   "status": "skip",
    "slug": null,
    "cat": "idol",
    "kyokyo": true,
-   "note": "グラドル（【巨胸】）。18歳以上を確認してから"
+   "note": "グラドル（【巨胸】）。18歳以上を確認してから",
+   "reason": "2007年2月生まれで、貼られた写真に18歳未満の頃のものが混じっていないか確かめられない"
   },
   {
    "id": "idol_1713293129",
    "name": "乃和",
    "images": 204,
    "last": "2026/12/15",
-   "status": "todo",
+   "status": "skip",
    "slug": null,
    "cat": "idol",
    "kyokyo": true,
-   "note": "グラドル（【巨胸】）。18歳以上を確認してから"
+   "note": "グラドル（【巨胸】）。18歳以上を確認してから",
+   "reason": "自動生成の文章の荒らしスレで本人の話題がない"
   },
   {
    "id": "idol_1783350677",
    "name": "白濱美兎",
    "images": 202,
    "last": "2026/12/15",
-   "status": "todo",
+   "status": "skip",
    "slug": null,
    "cat": "idol",
    "kyokyo": true,
-   "note": "グラドル（【巨胸】）。18歳以上を確認してから"
+   "note": "グラドル（【巨胸】）。18歳以上を確認してから",
+   "reason": "2006年10月生まれで、貼られた写真に18歳未満の頃のものが混じっていないか確かめられない"
   },
   {
    "id": "idol_1763249559",
    "name": "伊織いお",
    "images": 188,
    "last": "2026/12/15",
-   "status": "todo",
-   "slug": null,
+   "status": "done",
+   "slug": "20261215-iori-io",
    "cat": "idol",
    "kyokyo": true,
    "note": "グラドル（【巨胸】）。18歳以上を確認してから"
@@ -2028,30 +2032,32 @@
    "name": "山岡雅弥",
    "images": 176,
    "last": "2026/12/15",
-   "status": "todo",
+   "status": "skip",
    "slug": null,
    "cat": "idol",
    "kyokyo": true,
-   "note": "グラドル（【巨胸】）。18歳以上を確認してから"
+   "note": "グラドル（【巨胸】）。18歳以上を確認してから",
+   "reason": "2004年11月生まれ・ミスマガジン2021（当時16歳）で、18歳未満の頃の写真が混じっていないか確かめられない"
   },
   {
    "id": "idol_1757007103",
    "name": "奥村梨穂",
    "images": 172,
    "last": "2026/12/15",
-   "status": "todo",
+   "status": "skip",
    "slug": null,
    "cat": "idol",
    "kyokyo": true,
-   "note": "グラドル（【巨胸】）。18歳以上を確認してから"
+   "note": "グラドル（【巨胸】）。18歳以上を確認してから",
+   "reason": "引退後の私生活（大学名など）と付きまといの書き込みが中心"
   },
   {
    "id": "idol_1761597436",
    "name": "葉月くれあ",
    "images": 164,
    "last": "2026/12/15",
-   "status": "todo",
-   "slug": null,
+   "status": "done",
+   "slug": "20261215-hazuki-kurea",
    "cat": "idol",
    "kyokyo": true,
    "note": "グラドル（【巨胸】）。18歳以上を確認してから"
@@ -2061,11 +2067,12 @@
    "name": "篠見星奈",
    "images": 164,
    "last": "2026/12/15",
-   "status": "todo",
+   "status": "skip",
    "slug": null,
    "cat": "idol",
    "kyokyo": true,
-   "note": "グラドル（【巨胸】）。18歳以上を確認してから"
+   "note": "グラドル（【巨胸】）。18歳以上を確認してから",
+   "reason": "新しい方の画像の大半が荒らしの無関係な画像（裸・性的な画像など）で本人の画像が10枚未満"
   },
   {
    "id": "idol_1721653733",
