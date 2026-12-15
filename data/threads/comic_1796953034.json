@@ -3,19 +3,19 @@
  "key": "1796953034",
  "bbs": "comic",
  "title": "【灘神影流】TOUGH 第二章 【猿渡哲也】441 Round",
- "res": 599,
- "ageHours": 97,
+ "res": 600,
+ "ageHours": 97.5,
  "ikioi": 148,
  "url": "https://fate.5ch.io/test/read.cgi/comic/1796953034/",
  "cat": "anime",
  "board": "漫画",
- "growth": 0,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 30,
- "fetchedAt": "2026-12-15T02:39:21.094Z",
+ "fetchedAt": "2026-12-15T03:09:11.827Z",
  "posts": [
   {
    "no": 1,
@@ -4209,6 +4209,13 @@
    "date": "2026/12/15(火) 11:24:06.62",
    "id": "Ewt6D+G30",
    "text": ">>588\nおそらく猿神影流だ"
+  },
+  {
+   "no": 600,
+   "name": "名無しんぼ＠お腹いっぱい",
+   "date": "2026/12/15(火) 12:02:27.89",
+   "id": "C80AVUja0",
+   "text": "俺の記憶だけど\nエバーて伸ばして言ってるのってミサトさんだけじゃねえ？"
   }
  ]
 }
