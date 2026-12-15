@@ -3,20 +3,20 @@
  "key": "1794354684",
  "bbs": "livemarket2",
  "title": "ラジオNIKKEI 635",
- "res": 664,
- "ageHours": 815.3,
+ "res": 671,
+ "ageHours": 816.3,
  "ikioi": 20,
  "url": "https://hayabusa9.5ch.io/test/read.cgi/livemarket2/1794354684/",
  "cat": "invest",
  "board": "市況2",
- "growth": 0,
+ "growth": 10,
  "trend": null,
  "periodic": true,
  "must": null,
  "fanservice": true,
  "score": 3,
  "images": 0,
- "fetchedAt": "2026-12-14T23:10:40.642Z",
+ "fetchedAt": "2026-12-15T00:11:00.965Z",
  "posts": [
   {
    "no": 1,
@@ -4665,6 +4665,55 @@
    "date": "2026/12/14(月) 21:04:45.64",
    "id": "BPWjx4iY0",
    "text": "今週も八木さんを鑑賞した後に、マネーのまなびを見てから寝るべ\n\nイデ隊員登場"
+  },
+  {
+   "no": 665,
+   "name": "Trader＠Live!",
+   "date": "2026/12/15(火) 08:17:42.88",
+   "id": "4WmWeZTf0",
+   "text": "おは火、アマノだけが不要の日"
+  },
+  {
+   "no": 666,
+   "name": "Trader＠Live!",
+   "date": "2026/12/15(火) 08:33:25.42",
+   "id": "vy6Mnwc8a",
+   "text": "ロックンローリーw\nシェケナベイビー"
+  },
+  {
+   "no": 667,
+   "name": "Trader＠Live!",
+   "date": "2026/12/15(火) 08:45:43.62",
+   "id": "vy6Mnwc8a",
+   "text": "CMも出稿、ありがたきー"
+  },
+  {
+   "no": 668,
+   "name": "Trader＠Live!",
+   "date": "2026/12/15(火) 08:48:05.36",
+   "id": "tlpSclEx0",
+   "text": "ギャラガ朝っポリ公"
+  },
+  {
+   "no": 669,
+   "name": "Trader＠Live!",
+   "date": "2026/12/15(火) 09:01:26.46",
+   "id": "vy6Mnwc8a",
+   "text": "次、降りるわよ、ネジ\nはい、メーテル殿ぉ\nありがたきー"
+  },
+  {
+   "no": 670,
+   "name": "Trader＠Live!",
+   "date": "2026/12/15(火) 09:04:00.14",
+   "id": "4WmWeZTf0",
+   "text": "まだ若干声に不安な岸田さん"
+  },
+  {
+   "no": 671,
+   "name": "Trader＠Live!",
+   "date": "2026/12/15(火) 09:07:23.69",
+   "id": "e4C/rxES0",
+   "text": "聞き苦しいぃ～"
   }
  ]
 }
