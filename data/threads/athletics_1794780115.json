@@ -3,8 +3,8 @@
  "key": "1794780115",
  "bbs": "athletics",
  "title": "サブ4を目指すスレ　Part62",
- "res": 66,
- "ageHours": 683.5,
+ "res": 68,
+ "ageHours": 707.1,
  "ikioi": 2,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1794780115/",
  "cat": "athlete",
@@ -12,9 +12,10 @@
  "growth": 4,
  "trend": null,
  "periodic": true,
+ "must": null,
  "score": 0,
  "images": 0,
- "fetchedAt": "2026-12-14T09:37:05.421Z",
+ "fetchedAt": "2026-12-15T09:10:54.152Z",
  "posts": [
   {
    "no": 1,
@@ -477,6 +478,20 @@
    "date": "2026/12/14(月) 18:13:31.66",
    "id": "OcVX18TP",
    "text": ">>63\n蓄積疲労"
+  },
+  {
+   "no": 67,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/15(火) 08:51:59.98",
+   "id": "b/cSvrTh",
+   "text": "そろそろ真面目にやろうぜ"
+  },
+  {
+   "no": 68,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/15(火) 18:03:42.04",
+   "id": "gP+QxVej",
+   "text": "「そろそろ」ってなんだよ。俺はずっと前から真面目だ"
   }
  ]
 }

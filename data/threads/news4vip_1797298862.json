@@ -3,21 +3,21 @@
  "key": "1797298862",
  "bbs": "news4vip",
  "title": "VIPでウマ娘",
- "res": 315,
- "ageHours": 7.2,
- "ikioi": 1052,
+ "res": 318,
+ "ageHours": 7.4,
+ "ikioi": 1025,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797298862/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 20,
+ "growth": 12,
  "trend": null,
  "periodic": false,
  "must": null,
  "fanservice": true,
  "score": 6,
- "images": 35,
- "fetchedAt": "2026-12-15T08:53:42.853Z",
+ "images": 36,
+ "fetchedAt": "2026-12-15T09:09:15.723Z",
  "posts": [
   {
    "no": 1,
@@ -2223,6 +2223,27 @@
    "date": "2026/12/15(火) 17:49:34.491",
    "id": "+6/1kqEA0",
    "text": "余きゅーと出るのか"
+  },
+  {
+   "no": 316,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 17:56:30.847",
+   "id": "Nf3kOGSH0",
+   "text": "抱きつきやすそうな形状"
+  },
+  {
+   "no": 317,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 17:59:48.525",
+   "id": "+6/1kqEA0",
+   "text": "https://i.imgx.site/j1pZUar.jpg\nはさまる"
+  },
+  {
+   "no": 318,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 18:06:44.998",
+   "id": "kf7kv89q0",
+   "text": "ぬいぐるみも仲魔呼ぶから迂闊に手を出せない\nゲーセンで取るサラコレだけにしてる"
   }
  ]
 }

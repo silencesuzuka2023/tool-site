@@ -3,19 +3,19 @@
  "key": "1796826707",
  "bbs": "livebase",
  "title": "わしせん ﾜｯﾁｮｲ有り",
- "res": 733,
- "ageHours": 138.3,
+ "res": 735,
+ "ageHours": 138.6,
  "ikioi": 127,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1796826707/",
  "cat": "baseball",
  "board": "野球",
- "growth": 4,
+ "growth": 8,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 11,
- "fetchedAt": "2026-12-15T08:54:02.620Z",
+ "fetchedAt": "2026-12-15T09:09:38.802Z",
  "posts": [
   {
    "no": 1,
@@ -5154,6 +5154,13 @@
    "date": "2026/12/15(火) 17:53:01.75",
    "id": "WXEu+XNF0",
    "text": "この球団数年前から露骨に顔採用入ったしな\n野球で結果出せないからアイドル売りしてくんだろうな"
+  },
+  {
+   "no": 735,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/15(火) 17:57:34.43",
+   "id": "2sSJA6Ly0",
+   "text": "伊藤裕季也みたいな微妙選手増やされても困るが"
   }
  ]
 }
