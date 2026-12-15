@@ -12,6 +12,20 @@ export async function onRequestGet({ request, env }) {
 export async function onRequestPost({ request, env }) {
   if (!ok(request, env)) return json({ error: '合言葉が違います' }, 401);
   const b = await request.json().catch(() => ({}));
+  if (Array.isArray(b.bulk)) { // 一括置換（2026-12-15 運営者の指示）
+    await overrides(env, true);
+    let n = 0;
+    for (const it of b.bulk.slice(0, 500)) {
+      const slug = String(it.slug || ''); const neu = String(it.title || '').trim().slice(0, 200); let old = String(it.old || '').slice(0, 300);
+      if (!/^[a-z0-9-]{1,80}$/.test(slug) || !neu) continue;
+      const cur = await env.DB.prepare('SELECT old FROM title_override WHERE slug = ?').bind(slug).first();
+      if (cur?.old) old = cur.old;
+      await env.DB.prepare('INSERT INTO title_override (slug, old, new, at) VALUES (?, ?, ?, ?) ON CONFLICT(slug) DO UPDATE SET new = excluded.new, at = excluded.at').bind(slug, old, neu, Date.now()).run();
+      n++;
+    }
+    clearMemo();
+    return json({ ok: true, n });
+  }
   const slug = String(b.slug || ''); const neu = String(b.title || '').trim().slice(0, 200); let old = String(b.old || '').slice(0, 300);
   if (!/^[a-z0-9-]{1,80}$/.test(slug) || !neu) return json({ error: '入力が足りません' }, 400);
   await overrides(env, true);

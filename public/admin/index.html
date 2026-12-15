@@ -5,6 +5,7 @@ body{margin:0;font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP"
 header{position:sticky;top:0;background:#16C21C;color:#fff;padding:10px 14px;display:flex;gap:8px;align-items:center;z-index:2}
 header b{font-size:1.05rem;flex:none}header input{flex:1;min-width:0;padding:8px 10px;border:0;border-radius:8px;font-size:.95rem}
 #tg{background:#fff;padding:8px 14px;font-size:.92rem;position:sticky;top:52px;z-index:1;border-bottom:1px solid #DEE2E6}#tg input{transform:scale(1.3);margin-right:6px}.r img{width:56px;height:56px;object-fit:cover;border-radius:6px;float:right;margin-left:8px}
+#rpo{margin-left:8px;border:1px solid #16C21C;background:#fff;color:#16C21C;border-radius:8px;padding:5px 10px;font-weight:700}#rp{margin-top:8px;display:grid;gap:6px}#rp input{padding:9px;font-size:1rem;border:1px solid #CED4DA;border-radius:8px}#rp button{background:#16C21C;color:#fff;border:0;border-radius:8px;padding:10px;font-weight:700;font-size:1rem}#rpm{font-size:.85rem;color:#495057;max-height:40vh;overflow:auto}#rpm li{margin:3px 0}
 main{padding:8px;max-width:760px;margin:0 auto}#msg{padding:8px 4px;font-size:.85rem;color:#495057}
 .r{background:#fff;border-radius:10px;padding:10px;margin:8px 0}.r small{display:block;color:#868E96;font-size:.72rem;margin-bottom:4px}
 .r textarea{width:100%;box-sizing:border-box;font-size:1rem;line-height:1.45;padding:8px;border:1px solid #CED4DA;border-radius:8px;resize:vertical;min-height:64px;font-family:inherit}
@@ -12,7 +13,7 @@ main{padding:8px;max-width:760px;margin:0 auto}#msg{padding:8px 4px;font-size:.8
 .r button:disabled{background:#ADB5BD}.r .st{font-size:.8rem;color:#2B8A3E}.r a{font-size:.78rem;color:#1C7ED6;margin-left:auto}.r.ch{outline:2px solid #FAB005}
 #login{background:#fff;border-radius:10px;padding:16px;margin:16px 0}#login input{width:100%;box-sizing:border-box;padding:10px;font-size:1rem;border:1px solid #CED4DA;border-radius:8px;margin:8px 0}#login button{width:100%;padding:11px;background:#16C21C;color:#fff;border:0;border-radius:8px;font-weight:700;font-size:1rem}
 </style></head><body>
-<header><b>題名の管理</b><input id="q" placeholder="記事をしぼりこむ"></header><div id="tg"><label><input type="checkbox" id="w"> 女性の画像がある記事だけ</label></div>
+<header><b>題名の管理</b><input id="q" placeholder="記事をしぼりこむ"></header><div id="tg"><label><input type="checkbox" id="w"> 女性の画像がある記事だけ</label> <button id="rpo" type="button">一括置換</button><div id="rp" hidden><input id="rf" placeholder="置き換える文字"><input id="rt" placeholder="新しい文字（空なら消す）"><button id="rgo" type="button">確認</button><div id="rpm"></div></div></div>
 <main><div id="login" hidden><b>合言葉を入れてください</b><input id="key" type="password" autocomplete="current-password"><button id="go">はじめる</button></div><div id="msg"></div><div id="list"></div></main>
 <script>
 var K = '', ART = [], OV = {}, FL = {};
@@ -53,5 +54,26 @@ $('#q').addEventListener('input', draw);
 $('#w').checked = !!window.$w0; $('#w').addEventListener('change', function () { try { localStorage.setItem('reco-admin-w', this.checked ? '1' : '0'); } catch (e) {} draw(); });
 $('#go').addEventListener('click', function () { K = $('#key').value; start(); });
 $('#key').addEventListener('keydown', function (e) { if (e.key === 'Enter') { K = $('#key').value; start(); } });
+function shown() { var q = $('#q').value.trim(); return ART.filter(function (a) { if ($('#w').checked && !FL[a.s]) return false; var t = cur(a); return !q || (t + a.t + a.c + (a.g || '')).indexOf(q) >= 0; }); }
+var PEND = null;
+$('#rpo').addEventListener('click', function () { $('#rp').hidden = !$('#rp').hidden; });
+$('#rgo').addEventListener('click', function () {
+  var f = $('#rf').value, t = $('#rt').value, m = $('#rpm');
+  if (PEND) {
+    var btn = this; btn.disabled = true; m.textContent = '保存中…';
+    api('POST', { bulk: PEND }).then(function (r) { return r.json(); }).then(function (j) {
+      btn.disabled = false; if (!j.ok) { m.textContent = j.error || '失敗'; return; }
+      PEND.forEach(function (p) { OV[p.slug] = { slug: p.slug, old: p.old, new: p.title }; });
+      m.textContent = j.n + '件を置き換えました（サイトにすぐ反映）'; PEND = null; btn.textContent = '確認'; draw();
+    }).catch(function () { btn.disabled = false; m.textContent = '通信に失敗'; });
+    return;
+  }
+  if (!f) { m.textContent = '置き換える文字を入れてください'; return; }
+  var L = shown().filter(function (a) { return cur(a).indexOf(f) >= 0; }).map(function (a) { return { slug: a.s, old: a.t, title: cur(a).split(f).join(t).trim(), was: cur(a) }; }).filter(function (p) { return p.title; });
+  if (!L.length) { m.textContent = '当てはまる記事はありません（今の絞り込みの中で探しています）'; return; }
+  PEND = L; this.textContent = L.length + '件をこの内容で置き換える';
+  m.innerHTML = '<ol></ol>'; L.slice(0, 100).forEach(function (p) { var li = document.createElement('li'); li.textContent = p.title; m.firstChild.appendChild(li); });
+});
+['#rf', '#rt', '#q', '#w'].forEach(function (k) { $(k).addEventListener('input', function () { if (PEND) { PEND = null; $('#rgo').textContent = '確認'; $('#rpm').textContent = ''; } }); });
 start();
 </script></body></html>
