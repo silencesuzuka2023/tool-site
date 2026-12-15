@@ -53,3 +53,6 @@
 - 記事下のコメント欄は Cloudflare Pages Functions（functions/api/comments.js, vote.js）＋ D1（データベース reco-comments、バインディング DB）。表は初回アクセスで自動作成
 - 番号・名前（既定「名無しのレコ速民」）・日時・日替わりID、>>番号の返信と小窓表示、👍👎、人気コメント（👍−👎が3以上の上位3件）、通報3件で自動非表示、同じ接続元から20秒以内の連続投稿は不可、URL・殺害予告・差別語・個人情報は拒否（lib/comments.js の NG）
 - 削除依頼のあったコメントは Cloudflare の D1 コンソールで `UPDATE comments SET hidden=1 WHERE slug='…' AND no=…` で消す
+
+## 固定ルール（運営者 2026-12-15 12:12「今後何があっても変えない」）
+- 画像記事では、画像レスへの素直な感想レス（ドエッ／たまらん／国宝 等）を最優先で拾い、親の画像レスの下に並べて強調する（ops/SELECTION.md 3.58）。書き込みは一字も変えない。既存記事にも scripts/add_reactions.mjs で反映済み（性行為・体の部位を名指しする書き込み・罵倒は足さない）
