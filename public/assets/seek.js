@@ -1,6 +1,6 @@
 // 記事の右端の小さなシークバー（2026-12-15 運営者の指示）。つまみをドラッグ／バーをタップでその位置へ。画像つきレスの位置に印
 (function () {
-  var art = document.querySelector('.thread') || document.querySelector('article') || document.body;
+  var art = document.querySelector('.thread') || document.querySelector('.lv') || document.querySelector('article') || document.body;
   var bar = document.createElement('div'); bar.className = 'sk';
   var th = document.createElement('div'); th.className = 'sk-th'; bar.appendChild(th);
   document.body.appendChild(bar);
