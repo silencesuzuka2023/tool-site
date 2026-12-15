@@ -3,8 +3,8 @@
  "key": "1794354684",
  "bbs": "livemarket2",
  "title": "ラジオNIKKEI 635",
- "res": 675,
- "ageHours": 819.8,
+ "res": 676,
+ "ageHours": 820.8,
  "ikioi": 20,
  "url": "https://hayabusa9.5ch.io/test/read.cgi/livemarket2/1794354684/",
  "cat": "invest",
@@ -16,7 +16,7 @@
  "fanservice": true,
  "score": 3,
  "images": 0,
- "fetchedAt": "2026-12-15T03:40:59.255Z",
+ "fetchedAt": "2026-12-15T04:41:04.995Z",
  "posts": [
   {
    "no": 1,
@@ -4742,6 +4742,13 @@
    "date": "2026/12/15(火) 11:36:00.83",
    "id": "y9U2t1gt0",
    "text": "フツーの放送局ではありえない声音"
+  },
+  {
+   "no": 676,
+   "name": "Trader＠Live!",
+   "date": "2026/12/15(火) 12:48:42.01",
+   "id": "4WmWeZTf0",
+   "text": "OPがなくなって悲しい風桶"
   }
  ]
 }

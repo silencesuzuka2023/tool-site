@@ -3,19 +3,19 @@
  "key": "1796975173",
  "bbs": "livebase",
  "title": "巨専",
- "res": 324,
- "ageHours": 92.4,
+ "res": 325,
+ "ageHours": 92.9,
  "ikioi": 84,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1796975173/",
  "cat": "baseball",
  "board": "野球",
- "growth": 4,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 8,
- "fetchedAt": "2026-12-15T04:09:48.588Z",
+ "fetchedAt": "2026-12-15T04:39:49.985Z",
  "posts": [
   {
    "no": 1,
@@ -2284,6 +2284,13 @@
    "date": "2026/12/15(火) 12:45:58.44",
    "id": "i2itIr3Z0",
    "text": "ホークスには敵わないよ\nトホホ…"
+  },
+  {
+   "no": 325,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/15(火) 13:11:23.87",
+   "id": "UdcLKARZ0",
+   "text": "足元見てふっかけてきたんだろう\n口では素晴らしいチームメイトだのチームの勝利の為だの美辞麗句に徹するがいざ契約なれば貰えるだけいただくびた一文負けんぞ嫌なら他にいく俺は安売りはしないだもんな\nまあそれが外人だしゃあない"
   }
  ]
 }

@@ -3,19 +3,19 @@
  "key": "1797222611",
  "bbs": "skate",
  "title": "フィギュアスケート★女子シングル part1391(SLIP)",
- "res": 87,
- "ageHours": 23.6,
- "ikioi": 88,
+ "res": 89,
+ "ageHours": 24.1,
+ "ikioi": 89,
  "url": "https://mevius.5ch.io/test/read.cgi/skate/1797222611/",
  "cat": "athlete",
  "board": "スケート",
- "growth": 6,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
  "score": 0,
  "images": 0,
- "fetchedAt": "2026-12-15T04:10:45.545Z",
+ "fetchedAt": "2026-12-15T04:40:38.870Z",
  "posts": [
   {
    "no": 1,
@@ -625,6 +625,20 @@
    "date": "2026/12/15(火) 13:00:41.97",
    "id": "bie0eU5V0",
    "text": "AIN1とAIN2を分けるのも意味不明\n個人参加じゃないのか"
+  },
+  {
+   "no": 88,
+   "name": "氷上の名無しさん＠実況厳禁",
+   "date": "2026/12/15(火) 13:29:43.72",
+   "id": "KPD5isNk0",
+   "text": ">>75\nなんでISUはそんなロシア寄りなん？"
+  },
+  {
+   "no": 89,
+   "name": "氷上の名無しさん＠実況厳禁",
+   "date": "2026/12/15(火) 13:33:55.05",
+   "id": "HFfx1JmW0",
+   "text": "会長韓国人だから？"
   }
  ]
 }
