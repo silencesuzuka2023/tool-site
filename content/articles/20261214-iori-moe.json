@@ -154,7 +154,7 @@
    "date": "2026/11/10(火) 16:18:45.83",
    "id": "/ttyyazm0",
    "text": ">>709\nこれはいつの？",
-   "style": "purple"
+   "style": "red"
   },
   {
    "no": 724,
@@ -229,7 +229,7 @@
    "date": "2026/11/27(金) 12:21:14.56",
    "id": "kd9exHHG0",
    "text": ">>779\n加工",
-   "style": "bold"
+   "style": "red"
   },
   {
    "no": 785,
@@ -259,14 +259,17 @@
    "date": "2026/11/29(日) 02:46:52.48",
    "id": "LcRQbjpr0",
    "text": "えっろ",
-   "style": "red"
+   "style": "xl",
+   "react": true,
+   "under": 794
   },
   {
    "no": 796,
    "name": "中の人は名無し",
    "date": "2026/11/29(日) 06:46:06.95",
    "id": "tFTt8qjj0",
-   "text": ">>793\n3枚目AIすぎる"
+   "text": ">>793\n3枚目AIすぎる",
+   "style": "red"
   }
  ],
  "approvedImages": [

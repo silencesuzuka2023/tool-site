@@ -37,10 +37,12 @@ function threadOrder(posts) {
   const roots = [];
   for (const p of posts) {
     const anchors = (p.text.match(/>>(\d+)/g) || []).map((x) => Number(x.slice(2)));
-    const parent = anchors.find((n) => n !== 1 && n < p.no && by.has(n));
+    const parent = anchors.find((n) => n !== 1 && n < p.no && by.has(n)) || (p.under && p.under !== p.no && by.has(p.under) ? p.under : undefined);
     if (parent) { if (!children.has(parent)) children.set(parent, []); children.get(parent).push(p); } else roots.push(p);
   }
   const out = [];
+  // 画像への感想（react）は画像のすぐ下に先に集める（2026-12-15 運営者）
+  for (const [k, list] of children) children.set(k, [...list.filter((c) => c.react), ...list.filter((c) => !c.react)]);
   const walk = (p, depth, parent) => { out.push({ ...p, depth, parent }); for (const c of children.get(p.no) || []) walk(c, depth + 1, p.no); };
   for (const r of roots) walk(r, 0);
   return out;

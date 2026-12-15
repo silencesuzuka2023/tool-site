@@ -51,12 +51,37 @@ const decide = (p) => {
 };
 
 // 画像への素直な感想は割合に関係なく必ず強調（2026-12-15 固定ルール）。アンカーを除いた本文で判定
-for (const p of posts) {
+// ・エッッ／えっろ／でっか／ムホだけの純粋な反応 → 特大・赤（xl）。アンカーがなければ直前の画像レスの下に集める（under。表示だけ・本文は変えない）
+// ・短い感想（REACT）→ 赤（多ければ橙）
+// ・画像レスへの返信 → 基本は強調（40字以内は赤、長ければ橙）（2026-12-15 12:52 運営者）
+const PURE = /^[!！]*(ド|ﾄﾞ|ど)?([エｴえ][ッｯっ]+[ロろﾛチちﾁ]|[エｴえ][ッｯっ]{2,}|[デﾃでﾃﾞ][ッｯっ]+[カかｶ]?|ムホ|ﾑﾎ|むほ)[ッｯっぉォｫーｰ～〜。、…・]*[!！?？♡♥❤😍🥵🤤💦\s]*$/;
+const IMGP = /https?:\/\/\S+\.(jpe?g|png|gif|webp|mp4)|imgur\.com|pbs\.twimg/i;
+const imgNos = new Set(posts.filter((p) => IMGP.test(p.text)).map((p) => p.no));
+const WEAK = (st) => !st || ['bold', 'small', 'blue', 'purple'].includes(st);
+let lastImg = null;
+for (const p of [...posts].sort((a, b) => a.no - b.no)) {
+  if (imgNos.has(p.no)) { lastImg = p.no; continue; }
   const tb = p.text.replace(/>>\d+(-\d+)?/g, '').trim();
-  if (!tb || !REACT.test(tb) || [...tb].length > 30) continue;
-  if (p.style && !['bold', 'small', 'blue', 'purple'].includes(p.style)) continue;
-  if (!p.style) styled++;
-  if (red < RED_MAX) { red++; p.style = 'red'; } else p.style = 'orange';
+  if (!tb) continue;
+  const anc = (p.text.match(/>>(\d+)/g) || []).map((x) => Number(x.slice(2)));
+  const len = [...tb].length;
+  if (PURE.test(tb)) {
+    if (!p.style) styled++;
+    p.style = 'xl'; p.react = true;
+    if (!anc.length) { const nx = [...imgNos].filter((n) => n > p.no).sort((a, b) => a - b)[0]; const u = lastImg || nx; if (u) p.under = u; }
+    continue;
+  }
+  if (REACT.test(tb) && len <= 30) {
+    if (!WEAK(p.style)) { p.react = true; continue; }
+    if (!p.style) styled++;
+    if (red < RED_MAX) { red++; p.style = 'red'; } else p.style = 'orange';
+    p.react = true;
+    continue;
+  }
+  if (anc.some((n) => imgNos.has(n)) && WEAK(p.style)) {
+    if (!p.style) styled++;
+    p.style = len <= 40 ? 'red' : 'orange';
+  }
 }
 // 優先順：返信が多い → 笑い・短いボケ → 解説 → そのほか
 const order = [...posts].sort((a, b) => (rep[b.no] || 0) - (rep[a.no] || 0)

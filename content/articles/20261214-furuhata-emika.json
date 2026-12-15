@@ -92,14 +92,15 @@
    "date": "2026/11/05(木) 19:15:19.46",
    "id": "5osDO8na",
    "text": ">>59\nグロ",
-   "style": "blue"
+   "style": "red"
   },
   {
    "no": 61,
    "name": "名無しがお伝えします",
    "date": "2026/11/05(木) 20:48:25.71",
    "id": "WVvlaYFY",
-   "text": ">>59\nグロ"
+   "text": ">>59\nグロ",
+   "style": "red"
   },
   {
    "no": 62,
@@ -217,7 +218,8 @@
    "date": "2026/11/25(水) 17:39:21.54",
    "id": "3vf9BBMT",
    "text": ">>127\nありがとう",
-   "style": "red"
+   "style": "red",
+   "react": true
   },
   {
    "no": 129,
@@ -248,7 +250,7 @@
    "date": "2026/12/02(水) 06:46:21.25",
    "id": "jGqqySdh",
    "text": ">>141\nなんか裏方に専念するとか言ってたけど思いっきり出てるじゃんね",
-   "style": "blue"
+   "style": "red"
   },
   {
    "no": 146,
@@ -263,7 +265,7 @@
    "date": "2026/12/10(木) 16:07:01.39",
    "id": "odxazYgI",
    "text": ">>59\nこの人どうでもいいけどかなり優秀なんだっけ",
-   "style": "purple"
+   "style": "red"
   }
  ],
  "thumb": "https://i.imgur.com/J43z5cS.jpg"

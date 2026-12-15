@@ -1385,7 +1385,7 @@
    "date": "2026/12/04(金) 12:46:53.73",
    "id": "peJdZTBt0",
    "text": ">>102\nむひょひょw",
-   "style": null
+   "style": "red"
   },
   {
    "no": 179,
@@ -2449,7 +2449,8 @@
    "date": "2026/12/04(金) 16:45:22.34",
    "id": "RBpaz9Fh0",
    "text": "はぁ？",
-   "style": "orange"
+   "style": "orange",
+   "react": true
   },
   {
    "no": 321,

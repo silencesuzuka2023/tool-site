@@ -74,7 +74,7 @@
    "date": "2026/08/05(水) 13:24:09.99",
    "id": "8tWefnnH",
    "text": ">>565\n事実かわいい。",
-   "style": "blue"
+   "style": "red"
   },
   {
    "no": 578,
@@ -126,7 +126,8 @@
    "date": "2026/10/28(水) 22:35:32.42",
    "id": "Odzr/xVm",
    "text": "ふぅ…\nあざした",
-   "style": "red"
+   "style": "red",
+   "react": true
   },
   {
    "no": 661,
