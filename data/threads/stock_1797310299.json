@@ -4,18 +4,18 @@
  "bbs": "stock",
  "title": "【急騰】今買えばいい株27907【穢土転生】",
  "res": 644,
- "ageHours": 2.7,
- "ikioi": 5679,
+ "ageHours": 2.8,
+ "ikioi": 5559,
  "url": "https://egg.5ch.io/test/read.cgi/stock/1797310299/",
  "cat": "invest",
  "board": "株式",
- "growth": 142,
+ "growth": 0,
  "trend": null,
  "periodic": false,
  "must": null,
- "score": 7,
+ "score": 5,
  "images": 21,
- "fetchedAt": "2026-12-15T07:37:53.130Z",
+ "fetchedAt": "2026-12-15T07:41:04.943Z",
  "posts": [
   {
    "no": 1,
@@ -4524,6 +4524,13 @@
    "date": "2026/12/15(火) 16:35:18.42",
    "id": "x+cFvH6M",
    "text": "かいかいしちゃう？"
+  },
+  {
+   "no": 645,
+   "name": "山師さん",
+   "date": "2026/12/15(火) 16:40:53.39",
+   "id": "qWPSFS0L",
+   "text": "先物ばいーん\nびよーん\n昨日とおなじー"
   }
  ]
 }

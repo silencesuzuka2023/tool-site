@@ -4,18 +4,18 @@
  "bbs": "pachik",
  "title": "海物語シリーズ",
  "res": 325,
- "ageHours": 172,
+ "ageHours": 172.1,
  "ikioi": 45,
  "url": "https://medaka.5ch.io/test/read.cgi/pachik/1796700870/",
  "cat": "slot",
  "board": "パチンコ機種",
- "growth": 4,
+ "growth": 0,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 1,
- "fetchedAt": "2026-12-15T07:36:36.783Z",
+ "fetchedAt": "2026-12-15T07:39:56.643Z",
  "posts": [
   {
    "no": 1,
@@ -2291,6 +2291,13 @@
    "date": "2026/12/15(火) 16:25:41.86",
    "id": "ctPOY1jR0",
    "text": "いや、こんな詐欺台誰も打ってないって\n初当たり重すぎるくせに確変引いても99％が保留内通常終わり\nそりゃ誰も打たんわな"
+  },
+  {
+   "no": 326,
+   "name": "名無しさん＠ドル箱いっぱい",
+   "date": "2026/12/15(火) 16:39:45.61",
+   "id": "lZUwOVEV0",
+   "text": "なんかこのスレ同じ事ずっと唱えてる奴チラホラ見かけるけど認知症入ってないか？"
   }
  ]
 }

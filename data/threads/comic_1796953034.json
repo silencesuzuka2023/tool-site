@@ -9,13 +9,13 @@
  "url": "https://fate.5ch.io/test/read.cgi/comic/1796953034/",
  "cat": "anime",
  "board": "漫画",
- "growth": 20,
+ "growth": 0,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 31,
- "fetchedAt": "2026-12-15T07:36:12.550Z",
+ "fetchedAt": "2026-12-15T07:39:34.475Z",
  "posts": [
   {
    "no": 1,
