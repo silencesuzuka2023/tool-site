@@ -3,21 +3,21 @@
  "key": "1797326188",
  "bbs": "news",
  "title": "一流アニメーター「もうテロしかなくなっちゃうよ」  [158879285]",
- "res": 331,
- "ageHours": 12.2,
- "ikioi": 653,
+ "res": 332,
+ "ageHours": 12.3,
+ "ikioi": 648,
  "url": "https://hayabusa9.5ch.io/test/read.cgi/news/1797326188/",
  "cat": "anime",
  "board": "ニュー速",
  "autoCat": true,
- "growth": null,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 2,
  "images": 21,
  "reactions": 6,
- "fetchedAt": "2026-12-15T21:27:54.784Z",
+ "fetchedAt": "2026-12-15T21:36:03.703Z",
  "posts": [
   {
    "no": 1,
@@ -2335,6 +2335,20 @@
    "date": "2026/12/16(水) 06:06:22.18",
    "id": "THs1ggKi0",
    "text": "無敵の人や貧困層が高市政権を支持し、\nパヨクや左翼がデモやテロを煽ってるようにしか見えない"
+  },
+  {
+   "no": 332,
+   "name": "",
+   "date": "2026/12/16(水) 06:34:01.11",
+   "id": "D313MeG80",
+   "text": "京アニの事かーーー！"
+  },
+  {
+   "no": 333,
+   "name": "",
+   "date": "2026/12/16(水) 06:35:10.21",
+   "id": "cP1ISfSV0",
+   "text": "ほんとパヨさんは暴力大好きだな"
   }
  ]
 }

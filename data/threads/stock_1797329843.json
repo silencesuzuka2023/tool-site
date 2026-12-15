@@ -3,20 +3,20 @@
  "key": "1797329843",
  "bbs": "stock",
  "title": "【急騰】今買えばいい株27908【踏み逃げ禁止】",
- "res": 773,
- "ageHours": 11.1,
- "ikioi": 1665,
+ "res": 777,
+ "ageHours": 11.3,
+ "ikioi": 1653,
  "url": "https://egg.5ch.io/test/read.cgi/stock/1797329843/",
  "cat": "invest",
  "board": "株式",
- "growth": 56,
+ "growth": 16,
  "trend": null,
  "periodic": false,
  "must": null,
- "score": 5,
+ "score": 3,
  "images": 20,
  "reactions": 11,
- "fetchedAt": "2026-12-15T21:29:12.330Z",
+ "fetchedAt": "2026-12-15T21:37:10.714Z",
  "posts": [
   {
    "no": 1,
@@ -5449,6 +5449,13 @@
    "date": "2026/12/16(水) 06:29:10.43",
    "id": "nQenBxwa",
    "text": "本格的に下がってきたな\nまだまだ序の口やで～ｗｗｗ"
+  },
+  {
+   "no": 777,
+   "name": "山師さん",
+   "date": "2026/12/16(水) 06:31:21.66",
+   "id": "koKvhT6u",
+   "text": "残念ながら連帯責任で下げだ\n昨日と同じだ"
   }
  ]
 }

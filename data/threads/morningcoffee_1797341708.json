@@ -3,19 +3,20 @@
  "key": "1797341708",
  "bbs": "morningcoffee",
  "title": "今だから笑える「コロナ禍」の思い出",
- "res": 173,
- "ageHours": 7.5,
- "ikioi": 550,
+ "res": 175,
+ "ageHours": 8,
+ "ikioi": 526,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1797341708/",
  "cat": "idol",
  "board": "モ娘（狼）",
- "growth": 6,
+ "growth": 8,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 2,
  "images": 12,
- "fetchedAt": "2026-12-15T21:10:09.375Z",
+ "reactions": 1,
+ "fetchedAt": "2026-12-15T21:36:58.054Z",
  "posts": [
   {
    "no": 1,
@@ -1227,6 +1228,20 @@
    "date": "2026/12/16(水) 06:04:29.81",
    "id": "",
    "text": "マスクに穴空けて演奏してたブラスバンド"
+  },
+  {
+   "no": 174,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/16(水) 06:31:57.71",
+   "id": "",
+   "text": "未摂取者を非国民扱いとか県外ナンバー迫害とか\n日帝の頃と何ら変わらんかった"
+  },
+  {
+   "no": 175,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/16(水) 06:33:41.28",
+   "id": "",
+   "text": "連日テレビに出てコロナ成金になった医者"
   }
  ]
 }

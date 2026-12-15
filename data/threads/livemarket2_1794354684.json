@@ -3,13 +3,13 @@
  "key": "1794354684",
  "bbs": "livemarket2",
  "title": "ラジオNIKKEI 635",
- "res": 682,
- "ageHours": 837.6,
+ "res": 683,
+ "ageHours": 837.7,
  "ikioi": 20,
  "url": "https://hayabusa9.5ch.io/test/read.cgi/livemarket2/1794354684/",
  "cat": "invest",
  "board": "市況2",
- "growth": 0,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -17,7 +17,7 @@
  "score": 3,
  "images": 0,
  "reactions": 9,
- "fetchedAt": "2026-12-15T21:29:17.495Z",
+ "fetchedAt": "2026-12-15T21:37:15.914Z",
  "posts": [
   {
    "no": 1,
@@ -4792,6 +4792,13 @@
    "date": "2026/12/16(水) 06:00:28.13",
    "id": "5iXTMOCoa",
    "text": "浜松町QRシネマコーナー\nDUNE 砂の惑星"
+  },
+  {
+   "no": 683,
+   "name": "Trader＠Live!",
+   "date": "2026/12/16(水) 06:30:24.19",
+   "id": "5iXTMOCoa",
+   "text": "茶屋町MBS、大栄環境CM「ぐーるぐる」\nすっかりおなじみ"
   }
  ]
 }

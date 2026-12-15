@@ -3,20 +3,20 @@
  "key": "1797347144",
  "bbs": "mj",
  "title": "麻雀配信総合なしスレ Part6160",
- "res": 505,
- "ageHours": 6.3,
- "ikioi": 1912,
+ "res": 508,
+ "ageHours": 6.5,
+ "ikioi": 1883,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1797347144/",
  "cat": "mahjong",
  "board": "麻雀・他",
- "growth": 27,
+ "growth": 12,
  "trend": null,
  "periodic": true,
  "must": null,
  "score": 3,
  "images": 22,
  "reactions": 14,
- "fetchedAt": "2026-12-15T21:28:25.925Z",
+ "fetchedAt": "2026-12-15T21:36:34.296Z",
  "posts": [
   {
    "no": 1,
@@ -3566,6 +3566,13 @@
    "date": "2026/12/16(水) 06:28:23.95",
    "id": "",
    "text": ">>500\nこれが難しいって麻雀やめた方がいい"
+  },
+  {
+   "no": 508,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/16(水) 06:30:15.14",
+   "id": "",
+   "text": ">>507\n初心者殺しって書いてるじゃん"
   }
  ]
 }
