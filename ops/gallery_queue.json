@@ -3206,90 +3206,100 @@
    "name": "瀬戸麻沙美",
    "images": 496,
    "last": "2026/12/13",
-   "status": "wip",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1763544659/",
-   "title": "瀬戸麻沙美 Part29"
+   "title": "瀬戸麻沙美 Part29",
+   "slug": "20261215-seto-asami"
   },
   {
    "id": "ana_1716294447",
    "name": "徳永有美",
    "images": 52,
    "last": "2026/12/08",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "取れた画像7枚（picvr の19枚が消えていた）＝10枚未満の線"
   },
   {
    "id": "voiceactor_1752718869",
    "name": "新田恵海",
    "images": 42,
    "last": "2026/12/11",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1752718869/",
-   "title": "新田恵海(m'◇'m)本スレ part206"
+   "title": "新田恵海(m'◇'m)本スレ part206",
+   "reason": "スレの中心が過去の成人向け作品出演の噂と本人への性的な書き込み・無関係な女性の画像＝性的な書き込み・流出の線"
   },
   {
    "id": "ana_1736601404",
    "name": "安藤萌々",
    "images": 110,
    "last": "2026/12/08",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-ando-momo"
   },
   {
    "id": "voiceactor_1778075195",
    "name": "花宮初奈",
    "images": 52,
    "last": "2026/12/13",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1778075195/",
-   "title": "花宮初奈 part1"
+   "title": "花宮初奈 part1",
+   "reason": "生年月日を確かめられず（18歳以上を確認できない）"
   },
   {
    "id": "ana_1783466565",
    "name": "諸國沙代子",
    "images": 124,
    "last": "2026/12/08",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-shokoku-sayoko"
   },
   {
    "id": "voiceactor_1714323206",
    "name": "岡咲美保",
    "images": 22,
    "last": "2026/12/11",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1714323206/",
-   "title": "岡咲美保 スレ  (暫定)"
+   "title": "岡咲美保 スレ  (暫定)",
+   "reason": "画像9枚＝10枚未満の線"
   },
   {
    "id": "ana_1768056084",
    "name": "新井恵理那",
    "images": 993,
    "last": "2026/12/08",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-arai-erina"
   },
   {
    "id": "voiceactor_1701050553",
    "name": "阿澄佳奈",
    "images": 36,
    "last": "2026/12/11",
-   "status": "wip",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1701050553/",
-   "title": "阿澄佳奈応援スレ30"
+   "title": "阿澄佳奈応援スレ30",
+   "slug": "20261215-asumi-kana"
   },
   {
    "id": "ana_1789462465",
    "name": "橋本和花子",
    "images": 16,
    "last": "2026/12/12",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "画像8枚＝10枚未満の線"
   },
   {
    "id": "voiceactor_1704855296",
