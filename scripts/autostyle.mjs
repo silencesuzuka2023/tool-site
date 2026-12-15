@@ -37,7 +37,8 @@ const decide = (p) => {
   const t = p.text.trim();
   const len = [...t].length;
   const anchored = />>\d+/.test(t);
-  if (REACT.test(t) && len <= 30) { if (red < RED_MAX) { red++; return 'red'; } return 'orange'; }
+  const tb = t.replace(/>>\d+(-\d+)?/g, '').trim();
+  if (REACT.test(tb) && [...tb].length <= 30) { if (red < RED_MAX) { red++; return 'red'; } return 'orange'; }
   if (r >= 4 && xl < XL_MAX) { xl++; return 'xl'; }
   if (r >= 2 && red < RED_MAX) { red++; return 'red'; }
   if (LAUGH.test(t) && len <= 60) return 'orange';
@@ -49,6 +50,14 @@ const decide = (p) => {
   return boldToggle % 3 === 0 ? 'red' : 'bold';
 };
 
+// 画像への素直な感想は割合に関係なく必ず強調（2026-12-15 固定ルール）。アンカーを除いた本文で判定
+for (const p of posts) {
+  const tb = p.text.replace(/>>\d+(-\d+)?/g, '').trim();
+  if (!tb || !REACT.test(tb) || [...tb].length > 30) continue;
+  if (p.style && !['bold', 'small', 'blue', 'purple'].includes(p.style)) continue;
+  if (!p.style) styled++;
+  if (red < RED_MAX) { red++; p.style = 'red'; } else p.style = 'orange';
+}
 // 優先順：返信が多い → 笑い・短いボケ → 解説 → そのほか
 const order = [...posts].sort((a, b) => (rep[b.no] || 0) - (rep[a.no] || 0)
   || Number(LAUGH.test(b.text)) - Number(LAUGH.test(a.text))
