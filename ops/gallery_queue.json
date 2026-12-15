@@ -2516,9 +2516,9 @@
    "name": "津田理帆",
    "images": 34,
    "last": "2026/12/12",
-   "status": "wip",
+   "status": "skip",
    "cat": "ana",
-   "reason": "2026-12-15 18:20 の回が処理中"
+   "reason": "確認後の画像9枚（imgurの削除5・胸元のキャプチャ1・合成画像1を除く）で10枚未満"
   },
   {
    "id": "voiceactor_1717897548",
@@ -2536,20 +2536,20 @@
    "name": "森富美",
    "images": 322,
    "last": "2026/12/11",
-   "status": "wip",
+   "status": "done",
    "cat": "ana",
-   "reason": "2026-12-15 18:20 の回が処理中"
+   "slug": "20261215-mori-fumi"
   },
   {
    "id": "voiceactor_1765650407",
    "name": "井上喜久子",
    "images": 108,
    "last": "2026/12/13",
-   "status": "wip",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1765650407/",
    "title": "井上喜久子 part49",
-   "reason": "2026-12-15 18:20 の回が処理中"
+   "slug": "20261215-inoue-kikuko"
   },
   {
    "id": "ana_1791765609",
@@ -2593,9 +2593,9 @@
    "name": "佐藤ちひろ",
    "images": 56,
    "last": "2026/12/12",
-   "status": "wip",
+   "status": "done",
    "cat": "ana",
-   "reason": "2026-12-15 18:20 の回が処理中"
+   "slug": "20261215-sato-chihiro"
   },
   {
    "id": "voiceactor_1766196023",
