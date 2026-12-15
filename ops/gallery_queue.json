@@ -3076,18 +3076,20 @@
    "name": "Lynn",
    "images": 18,
    "last": "2026/12/13",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1787752483/",
-   "title": "Lynn Part 20"
+   "title": "Lynn Part 20",
+   "reason": "画像8枚＝10枚未満"
   },
   {
    "id": "ana_1751370101",
    "name": "宮本夢羅",
    "images": 198,
    "last": "2026/12/12",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-miyamoto-yura"
   },
   {
    "id": "voiceactor_1781391187",
@@ -3105,8 +3107,9 @@
    "name": "鈴江奈々",
    "images": 2074,
    "last": "2026/12/09",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-suzue-nana"
   },
   {
    "id": "voiceactor_1791544904",
@@ -3124,62 +3127,69 @@
    "name": "小川実桜",
    "images": 220,
    "last": "2026/12/12",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-ogawa-mio"
   },
   {
    "id": "voiceactor_1701004211",
    "name": "豊崎愛生",
    "images": 22,
    "last": "2026/12/12",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1701004211/",
-   "title": "豊崎愛生 part75"
+   "title": "豊崎愛生 part75",
+   "reason": "確認できた画像7枚（ほかは取得できず）＝10枚未満"
   },
   {
    "id": "ana_1745295467",
    "name": "羽田優里奈",
    "images": 218,
    "last": "2026/12/09",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-haneda-yurina"
   },
   {
    "id": "voiceactor_1702183733",
    "name": "櫻川めぐ",
    "images": 88,
    "last": "2026/12/12",
-   "status": "wip",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1702183733/",
-   "title": "櫻川めぐ vol.7"
+   "title": "櫻川めぐ vol.7",
+   "slug": "20261215-sakuragawa-megu"
   },
   {
    "id": "ana_1776704334",
    "name": "宮﨑あずさ",
    "images": 492,
    "last": "2026/12/11",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-miyazaki-azusa"
   },
   {
    "id": "voiceactor_1702583305",
    "name": "村川梨衣",
    "images": 12,
    "last": "2026/12/12",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1702583305/",
-   "title": "村川梨衣 part81"
+   "title": "村川梨衣 part81",
+   "reason": "固有の画像5枚＝10枚未満"
   },
   {
    "id": "ana_1755563950",
    "name": "杉浦みずき",
    "images": 2654,
    "last": "2026/12/09",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-sugiura-mizuki"
   },
   {
    "id": "voiceactor_1763544659",
