@@ -240,18 +240,18 @@ for (const t of fetchList) {
     // エロ系の反応（ドエッ・デッッ・シコ・たまらん等）の数。ラビット速報型の記事は >>1 の画像＋この反応で成り立つ
     t.reactions = th.posts.filter((p) => /ｴｯ|エッ|ドエ|デッ|でっか|デカ|シコ|たまらん|たまんね|最高|ええやん|ええな|すこ|抜け|エロ|えっろ|えち|乳|ちち|ケツ|ムホ|けしからん|ええべ|いいべ/.test(p.text.replace(/>>\d+/g, ''))).length;
     if (t.ero) t.eroOK = t.images >= 3 && t.reactions >= 5;
-    // 画像レスごとに、その画像へのエロの反応（>>番号つき、または直後10レス以内の短い反応）を数え、3つ以上なら「盛り上がった画像」
+    // 画像レスごとに、その画像へのエロの反応（>>番号つき、または直後10レス以内の短い反応）を数え、1つでもあれば「反応のあった画像」（運営者 2026-12-16「盛り上がってなくてもエロい画像は極限まで」）。3枚以上あれば byContent
     const ER = /ｴｯ|エッ|ｴｯﾛ|えっ[ろち]|ドエ|ﾄﾞｴ|デッ|ﾃﾞｯ|でっか|デカ|たまらん|たまんね|ええやん|ええな|すこ|エロ|えろ|えち|スケベ|乳|おっぱい|ケツ|尻|太もも|ムホ|むほ|けしからん|最高|抜け|シコ|ちち|チチ|ええべ|いいべ|ええぞ|ｴｴﾃﾞ|えっど|ｴｯｯ|ﾑﾁﾑﾁ|むちむち|ムチムチ|デッカ|ﾃﾞｯｶ|おほ|ｵﾎ/;
     const hot = [];
     th.posts.forEach((p, i) => {
       if (!IMG.test(p.text)) return; IMG.lastIndex = 0;
       const rx = new RegExp('>>' + p.no + '(?!\\d)');
       const n = th.posts.filter((q, j) => q.no > p.no && ER.test(q.text.replace(/>>\d+/g, '')) && (rx.test(q.text) || (j > i && j <= i + 10 && q.text.replace(/>>\d+/g, '').trim().length <= 40))).length;
-      if (n >= 3) hot.push(p.no);
+      if (n >= 1) hot.push(p.no);
     });
     IMG.lastIndex = 0;
-    t.eroHot = hot.slice(0, 30);
-    if (!t.ero && !BODY_NG_2D.test(t.title) && !MINOR.test(t.title) && !ERO_NEWS_NG.test(t.title) && hot.length >= 2 && !eroCands.some((x) => x.id === t.id)) { t.ero = true; t.eroByContent = true; t.eroOK = true; eroCands.push(t); }
+    t.eroHot = hot.slice(0, 100);
+    if (!t.ero && !BODY_NG_2D.test(t.title) && !MINOR.test(t.title) && !ERO_NEWS_NG.test(t.title) && hot.length >= 3 && !eroCands.some((x) => x.id === t.id)) { t.ero = true; t.eroByContent = true; t.eroOK = true; eroCands.push(t); }
     // 芸スポ等で女子アナ・選手の名前から分類されたスレでも、画像10枚未満なら画像記事にならないので「その他」（発言・話題の記事）
     if (t.autoCat && !t.must && ['ana', 'athlete', 'seiyu'].includes(t.cat) && t.images < 10) t.cat = 'other';
     await fs.writeFile(path.join(tdir, `${t.id}.json`), JSON.stringify({ ...t, fetchedAt: new Date().toISOString(), ...th }, null, 1));
