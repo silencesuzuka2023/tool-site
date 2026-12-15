@@ -3,9 +3,9 @@
  "key": "1796641188",
  "bbs": "ana",
  "title": "TBS★山形純菜 Vol.25★Nスタ　木梨の会",
- "res": 84,
- "ageHours": 192.2,
- "ikioi": 10,
+ "res": 85,
+ "ageHours": 192.3,
+ "ikioi": 11,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1796641188/",
  "cat": "ana",
  "board": "アナウンサー",
@@ -15,7 +15,7 @@
  "must": null,
  "score": 0,
  "images": 28,
- "fetchedAt": "2026-12-15T11:14:14.453Z",
+ "fetchedAt": "2026-12-15T11:22:41.648Z",
  "posts": [
   {
    "no": 1,
@@ -604,6 +604,13 @@
    "date": "2026/12/15(火) 20:08:13.57",
    "id": "qThVYqvj",
    "text": "日に日に丸みを帯びるずんな"
+  },
+  {
+   "no": 85,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/15(火) 20:14:34.10",
+   "id": "OVwyLs5P",
+   "text": ">>82\nニュース２３とか報道特集なら\nこうはならない"
   }
  ]
 }

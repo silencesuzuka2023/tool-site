@@ -3,8 +3,8 @@
  "key": "1797305838",
  "bbs": "livebase",
  "title": "〓たかせん〓",
- "res": 108,
- "ageHours": 7.6,
+ "res": 110,
+ "ageHours": 7.7,
  "ikioi": 342,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1797305838/",
  "cat": "baseball",
@@ -15,7 +15,7 @@
  "must": null,
  "score": 2,
  "images": 3,
- "fetchedAt": "2026-12-15T11:13:40.903Z",
+ "fetchedAt": "2026-12-15T11:22:07.916Z",
  "posts": [
   {
    "no": 1,
@@ -779,6 +779,13 @@
    "date": "2026/12/15(火) 20:13:11.39",
    "id": "KOiJcYN40",
    "text": "森的中おめ！ww\n\n\nhttps://i.imgur.com/ohWLTsF.jpeg"
+  },
+  {
+   "no": 110,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/15(火) 20:14:00.98",
+   "id": "dAnwFq+s0",
+   "text": "無理に開幕に合わせたら怪我人が続出\n日本シリーズから逆算した調整で良いな\nS組、A組はあの日程でOK"
   }
  ]
 }
