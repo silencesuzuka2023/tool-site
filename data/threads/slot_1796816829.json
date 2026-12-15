@@ -3,19 +3,19 @@
  "key": "1796816829",
  "bbs": "slot",
  "title": "【飯】ガリぞう103  【種】",
- "res": 185,
- "ageHours": 141.3,
- "ikioi": 31,
+ "res": 186,
+ "ageHours": 141.6,
+ "ikioi": 32,
  "url": "https://medaka.5ch.io/test/read.cgi/slot/1796816829/",
  "cat": "slot",
  "board": "スロット",
- "growth": 8,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 23,
- "fetchedAt": "2026-12-15T09:09:33.960Z",
+ "fetchedAt": "2026-12-15T09:24:40.820Z",
  "posts": [
   {
    "no": 1,
@@ -1311,6 +1311,13 @@
    "date": "2026/12/15(火) 18:02:29.50",
    "id": "JQunLDY00",
    "text": "思いつきで嘘ついてその嘘もやがて忘れるから嘘の上塗りすら出来ないという"
+  },
+  {
+   "no": 186,
+   "name": "(　´∀｀)ノ７７７７さん",
+   "date": "2026/12/15(火) 18:12:27.14",
+   "id": "OTM3wFyR0",
+   "text": ">>179\n中段チェリーはまだしも\nジャンバリは結構示唆扱いで危ないと思う"
   }
  ]
 }

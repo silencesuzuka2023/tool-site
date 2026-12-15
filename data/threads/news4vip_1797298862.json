@@ -3,21 +3,21 @@
  "key": "1797298862",
  "bbs": "news4vip",
  "title": "VIPでウマ娘",
- "res": 318,
- "ageHours": 7.4,
- "ikioi": 1025,
+ "res": 324,
+ "ageHours": 7.7,
+ "ikioi": 1010,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797298862/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 12,
+ "growth": 24,
  "trend": null,
  "periodic": false,
  "must": null,
  "fanservice": true,
  "score": 6,
- "images": 36,
- "fetchedAt": "2026-12-15T09:09:15.723Z",
+ "images": 38,
+ "fetchedAt": "2026-12-15T09:24:21.440Z",
  "posts": [
   {
    "no": 1,
@@ -2244,6 +2244,48 @@
    "date": "2026/12/15(火) 18:06:44.998",
    "id": "kf7kv89q0",
    "text": "ぬいぐるみも仲魔呼ぶから迂闊に手を出せない\nゲーセンで取るサラコレだけにしてる"
+  },
+  {
+   "no": 319,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 18:10:06.440",
+   "id": "RuiZ2qx20",
+   "text": "ググプレ10%増量キャンペーン大量に開始されてた"
+  },
+  {
+   "no": 320,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 18:10:56.418",
+   "id": "+6/1kqEA0",
+   "text": "https://x.com/sugarwhite1046/status/2132762552706949428?\nhttps://i.imgx.site/78zeLrd.jpg\nhttps://i.imgx.site/o5uKuXW.jpg\n₹˝ｬʓｼｺ"
+  },
+  {
+   "no": 321,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 18:12:21.135",
+   "id": "MQsaJJQ90",
+   "text": "さっき見た"
+  },
+  {
+   "no": 322,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 18:17:51.494",
+   "id": "4wJVfSn10",
+   "text": ">>320\nここにぼくひとつまみ"
+  },
+  {
+   "no": 323,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 18:20:00.670",
+   "id": "HFXpxfog0",
+   "text": "これベッドの下に僕もぐってるんだよ"
+  },
+  {
+   "no": 324,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 18:20:42.349",
+   "id": "rpmQHszk0",
+   "text": ">>322-323で宜しくやっといてくれ\nじゃあぼくは挟まってくるね"
   }
  ]
 }
