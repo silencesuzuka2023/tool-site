@@ -3826,46 +3826,51 @@
    "name": "櫻井智",
    "images": 18,
    "last": "2026/12/06",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1702564701/",
-   "title": "櫻井智 ★15"
+   "title": "櫻井智 ★15",
+   "reason": "貼られた本人の画像が2枚（残りは消えた画像）で10枚未満"
   },
   {
    "id": "ana_1760878664",
    "name": "藤本万梨乃",
    "images": 28,
    "last": "2026/12/07",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "画像レス8枚で10枚未満"
   },
   {
    "id": "voiceactor_1701643569",
    "name": "南早紀",
    "images": 12,
    "last": "2026/12/06",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1701643569/",
-   "title": "南早紀 part18"
+   "title": "南早紀 part18",
+   "reason": "画像6枚で10枚未満"
   },
   {
    "id": "ana_1784773783",
    "name": "川辺真美子",
    "images": 10,
    "last": "2026/12/07",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "画像5枚で10枚未満"
   },
   {
    "id": "voiceactor_1702576959",
    "name": "釘宮理恵",
    "images": 24,
    "last": "2026/12/06",
-   "status": "wip",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1702576959/",
-   "title": "釘宮理恵 part127"
+   "title": "釘宮理恵 part127",
+   "slug": "20261215-kugimiya-rie"
   },
   {
    "id": "ana_1712411517",
@@ -3881,10 +3886,11 @@
    "name": "藤村歩",
    "images": 36,
    "last": "2026/12/06",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1702357358/",
-   "title": "藤村歩 part11"
+   "title": "藤村歩 part11",
+   "reason": "貼られた画像は本人と無関係の荒らしの画像（子どもの裸の絵を含む）で本人の画像なし"
   },
   {
    "id": "ana_1791756007",
@@ -3900,10 +3906,11 @@
    "name": "原由実",
    "images": 10,
    "last": "2026/12/06",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1701520980/",
-   "title": "原由実 part11"
+   "title": "原由実 part11",
+   "reason": "画像5枚で10枚未満"
   },
   {
    "id": "ana_1787527367",
@@ -3919,10 +3926,11 @@
    "name": "法元明菜",
    "images": 12,
    "last": "2026/12/05",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1760693067/",
-   "title": "法元明菜 Part1"
+   "title": "法元明菜 Part1",
+   "reason": "画像6枚で10枚未満"
   },
   {
    "id": "ana_1754274388",
@@ -3938,18 +3946,20 @@
    "name": "春日さくら",
    "images": 52,
    "last": "2026/12/12",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1701496838/",
-   "title": "春日さくら #10"
+   "title": "春日さくら #10",
+   "reason": "18歳以上を確認できる資料なし（生年が公表されていない）"
   },
   {
    "id": "ana_1716153289",
    "name": "小松崎花菜",
    "images": 32,
    "last": "2026/12/07",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "性的な書き込み・盗撮の貼り付けを外すと本人の画像9枚で10枚未満"
   },
   {
    "id": "voiceactor_1701004128",

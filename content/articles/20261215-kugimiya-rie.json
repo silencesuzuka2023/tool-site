@@ -23,7 +23,7 @@
  "board": "声優個人",
  "ikioi": null,
  "res": 478,
- "publishedAt": null,
+ "publishedAt": "2026-12-15T22:40:00+09:00",
  "posts": [
   {
    "no": 39,
@@ -237,5 +237,21 @@
    "id": "",
    "text": "ほっちゃんくぎゅの絡みが拝める"
   }
- ]
+ ],
+ "approvedImages": [
+  "https://i.imgur.com/cllME5H.jpg",
+  "https://pbs.twimg.com/media/FL-iGUBakAAsQFW.jpg",
+  "https://pbs.twimg.com/media/EZHbD-NU8AAhd7q.jpg",
+  "https://pbs.twimg.com/media/FRU2pNVXMAApWkZ.png",
+  "https://i.imgur.com/v3gD7P5.jpeg",
+  "https://i.imgur.com/RcWYMrS.jpg",
+  "https://ogre.natalie.mu/media/news/comic/2026/0704/lv2_anime_season2_poster.jpg",
+  "https://ogre.natalie.mu/media/news/comic/2026/0704/lv2_katagiri.jpg",
+  "https://ogre.natalie.mu/media/news/comic/2026/0704/lv2_itomachi.jpg",
+  "https://pbs.twimg.com/media/HMO662zakAAjlM7.jpg",
+  "https://pbs.twimg.com/media/HMytXudbQAABe8L.jpg",
+  "https://imgur.com/osBtPce.jpeg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://pbs.twimg.com/media/HMO662zakAAjlM7.jpg"
 }
