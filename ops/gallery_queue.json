@@ -2185,19 +2185,20 @@
    "id": "cosplayer_1788187897",
    "images": 94,
    "cat": "idol",
-   "status": "todo",
+   "status": "skip",
    "name": "桃月なしこ",
    "last": "2026/12/15",
-   "slug": null
+   "slug": null,
+   "reason": "荒らしが立てた重複スレ。>>3の画像に乳首が見えるとの指摘、残りは性的なコピペ連投"
   },
   {
    "id": "cosplayer_1795532401",
    "images": 36,
    "cat": "idol",
-   "status": "todo",
+   "status": "done",
    "name": "桃月なしこ",
    "last": "2026/12/15",
-   "slug": null
+   "slug": "20261215-momotsuki-nashiko"
   },
   {
    "id": "cosplayer_1708496452",
