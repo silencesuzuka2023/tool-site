@@ -39,7 +39,7 @@
  },
  "clips": [
   {
-   "after": 7,
+   "after": 4,
    "url": "https://x.com/nIIwhBFcTStE7Pv/status/2132822058505806207",
    "note": "21:56｜黒卓 東1局",
    "img": [
@@ -50,7 +50,36 @@
    "cap": "BEAST縮まらんなー"
   },
   {
-   "after": 7,
+   "after": 4,
+   "url": "https://x.com/mjnewsnet/status/2132822218526872004",
+   "note": "21:56｜第2試合 対局者",
+   "img": [
+    "https://pbs.twimg.com/media/HZlNNm1a4AAXDL4.jpg",
+    "https://pbs.twimg.com/media/HZlOf9KasAA6Vf0.jpg"
+   ],
+   "by": "mjnewsnet"
+  },
+  {
+   "after": 4,
+   "url": "https://x.com/SEGASAMMY_PNX/status/2132822295970480488",
+   "note": "21:57｜セガサミーフェニックス：フェニックス 本日の結果",
+   "img": [
+    "https://pbs.twimg.com/amplify_video_thumb/2132822082287493120/img/BkmGmit1GJJphp0s.jpg"
+   ],
+   "by": "SEGASAMMY_PNX",
+   "video": true
+  },
+  {
+   "after": 4,
+   "url": "https://x.com/yaginumatakao/status/2132822404590350377",
+   "note": "21:57｜黒卓 第2戦 開始（対局者）",
+   "img": [
+    "https://pbs.twimg.com/media/HZlOqv6aMAA9oM5.jpg"
+   ],
+   "by": "yaginumatakao"
+  },
+  {
+   "after": 4,
    "url": "https://x.com/curesaint5292/status/2132822503118807540",
    "note": "21:58｜黒卓 東1局",
    "img": [
@@ -61,46 +90,7 @@
    "cap": "ハギーがくれた配牌だな？"
   },
   {
-   "after": 8,
-   "url": "https://x.com/mjnewsnet/status/2132822218526872004",
-   "note": "21:56｜第2試合 対局者",
-   "img": [
-    "https://pbs.twimg.com/media/HZlNNm1a4AAXDL4.jpg",
-    "https://pbs.twimg.com/media/HZlOf9KasAA6Vf0.jpg"
-   ],
-   "by": "mjnewsnet"
-  },
-  {
-   "after": 8,
-   "url": "https://x.com/SEGASAMMY_PNX/status/2132822295970480488",
-   "note": "21:57｜セガサミーフェニックス：フェニックス 本日の結果",
-   "img": [
-    "https://pbs.twimg.com/amplify_video_thumb/2132822082287493120/img/BkmGmit1GJJphp0s.jpg"
-   ],
-   "by": "SEGASAMMY_PNX",
-   "video": true
-  },
-  {
-   "after": 9,
-   "url": "https://x.com/yaginumatakao/status/2132822404590350377",
-   "note": "21:57｜黒卓 第2戦 開始（対局者）",
-   "img": [
-    "https://pbs.twimg.com/media/HZlOqv6aMAA9oM5.jpg"
-   ],
-   "by": "yaginumatakao"
-  },
-  {
-   "after": 11,
-   "url": "https://x.com/mleague_results/status/2132822598673457467",
-   "note": "21:58｜Mリーグ成績：黒卓 第2試合 対局者",
-   "img": [
-    "https://pbs.twimg.com/media/HZlOz_Ba8AAf_VB.jpg",
-    "https://pbs.twimg.com/media/HZlO120aEAAOukB.jpg"
-   ],
-   "by": "mleague_results"
-  },
-  {
-   "after": 11,
+   "after": 4,
    "url": "https://x.com/satori_ss48/status/2132822574514208806",
    "note": "21:58｜黒卓 第2試合 実況は最強位",
    "img": [
@@ -110,7 +100,17 @@
    "video": true
   },
   {
-   "after": 12,
+   "after": 4,
+   "url": "https://x.com/mleague_results/status/2132822598673457467",
+   "note": "21:58｜Mリーグ成績：黒卓 第2試合 対局者",
+   "img": [
+    "https://pbs.twimg.com/media/HZlOz_Ba8AAf_VB.jpg",
+    "https://pbs.twimg.com/media/HZlO120aEAAOukB.jpg"
+   ],
+   "by": "mleague_results"
+  },
+  {
+   "after": 6,
    "url": "https://x.com/shotime1994/status/2132822826499571816",
    "note": "21:59｜黒卓 東1局",
    "img": [
@@ -121,27 +121,7 @@
    "cap": "川上さん実況！"
   },
   {
-   "after": 13,
-   "url": "https://x.com/Vtuber_ururu/status/2132823253005820258",
-   "note": "22:01｜視聴者「この場面でリーチが出来る人間になりたい」",
-   "img": [
-    "https://pbs.twimg.com/media/HZlPcYUaEAEiQu9.jpg"
-   ],
-   "by": "Vtuber_ururu"
-  },
-  {
-   "after": 14,
-   "url": "https://x.com/amakyu3/status/2132823441573298673",
-   "note": "22:01｜黒卓 東1局",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2132823427123978240/pu/img/hB7AEaqAMk3Ph3h5.jpg"
-   ],
-   "by": "amakyu3",
-   "video": true,
-   "cap": "よし軽ヴァース"
-  },
-  {
-   "after": 14,
+   "after": 6,
    "url": "https://x.com/curesaint5292/status/2132823488574730522",
    "note": "22:02｜黒卓 東1局",
    "img": [
@@ -152,7 +132,27 @@
    "cap": "鳴き合戦 先行した尻の勝ち"
   },
   {
-   "after": 15,
+   "after": 7,
+   "url": "https://x.com/Vtuber_ururu/status/2132823253005820258",
+   "note": "22:01｜視聴者「この場面でリーチが出来る人間になりたい」",
+   "img": [
+    "https://pbs.twimg.com/media/HZlPcYUaEAEiQu9.jpg"
+   ],
+   "by": "Vtuber_ururu"
+  },
+  {
+   "after": 7,
+   "url": "https://x.com/amakyu3/status/2132823441573298673",
+   "note": "22:01｜黒卓 東1局",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132823427123978240/pu/img/hB7AEaqAMk3Ph3h5.jpg"
+   ],
+   "by": "amakyu3",
+   "video": true,
+   "cap": "よし軽ヴァース"
+  },
+  {
+   "after": 7,
    "url": "https://x.com/yaginumatakao/status/2132823509508477261",
    "note": "22:02｜黒卓 東1局 尻無濱が浅見からロン（一気通貫・赤1）",
    "img": [
@@ -161,7 +161,7 @@
    "by": "yaginumatakao"
   },
   {
-   "after": 16,
+   "after": 8,
    "url": "https://x.com/ytt_nyan/status/2132823776849277376",
    "note": "22:03｜視聴者「西単騎待ちリーチなの？」",
    "img": [
@@ -170,7 +170,7 @@
    "by": "ytt_nyan"
   },
   {
-   "after": 28,
+   "after": 25,
    "url": "https://x.com/M41_Sirius_Pder/status/2132824973492523514",
    "note": "22:07｜黒卓 東2局",
    "img": [
@@ -181,7 +181,7 @@
    "cap": "止まった！？"
   },
   {
-   "after": 29,
+   "after": 26,
    "url": "https://x.com/curesaint5292/status/2132825034003750978",
    "note": "22:08｜黒卓 東2局",
    "img": [
@@ -192,7 +192,7 @@
    "cap": "あれ止まるのかよ本田……"
   },
   {
-   "after": 33,
+   "after": 28,
    "url": "https://x.com/curesaint5292/status/2132825267832049810",
    "note": "22:09｜黒卓 東2局",
    "img": [
@@ -203,7 +203,7 @@
    "cap": "まあでも切るよねそりゃ"
   },
   {
-   "after": 37,
+   "after": 35,
    "url": "https://x.com/yaginumatakao/status/2132825361369186333",
    "note": "22:09｜黒卓 東2局 尻無濱が本田からロン（中）",
    "img": [
@@ -212,27 +212,7 @@
    "by": "yaginumatakao"
   },
   {
-   "after": 68,
-   "url": "https://x.com/yaginumatakao/status/2132826873382285746",
-   "note": "22:15｜黒卓 東2局1本場 浅見がツモ（中）",
-   "img": [
-    "https://pbs.twimg.com/media/HZlSu4fa0AAe-Hz.jpg"
-   ],
-   "by": "yaginumatakao"
-  },
-  {
-   "after": 82,
-   "url": "https://x.com/6R0KVYGYr988934/status/2132827345790914566",
-   "note": "22:17｜黒卓 東3局",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2132827332092305409/pu/img/3Y9I4H7U5jjncdmK.jpg"
-   ],
-   "by": "6R0KVYGYr988934",
-   "video": true,
-   "cap": "ダブぽん"
-  },
-  {
-   "after": 85,
+   "after": 58,
    "url": "https://x.com/nacs05jg/status/2132827581867250038",
    "note": "22:18｜黒卓 東3局",
    "img": [
@@ -243,7 +223,27 @@
    "cap": "白鳥さんにこいこい"
   },
   {
-   "after": 122,
+   "after": 67,
+   "url": "https://x.com/yaginumatakao/status/2132826873382285746",
+   "note": "22:15｜黒卓 東2局1本場 浅見がツモ（中）",
+   "img": [
+    "https://pbs.twimg.com/media/HZlSu4fa0AAe-Hz.jpg"
+   ],
+   "by": "yaginumatakao"
+  },
+  {
+   "after": 77,
+   "url": "https://x.com/6R0KVYGYr988934/status/2132827345790914566",
+   "note": "22:17｜黒卓 東3局",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132827332092305409/pu/img/3Y9I4H7U5jjncdmK.jpg"
+   ],
+   "by": "6R0KVYGYr988934",
+   "video": true,
+   "cap": "ダブぽん"
+  },
+  {
+   "after": 92,
    "url": "https://x.com/morittcy/status/2132828564928299365",
    "note": "22:22｜黒卓 東3局",
    "img": [
@@ -254,7 +254,7 @@
    "cap": "本田さーん！"
   },
   {
-   "after": 133,
+   "after": 92,
    "url": "https://x.com/morittcy/status/2132829117892673845",
    "note": "22:24｜黒卓 東3局",
    "img": [
@@ -265,40 +265,7 @@
    "cap": "本田さん鳴くかな？"
   },
   {
-   "after": 142,
-   "url": "https://x.com/M41_Sirius_Pder/status/2132830043898618226",
-   "note": "22:28｜黒卓 東3局",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2132830029843406848/pu/img/k3GvslBIW53Fd5pk.jpg"
-   ],
-   "by": "M41_Sirius_Pder",
-   "video": true,
-   "cap": "ツモっていくぅ"
-  },
-  {
-   "after": 142,
-   "url": "https://x.com/mgr0615eiken/status/2132830049909068189",
-   "note": "22:28｜黒卓 東3局",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2132830036873097216/pu/img/d0WfbRrQqx3ExGZl.jpg"
-   ],
-   "by": "mgr0615eiken",
-   "video": true,
-   "cap": "ナイス満貫！"
-  },
-  {
-   "after": 143,
-   "url": "https://x.com/KiraKiramekki87/status/2132830052270403686",
-   "note": "22:28｜黒卓 東3局",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2132830038752178176/pu/img/5V_UBIiaSW-5W3La.jpg"
-   ],
-   "by": "KiraKiramekki87",
-   "video": true,
-   "cap": "2回行動"
-  },
-  {
-   "after": 143,
+   "after": 127,
    "url": "https://x.com/klF92fsLLtuiw2C/status/2132830053486690611",
    "note": "22:28｜黒卓 東3局",
    "img": [
@@ -309,7 +276,40 @@
    "cap": "本田さん、ナイスです"
   },
   {
-   "after": 148,
+   "after": 137,
+   "url": "https://x.com/M41_Sirius_Pder/status/2132830043898618226",
+   "note": "22:28｜黒卓 東3局",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132830029843406848/pu/img/k3GvslBIW53Fd5pk.jpg"
+   ],
+   "by": "M41_Sirius_Pder",
+   "video": true,
+   "cap": "ツモっていくぅ"
+  },
+  {
+   "after": 137,
+   "url": "https://x.com/mgr0615eiken/status/2132830049909068189",
+   "note": "22:28｜黒卓 東3局",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132830036873097216/pu/img/d0WfbRrQqx3ExGZl.jpg"
+   ],
+   "by": "mgr0615eiken",
+   "video": true,
+   "cap": "ナイス満貫！"
+  },
+  {
+   "after": 137,
+   "url": "https://x.com/KiraKiramekki87/status/2132830052270403686",
+   "note": "22:28｜黒卓 東3局",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132830038752178176/pu/img/5V_UBIiaSW-5W3La.jpg"
+   ],
+   "by": "KiraKiramekki87",
+   "video": true,
+   "cap": "2回行動"
+  },
+  {
+   "after": 137,
    "url": "https://x.com/kurosawasaki/status/2132830140359127248",
    "note": "22:28｜黒卓 東3局",
    "img": [
@@ -320,7 +320,7 @@
    "cap": "ナイス満貫"
   },
   {
-   "after": 163,
+   "after": 160,
    "url": "https://x.com/iklmj30b/status/2132830564034252948",
    "note": "22:30｜黒卓 東3局",
    "img": [
@@ -331,7 +331,7 @@
    "cap": "川村最強"
   },
   {
-   "after": 166,
+   "after": 163,
    "url": "https://x.com/nacs05jg/status/2132830820868170220",
    "note": "22:31｜黒卓 東3局",
    "img": [
@@ -342,7 +342,7 @@
    "cap": "おっと"
   },
   {
-   "after": 171,
+   "after": 165,
    "url": "https://x.com/morittcy/status/2132831021670473751",
    "note": "22:31｜黒卓 東3局",
    "img": [
@@ -353,7 +353,7 @@
    "cap": "リっチ！"
   },
   {
-   "after": 205,
+   "after": 184,
    "url": "https://x.com/morittcy/status/2132831566430978352",
    "note": "22:34｜黒卓 東3局",
    "img": [
@@ -364,7 +364,7 @@
    "cap": "ナイス！"
   },
   {
-   "after": 208,
+   "after": 186,
    "url": "https://x.com/Chef446/status/2132831594151043534",
    "note": "22:34｜視聴者「キレ打ちや顔芸があるのが面白い」",
    "img": [
@@ -373,7 +373,7 @@
    "by": "Chef446"
   },
   {
-   "after": 208,
+   "after": 186,
    "url": "https://x.com/M41_Sirius_Pder/status/2132831595602321695",
    "note": "22:34｜黒卓 東3局",
    "img": [
@@ -384,7 +384,7 @@
    "cap": "一気にトップ目"
   },
   {
-   "after": 209,
+   "after": 186,
    "url": "https://x.com/mgr0615eiken/status/2132831615474921683",
    "note": "22:34｜黒卓 東3局",
    "img": [
@@ -395,7 +395,7 @@
    "cap": "ナイスアガリ！"
   },
   {
-   "after": 211,
+   "after": 186,
    "url": "https://x.com/tokuma05/status/2132831622273839317",
    "note": "22:34｜黒卓 東3局",
    "img": [
@@ -406,16 +406,7 @@
    "cap": "1枚押しただけで当たるのかよ"
   },
   {
-   "after": 259,
-   "url": "https://x.com/m_league_jikkyo/status/2132832526339338305",
-   "note": "22:37｜Mリーグ実況：第2試合 詳細結果",
-   "img": [
-    "https://pbs.twimg.com/media/HZlX3zia8AASfPy.jpg"
-   ],
-   "by": "m_league_jikkyo"
-  },
-  {
-   "after": 263,
+   "after": 187,
    "url": "https://x.com/yaginumatakao/status/2132832654072684973",
    "note": "22:38｜黒卓 東3局 浅見が本田からロン（ダブ東・赤1）",
    "img": [
@@ -424,16 +415,7 @@
    "by": "yaginumatakao"
   },
   {
-   "after": 268,
-   "url": "https://x.com/yaginumatakao/status/2132832850009567631",
-   "note": "22:39｜黒卓 東3局1本場 本田がツモ（タンヤオ・赤2・ドラ1）",
-   "img": [
-    "https://pbs.twimg.com/media/HZlYKx0awAA8VOq.jpg"
-   ],
-   "by": "yaginumatakao"
-  },
-  {
-   "after": 270,
+   "after": 228,
    "url": "https://x.com/yaginumatakao/status/2132832978065899568",
    "note": "22:39｜黒卓 東4局 本田が白鳥からロン（リーチ・七対子・赤1）",
    "img": [
@@ -442,7 +424,25 @@
    "by": "yaginumatakao"
   },
   {
-   "after": 301,
+   "after": 251,
+   "url": "https://x.com/m_league_jikkyo/status/2132832526339338305",
+   "note": "22:37｜Mリーグ実況：第2試合 詳細結果",
+   "img": [
+    "https://pbs.twimg.com/media/HZlX3zia8AASfPy.jpg"
+   ],
+   "by": "m_league_jikkyo"
+  },
+  {
+   "after": 256,
+   "url": "https://x.com/yaginumatakao/status/2132832850009567631",
+   "note": "22:39｜黒卓 東3局1本場 本田がツモ（タンヤオ・赤2・ドラ1）",
+   "img": [
+    "https://pbs.twimg.com/media/HZlYKx0awAA8VOq.jpg"
+   ],
+   "by": "yaginumatakao"
+  },
+  {
+   "after": 269,
    "url": "https://x.com/yaginumatakao/status/2132833457290224018",
    "note": "22:41｜黒卓 南1局 浅見が尻無濱からロン（タンヤオ・ドラ1）",
    "img": [
@@ -451,7 +451,7 @@
    "by": "yaginumatakao"
   },
   {
-   "after": 305,
+   "after": 291,
    "url": "https://x.com/M41_Sirius_Pder/status/2132833597250048172",
    "note": "22:42｜黒卓 南1局",
    "img": [
@@ -462,7 +462,16 @@
    "cap": "白ないかー"
   },
   {
-   "after": 354,
+   "after": 327,
+   "url": "https://x.com/yaginumatakao/status/2132834896100155616",
+   "note": "22:47｜黒卓 南2局 尻無濱がツモ（リーチ・ツモ・ドラ2）",
+   "img": [
+    "https://pbs.twimg.com/media/HZlaBu_aAAA59hP.jpg"
+   ],
+   "by": "yaginumatakao"
+  },
+  {
+   "after": 339,
    "url": "https://x.com/amakyu3/status/2132834887971561850",
    "note": "22:47｜黒卓 南2局",
    "img": [
@@ -473,16 +482,7 @@
    "cap": "ナイスヴァース！"
   },
   {
-   "after": 355,
-   "url": "https://x.com/yaginumatakao/status/2132834896100155616",
-   "note": "22:47｜黒卓 南2局 尻無濱がツモ（リーチ・ツモ・ドラ2）",
-   "img": [
-    "https://pbs.twimg.com/media/HZlaBu_aAAA59hP.jpg"
-   ],
-   "by": "yaginumatakao"
-  },
-  {
-   "after": 375,
+   "after": 362,
    "url": "https://x.com/6R0KVYGYr988934/status/2132835215794221454",
    "note": "22:48｜黒卓 南2局1本場",
    "img": [
@@ -493,7 +493,17 @@
    "cap": "チョニキ3着"
   },
   {
-   "after": 407,
+   "after": 390,
+   "url": "https://x.com/amakyu3/status/2132836812544770165",
+   "note": "22:54｜黒卓 南2局1本場 尻無濱 連チャン",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132836798095409154/pu/img/9gZHIU9vT6OHLUiF.jpg"
+   ],
+   "by": "amakyu3",
+   "video": true
+  },
+  {
+   "after": 392,
    "url": "https://x.com/matiosan/status/2132836760560472506",
    "note": "22:54｜黒卓 南2局1本場",
    "img": [
@@ -504,17 +514,7 @@
    "cap": "単騎待ちは読んでるね"
   },
   {
-   "after": 409,
-   "url": "https://x.com/amakyu3/status/2132836812544770165",
-   "note": "22:54｜黒卓 南2局1本場 尻無濱 連チャン",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2132836798095409154/pu/img/9gZHIU9vT6OHLUiF.jpg"
-   ],
-   "by": "amakyu3",
-   "video": true
-  },
-  {
-   "after": 413,
+   "after": 399,
    "url": "https://x.com/yaginumatakao/status/2132836834799722815",
    "note": "22:55｜黒卓 南2局1本場 尻無濱が浅見からロン（東・赤2）",
    "img": [
@@ -523,7 +523,7 @@
    "by": "yaginumatakao"
   },
   {
-   "after": 419,
+   "after": 407,
    "url": "https://x.com/6R0KVYGYr988934/status/2132837020179509352",
    "note": "22:55｜黒卓 南2局1本場",
    "img": [
@@ -534,7 +534,7 @@
    "cap": "ぽん"
   },
   {
-   "after": 430,
+   "after": 423,
    "url": "https://x.com/6R0KVYGYr988934/status/2132837457989423460",
    "note": "22:57｜黒卓 南2局2本場",
    "img": [
@@ -545,7 +545,7 @@
    "cap": "しゃみ"
   },
   {
-   "after": 441,
+   "after": 436,
    "url": "https://x.com/nacs05jg/status/2132837821077668338",
    "note": "22:58｜黒卓 南2局2本場",
    "img": [
@@ -556,7 +556,7 @@
    "cap": "白鳥さんにリーチを！"
   },
   {
-   "after": 448,
+   "after": 444,
    "url": "https://x.com/taketo05018/status/2132838229732978718",
    "note": "23:00｜黒卓 南2局2本場",
    "img": [
@@ -567,7 +567,7 @@
    "cap": "いけー！！！"
   },
   {
-   "after": 484,
+   "after": 472,
    "url": "https://x.com/yaginumatakao/status/2132838729014493587",
    "note": "23:02｜黒卓 南2局2本場 浅見が本田からロン（ダブ南）",
    "img": [
@@ -576,7 +576,7 @@
    "by": "yaginumatakao"
   },
   {
-   "after": 553,
+   "after": 543,
    "url": "https://x.com/tjdeepkre/status/2132841030181650890",
    "note": "23:11｜視聴者「なんのダマやねん」",
    "img": [
@@ -585,7 +585,7 @@
    "by": "tjdeepkre"
   },
   {
-   "after": 554,
+   "after": 543,
    "url": "https://x.com/HISHIMORY_2/status/2132841033298047449",
    "note": "23:11｜黒卓 南3局",
    "img": [
@@ -596,7 +596,7 @@
    "cap": "何ーーーッ"
   },
   {
-   "after": 562,
+   "after": 548,
    "url": "https://x.com/sasahara1982/status/2132841139338391800",
    "note": "23:12｜黒卓 南3局",
    "img": [
@@ -607,7 +607,7 @@
    "cap": "見逃した"
   },
   {
-   "after": 563,
+   "after": 548,
    "url": "https://x.com/th9eww53fm/status/2132841154052067761",
    "note": "23:12｜黒卓 南3局",
    "img": [
@@ -618,7 +618,16 @@
    "cap": "和了らない!?"
   },
   {
-   "after": 574,
+   "after": 567,
+   "url": "https://x.com/yaginumatakao/status/2132841772787396818",
+   "note": "23:14｜黒卓 南3局 流局（局の結果）",
+   "img": [
+    "https://pbs.twimg.com/media/HZlgR3zbAAALebX.jpg"
+   ],
+   "by": "yaginumatakao"
+  },
+  {
+   "after": 570,
    "url": "https://x.com/_Z_mA_/status/2132841237065642063",
    "note": "23:12｜黒卓 南3局",
    "img": [
@@ -629,16 +638,7 @@
    "cap": "点数的に和了りたくても和了れない"
   },
   {
-   "after": 601,
-   "url": "https://x.com/yaginumatakao/status/2132841772787396818",
-   "note": "23:14｜黒卓 南3局 流局（局の結果）",
-   "img": [
-    "https://pbs.twimg.com/media/HZlgR3zbAAALebX.jpg"
-   ],
-   "by": "yaginumatakao"
-  },
-  {
-   "after": 637,
+   "after": 632,
    "url": "https://x.com/kanda0920/status/2132843469316215168",
    "note": "23:21｜黒卓 南3局1本場",
    "img": [
@@ -649,7 +649,7 @@
    "cap": "浅見の3そー打ちまじ？"
   },
   {
-   "after": 645,
+   "after": 632,
    "url": "https://x.com/th9eww53fm/status/2132843590594572529",
    "note": "23:21｜黒卓 南3局1本場",
    "img": [
@@ -660,18 +660,7 @@
    "cap": "でけぇ"
   },
   {
-   "after": 647,
-   "url": "https://x.com/bakafishwave/status/2132843611968651443",
-   "note": "23:21｜黒卓 南3局1本場",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2132843598257479680/pu/img/yN3uU9r4GSNpYZ0w.jpg"
-   ],
-   "by": "bakafishwave",
-   "video": true,
-   "cap": "ツモヴァース"
-  },
-  {
-   "after": 647,
+   "after": 632,
    "url": "https://x.com/kanda0920/status/2132843606193115404",
    "note": "23:21｜黒卓 南3局1本場",
    "img": [
@@ -682,7 +671,18 @@
    "cap": "浅見つきすぎやろ笑"
   },
   {
-   "after": 648,
+   "after": 633,
+   "url": "https://x.com/bakafishwave/status/2132843611968651443",
+   "note": "23:21｜黒卓 南3局1本場",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132843598257479680/pu/img/yN3uU9r4GSNpYZ0w.jpg"
+   ],
+   "by": "bakafishwave",
+   "video": true,
+   "cap": "ツモヴァース"
+  },
+  {
+   "after": 633,
    "url": "https://x.com/yaginumatakao/status/2132843614904725626",
    "note": "23:21｜黒卓 南3局1本場 尻無濱がツモ（混一色・赤1・ドラ2）",
    "img": [
@@ -691,7 +691,7 @@
    "by": "yaginumatakao"
   },
   {
-   "after": 650,
+   "after": 633,
    "url": "https://x.com/amakyu3/status/2132843641324642698",
    "note": "23:22｜黒卓 南3局1本場",
    "img": [
@@ -702,18 +702,7 @@
    "cap": "ナイスマンツモ！これはデカい"
   },
   {
-   "after": 651,
-   "url": "https://x.com/Kaku0818Y/status/2132843651575505015",
-   "note": "23:22｜黒卓 南3局1本場",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2132843637952352256/pu/img/3XFUdw5CIB8sU0ZQ.jpg"
-   ],
-   "by": "Kaku0818Y",
-   "video": true,
-   "cap": "あさげ？"
-  },
-  {
-   "after": 651,
+   "after": 636,
    "url": "https://x.com/satori_ss48/status/2132843646575943756",
    "note": "23:22｜黒卓 南3局1本場",
    "img": [
@@ -724,7 +713,18 @@
    "cap": "🍚🍚🍚"
   },
   {
-   "after": 652,
+   "after": 636,
+   "url": "https://x.com/Kaku0818Y/status/2132843651575505015",
+   "note": "23:22｜黒卓 南3局1本場",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132843637952352256/pu/img/3XFUdw5CIB8sU0ZQ.jpg"
+   ],
+   "by": "Kaku0818Y",
+   "video": true,
+   "cap": "あさげ？"
+  },
+  {
+   "after": 636,
    "url": "https://x.com/AoccuveyDkon/status/2132843661755125861",
    "note": "23:22｜黒卓 南3局1本場",
    "img": [
@@ -735,7 +735,7 @@
    "cap": "ごはんきた"
   },
   {
-   "after": 652,
+   "after": 636,
    "url": "https://x.com/th9eww53fm/status/2132843677013966976",
    "note": "23:22｜黒卓 南3局1本場",
    "img": [
@@ -746,7 +746,7 @@
    "cap": "🍚!"
   },
   {
-   "after": 653,
+   "after": 636,
    "url": "https://x.com/sasakure_h/status/2132843681782898962",
    "note": "23:22｜黒卓 南3局1本場",
    "img": [
@@ -757,7 +757,7 @@
    "cap": "全然ご飯出ないじゃない"
   },
   {
-   "after": 671,
+   "after": 655,
    "url": "https://x.com/Mikeneko_mj/status/2132843979892740297",
    "note": "23:23｜視聴者「ナイスヴァース」",
    "img": [
@@ -767,7 +767,7 @@
    "by": "Mikeneko_mj"
   },
   {
-   "after": 721,
+   "after": 703,
    "url": "https://x.com/HIRO4923/status/2132845963333222802",
    "note": "23:31｜黒卓 南4局",
    "img": [
@@ -778,7 +778,7 @@
    "cap": "逆転2着"
   },
   {
-   "after": 749,
+   "after": 707,
    "url": "https://x.com/Kaku0818Y/status/2132846076763988206",
    "note": "23:31｜黒卓 南4局",
    "img": [
@@ -789,84 +789,7 @@
    "cap": "特殊な訓練を積んだかたです"
   },
   {
-   "after": 751,
-   "url": "https://x.com/Genjack1Hi/status/2132846084842254360",
-   "note": "23:31｜黒卓 南4局",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2132846071319814144/pu/img/XYk-MopdQ24SeGXx.jpg"
-   ],
-   "by": "Genjack1Hi",
-   "video": true,
-   "cap": "航さんナイストップ"
-  },
-  {
-   "after": 780,
-   "url": "https://x.com/yaginumatakao/status/2132846332947963947",
-   "note": "23:32｜黒卓 第2戦 結果",
-   "img": [
-    "https://pbs.twimg.com/media/HZlkbwIagAABBxg.png"
-   ],
-   "by": "yaginumatakao"
-  },
-  {
-   "after": 785,
-   "url": "https://x.com/Mikeneko_mj/status/2132846455052501360",
-   "note": "23:33｜視聴者「ナイスリカヴァース」",
-   "img": [
-    "https://pbs.twimg.com/media/HZlki25a8AEe6-N.jpg"
-   ],
-   "by": "Mikeneko_mj"
-  },
-  {
-   "after": 798,
-   "url": "https://x.com/yaginumatakao/status/2132846634769981881",
-   "note": "23:33｜黒卓 第2戦 最終結果",
-   "img": [
-    "https://pbs.twimg.com/media/HZlkstZaIAEfAvB.jpg",
-    "https://pbs.twimg.com/media/HZlkstgawAA_3W1.jpg",
-    "https://pbs.twimg.com/media/HZlkstvaEAAdSBE.jpg",
-    "https://pbs.twimg.com/media/HZlkstmaUAEXPzO.jpg"
-   ],
-   "by": "yaginumatakao"
-  },
-  {
-   "after": 802,
-   "url": "https://x.com/yaginumatakao/status/2132846746002985258",
-   "note": "23:34｜黒卓 南4局 浅見が本田からロン（タンヤオ・赤2）",
-   "img": [
-    "https://pbs.twimg.com/media/HZlkzsba0AE3Znq.jpg"
-   ],
-   "by": "yaginumatakao"
-  },
-  {
-   "after": 809,
-   "url": "https://x.com/mleague_results/status/2132846958192833001",
-   "note": "23:35｜Mリーグ成績：黒卓 第2試合 結果",
-   "img": [
-    "https://pbs.twimg.com/media/HZlkmxxaAAIinCN.jpg"
-   ],
-   "by": "mleague_results"
-  },
-  {
-   "after": 809,
-   "url": "https://x.com/MochaPuer/status/2132847003235238274",
-   "note": "23:35｜黒卓 第2試合のトップ 尻無濱航",
-   "img": [
-    "https://pbs.twimg.com/media/HZllC4abQAAaEbl.jpg"
-   ],
-   "by": "MochaPuer"
-  },
-  {
-   "after": 810,
-   "url": "https://x.com/mahjongmetrics/status/2132847043056197799",
-   "note": "23:35｜麻雀メトリクス：尻無濱 +67.2のトップ",
-   "img": [
-    "https://pbs.twimg.com/media/HZllEgja0AEtTtr.jpg"
-   ],
-   "by": "mahjongmetrics"
-  },
-  {
-   "after": 811,
+   "after": 707,
    "url": "https://x.com/KarkunRR/status/2132847054154326400",
    "note": "23:35｜本田の第2試合ふり返り",
    "img": [
@@ -880,18 +803,84 @@
    "by": "KarkunRR"
   },
   {
-   "after": 824,
-   "url": "https://x.com/Kaku0818Y/status/2132847381590966729",
-   "note": "23:36｜黒卓 第2試合",
+   "after": 749,
+   "url": "https://x.com/Genjack1Hi/status/2132846084842254360",
+   "note": "23:31｜黒卓 南4局",
    "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2132847367619858432/pu/img/VIrATfYlY9CHGI8k.jpg"
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132846071319814144/pu/img/XYk-MopdQ24SeGXx.jpg"
    ],
-   "by": "Kaku0818Y",
+   "by": "Genjack1Hi",
    "video": true,
-   "cap": "あさげのごはん www"
+   "cap": "航さんナイストップ"
   },
   {
-   "after": 825,
+   "after": 749,
+   "url": "https://x.com/MochaPuer/status/2132847003235238274",
+   "note": "23:35｜黒卓 第2試合のトップ 尻無濱航",
+   "img": [
+    "https://pbs.twimg.com/media/HZllC4abQAAaEbl.jpg"
+   ],
+   "by": "MochaPuer"
+  },
+  {
+   "after": 749,
+   "url": "https://x.com/mahjongmetrics/status/2132847043056197799",
+   "note": "23:35｜麻雀メトリクス：尻無濱 +67.2のトップ",
+   "img": [
+    "https://pbs.twimg.com/media/HZllEgja0AEtTtr.jpg"
+   ],
+   "by": "mahjongmetrics"
+  },
+  {
+   "after": 750,
+   "url": "https://x.com/yaginumatakao/status/2132846332947963947",
+   "note": "23:32｜黒卓 第2戦 結果",
+   "img": [
+    "https://pbs.twimg.com/media/HZlkbwIagAABBxg.png"
+   ],
+   "by": "yaginumatakao"
+  },
+  {
+   "after": 756,
+   "url": "https://x.com/yaginumatakao/status/2132846746002985258",
+   "note": "23:34｜黒卓 南4局 浅見が本田からロン（タンヤオ・赤2）",
+   "img": [
+    "https://pbs.twimg.com/media/HZlkzsba0AE3Znq.jpg"
+   ],
+   "by": "yaginumatakao"
+  },
+  {
+   "after": 766,
+   "url": "https://x.com/Mikeneko_mj/status/2132846455052501360",
+   "note": "23:33｜視聴者「ナイスリカヴァース」",
+   "img": [
+    "https://pbs.twimg.com/media/HZlki25a8AEe6-N.jpg"
+   ],
+   "by": "Mikeneko_mj"
+  },
+  {
+   "after": 781,
+   "url": "https://x.com/yaginumatakao/status/2132846634769981881",
+   "note": "23:33｜黒卓 第2戦 最終結果",
+   "img": [
+    "https://pbs.twimg.com/media/HZlkstZaIAEfAvB.jpg",
+    "https://pbs.twimg.com/media/HZlkstgawAA_3W1.jpg",
+    "https://pbs.twimg.com/media/HZlkstvaEAAdSBE.jpg",
+    "https://pbs.twimg.com/media/HZlkstmaUAEXPzO.jpg"
+   ],
+   "by": "yaginumatakao"
+  },
+  {
+   "after": 801,
+   "url": "https://x.com/mleague_results/status/2132846958192833001",
+   "note": "23:35｜Mリーグ成績：黒卓 第2試合 結果",
+   "img": [
+    "https://pbs.twimg.com/media/HZlkmxxaAAIinCN.jpg"
+   ],
+   "by": "mleague_results"
+  },
+  {
+   "after": 809,
    "url": "https://x.com/HisayoshiHorii/status/2132847209792295083",
    "note": "23:36｜第2試合 A卓B卓 終了",
    "img": [
@@ -903,7 +892,18 @@
    "video": true
   },
   {
-   "after": 825,
+   "after": 812,
+   "url": "https://x.com/Kaku0818Y/status/2132847381590966729",
+   "note": "23:36｜黒卓 第2試合",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132847367619858432/pu/img/VIrATfYlY9CHGI8k.jpg"
+   ],
+   "by": "Kaku0818Y",
+   "video": true,
+   "cap": "あさげのごはん www"
+  },
+  {
+   "after": 814,
    "url": "https://x.com/Genjack1Hi/status/2132847394966720994",
    "note": "23:37｜黒卓 第2試合",
    "img": [
@@ -914,7 +914,7 @@
    "cap": "航さんありがとう"
   },
   {
-   "after": 836,
+   "after": 820,
    "url": "https://x.com/momongaa0918/status/2132847575267225931",
    "note": "23:37｜全試合終了 黒卓 第2試合はサクラナイツ",
    "img": [
