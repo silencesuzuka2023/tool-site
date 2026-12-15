@@ -4462,18 +4462,20 @@
    "name": "清水麻椰",
    "images": 20,
    "last": "2026/12/02",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "取れる画像4枚（>>302 の画像は直後に本人ではないと書き込まれた）＝10枚未満の線"
   },
   {
    "id": "voiceactor_1701085505",
    "name": "七瀬彩夏",
    "images": 14,
    "last": "2026/12/11",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1701085505/",
-   "title": "七瀬彩夏さん39"
+   "title": "七瀬彩夏さん39",
+   "reason": "画像7枚＝10枚未満の線"
   },
   {
    "id": "ana_1710301206",
@@ -4489,10 +4491,11 @@
    "name": "林原めぐみ",
    "images": 16,
    "last": "2026/12/11",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1750083309/",
-   "title": "林原めぐみファンスレ163"
+   "title": "林原めぐみファンスレ163",
+   "reason": "画像8枚＝10枚未満の線"
   },
   {
    "id": "ana_1710375884",
@@ -4517,16 +4520,18 @@
    "name": "中谷しのぶ",
    "images": 18,
    "last": "2026/12/02",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "画像9枚＝10枚未満の線"
   },
   {
    "id": "ana_1710519378",
    "name": "広瀬麻知子",
    "images": 28,
    "last": "2026/12/01",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "画像14枚のうち本人への性的な書き込み付きの画像レス（>>139）を外すと9枚＝10枚未満の線"
   },
   {
    "id": "voiceactor_1702564350",
