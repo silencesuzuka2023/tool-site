@@ -3,19 +3,19 @@
  "key": "1779278889",
  "bbs": "volley",
  "title": "◆◆◆◆◆ 大同生命 SV.LEAGUE MEN(男子) 26 ◆◆◆◆◆",
- "res": 841,
- "ageHours": 5015.2,
+ "res": 842,
+ "ageHours": 5015.5,
  "ikioi": 4,
  "url": "https://mao.5ch.io/test/read.cgi/volley/1779278889/",
  "cat": "athlete",
  "board": "バレーボール",
- "growth": 4,
+ "growth": 3,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 7,
- "fetchedAt": "2026-12-15T11:23:15.571Z",
+ "fetchedAt": "2026-12-15T11:40:57.923Z",
  "posts": [
   {
    "no": 1,
@@ -5903,6 +5903,13 @@
    "date": "2026/12/15(火) 20:20:18.51",
    "id": "AxFVZFjU0",
    "text": "いまのブルテオンって完全なプロチーム？それとも社員もいるん？"
+  },
+  {
+   "no": 842,
+   "name": "名無し＠チャチャチャ",
+   "date": "2026/12/15(火) 20:25:12.93",
+   "id": "I0Q1Kz/90",
+   "text": "シュンスとかは社員よね"
   }
  ]
 }
