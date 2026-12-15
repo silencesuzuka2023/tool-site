@@ -4745,24 +4745,27 @@
    "name": "住田紗里",
    "images": 208,
    "last": "2026/11/23",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-sumita-sari"
   },
   {
    "id": "ana_1754038410",
    "name": "晴山紋音",
    "images": 130,
    "last": "2026/11/23",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-hareyama-monne"
   },
   {
    "id": "ana_1710252707",
    "name": "福永美春",
    "images": 273,
    "last": "2026/11/23",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-fukunaga-miharu"
   },
   {
    "id": "ana_1718533754",
@@ -4801,8 +4804,9 @@
    "name": "島本真衣",
    "images": 120,
    "last": "2026/11/15",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "取れた画像2枚（imgur・livetestの画像が消えている）、残りは食べ物を口に含む場面を狙ったキャプチャ＝10枚未満の線"
   },
   {
    "id": "ana_1714460567",
@@ -4817,8 +4821,9 @@
    "name": "中西悠理",
    "images": 130,
    "last": "2026/11/10",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-nakanishi-yuri"
   },
   {
    "id": "ana_1710578605",
