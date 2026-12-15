@@ -3,20 +3,20 @@
  "key": "1797317672",
  "bbs": "mnewsplus",
  "title": "ちいかわとセブン-イレブンの恵方巻がコラボ　パッケージには豆になっちゃったちいかわ　数量限定  [muffin★]",
- "res": 118,
- "ageHours": 5.7,
- "ikioi": 495,
+ "res": 121,
+ "ageHours": 6.2,
+ "ikioi": 467,
  "url": "https://hayabusa9.5ch.io/test/read.cgi/mnewsplus/1797317672/",
  "cat": "anime",
  "board": "芸スポ速報+",
  "autoCat": true,
- "growth": 4,
+ "growth": 6,
  "trend": null,
  "periodic": false,
  "must": null,
- "score": 3,
+ "score": 2,
  "images": 3,
- "fetchedAt": "2026-12-15T12:39:07.789Z",
+ "fetchedAt": "2026-12-15T13:09:09.741Z",
  "posts": [
   {
    "no": 1,
@@ -843,6 +843,27 @@
    "date": "2026/12/15(火) 21:24:52.64",
    "id": "7QXcAUrU0",
    "text": "ちいかわお餅のほうがいい"
+  },
+  {
+   "no": 119,
+   "name": "名無しさん＠恐縮です",
+   "date": "2026/12/15(火) 22:02:09.56",
+   "id": "tmdFEKZu0",
+   "text": "エラいことになるぞー"
+  },
+  {
+   "no": 120,
+   "name": "名無しさん＠恐縮です",
+   "date": "2026/12/15(火) 22:06:52.63",
+   "id": "1Mqodirw0",
+   "text": "数量限定にしておけばお前らが買うと思われてんぞ"
+  },
+  {
+   "no": 121,
+   "name": "名無しさん＠恐縮です",
+   "date": "2026/12/15(火) 22:07:19.69",
+   "id": "bOrt5+qK0",
+   "text": "おまけも付かないのに売り切れたりするのだろうか見ものだな"
   }
  ]
 }

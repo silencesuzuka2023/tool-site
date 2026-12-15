@@ -3,19 +3,19 @@
  "key": "1797305838",
  "bbs": "livebase",
  "title": "〓たかせん〓",
- "res": 119,
- "ageHours": 9,
- "ikioi": 317,
+ "res": 121,
+ "ageHours": 9.5,
+ "ikioi": 305,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1797305838/",
  "cat": "baseball",
  "board": "野球",
- "growth": 0,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 2,
  "images": 3,
- "fetchedAt": "2026-12-15T12:39:42.008Z",
+ "fetchedAt": "2026-12-15T13:09:42.553Z",
  "posts": [
   {
    "no": 1,
@@ -849,6 +849,20 @@
    "date": "2026/12/15(火) 21:07:02.93",
    "id": "rIoPgZW60",
    "text": ">>112\n森下はガチで要らんかったよな\nどう考えても20億+人的補償まで出すほどの価値はない"
+  },
+  {
+   "no": 120,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/15(火) 21:44:17.04",
+   "id": "K01bsZ3n0",
+   "text": "まだ森下アンチおじさんいるのかｗ"
+  },
+  {
+   "no": 121,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/15(火) 22:00:37.90",
+   "id": "9Hp8TULJ0",
+   "text": ">>113\n杉谷？"
   }
  ]
 }
