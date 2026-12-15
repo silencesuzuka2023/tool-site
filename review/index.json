@@ -267,17 +267,53 @@
  },
  {
   "n": 53,
-  "url": "https://s.yimg.jp/images/news-web/versions/20261214-e697200/all/images/ogp_default.png",
-  "file": "review/img/0053"
+  "url": "https://i.imgur.com/lvo1SRx.mp4",
+  "file": "review/img/0053.jpg",
+  "video": true
  },
  {
   "n": 54,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261215-02319447-tsb-000-3-thumb.jpg?exp=10800",
+  "url": "https://i.imgur.com/Dx6uuKk.jpeg",
   "file": "review/img/0054"
  },
  {
   "n": 55,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+  "url": "https://i.imgur.com/CjIVmMn.jpeg",
   "file": "review/img/0055"
+ },
+ {
+  "n": 56,
+  "url": "https://i.imgur.com/spuNRin.jpeg",
+  "file": "review/img/0056"
+ },
+ {
+  "n": 57,
+  "url": "https://s.yimg.jp/images/news-web/versions/20261215-119f96f/all/images/ogp_default.png",
+  "file": "review/img/0057"
+ },
+ {
+  "n": 58,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+  "file": "review/img/0058"
+ },
+ {
+  "n": 59,
+  "url": "https://www.nikkansports.com/baseball/news/img/202612120001019-w500_0.jpg",
+  "file": "review/img/0059"
+ },
+ {
+  "n": 60,
+  "url": "https://number.ismcdn.jp/mwimgs/2/f/-/img_2faf08bf5f2b212bd35d4b9cd74adcff1540183.jpg",
+  "file": "review/img/0060"
+ },
+ {
+  "n": 61,
+  "url": "https://www.baseballchannel.jp/wp-content/uploads/2026/10/TH1_5394-1.jpg",
+  "file": "review/img/0061"
+ },
+ {
+  "n": 62,
+  "url": "https://chugoku-np.ismcdn.jp/mwimgs/7/d/-/img_7d508ac1b7e8956b9fa17bea88e89f6e1574548.png",
+  "file": "review/img/0062"
  }
 ]
