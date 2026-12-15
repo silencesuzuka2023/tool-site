@@ -141,13 +141,18 @@ for (const b of BOARDS) {
 }
 
 // 体の話題（胸・脚）の画像スレ（2026-12-14 運営者の指示：キニ速のように積極的に取る。ops/SELECTION.md 3.58）。下着・パンチラ・透け・盗撮の話題は取らない
-const BODY_TOPIC = /巨乳|爆乳|おっぱい|谷間|美脚|脚|太もも|ふともも|むっちり|ムチムチ|スタイル|美尻|くびれ/;
-const BODY_NG = /パンチラ|パンツ|下着|透け|盗撮|逆さ|ハミ|乳首|ノーブラ/;
+const BODY_TOPIC = /巨乳|爆乳|貧乳|おっぱい|ちっぱい|谷間|胸|美脚|脚|生足|太もも|ふともも|太腿|むっちり|ムチムチ|むちむち|スタイル|美尻|お尻|ケツ|くびれ|エロ|えっち|エッチ|スケベ|ドスケベ|えちえち|エチエチ|色気|セクシー|水着|黒タイツ|タイツ|ニーソ|網タイツ|ガーター|パンツ|ぱんつ|パンチラ|下着|ランジェリー/;
+// 2次元（アニメ・漫画・ゲームのキャラ）の話題。キャラ（大人に見えるもの）ならパンツ・下着の話題も取る（2026-12-16 運営者の指示「パンツの話題、足の話題、二次元のアニメとか漫画、エロいソシャゲ」）
+const TWO_D = /キャラ|アニメ|漫画|マンガ|エロゲ|ソシャゲ|ガチャ|ゲーム|二次元|2次元|２次元|イラスト|絵師|ヒロイン|作画|ラノベ|Vtuber|VTuber/;
+// 実在の人の下着・盗撮などは取らない。2次元でも乳首・盗撮・逆さ撮り・子どもの話題は取らない
+const BODY_NG_REAL = /パンチラ|パンツ|下着|透け|盗撮|逆さ|ハミ|乳首|ノーブラ/;
+const BODY_NG_2D = /盗撮|逆さ|乳首|ロリ|幼女|小学生|中学生|JS|JC|ブルアカ/;
+const BODY_NG = { test: (s) => (TWO_D.test(s) ? BODY_NG_2D.test(s) : BODY_NG_REAL.test(s)) };
 const GRAV_RX = new RegExp(JSON.parse(await fs.readFile(new URL('../config/keywords.json', import.meta.url)))._gravure.join('|'));
-const isBodyPic = (t) => BODY_TOPIC.test(t.title) && !BODY_NG.test(t.title) && /画像|ｶﾞｿﾞｳ|貼って|貼れ|うｐ/.test(t.title);
+const isBodyPic = (t) => BODY_TOPIC.test(t.title) && !BODY_NG.test(t.title) && (/画像|ｶﾞｿﾞｳ|貼って|貼れ|うｐ|好き|最高|いいよな|エロすぎ|えっちすぎ|スケベすぎ/.test(t.title) || TWO_D.test(t.title));
 const score = (t) => {
   let s = 0;
-  if (isBodyPic(t)) s += 3;
+  if (isBodyPic(t)) { s += 3; if (TWO_D.test(t.title)) t.fanservice = true; else t.bodypic = true; }
   // グラドル・コスプレイヤーの名前やグラビアの話題（【巨胸】の対象。2026-12-15 運営者の指示）
   if (GRAV_RX.test(t.title) && !BODY_NG.test(t.title)) { s += 3; t.kyokyo = true; }
   // 胸・脚を売りにしている作品（ソシャゲ・アニメ）の話題
