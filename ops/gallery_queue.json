@@ -3486,10 +3486,11 @@
    "name": "薬師寺李有",
    "images": 63,
    "last": "2026/12/09",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1788066779/",
-   "title": "薬師寺李有 part.1"
+   "title": "薬師寺李有 part.1",
+   "reason": "年齢非公表で生年月日を確かめられない（スレでも推定のみ）＝未成年の線"
   },
   {
    "id": "ana_1716293593",
@@ -3545,10 +3546,11 @@
    "name": "直田姫奈",
    "images": 14,
    "last": "2026/12/09",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1702583316/",
-   "title": "直田姫奈 part52"
+   "title": "直田姫奈 part52",
+   "reason": "画像7枚＝10枚未満の線"
   },
   {
    "id": "ana_1748559481",
@@ -3684,46 +3686,51 @@
    "name": "宮本侑芽",
    "images": 20,
    "last": "2026/12/07",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1702589637/",
-   "title": "宮本侑芽 part4"
+   "title": "宮本侑芽 part4",
+   "reason": "画像7枚＝10枚未満の線"
   },
   {
    "id": "ana_1737948201",
    "name": "寺田ちひろ",
    "images": 12,
    "last": "2026/12/07",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "画像6枚＝10枚未満の線"
   },
   {
    "id": "voiceactor_1746292890",
    "name": "愛美",
    "images": 14,
    "last": "2026/12/09",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1746292890/",
-   "title": "愛美／寺川愛美 part19"
+   "title": "愛美／寺川愛美 part19",
+   "reason": "画像7枚＝10枚未満の線"
   },
   {
    "id": "ana_1710325744",
    "name": "立本侑里",
    "images": 10,
    "last": "2026/12/07",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "画像9枚＝10枚未満の線"
   },
   {
    "id": "voiceactor_1768824719",
    "name": "月城日花",
    "images": 42,
    "last": "2026/12/07",
-   "status": "wip",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1768824719/",
-   "title": "月城日花 part1"
+   "title": "月城日花 part1",
+   "slug": "20261215-tsukishiro-hika"
   },
   {
    "id": "ana_1791790810",
@@ -3739,10 +3746,11 @@
    "name": "竹達彩奈",
    "images": 32,
    "last": "2026/12/14",
-   "status": "wip",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1769562430/",
-   "title": "竹達彩奈 part14"
+   "title": "竹達彩奈 part14",
+   "slug": "20261215-taketatsu-ayana"
   },
   {
    "id": "ana_1701774258",
@@ -3758,10 +3766,11 @@
    "name": "千賀光莉",
    "images": 34,
    "last": "2026/12/11",
-   "status": "wip",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1769757977/",
-   "title": "千賀光莉　1"
+   "title": "千賀光莉　1",
+   "slug": "20261215-chiga-hikari"
   },
   {
    "id": "ana_1710507336",
@@ -3777,10 +3786,11 @@
    "name": "久野美咲",
    "images": 10,
    "last": "2026/12/13",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1704325490/",
-   "title": "久野美咲ちゃんを応援しよう17"
+   "title": "久野美咲ちゃんを応援しよう17",
+   "reason": "画像5枚＝10枚未満の線"
   },
   {
    "id": "ana_1715678213",
