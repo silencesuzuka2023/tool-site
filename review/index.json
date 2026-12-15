@@ -1495,17 +1495,63 @@
  },
  {
   "n": 298,
-  "url": "https://s.yimg.jp/images/news-web/versions/20261215-c33a793/all/images/ogp_default.png",
-  "file": "review/img/0298"
+  "url": "https://i.imgur.com/1pO1yUh.mp4",
+  "file": "review/img/0298.jpg",
+  "video": true
  },
  {
   "n": 299,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+  "url": "https://i.imgur.com/3xNjbFW.jpeg",
   "file": "review/img/0299"
  },
  {
   "n": 300,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261215-00000232-spnannex-000-23-view.jpg?exp=10800",
+  "url": "https://i.imgur.com/1HS7sb6.jpeg",
   "file": "review/img/0300"
+ },
+ {
+  "n": 301,
+  "url": "https://i.imgur.com/TNSyDE8.jpeg",
+  "file": "review/img/0301"
+ },
+ {
+  "n": 302,
+  "url": "https://i.imgur.com/59F1cQf.jpeg",
+  "file": "review/img/0302"
+ },
+ {
+  "n": 303,
+  "url": "https://i.imgur.com/djzpZvy.jpeg",
+  "file": "review/img/0303"
+ },
+ {
+  "n": 304,
+  "url": "https://i.imgur.com/BxqgoPj.jpeg",
+  "file": "review/img/0304"
+ },
+ {
+  "n": 305,
+  "url": "https://i.imgur.com/t8PGmTH.jpeg",
+  "file": "review/img/0305"
+ },
+ {
+  "n": 306,
+  "url": "https://s.yimg.jp/images/news-web/versions/20261215-c33a793/all/images/ogp_default.png",
+  "file": "review/img/0306"
+ },
+ {
+  "n": 307,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+  "file": "review/img/0307"
+ },
+ {
+  "n": 308,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261215-00000232-spnannex-000-23-view.jpg?exp=10800",
+  "file": "review/img/0308"
+ },
+ {
+  "n": 309,
+  "url": "https://sports-pctr.c.yimg.jp/dk/iwiz-sports/text/images/2026/1205/2026120500009-spnaviow_1796420423_view.png",
+  "file": "review/img/0309"
  }
 ]
