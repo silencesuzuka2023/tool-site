@@ -347,7 +347,7 @@
   {
    "after": 5,
    "url": "https://x.com/souri_5353/status/2132782433259196592",
-   "note": "19:18｜白卓 東1局1本場 河の画面",
+   "note": "19:18｜黒卓 東1局",
    "img": [
     "https://pbs.twimg.com/media/HZkqUZ0bAAAc_KY.jpg"
    ],
@@ -385,7 +385,7 @@
   {
    "after": 5,
    "url": "https://x.com/yaginumatakao/status/2132783330483667262",
-   "note": "19:22｜白卓 東1局 流局（局の結果）",
+   "note": "19:22｜黒卓 東1局 流局（局の結果）",
    "img": [
     "https://pbs.twimg.com/media/HZkrIUBbsAEhAoI.jpg"
    ],
@@ -538,7 +538,7 @@
   {
    "after": 5,
    "url": "https://x.com/e2kGGfWYFhrfPLm/status/2132785143974883381",
-   "note": "19:29｜黒卓 東2局1本場",
+   "note": "19:29｜黒卓 東2局2本場",
    "img": [
     "https://pbs.twimg.com/ext_tw_video_thumb/2132785131576508416/pu/img/vea9qVomM-72K3eZ.jpg"
    ],
@@ -662,7 +662,7 @@
   {
    "after": 5,
    "url": "https://x.com/yaginumatakao/status/2132787801653715301",
-   "note": "19:40｜黒卓 東4局 流局（局の結果）",
+   "note": "19:40｜白卓 東4局 流局（局の結果）",
    "img": [
     "https://pbs.twimg.com/media/HZkvMlCagAA6PPV.jpg"
    ],
@@ -671,7 +671,7 @@
   {
    "after": 5,
    "url": "https://x.com/zBihjw1746q1A99/status/2132788004632875077",
-   "note": "19:41｜黒卓 東4局",
+   "note": "19:41｜黒卓 東2局3本場",
    "img": [
     "https://pbs.twimg.com/ext_tw_video_thumb/2132787990347104256/pu/img/Hf5193kkBG2FUm3N.jpg"
    ],
@@ -869,7 +869,7 @@
   {
    "after": 5,
    "url": "https://x.com/yaginumatakao/status/2132792059086229815",
-   "note": "19:57｜黒卓 東3局4本場 渡辺がツモ（中）",
+   "note": "19:57｜黒卓 東2局4本場 渡辺がツモ（中）",
    "img": [
     "https://pbs.twimg.com/media/HZkzEePaoAA6Y1S.jpg"
    ],
@@ -1073,7 +1073,7 @@
   {
    "after": 5,
    "url": "https://x.com/kinmaweb/status/2132802668057993394",
-   "note": "20:39｜第1試合 結果",
+   "note": "20:39｜白卓 第2試合 対局者",
    "img": [
     "https://pbs.twimg.com/media/HZk8sQ3aAAAy8Hy.jpg"
    ],
@@ -1082,7 +1082,7 @@
   {
    "after": 5,
    "url": "https://x.com/mjnewsnet/status/2132802742834106398",
-   "note": "20:39｜第1試合 結果",
+   "note": "20:39｜白卓 第1試合 結果",
    "img": [
     "https://pbs.twimg.com/media/HZk8yYUaMAAiVGB.jpg"
    ],
@@ -1330,7 +1330,7 @@
   {
    "after": 891,
    "url": "https://x.com/yaginumatakao/status/2132814192449302774",
-   "note": "21:25｜黒卓 南2局 流局（局の結果）",
+   "note": "21:25｜白卓 南2局 流局（局の結果）",
    "img": [
     "https://pbs.twimg.com/media/HZlHMvPaMAASBla.jpg"
    ],
@@ -1437,7 +1437,7 @@
   {
    "after": 1226,
    "url": "https://x.com/Sazae_pirates/status/2132816633664299350",
-   "note": "21:34｜白卓 南4局",
+   "note": "21:34｜黒卓 第1試合 最終結果",
    "img": [
     "https://pbs.twimg.com/ext_tw_video_thumb/2132816619013550082/pu/img/5LuegKZxbeIHR1AW.jpg"
    ],
@@ -1689,16 +1689,6 @@
   },
   {
    "after": 1226,
-   "url": "https://x.com/fAmijFvDbkeSj0b/status/2132825362723905993",
-   "note": "22:09｜萩原と岡田（第1試合）",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2132825348790452224/pu/img/iQ4xqKK1SIzIPBTr.jpg"
-   ],
-   "by": "fAmijFvDbkeSj0b",
-   "video": true
-  },
-  {
-   "after": 1226,
    "url": "https://x.com/ASARIkun0901/status/2132825526922613076",
    "note": "22:10｜萩原聖人トップ記念",
    "img": [
@@ -1771,18 +1761,6 @@
    ],
    "by": "S3JHHnXuC1kEfJP",
    "video": true
-  },
-  {
-   "after": 1226,
-   "url": "https://x.com/m_league_jikkyo/status/2132832222818558434",
-   "note": "22:36｜Mリーグ実況：白卓 第2試合 終了",
-   "img": [
-    "https://pbs.twimg.com/media/HZlXhkObYAI_XIc.jpg",
-    "https://pbs.twimg.com/media/HZlXlW_bEAE7zRY.jpg",
-    "https://pbs.twimg.com/media/HZlXl0YbYAALwpu.jpg",
-    "https://pbs.twimg.com/media/HZlXmeBasAAE8zs.jpg"
-   ],
-   "by": "m_league_jikkyo"
   },
   {
    "after": 1226,
