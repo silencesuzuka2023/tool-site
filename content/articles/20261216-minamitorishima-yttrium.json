@@ -29,7 +29,7 @@
   "board": "ニュース",
   "ikioi": 2138,
   "res": 253,
-  "publishedAt": "2026-12-16T03:24:00+09:00",
+  "publishedAt": "2026-12-16T03:35:00+09:00",
   "posts": [
     {
       "no": 2,
@@ -1706,5 +1706,7 @@
       "来年2月から本格的な採掘試験が始まる南鳥島（東京都小笠原村）沖のレアアース（希土類）について、政府は少しでも早く産業化の"
     ]
   },
-  "newsUrl": "https://www.sankei.com/article/20261215-PUEBELUG4NIL5HGACM3KD2KA4A/"
+  "newsUrl": "https://www.sankei.com/article/20261215-PUEBELUG4NIL5HGACM3KD2KA4A/",
+  "thumb": "https://www.sankei.com/resizer/v2/HNJRL4ALWJO3REFDYHI3V223EA.jpg?auth=fea7dcbdb19f6ee822cad3c8f5c6e86d73c48dc47831bde0034da57a70fd343b&quality=50&smart=true&width=1200&height=675",
+  "approvedImages": []
 }
