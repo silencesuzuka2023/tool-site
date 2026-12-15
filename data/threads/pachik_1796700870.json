@@ -3,19 +3,19 @@
  "key": "1796700870",
  "bbs": "pachik",
  "title": "海物語シリーズ",
- "res": 331,
- "ageHours": 173.8,
+ "res": 333,
+ "ageHours": 174.1,
  "ikioi": 46,
  "url": "https://medaka.5ch.io/test/read.cgi/pachik/1796700870/",
  "cat": "slot",
  "board": "パチンコ機種",
- "growth": 0,
+ "growth": 8,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 1,
- "fetchedAt": "2026-12-15T09:24:38.549Z",
+ "fetchedAt": "2026-12-15T09:39:37.025Z",
  "posts": [
   {
    "no": 1,
@@ -2333,6 +2333,20 @@
    "date": "2026/12/15(火) 18:04:46.75",
    "id": "0amWYcCY0",
    "text": "打ってみたけど3000円で5回転\nこりゃ無理だわ"
+  },
+  {
+   "no": 332,
+   "name": "名無しさん＠ドル箱いっぱい",
+   "date": "2026/12/15(火) 18:36:51.45",
+   "id": "UBT0WcHH0",
+   "text": ">>303\nいや魚群100%の海モードの注目！は当確だよ"
+  },
+  {
+   "no": 333,
+   "name": "名無しさん＠ドル箱いっぱい",
+   "date": "2026/12/15(火) 18:37:53.24",
+   "id": "lZUwOVEV0",
+   "text": "パチンコ打つ金ない奴がパチンコの話をしたくて構ってもらう方法がこれだと思うと泣けてくるなw"
   }
  ]
 }

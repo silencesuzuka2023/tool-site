@@ -3,19 +3,19 @@
  "key": "1796641188",
  "bbs": "ana",
  "title": "TBS★山形純菜 Vol.25★Nスタ　木梨の会",
- "res": 80,
- "ageHours": 172.1,
- "ikioi": 11,
+ "res": 81,
+ "ageHours": 190.6,
+ "ikioi": 10,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1796641188/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 3,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 27,
- "fetchedAt": "2026-12-14T15:10:14.249Z",
+ "fetchedAt": "2026-12-15T09:40:12.894Z",
  "posts": [
   {
    "no": 1,
@@ -576,6 +576,13 @@
    "date": "2026/12/14(月) 23:50:58.36",
    "id": "ceASuOnv",
    "text": "Nスタ 2026/12/14\nhttps://i.imgur.com/v5die7K.jpeg\nhttps://i.imgur.com/N8ZuY5Y.jpeg\nhttps://i.imgur.com/DVjjZPx.jpeg\nhttps://i.imgur.com/tMNfQoo.jpeg"
+  },
+  {
+   "no": 81,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/15(火) 18:35:15.52",
+   "id": "enALY5Eo",
+   "text": "天気予報に友達来てたぞ"
   }
  ]
 }
