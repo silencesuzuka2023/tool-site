@@ -3,12 +3,23 @@
  "key": "1748738456",
  "bbs": "voiceactor",
  "title": "ファイルーズあい part23",
- "res": 958,
+ "res": 962,
+ "ageHours": 13509.9,
+ "ikioi": 2,
  "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1748738456/",
  "cat": "seiyu",
  "board": "声優個人",
+ "growth": 7,
+ "trend": null,
+ "periodic": true,
+ "must": null,
+ "score": 0,
  "images": 10,
- "fetchedAt": "2026-12-15T14:49:35.059Z",
+ "reactions": 20,
+ "eroHot": [
+  612
+ ],
+ "fetchedAt": "2026-12-15T22:37:52.367Z",
  "posts": [
   {
    "no": 1,
@@ -6715,6 +6726,27 @@
    "date": "2026/12/14(月) 08:52:36.05",
    "id": "Kwm83mo40",
    "text": "リィズ・スマート"
+  },
+  {
+   "no": 960,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2026/12/16(水) 07:27:12.03",
+   "id": "zvTmPz9k0",
+   "text": "鮎川ハーナー"
+  },
+  {
+   "no": 961,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2026/12/16(水) 07:27:20.55",
+   "id": "zvTmPz9k0",
+   "text": "桜木カーナー"
+  },
+  {
+   "no": 962,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2026/12/16(水) 07:27:28.39",
+   "id": "zvTmPz9k0",
+   "text": "比嘉かーなー"
   }
  ]
 }

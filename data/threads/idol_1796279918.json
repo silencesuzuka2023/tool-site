@@ -4,7 +4,7 @@
  "bbs": "idol",
  "title": "菊地姫奈 ★47",
  "res": 28,
- "ageHours": 303.5,
+ "ageHours": 304,
  "ikioi": 2,
  "url": "https://fate.5ch.io/test/read.cgi/idol/1796279918/",
  "cat": "idol",
@@ -17,9 +17,15 @@
  "images": 14,
  "reactions": 4,
  "eroHot": [
-  15
+  15,
+  21,
+  24,
+  25
  ],
- "fetchedAt": "2026-12-15T22:12:18.577Z",
+ "ero": true,
+ "eroByContent": true,
+ "eroOK": true,
+ "fetchedAt": "2026-12-15T22:37:22.131Z",
  "posts": [
   {
    "no": 1,
