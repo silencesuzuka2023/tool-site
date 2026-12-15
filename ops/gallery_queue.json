@@ -2862,20 +2862,20 @@
    "name": "麻倉もも",
    "images": 52,
    "last": "2026/12/14",
-   "status": "wip",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1790945009/",
    "title": "麻倉もも　Part26",
-   "by": "19:35回"
+   "slug": "20261215-asakura-momo"
   },
   {
    "id": "ana_1792815039",
    "name": "坂口愛美",
    "images": 126,
    "last": "2026/12/11",
-   "status": "wip",
+   "status": "done",
    "cat": "ana",
-   "by": "19:35回"
+   "slug": "20261215-sakaguchi-manami"
   },
   {
    "id": "voiceactor_1790752324",
@@ -3000,9 +3000,9 @@
    "name": "堤礼実",
    "images": 128,
    "last": "2026/12/11",
-   "status": "wip",
+   "status": "done",
    "cat": "ana",
-   "by": "19:35回"
+   "slug": "20261215-tsutsumi-reimi"
   },
   {
    "id": "voiceactor_1775733986",
@@ -3081,11 +3081,11 @@
    "name": "鬼頭明里",
    "images": 16,
    "last": "2026/12/12",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1781391187/",
    "title": "鬼頭明里 Part33",
-   "by": "19:35回"
+   "reason": "画像8枚（10枚未満）"
   },
   {
    "id": "ana_1715158826",
@@ -3100,11 +3100,11 @@
    "name": "花澤香菜",
    "images": 10,
    "last": "2026/12/13",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1791544904/",
    "title": "花澤香菜 Part156",
-   "by": "19:35回"
+   "reason": "画像5枚（10枚未満）"
   },
   {
    "id": "ana_1773583140",
