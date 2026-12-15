@@ -3,8 +3,8 @@
  "key": "1779072996",
  "bbs": "athletics",
  "title": "ミズノ ランニングシューズ Part.14",
- "res": 789,
- "ageHours": 5048.3,
+ "res": 791,
+ "ageHours": 5067.7,
  "ikioi": 4,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1779072996/",
  "cat": "athlete",
@@ -12,9 +12,10 @@
  "growth": 4,
  "trend": null,
  "periodic": false,
+ "must": null,
  "score": 0,
  "images": 19,
- "fetchedAt": "2026-12-14T11:17:06.324Z",
+ "fetchedAt": "2026-12-15T06:40:54.016Z",
  "posts": [
   {
    "no": 1,
@@ -5538,6 +5539,20 @@
    "date": "2026/12/14(月) 20:12:40.21",
    "id": "yFmDARjY",
    "text": "ドラマスレになっとる笑"
+  },
+  {
+   "no": 790,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/15(火) 10:41:08.67",
+   "id": "F4umcYTV",
+   "text": ">>785\nサブ3.5ならハイパーワープでもよさそうなもんなのにな\nホカかなんかだったな　ホカかよｗ"
+  },
+  {
+   "no": 791,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/15(火) 15:36:34.49",
+   "id": "AolCKTin",
+   "text": "96買えない貧民は客に非ず"
   }
  ]
 }
