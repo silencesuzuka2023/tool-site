@@ -3,20 +3,20 @@
  "key": "1797329984",
  "bbs": "gamesm",
  "title": "【シノネク】シノビNEXUS –閃乱カグラ– Part26",
- "res": 126,
+ "res": 127,
  "ageHours": 4.3,
- "ikioi": 708,
+ "ikioi": 703,
  "url": "https://krsw.5ch.io/test/read.cgi/gamesm/1797329984/",
  "cat": "game",
  "board": "スマホゲーム",
- "growth": 13,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
  "fanservice": true,
  "score": 6,
  "images": 12,
- "fetchedAt": "2026-12-15T14:37:26.347Z",
+ "fetchedAt": "2026-12-15T14:41:06.524Z",
  "posts": [
   {
    "no": 1,
@@ -899,6 +899,13 @@
    "date": "2026/12/15(火) 23:34:50.08",
    "id": "wDhcCyzn0",
    "text": "だから弱点を突けるキャラをピックアップしてるガチャを引くことになるじゃん？"
+  },
+  {
+   "no": 127,
+   "name": "名無しですよ、名無し！",
+   "date": "2026/12/15(火) 23:37:40.99",
+   "id": "AZPS2gP60",
+   "text": "叡智なクリスマスか正月ガチャまで我慢する気でいたけどチャイナって31日までやるんだね"
   }
  ]
 }

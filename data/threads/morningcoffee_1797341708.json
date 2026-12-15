@@ -3,19 +3,19 @@
  "key": "1797341708",
  "bbs": "morningcoffee",
  "title": "今だから笑える「コロナ禍」の思い出",
- "res": 92,
- "ageHours": 1,
- "ikioi": 2173,
+ "res": 94,
+ "ageHours": 1.1,
+ "ikioi": 2096,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1797341708/",
  "cat": "idol",
  "board": "モ娘（狼）",
- "growth": 32,
+ "growth": 8,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 4,
  "images": 1,
- "fetchedAt": "2026-12-15T14:38:22.885Z",
+ "fetchedAt": "2026-12-15T14:42:03.299Z",
  "posts": [
   {
    "no": 1,
@@ -674,6 +674,13 @@
    "date": "2026/12/15(火) 23:38:17.21",
    "id": "",
    "text": "おうちでBuono!でワイ氏数年ぶりの「桃子！桃子！僕のぴーちっち！」炸裂す"
+  },
+  {
+   "no": 95,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/15(火) 23:40:18.89",
+   "id": "",
+   "text": "志村けん死亡説"
   }
  ]
 }
