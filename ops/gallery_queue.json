@@ -2079,19 +2079,20 @@
    "name": "雨宮留菜",
    "images": 146,
    "last": "2026/12/15",
-   "status": "todo",
+   "status": "skip",
    "slug": null,
    "cat": "idol",
    "kyokyo": true,
-   "note": "グラドル（【巨胸】）。18歳以上を確認してから"
+   "note": "グラドル（【巨胸】）。18歳以上を確認してから",
+   "reason": "荒らしの無関係な画像（成人向け作品のパッケージ・拷問ものの写真・ミイラ等）が画像の大半"
   },
   {
    "id": "idol_1720965890",
    "name": "西田麻衣",
    "images": 140,
    "last": "2026/12/15",
-   "status": "todo",
-   "slug": null,
+   "status": "done",
+   "slug": "20261215-nishida-mai",
    "cat": "idol",
    "kyokyo": true,
    "note": "グラドル（【巨胸】）。18歳以上を確認してから"
@@ -2101,8 +2102,8 @@
    "name": "加藤玲菜",
    "images": 138,
    "last": "2026/12/15",
-   "status": "todo",
-   "slug": null,
+   "status": "done",
+   "slug": "20261215-kato-rena",
    "cat": "idol",
    "kyokyo": true,
    "note": "グラドル（【巨胸】）。18歳以上を確認してから"
@@ -2112,8 +2113,8 @@
    "name": "藤原ナミ",
    "images": 128,
    "last": "2026/12/15",
-   "status": "todo",
-   "slug": null,
+   "status": "done",
+   "slug": "20261215-fujiwara-nami",
    "cat": "idol",
    "kyokyo": true,
    "note": "グラドル（【巨胸】）。18歳以上を確認してから"
@@ -2123,30 +2124,32 @@
    "name": "紗綾",
    "images": 126,
    "last": "2026/12/15",
-   "status": "todo",
+   "status": "skip",
    "slug": null,
    "cat": "idol",
    "kyokyo": true,
-   "note": "グラドル（【巨胸】）。18歳以上を確認してから"
+   "note": "グラドル（【巨胸】）。18歳以上を確認してから",
+   "reason": "ジュニアアイドル時代からの活動で、貼られた過去画像の多くが18歳以上の撮影か確かめられない"
   },
   {
    "id": "idol_1711512691",
    "name": "北向珠夕",
    "images": 124,
    "last": "2026/12/15",
-   "status": "todo",
+   "status": "skip",
    "slug": null,
    "cat": "idol",
    "kyokyo": true,
-   "note": "グラドル（【巨胸】）。18歳以上を確認してから"
+   "note": "グラドル（【巨胸】）。18歳以上を確認してから",
+   "reason": "荒らしの無関係なレス・画像が大半で、残りは本人への性的な書き込み（前張り等）が中心。中学時代の写真も貼られている"
   },
   {
    "id": "idol_1788258636",
    "name": "星名美津紀",
    "images": 122,
    "last": "2026/12/15",
-   "status": "todo",
-   "slug": null,
+   "status": "done",
+   "slug": "20261215-hoshina-mizuki",
    "cat": "idol",
    "kyokyo": true,
    "note": "グラドル（【巨胸】）。18歳以上を確認してから"
@@ -3402,8 +3405,9 @@
    "name": "柏原怜奈",
    "images": 136,
    "last": "2026/12/11",
-   "status": "todo",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-kashihara-reina"
   },
   {
    "id": "voiceactor_1702583316",
