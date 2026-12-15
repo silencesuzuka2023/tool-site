@@ -4452,10 +4452,11 @@
    "name": "安済知佳",
    "images": 34,
    "last": "2026/11/05",
-   "status": "wip",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1705204595/",
-   "title": "安済知佳 16"
+   "title": "安済知佳 16",
+   "slug": "20261215-anzai-chika"
   },
   {
    "id": "ana_1760879575",
@@ -4548,8 +4549,9 @@
    "name": "福田典子",
    "images": 46,
    "last": "2026/12/01",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-fukuda-noriko"
   },
   {
    "id": "voiceactor_1701085675",
@@ -4594,8 +4596,9 @@
    "name": "曽根純恵",
    "images": 44,
    "last": "2026/11/30",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "確認できた画像7枚（picvr の画像が消えていた）、ほかは荒らしの意味のない連投＝10枚未満の線"
   },
   {
    "id": "voiceactor_1778772815",
@@ -4684,8 +4687,9 @@
    "name": "宇内梨沙",
    "images": 68,
    "last": "2026/11/28",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-unai-risa"
   },
   {
    "id": "voiceactor_1701643518",
