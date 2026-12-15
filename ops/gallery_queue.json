@@ -3426,11 +3426,11 @@
    "name": "種崎敦美",
    "images": 62,
    "last": "2026/12/10",
-   "status": "wip",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1722010094/",
    "title": "種崎敦美 22粒目",
-   "note": "22:00 定期の回"
+   "slug": "20261215-tanezaki-atsumi"
   },
   {
    "id": "ana_1710367427",
@@ -3563,11 +3563,11 @@
    "name": "桑原由気",
    "images": 40,
    "last": "2026/12/09",
-   "status": "wip",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1705672511/",
    "title": "桑原由気　Part15",
-   "note": "22:00 定期の回"
+   "slug": "20261215-kuwahara-yuki"
   },
   {
    "id": "ana_1791754114",
