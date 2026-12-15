@@ -2657,8 +2657,9 @@
    "name": "玉巻映美",
    "images": 26,
    "last": "2026/12/11",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "取れた画像7枚＝10枚未満の線"
   },
   {
    "id": "voiceactor_1794746319",
@@ -2885,82 +2886,91 @@
    "name": "夏吉ゆうこ",
    "images": 36,
    "last": "2026/12/13",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1790752324/",
-   "title": "夏吉ゆうこ Part8（本スレ）"
+   "title": "夏吉ゆうこ Part8（本スレ）",
+   "reason": "画像レス2件で、本人の体への性的な反応が中心＝10枚未満・性的な書き込みの線"
   },
   {
    "id": "ana_1733587330",
    "name": "林田理沙",
    "images": 264,
    "last": "2026/12/13",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "新しい方の画像の大半が荒らしの貼った画像（別人の晒し・性的な文字画像・陰毛の画像・ネカフェでの隠し撮りとみられる写真）で、本人の画像10枚未満。書き込みも本人への性的な定型文の連投が中心"
   },
   {
    "id": "voiceactor_1700763753",
    "name": "大西亜玖璃",
    "images": 66,
    "last": "2026/12/13",
-   "status": "wip",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1700763753/",
-   "title": "大西亜玖璃 part120"
+   "title": "大西亜玖璃 part120",
+   "slug": "20261215-onishi-aguri"
   },
   {
    "id": "ana_1710362762",
    "name": "弘中綾香",
    "images": 20,
    "last": "2026/12/13",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "画像レス5件（グロ画像を含む）、残りは本人への性的な荒らし＝10枚未満の線"
   },
   {
    "id": "voiceactor_1701657491",
    "name": "大坪由佳",
    "images": 20,
    "last": "2026/12/13",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1701657491/",
-   "title": "大坪由佳 その111"
+   "title": "大坪由佳 その111",
+   "reason": "画像約10枚にグロ画像を含み、書き込みの大半が本人への性的なもの＝性的な書き込み・10枚未満の線"
   },
   {
    "id": "ana_1710274653",
    "name": "高島彩",
    "images": 1068,
    "last": "2026/12/13",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "貼られた画像61枚のうち57枚が消えていて取れた画像4枚＝10枚未満の線"
   },
   {
    "id": "voiceactor_1754991065",
    "name": "遠野ひかる",
    "images": 120,
    "last": "2026/12/12",
-   "status": "wip",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1754991065/",
-   "title": "遠野ひかる 6とのぴー"
+   "title": "遠野ひかる 6とのぴー",
+   "slug": "20261215-tono-hikaru"
   },
   {
    "id": "ana_1710490525",
    "name": "笹崎里菜",
    "images": 118,
    "last": "2026/12/10",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-sasazaki-rina"
   },
   {
    "id": "voiceactor_1700622373",
    "name": "水野朔",
    "images": 16,
    "last": "2026/12/12",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1700622373/",
-   "title": "水野朔 part9"
+   "title": "水野朔 part9",
+   "reason": "画像レス5件＝10枚未満の線"
   },
   {
    "id": "ana_1795676883",
