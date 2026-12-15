@@ -2557,29 +2557,29 @@
    "name": "皆川玲奈",
    "images": 10,
    "last": "2026/12/11",
-   "status": "wip",
+   "status": "skip",
    "cat": "ana",
-   "wip": "2026-12-15 19:35 JST"
+   "reason": "取れた画像5枚（10枚未満の線）"
   },
   {
    "id": "voiceactor_1785050441",
    "name": "小岩井ことり",
    "images": 16,
    "last": "2026/12/13",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1785050441/",
    "title": "小岩井ことり part16",
-   "wip": "2026-12-15 19:35 JST"
+   "reason": "画像10枚のうち1枚は本人の体への書き込み付きの画像レス、残り9枚（10枚未満の線）。反応も本人への性的な書き込みが中心"
   },
   {
    "id": "ana_1759325274",
    "name": "河西美帆",
    "images": 44,
    "last": "2026/12/11",
-   "status": "wip",
+   "status": "done",
    "cat": "ana",
-   "wip": "2026-12-15 19:35 JST"
+   "slug": "20261215-mbs-kasai-miho"
   },
   {
    "id": "voiceactor_1776974762",
@@ -2606,20 +2606,20 @@
    "name": "河瀬茉希",
    "images": 852,
    "last": "2026/12/13",
-   "status": "wip",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1766196023/",
    "title": "河瀬茉希 Part6",
-   "wip": "2026-12-15 19:35 JST"
+   "slug": "20261215-kawase-maki"
   },
   {
    "id": "ana_1748848372",
    "name": "五十嵐にいか",
    "images": 2294,
    "last": "2026/12/11",
-   "status": "wip",
+   "status": "done",
    "cat": "ana",
-   "wip": "2026-12-15 19:35 JST"
+   "slug": "20261215-igarashi-niika"
   },
   {
    "id": "voiceactor_1704982913",
