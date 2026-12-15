@@ -4,7 +4,7 @@
  "bbs": "news4vip",
  "title": "VIPでアズールレーン",
  "res": 744,
- "ageHours": 172.7,
+ "ageHours": 172.8,
  "ikioi": 103,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1796748621/",
  "cat": "other",
@@ -18,7 +18,18 @@
  "score": 3,
  "images": 181,
  "reactions": 35,
- "fetchedAt": "2026-12-15T21:36:01.301Z",
+ "eroHot": [
+  294,
+  335,
+  338,
+  340,
+  342,
+  378
+ ],
+ "ero": true,
+ "eroByContent": true,
+ "eroOK": true,
+ "fetchedAt": "2026-12-15T21:39:54.550Z",
  "posts": [
   {
    "no": 1,
