@@ -2519,5 +2519,14 @@
     "k": "staple"
    }
   ]
- }
+ },
+ "approvedImages": [
+  "https://i.imgur.com/EKOcTDy.png",
+  "https://i.imgur.com/AtNzUom.png",
+  "https://i.imgur.com/7eaeAFe.jpeg",
+  "https://i.imgur.com/oxxaJ8j.jpeg",
+  "https://i.imgur.com/sKzTUzv.jpeg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://i.imgur.com/oxxaJ8j.jpeg"
 }
