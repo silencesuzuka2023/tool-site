@@ -446,14 +446,6 @@
    "style": "red"
   },
   {
-   "no": 871,
-   "name": "名無しさん＠お腹いっぱい。",
-   "date": "2026/10/21(水) 06:55:05.75",
-   "id": "VNjzGtDE",
-   "text": ">>868\nアニメ化濃厚だね\n甘神三姉妹の亜種か\nしおんぬのボクっ娘は強い\nhttps://i.imgur.com/Hcp800X.png",
-   "style": "blue"
-  },
-  {
    "no": 872,
    "name": "名無しさん＠お腹いっぱい。",
    "date": "2026/10/21(水) 14:23:16.86",
@@ -468,5 +460,32 @@
    "text": ">>871\n朝姫ちゃん再び！か",
    "style": "red"
   }
- ]
+ ],
+ "approvedImages": [
+  "https://i.imgur.com/I9Comun.jpeg",
+  "https://i.imgur.com/EJMYLY9.jpeg",
+  "https://pbs.twimg.com/media/Gvi4_nlakAAUYW_.jpg",
+  "https://i.imgur.com/wkADfWr.jpeg",
+  "https://i.imgur.com/9lcdReu.jpeg",
+  "https://i.imgur.com/6Gw7VJA.jpeg",
+  "https://i.imgur.com/TmcCMoB.png",
+  "https://i.imgur.com/WYbiJKH.jpg",
+  "https://i.imgur.com/Y1qKbCs.png",
+  "https://i.imgur.com/JgRp2CS.png",
+  "https://i.imgur.com/C1DuQEJ.jpeg",
+  "https://i.imgur.com/SjxAo1t.jpg",
+  "https://i.imgur.com/PYhkWSf.jpg",
+  "https://i.imgur.com/t5siKHW.jpg",
+  "https://i.imgur.com/G5KaQvq.png",
+  "https://i.imgur.com/w9Z7w2q.jpeg",
+  "https://i.imgur.com/DXyRWFT.jpg",
+  "https://i.imgur.com/cNfW5pY.gif",
+  "https://i.imgur.com/oYuKm0K.jpeg",
+  "https://i.imgur.com/npeEQck.jpeg",
+  "https://i.imgur.com/ytyQEbU.jpeg",
+  "https://i.imgur.com/egYHfbR.jpg",
+  "https://i.imgur.com/i9s3xTx.jpg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://i.imgur.com/9lcdReu.jpeg"
 }
