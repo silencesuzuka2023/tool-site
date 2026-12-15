@@ -3,19 +3,19 @@
  "key": "1796953034",
  "bbs": "comic",
  "title": "【灘神影流】TOUGH 第二章 【猿渡哲也】441 Round",
- "res": 593,
- "ageHours": 95,
- "ikioi": 150,
+ "res": 594,
+ "ageHours": 95.5,
+ "ikioi": 149,
  "url": "https://fate.5ch.io/test/read.cgi/comic/1796953034/",
  "cat": "anime",
  "board": "漫画",
- "growth": 0,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 30,
- "fetchedAt": "2026-12-15T00:39:42.144Z",
+ "fetchedAt": "2026-12-15T01:09:06.624Z",
  "posts": [
   {
    "no": 1,
@@ -4167,6 +4167,13 @@
    "date": "2026/12/15(火) 09:29:57.18",
    "id": "kfvz2v0Y0",
    "text": "ポエムは湾岸かボトムズ次回予告に限りますね"
+  },
+  {
+   "no": 594,
+   "name": "名無しんぼ＠お腹いっぱい",
+   "date": "2026/12/15(火) 09:42:59.83",
+   "id": "iXKtRh760",
+   "text": "うん、会ってみたら思ってた通り、すっごいマネモブ。 四十歳なのに、ずっと語録で話してるの"
   }
  ]
 }
