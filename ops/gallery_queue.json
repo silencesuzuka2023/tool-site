@@ -3876,18 +3876,20 @@
    "name": "相内優香",
    "images": 56,
    "last": "2026/12/13",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "荒らしの無関係な画像（グロ・成人向け作品のパッケージ）が大半で本人の画像10枚未満"
   },
   {
    "id": "voiceactor_1700736743",
    "name": "小原莉子",
    "images": 53,
    "last": "2026/12/03",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1700736743/",
-   "title": "小原莉子 を語るスレ21"
+   "title": "小原莉子 を語るスレ21",
+   "reason": "画像の大半が無関係な荒らし画像・サムネで本人の画像10枚未満"
   },
   {
    "id": "ana_1760402236",
@@ -3913,8 +3915,9 @@
    "name": "岸本理沙",
    "images": 58,
    "last": "2026/12/06",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "取れた画像9枚（うち2枚は荒らしの無関係な画像）"
   },
   {
    "id": "voiceactor_1702472204",
@@ -3931,26 +3934,29 @@
    "name": "眞家泉",
    "images": 864,
    "last": "2026/12/06",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-maie-izumi"
   },
   {
    "id": "voiceactor_1703222158",
    "name": "古賀葵",
    "images": 46,
    "last": "2026/12/03",
-   "status": "wip",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1703222158/",
-   "title": "古賀葵 Part8"
+   "title": "古賀葵 Part8",
+   "slug": "20261215-koga-aoi"
   },
   {
    "id": "ana_1710745847",
    "name": "田崎さくら",
    "images": 584,
    "last": "2026/12/06",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-tasaki-sakura"
   },
   {
    "id": "voiceactor_1748738456",
@@ -3967,8 +3973,9 @@
    "name": "竹内由恵",
    "images": 230,
    "last": "2026/12/06",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-takeuchi-yoshie"
   },
   {
    "id": "voiceactor_1701086284",
@@ -3985,8 +3992,9 @@
    "name": "菊池柚花",
    "images": 558,
    "last": "2026/12/05",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "画像が livetest.net のキャプチャで全部消えていた"
   },
   {
    "id": "voiceactor_1705327768",
