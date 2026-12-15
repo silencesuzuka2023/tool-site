@@ -3,20 +3,20 @@
  "key": "1794354684",
  "bbs": "livemarket2",
  "title": "ラジオNIKKEI 635",
- "res": 673,
- "ageHours": 818.3,
+ "res": 674,
+ "ageHours": 818.7,
  "ikioi": 20,
  "url": "https://hayabusa9.5ch.io/test/read.cgi/livemarket2/1794354684/",
  "cat": "invest",
  "board": "市況2",
- "growth": 0,
+ "growth": 2,
  "trend": null,
  "periodic": true,
  "must": null,
  "fanservice": true,
  "score": 3,
  "images": 0,
- "fetchedAt": "2026-12-15T02:11:05.629Z",
+ "fetchedAt": "2026-12-15T02:37:37.505Z",
  "posts": [
   {
    "no": 1,
@@ -4728,6 +4728,20 @@
    "date": "2026/12/15(火) 10:12:08.03",
    "id": "GxQrc6A4a",
    "text": "火曜日のボヤッキー担当"
+  },
+  {
+   "no": 674,
+   "name": "Trader＠Live!",
+   "date": "2026/12/15(火) 11:18:05.88",
+   "id": "tlpSclEx0",
+   "text": "とっととオッチネよバカまいどクソ紙ＯＦＦ"
+  },
+  {
+   "no": 675,
+   "name": "Trader＠Live!",
+   "date": "2026/12/15(火) 11:36:00.83",
+   "id": "y9U2t1gt0",
+   "text": "フツーの放送局ではありえない声音"
   }
  ]
 }

@@ -3,19 +3,19 @@
  "key": "1796816829",
  "bbs": "slot",
  "title": "【飯】ガリぞう103  【種】",
- "res": 163,
- "ageHours": 134.3,
+ "res": 164,
+ "ageHours": 134.8,
  "ikioi": 29,
  "url": "https://medaka.5ch.io/test/read.cgi/slot/1796816829/",
  "cat": "slot",
  "board": "スロット",
- "growth": 0,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 23,
- "fetchedAt": "2026-12-15T02:09:37.636Z",
+ "fetchedAt": "2026-12-15T02:36:23.391Z",
  "posts": [
   {
    "no": 1,
@@ -1157,6 +1157,13 @@
    "date": "2026/12/15(火) 10:04:37.25",
    "id": "P/4inxWN0",
    "text": "言い訳してて草"
+  },
+  {
+   "no": 164,
+   "name": "(　´∀｀)ノ７７７７さん",
+   "date": "2026/12/15(火) 11:31:09.18",
+   "id": "e9rJ57rK0",
+   "text": "崖ぞうさんの生配信始まってたんだな\n店はまた突然来た設定なのかな"
   }
  ]
 }

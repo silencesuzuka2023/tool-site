@@ -3,19 +3,19 @@
  "key": "1796953034",
  "bbs": "comic",
  "title": "【灘神影流】TOUGH 第二章 【猿渡哲也】441 Round",
- "res": 598,
- "ageHours": 96.5,
- "ikioi": 149,
+ "res": 599,
+ "ageHours": 97,
+ "ikioi": 148,
  "url": "https://fate.5ch.io/test/read.cgi/comic/1796953034/",
  "cat": "anime",
  "board": "漫画",
- "growth": 0,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 30,
- "fetchedAt": "2026-12-15T02:09:07.548Z",
+ "fetchedAt": "2026-12-15T02:35:53.657Z",
  "posts": [
   {
    "no": 1,
@@ -4202,6 +4202,13 @@
    "date": "2026/12/15(火) 10:20:22.18",
    "id": "BtkkAraQ0",
    "text": "エヴァQは猿漫画でいうジグみたいなものと言われとるんや"
+  },
+  {
+   "no": 599,
+   "name": "名無しんぼ＠お腹いっぱい",
+   "date": "2026/12/15(火) 11:24:06.62",
+   "id": "Ewt6D+G30",
+   "text": ">>588\nおそらく猿神影流だ"
   }
  ]
 }

@@ -3,8 +3,8 @@
  "key": "1796272536",
  "bbs": "slot",
  "title": "ウチさぁ、スロットあんだけど…打ってかない？481",
- "res": 659,
- "ageHours": 285.5,
+ "res": 660,
+ "ageHours": 286,
  "ikioi": 55,
  "url": "https://medaka.5ch.io/test/read.cgi/slot/1796272536/",
  "cat": "slot",
@@ -15,7 +15,7 @@
  "must": null,
  "score": 0,
  "images": 22,
- "fetchedAt": "2026-12-15T02:09:29.949Z",
+ "fetchedAt": "2026-12-15T02:36:16.015Z",
  "posts": [
   {
    "no": 1,
@@ -4629,6 +4629,13 @@
    "date": "2026/12/15(火) 11:04:18.91",
    "id": "EfgUmsZA0",
    "text": "クソガキ確定！"
+  },
+  {
+   "no": 660,
+   "name": "(　´∀｀)ノ７７７７さん",
+   "date": "2026/12/15(火) 11:25:08.62",
+   "id": "VETbB+Bq0",
+   "text": "おう、帰れ！"
   }
  ]
 }
