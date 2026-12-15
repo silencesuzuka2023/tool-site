@@ -4721,88 +4721,98 @@
    "name": "古谷静佳",
    "images": 78,
    "last": "2026/08/02",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1703726577/",
-   "title": "古谷静佳　なの1"
+   "title": "古谷静佳　なの1",
+   "reason": "画像10枚未満（性的な書き込み付きの画像レスを除くと7枚）＝10枚未満の線"
   },
   {
    "id": "ana_1750322078",
    "name": "浅倉美恩",
    "images": 640,
    "last": "2026/11/27",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-asakura-mion"
   },
   {
    "id": "voiceactor_1749902753",
    "name": "春名風花",
    "images": 265,
    "last": "2026/07/29",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1749902753/",
-   "title": "春名風花 5"
+   "title": "春名風花 5",
+   "reason": "貼られた画像はアニメ・漫画・ゲームのスクショばかりで本人の画像がない＝10枚未満の線"
   },
   {
    "id": "ana_1710652473",
    "name": "宮澤智",
    "images": 60,
    "last": "2026/11/27",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-miyazawa-tomo"
   },
   {
    "id": "ana_1717097497",
    "name": "三上萌々",
    "images": 22,
    "last": "2026/11/27",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "画像（picvr）がすべて消えていた＝10枚未満の線"
   },
   {
    "id": "voiceactor_1702183659",
    "name": "高槻かなこ",
    "images": 16,
    "last": "2026/02/24",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1702183659/",
-   "title": "高槻かなこ #48"
+   "title": "高槻かなこ #48",
+   "reason": "画像レスなし＝10枚未満の線"
   },
   {
    "id": "ana_1710465042",
    "name": "徳島えりか",
    "images": 698,
    "last": "2026/11/25",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-tokushima-erika"
   },
   {
    "id": "ana_1711711481",
    "name": "高橋彩",
    "images": 10,
    "last": "2026/11/24",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "確認できた画像2枚（picvr は消えていた）＝10枚未満の線"
   },
   {
    "id": "voiceactor_1739506084",
    "name": "Liyuu",
    "images": 18,
    "last": "2026/01/01",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1739506084/",
-   "title": "【ラブライブ！スーパースター&#8252;&#65038;・唐可可】Liyuu Part2【盧溝橋事件】"
+   "title": "【ラブライブ！スーパースター&#8252;&#65038;・唐可可】Liyuu Part2【盧溝橋事件】",
+   "reason": "画像レス1件（picvr、消えている）・題名からして民族の荒らしスレ＝10枚未満・差別の線"
   },
   {
    "id": "ana_1749883807",
    "name": "杉崎美香",
    "images": 528,
    "last": "2026/12/13",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "新しい方に画像レスなし＝10枚未満の線"
   },
   {
    "id": "ana_1710251077",
