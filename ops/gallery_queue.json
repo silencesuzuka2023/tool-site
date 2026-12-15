@@ -3966,10 +3966,11 @@
    "name": "指出毬亜",
    "images": 36,
    "last": "2026/12/05",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1701004128/",
-   "title": "指出毬亜 part11"
+   "title": "指出毬亜 part11",
+   "reason": "画像レス14件のうち本人の画像は9枚以下（ほかは無関係なサイトの画像）。書き込みは私生活の叩き・差別語が中心＝10枚未満の線（23:48の回）"
   },
   {
    "id": "ana_1710546702",
@@ -3985,7 +3986,7 @@
    "name": "金元寿子",
    "images": 12,
    "last": "2026/12/04",
-   "status": "todo",
+   "status": "wip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1702407262/",
    "title": "金元寿子 part18"
@@ -4024,7 +4025,7 @@
    "name": "和氣あず未",
    "images": 12,
    "last": "2026/12/03",
-   "status": "todo",
+   "status": "wip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1752816771/",
    "title": "和氣あず未 Part16"
@@ -4043,10 +4044,11 @@
    "name": "渕上舞",
    "images": 28,
    "last": "2026/12/03",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1702472204/",
-   "title": "渕上舞 part35"
+   "title": "渕上舞 part35",
+   "reason": "画像12枚のうち性的な一言付き（191）・下着の言及付き（549、2枚）を外すと9枚＝10枚未満の線（23:48の回）"
   },
   {
    "id": "ana_1710376033",
@@ -4082,10 +4084,11 @@
    "name": "ファイルーズあい",
    "images": 20,
    "last": "2026/12/14",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1748738456/",
-   "title": "ファイルーズあい part23"
+   "title": "ファイルーズあい part23",
+   "reason": "画像レス7件・画像10枚（他の声優の声明・キャラ画像が中心）、本人の画像は数枚＝10枚未満の線（23:48の回）"
   },
   {
    "id": "ana_1711144247",
@@ -4101,7 +4104,7 @@
    "name": "安齋由香里",
    "images": 12,
    "last": "2026/12/01",
-   "status": "todo",
+   "status": "wip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1701086284/",
    "title": "安齋由香里を語るスレ6"
@@ -4120,10 +4123,11 @@
    "name": "和泉風花",
    "images": 26,
    "last": "2026/12/01",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1705327768/",
-   "title": "和泉風花 Part1"
+   "title": "和泉風花 Part1",
+   "reason": "本人の画像4枚、残りは出演作のキャプチャ（高校生キャラへの「メスガキ」の反応・性的なシーンのgif）と客席からの撮影への性的な書き込み＝10枚未満・子どもに見えるキャラ・体を狙った写真の線（23:48の回）"
   },
   {
    "id": "ana_1713614780",
@@ -4139,10 +4143,11 @@
    "name": "内山夕実",
    "images": 23,
    "last": "2026/11/30",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1701496895/",
-   "title": "内山夕実 part6"
+   "title": "内山夕実 part6",
+   "reason": "画像6枚、書き込みの多くが本人への性的なもの（83・86・142・448）＝10枚未満・性的な書き込みの線（23:48の回）"
   },
   {
    "id": "ana_1744795618",
@@ -4158,7 +4163,7 @@
    "name": "大空直美",
    "images": 10,
    "last": "2026/12/09",
-   "status": "todo",
+   "status": "wip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1700678562/",
    "title": "大空直美 vol.7"
@@ -4177,7 +4182,7 @@
    "name": "天野聡美",
    "images": 10,
    "last": "2026/11/30",
-   "status": "todo",
+   "status": "wip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1701125711/",
    "title": "天野聡美 part52"
@@ -4525,7 +4530,7 @@
    "name": "鈴木愛奈",
    "images": 10,
    "last": "2026/10/23",
-   "status": "todo",
+   "status": "wip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1702638806/",
    "title": "鈴木愛奈 part19"
