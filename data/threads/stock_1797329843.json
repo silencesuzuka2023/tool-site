@@ -3,19 +3,19 @@
  "key": "1797329843",
  "bbs": "stock",
  "title": "【急騰】今買えばいい株27908【踏み逃げ禁止】",
- "res": 717,
- "ageHours": 9.3,
- "ikioi": 1851,
+ "res": 719,
+ "ageHours": 9.4,
+ "ikioi": 1844,
  "url": "https://egg.5ch.io/test/read.cgi/stock/1797329843/",
  "cat": "invest",
  "board": "株式",
- "growth": 9,
+ "growth": 8,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 3,
  "images": 20,
- "fetchedAt": "2026-12-15T19:37:40.768Z",
+ "fetchedAt": "2026-12-15T19:41:15.569Z",
  "posts": [
   {
    "no": 1,
@@ -5049,6 +5049,13 @@
    "date": "2026/12/16(水) 04:37:22.01",
    "id": "QWUh//x3",
    "text": "関連銘柄はよう\n\nスーパーにキノコ 生えてる“もぎ取る人”続出…これ何？\nhttps://hayabusa9.5ch.io/test/read.cgi/news/1797358103/"
+  },
+  {
+   "no": 720,
+   "name": "山師さん",
+   "date": "2026/12/16(水) 04:41:09.25",
+   "id": "Llpo1UIQ",
+   "text": ">>716\n調べたら2022年が-19.4%ですね"
   }
  ]
 }

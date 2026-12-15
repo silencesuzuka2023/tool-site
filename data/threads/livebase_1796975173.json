@@ -3,19 +3,19 @@
  "key": "1796975173",
  "bbs": "livebase",
  "title": "巨専",
- "res": 575,
- "ageHours": 107.8,
+ "res": 576,
+ "ageHours": 107.9,
  "ikioi": 128,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1796975173/",
  "cat": "baseball",
  "board": "野球",
- "growth": 2,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 9,
- "fetchedAt": "2026-12-15T19:36:51.334Z",
+ "fetchedAt": "2026-12-15T19:40:31.424Z",
  "posts": [
   {
    "no": 1,
@@ -4041,6 +4041,20 @@
    "date": "2026/12/16(水) 04:15:52.90",
    "id": "gSRw4eWN0",
    "text": "ニュース23を見逃したけどTHE TIMEで見れるやろ"
+  },
+  {
+   "no": 576,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/16(水) 04:37:25.97",
+   "id": "mR6VLsNq0",
+   "text": "織田くん来るなら大歓迎"
+  },
+  {
+   "no": 577,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/16(水) 04:40:12.61",
+   "id": "ut7c2gyf0",
+   "text": "来年は目代くん！"
   }
  ]
 }
