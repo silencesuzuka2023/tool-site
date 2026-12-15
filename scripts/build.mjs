@@ -169,7 +169,7 @@ for (const a of arts) {
     const ordered = threadOrder(visible);
     // その瞬間の公式映像（a.clips = [{after: レス番号, url: X の投稿 or YouTube, note: 一言}]）。麻雀の実況まとめなどで、山場のレスの直後に差し込む（2026-12-15 運営者の指示）
     // X の画像は自前の保存先（R2）から出す（imgUrl。保存前は元の画像）。見出しは「いつ・どの場面か」の注釈だけ（2026-12-16 運営者「この瞬間は不要」「すべての画像にいつのどのシーンか」「切り抜いて自前で保存」）
-    const clipBody = (c) => c.img && c.img.length ? `<div class="clip-imgs${c.img.length > 1 ? ' multi' : ''}">${c.img.map((u) => `<a class="img" href="${imgUrl(u)}" target="_blank" rel="noopener"><img src="${imgUrl(u)}" data-o="${esc(u)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" alt="${esc(c.note || '')}" ${IMG_ERR}></a>`).join('')}</div><p class="clip-by">${c.video ? '▶ 動画：' : '出典：'}<a href="${esc(c.url)}" target="_blank" rel="noopener">@${esc(c.by || c.url.split('/')[3])} の投稿</a></p>` : linkify(c.url);
+    const clipBody = (c) => c.img && c.img.length ? `<div class="clip-imgs${c.img.length > 1 ? ' multi' : ''}">${c.img.map((u) => `<a class="img" href="${imgUrl(u)}" target="_blank" rel="noopener"><img src="${imgUrl(u)}" data-o="${esc(u)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" alt="${esc(c.note || '')}" ${IMG_ERR}></a>`).join('')}</div><p class="clip-by">${c.video ? `▶ 動画${c.cap ? `「${esc(c.cap)}」` : ''}：` : '出典：'}<a href="${esc(c.url)}" target="_blank" rel="noopener">@${esc(c.by || c.url.split('/')[3])} の投稿${c.video ? '（Xで再生）' : ''}</a></p>` : linkify(c.url);
     const sceneOf = (no) => (a.clips || []).filter((c) => c.after === no).map((c) => `<div class="clip">${c.note ? `<p class="clip-h">${esc(c.note)}</p>` : ''}${clipBody(c)}</div>`).join('');
     // 広告の位置：3レス目の後／途中2か所（画像記事は画像約18枚ごと、通常記事は40%・70%）
     const isGal = GAL.includes(a.cat); const cut = new Set();
