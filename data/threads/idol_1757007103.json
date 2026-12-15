@@ -3,12 +3,46 @@
  "key": "1757007103",
  "bbs": "idol",
  "title": "奥村梨穂 Part.3",
- "res": 529,
+ "res": 531,
+ "ageHours": 11213.1,
+ "ikioi": 1,
  "url": "https://fate.5ch.io/test/read.cgi/idol/1757007103/",
  "cat": "idol",
  "board": "女性アイドル",
+ "growth": 4,
+ "trend": null,
+ "periodic": false,
+ "must": null,
+ "kyokyo": true,
+ "score": 3,
  "images": 87,
- "fetchedAt": "2026-12-15T01:38:32.050Z",
+ "reactions": 25,
+ "eroHot": [
+  15,
+  29,
+  93,
+  99,
+  117,
+  201,
+  235,
+  236,
+  327,
+  329,
+  347,
+  474,
+  475,
+  476,
+  478,
+  494,
+  503,
+  506,
+  507,
+  518
+ ],
+ "ero": true,
+ "eroByContent": true,
+ "eroOK": true,
+ "fetchedAt": "2026-12-15T22:39:47.971Z",
  "posts": [
   {
    "no": 1,
@@ -3712,6 +3746,20 @@
    "date": "2026/12/15(火) 06:18:52.15",
    "id": "OICxm6l0",
    "text": "https://stat.ameba.jp/user_images/20100917/12/h-belieblog/20/50/j/t02200391_0768136610752014708.jpg"
+  },
+  {
+   "no": 530,
+   "name": "ファンクラブ会員番号７７４",
+   "date": "2026/12/16(水) 00:28:36.85",
+   "id": "HCW399qp",
+   "text": ">>522,526,528\nでもオマエらどうせ課金してないんだろw"
+  },
+  {
+   "no": 531,
+   "name": "ファンクラブ会員番号７７４",
+   "date": "2026/12/16(水) 07:38:13.71",
+   "id": "DZoRNSOK",
+   "text": "実際課金されてないから戻ってきたのでは？\n利益が少ないから雑誌に出て集めようとしてるんでしょ"
   }
  ]
 }
