@@ -15,7 +15,7 @@
  "board": "ニュース",
  "ikioi": 4714,
  "res": 252,
- "publishedAt": "2026-12-14T16:00:00+09:00",
+ "publishedAt": "2026-12-16T07:00:00+09:00",
  "newsUrl": "https://news.yahoo.co.jp/articles/5f79bb0cdde984e390a76828ae449dc99c514510",
  "approvedImages": [],
  "rejectedImages": [],
@@ -1798,5 +1798,6 @@
    "「就業者負担軽減支援金」を創設",
    "参院本会議で可決、成立した"
   ]
- }
+ },
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000056-ann-000-3-view.jpg"
 }

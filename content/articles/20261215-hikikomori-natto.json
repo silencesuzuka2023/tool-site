@@ -28,7 +28,7 @@
  "board": "ニュー速VIP",
  "ikioi": 0,
  "res": 127,
- "publishedAt": "2026-12-15T12:54:00+09:00",
+ "publishedAt": "2026-12-16T07:00:00+09:00",
  "posts": [
   {
    "no": 1,
@@ -938,5 +938,6 @@
  ],
  "rejectedImages": [
   "https://i.imgur.com/ZAKoXvx.jpeg"
- ]
+ ],
+ "thumb": "https://img.topics.smt.news.goo.ne.jp/picture/otonanswer/m_otonanswer-418232.jpg"
 }
