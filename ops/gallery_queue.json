@@ -4139,8 +4139,9 @@
    "name": "森本智子",
    "images": 130,
    "last": "2026/12/12",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-morimoto-tomoko"
   },
   {
    "id": "voiceactor_1700678562",
@@ -4157,8 +4158,9 @@
    "name": "市來玲奈",
    "images": 980,
    "last": "2026/12/05",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-ichiki-rena"
   },
   {
    "id": "voiceactor_1701125711",
@@ -4175,8 +4177,9 @@
    "name": "白戸ゆめの",
    "images": 51,
    "last": "2026/12/05",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-shirato-yumeno"
   },
   {
    "id": "voiceactor_1701062048",
@@ -4193,8 +4196,9 @@
    "name": "久冨慶子",
    "images": 66,
    "last": "2026/12/08",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-kudomi-keiko"
   },
   {
    "id": "voiceactor_1702350616",

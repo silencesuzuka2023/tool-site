@@ -30,7 +30,7 @@
  "board": "芸スポ速報+",
  "ikioi": 28,
  "res": 395,
- "publishedAt": "2026-12-15T22:40:00+09:00",
+ "publishedAt": "2026-12-15T22:49:00+09:00",
  "posts": [
   {
    "no": 2,
@@ -2763,5 +2763,10 @@
    "12/1(火) 11:13\n\n日刊ゲンダイDIGITAL\n\n広島から国内FA権を行使した森下暢仁（29）のソフトバンク入"
   ]
  },
- "newsUrl": "https://topics.smt.docomo.ne.jp/article/nikkangendai/sports/nikkangendai-1268028"
+ "newsUrl": "https://topics.smt.docomo.ne.jp/article/nikkangendai/sports/nikkangendai-1268028",
+ "approvedImages": [
+  "https://i.imgur.com/VvCMNDt.jpeg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://i.imgur.com/VvCMNDt.jpeg"
 }

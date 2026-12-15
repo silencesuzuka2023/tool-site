@@ -23,7 +23,7 @@
  "board": "アナウンサー",
  "ikioi": null,
  "res": 303,
- "publishedAt": null,
+ "publishedAt": "2026-12-15T22:48:00+09:00",
  "posts": [
   {
    "no": 10,
@@ -346,5 +346,42 @@
    "id": "2wGOpSZo0",
    "text": ">>289\n国連職員はマツコが「あんた京大出てこんなことやってていいの？」って言って\n号泣させちゃったのが悪いというかきっかけ\nhttps://i.imgur.com/r4Q5iFY.jpg\nhttps://i.imgur.com/R6POAPm.mp4\nhttps://i.imgur.com/zHiGnor.jpg"
   }
- ]
+ ],
+ "approvedImages": [
+  "https://i.imgur.com/NsufUTS.jpg",
+  "https://i.imgur.com/CXcMynR.jpeg",
+  "https://i.imgur.com/V5bXk0S.jpg",
+  "https://i.imgur.com/Po60bCy.jpg",
+  "https://pbs.twimg.com/media/CwzUdDlUUAAorAc.jpg",
+  "https://hochi.news/images/2019/11/27/20191127-OHT1I50077-L.jpg",
+  "https://i.imgur.com/TltK1Xh.jpg",
+  "https://i.imgur.com/8kqxzex.jpeg",
+  "https://i.imgur.com/r4Q5iFY.jpg",
+  "https://i.imgur.com/zHiGnor.jpg"
+ ],
+ "rejectedImages": [
+  "https://imgur.com/GTqLLkZ.jpg",
+  "https://i.imgur.com/FK7OHI0.jpg",
+  "https://i.imgur.com/R6POAPm.mp4",
+  "https://n.picvr.net/2404101836007666.jpg",
+  "https://n.picvr.net/2404101836011468.jpg",
+  "https://n.picvr.net/2404111845044044.jpg",
+  "https://n.picvr.net/2404111845047760.jpg",
+  "https://n.picvr.net/2404111835566145.jpg",
+  "https://n.picvr.net/2404111836009440.jpg",
+  "https://n.picvr.net/2404111836052518.jpg",
+  "https://n.picvr.net/2502250710490606.jpg",
+  "https://n.picvr.net/2502250710494189.jpg",
+  "https://n.picvr.net/2502250710497061.jpg",
+  "https://n.picvr.net/2502250710502554.jpg",
+  "https://n.picvr.net/2502250710506139.jpg",
+  "https://n.picvr.net/2502250710509554.jpg",
+  "https://n.picvr.net/2502250710512678.jpg",
+  "https://n.picvr.net/2502250710516348.jpg",
+  "https://n.picvr.net/2502250710520455.jpg",
+  "https://n.picvr.net/2502250710523937.jpg",
+  "https://xxup.org/Su5sc.jpg",
+  "https://xxup.org/ynymE.jpg"
+ ],
+ "thumb": "https://i.imgur.com/V5bXk0S.jpg"
 }

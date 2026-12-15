@@ -23,7 +23,7 @@
  "board": "アナウンサー",
  "ikioi": null,
  "res": 467,
- "publishedAt": null,
+ "publishedAt": "2026-12-15T22:47:00+09:00",
  "posts": [
   {
    "no": 25,
@@ -325,5 +325,33 @@
    "text": ">>466\nもう絵やん",
    "style": "red"
   }
- ]
+ ],
+ "approvedImages": [
+  "https://i.imgur.com/eP6useC.jpeg",
+  "https://i.imgur.com/cMvzU6X.jpeg",
+  "https://pbs.twimg.com/media/GcYOq4KaEAE2yss.jpg",
+  "https://m.media-amazon.com/images/I/71diGJU+t6L._SL1200_.jpg",
+  "https://m.media-amazon.com/images/I/71bHa0y6fmL.jpg",
+  "https://i.imgur.com/XMq1tzw.jpeg",
+  "https://i.imgur.com/Z1HmkCy.jpeg",
+  "https://i.imgur.com/25k0rLj.jpeg",
+  "https://i.imgur.com/EaWLt24.jpeg",
+  "https://i.imgur.com/D0IKNbs.jpg",
+  "https://m.media-amazon.com/images/I/81K5KuZmtJL.jpg",
+  "https://i.imgur.com/03v4Kvc.jpeg",
+  "https://i.imgur.com/2GLKSTT.jpeg",
+  "https://i.imgur.com/biwcTQd.jpeg"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/8VhIjUR.jpeg",
+  "https://i.imgur.com/sbDfuYk.jpeg",
+  "https://n.picvr.net/2410060733550390.jpg",
+  "https://n.picvr.net/2410060733553913.jpg",
+  "https://n.picvr.net/2410060733557711.jpg",
+  "https://n.picvr.net/2410060733561306.jpg",
+  "https://n.picvr.net/2410060733565150.jpg",
+  "https://n.picvr.net/2410060733568636.jpg",
+  "https://n.picvr.net/2410060733572133.jpg"
+ ],
+ "thumb": "https://i.imgur.com/biwcTQd.jpeg"
 }
