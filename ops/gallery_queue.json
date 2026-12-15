@@ -3368,8 +3368,9 @@
    "name": "加藤綾子",
    "images": 710,
    "last": "2026/12/12",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-kato-ayako"
   },
   {
    "id": "voiceactor_1702357326",
@@ -3386,8 +3387,9 @@
    "name": "宮本真綾",
    "images": 2432,
    "last": "2026/12/11",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "確認できた画像6枚（picvr.net の画像が大半消えていた）＝画像10枚未満の線"
   },
   {
    "id": "voiceactor_1722010094",
@@ -3404,8 +3406,9 @@
    "name": "中西希",
    "images": 750,
    "last": "2026/12/08",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-nakanishi-nozomi"
   },
   {
    "id": "voiceactor_1721012083",
@@ -3422,26 +3425,29 @@
    "name": "海老原優香",
    "images": 758,
    "last": "2026/12/11",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-ebihara-yuka"
   },
   {
    "id": "voiceactor_1759824688",
    "name": "加隈亜衣",
    "images": 128,
    "last": "2026/12/12",
-   "status": "wip",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1759824688/",
-   "title": "加隈亜衣 Part32"
+   "title": "加隈亜衣 Part32",
+   "slug": "20261215-kakuma-ai"
   },
   {
    "id": "ana_1784293065",
    "name": "並木雲楓",
    "images": 602,
    "last": "2026/12/12",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-namiki-mokaa"
   },
   {
    "id": "voiceactor_1788066779",
