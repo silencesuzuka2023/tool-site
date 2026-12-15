@@ -45,7 +45,7 @@ async function get(url, utf8 = false) {
   const res = await fetch(url, { headers: { 'User-Agent': UA } });
   if (!res.ok) throw new Error(`${res.status} ${url}`);
   const buf = Buffer.from(await res.arrayBuffer());
-  return utf8 || /utf-8/i.test(res.headers.get('content-type') || '') ? buf.toString('utf8') : sjis.decode(buf);
+  return utf8 || /open2ch/.test(url) || /utf-8/i.test(res.headers.get('content-type') || '') ? buf.toString('utf8') : sjis.decode(buf);
 }
 
 const decode = (s) => s
@@ -73,7 +73,38 @@ function parseSubback(html, board) {
   return out;
 }
 
+// おーぷん2ちゃんねる（2026-12-16 運営者「どこからでも拾って。限界を勝手に作らないで」）：スレ一覧は subject.txt、本文は dt/dd
+function parseSubjectTxt(txt, board) {
+  const host = board.url.replace(/\/[^/]+\/$/, '');
+  const bbs = board.url.split('/').slice(-2)[0];
+  const out = [];
+  for (const line of txt.split('\n')) {
+    const m = line.match(/^(\d{9,10})\.dat<>(.*)\s*\((\d+)\)\s*$/);
+    if (!m || Number(m[1]) > nowSec) continue;
+    const res = Number(m[3]);
+    const days = Math.max((nowSec - Number(m[1])) / 86400, 1 / 24);
+    out.push({ id: `o2${bbs}_${m[1]}`, key: m[1], bbs: 'o2' + bbs, title: decode(m[2]), res, ageHours: Math.round((nowSec - Number(m[1])) / 360) / 10, ikioi: Math.round(res / days), url: `${host}/test/read.cgi/${bbs}/${m[1]}/`, cat: board.cat, board: board.label, src: 'open2ch' });
+  }
+  return out;
+}
+function parseOpen2ch(html) {
+  const title = decode((html.match(/<title>([\s\S]*?)<\/title>/) || [])[1] || '');
+  const posts = [];
+  const re = /<dt [^>]*res="(\d+)"[^>]*>([\s\S]*?)<\/dt>\s*<dd[^>]*>([\s\S]*?)<\/dd>/g;
+  let m;
+  while ((m = re.exec(html))) {
+    const head = m[2];
+    const name = decode((head.match(/class="name">([\s\S]*?)<\/font>/) || [])[1] || '');
+    const date = decode((head.match(/<\/a>：([^<]*)/) || [])[1] || '').trim();
+    const id = (head.match(/ID:([^<\s]+)/) || [])[1] || '';
+    const body = m[3].replace(/<style[\s\S]*?<\/style>/gi, '').replace(/<a [^>]*href="(https?:[^"]+)"[^>]*>\s*<img[^>]*>\s*<\/a>/gi, '\n$1\n').replace(/<img [^>]*src="(https?:[^"]+\.(?:jpe?g|png|gif|webp))[^"]*"[^>]*>/gi, '\n$1\n').replace(/<span class="imgnum"[\s\S]*?<\/span>/gi, '');
+    posts.push({ no: Number(m[1]), name, date, id, text: decode(body).replace(/\n{3,}/g, '\n\n') });
+  }
+  return { title, posts };
+}
+
 function parseThread(html) {
+  if (/<dt [^>]*res="\d+"/.test(html)) return parseOpen2ch(html);
   const title = decode((html.match(/<h1 id="threadtitle"[^>]*>([\s\S]*?)<\/h1>/) || [])[1] || '');
   const posts = [];
   const re = /<div id="(\d+)"[^>]*class="[^"]*\bpost\b[^"]*"[\s\S]*?<span class="postusername"[\s\S]*?<b>([\s\S]*?)<\/b>[\s\S]*?<time class="date"[^>]*>([\s\S]*?)<\/time>([\s\S]*?)<div class="post-content"[^>]*>([\s\S]*?)<\/div><\/div>/g;
@@ -127,7 +158,8 @@ const all = [];
 
 for (const b of BOARDS) {
   try {
-    for (const t of parseSubback(await get(b.url + 'subback.html'), b)) {
+    const list = /open2ch/.test(b.url) ? parseSubjectTxt(await get(b.url + 'subject.txt', true), b) : parseSubback(await get(b.url + 'subback.html'), b);
+    for (const t of list) {
       if (t.cat === 'auto') { t.autoCat = true; t.cat = classify(t.title) || 'other'; }
       newSnap[t.id] = { res: t.res, at: nowSec };
       const prev = snap[t.id];
@@ -193,7 +225,7 @@ const candidates0 = all
   .filter((t) => (FAN_RX.test(t.title) && !BODY_NG_2D.test(t.title) && t.res >= 30 && (t.growth ?? 0) >= 1) || (t.bbs === 'mj' ? (MLEAGUER.test(t.title) ? (t.res >= 30 && (t.growth ?? 0) >= 1) : (t.res >= 80 && (t.growth ?? 0) >= 10)) : true))
   // 投資・マネー（2026-12-14 運営者の指示）：投資系の板は200レス以上を目安に、短くない限りまとめる
   .filter((t) => !INVEST_B.includes(t.bbs) || t.res >= 200)
-  .filter((t) => (FAN_RX.test(t.title) && t.res >= 30 && (t.growth ?? 0) >= 1) || FAN_ONLY.includes(t.bbs) || INVEST_B.includes(t.bbs) || (t.bbs === 'mj' || ['ana', 'idol', 'nogizaka', 'keyakizaka46', 'morningcoffee', 'idolplus', 'volley', 'skate', 'athletics', 'gymnastics', 'pingpong', 'voiceactor', 'voice'].includes(t.bbs) ? (t.res >= 50 && (t.growth ?? 0) >= 3) : (t.res >= MIN_RES && t.ikioi >= MIN_IKIOI && (!t.periodic || (t.growth ?? 0) >= 150))))
+  .filter((t) => (t.src === 'open2ch' && t.res >= 10) || (FAN_RX.test(t.title) && t.res >= 30 && (t.growth ?? 0) >= 1) || FAN_ONLY.includes(t.bbs) || INVEST_B.includes(t.bbs) || (t.bbs === 'mj' || ['ana', 'idol', 'nogizaka', 'keyakizaka46', 'morningcoffee', 'idolplus', 'volley', 'skate', 'athletics', 'gymnastics', 'pingpong', 'voiceactor', 'voice'].includes(t.bbs) ? (t.res >= 50 && (t.growth ?? 0) >= 3) : (t.res >= MIN_RES && t.ikioi >= MIN_IKIOI && (!t.periodic || (t.growth ?? 0) >= 150))))
   .map((t) => { const sc = score(t); return { ...t, score: sc }; })
   .sort((a, b) => b.score - a.score || b.ikioi - a.ikioi);
 // 必ず追う人のスレは基準に関係なく先頭に（同じスレが両方にあれば must の方を残す）
