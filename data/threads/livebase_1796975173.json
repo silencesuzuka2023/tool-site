@@ -3,19 +3,19 @@
  "key": "1796975173",
  "bbs": "livebase",
  "title": "巨専",
- "res": 325,
- "ageHours": 96.4,
+ "res": 326,
+ "ageHours": 96.8,
  "ikioi": 81,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1796975173/",
  "cat": "baseball",
  "board": "野球",
- "growth": 0,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 8,
- "fetchedAt": "2026-12-15T08:11:10.318Z",
+ "fetchedAt": "2026-12-15T08:36:46.821Z",
  "posts": [
   {
    "no": 1,
@@ -2291,6 +2291,13 @@
    "date": "2026/12/15(火) 13:11:23.87",
    "id": "UdcLKARZ0",
    "text": "足元見てふっかけてきたんだろう\n口では素晴らしいチームメイトだのチームの勝利の為だの美辞麗句に徹するがいざ契約なれば貰えるだけいただくびた一文負けんぞ嫌なら他にいく俺は安売りはしないだもんな\nまあそれが外人だしゃあない"
+  },
+  {
+   "no": 326,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/15(火) 17:33:38.37",
+   "id": "dP/SGtplF",
+   "text": "横浜・織田翔希が直メジャー断念。逆転「巨人入り」の舞台裏…近日中にも進路表明へ\nhttps://topics.smt.docomo.ne.jp/amp/article/nikkangendai/sports/nikkangendai-1271752\n\nロックアウトが功を奏したな\n織田入団で城島が悔しがっている\n麟太郎逃したホークスとは違うのだよホークスとは"
   }
  ]
 }

@@ -3,19 +3,19 @@
  "key": "1796700870",
  "bbs": "pachik",
  "title": "海物語シリーズ",
- "res": 328,
- "ageHours": 172.6,
+ "res": 329,
+ "ageHours": 173,
  "ikioi": 46,
  "url": "https://medaka.5ch.io/test/read.cgi/pachik/1796700870/",
  "cat": "slot",
  "board": "パチンコ機種",
- "growth": 0,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 1,
- "fetchedAt": "2026-12-15T08:10:57.793Z",
+ "fetchedAt": "2026-12-15T08:36:34.244Z",
  "posts": [
   {
    "no": 1,
@@ -2312,6 +2312,13 @@
    "date": "2026/12/15(火) 17:04:08.83",
    "id": "VGIMBNwk0",
    "text": "アグネスプレミアで初当たり3回引いてSTノーテンスルー、STノーテンスルー、リーチ6回かかって全部泡スーパーではずれてスルー\n昔のST5回方式に戻るまでもうアグネスええわ\nロクにリーチもかからんくせにきても一生泡しか出んしゴミ"
+  },
+  {
+   "no": 329,
+   "name": "名無しさん＠ドル箱いっぱい",
+   "date": "2026/12/15(火) 17:11:55.95",
+   "id": "wTBik4g20",
+   "text": "アグプレ先バレいれたら全くチャンス目絡まなくなるな"
   }
  ]
 }

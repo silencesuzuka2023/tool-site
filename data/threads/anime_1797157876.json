@@ -3,19 +3,19 @@
  "key": "1797157876",
  "bbs": "anime",
  "title": "FX戦士くるみちゃん -21万円",
- "res": 265,
- "ageHours": 45.6,
+ "res": 266,
+ "ageHours": 46.1,
  "ikioi": 139,
  "url": "https://pug.5ch.io/test/read.cgi/anime/1797157876/",
  "cat": "anime",
  "board": "アニメ",
- "growth": 0,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 4,
- "fetchedAt": "2026-12-15T08:10:36.033Z",
+ "fetchedAt": "2026-12-15T08:36:12.416Z",
  "posts": [
   {
    "no": 1,
@@ -1871,6 +1871,13 @@
    "date": "2026/12/15(火) 16:43:41.12",
    "id": "r5IWxWUP0",
    "text": "芽吹は何度も絶望してるけど正直絶望の際に失禁して倒れるとかあっていいよな\nそういうリアクションあった方がネタとして面白そう"
+  },
+  {
+   "no": 266,
+   "name": "風の谷の名無しさん＠実況は実況板で",
+   "date": "2026/12/15(火) 17:33:49.51",
+   "id": "bDxjMqDw0",
+   "text": "もう最終回とか早すぎる"
   }
  ]
 }
