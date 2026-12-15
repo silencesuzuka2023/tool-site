@@ -3,21 +3,21 @@
  "key": "1797298862",
  "bbs": "news4vip",
  "title": "VIPでウマ娘",
- "res": 295,
- "ageHours": 6.4,
- "ikioi": 1105,
+ "res": 296,
+ "ageHours": 6.5,
+ "ikioi": 1098,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797298862/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 15,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "fanservice": true,
  "score": 6,
  "images": 21,
- "fetchedAt": "2026-12-15T08:07:02.639Z",
+ "fetchedAt": "2026-12-15T08:10:42.949Z",
  "posts": [
   {
    "no": 1,
@@ -2083,6 +2083,13 @@
    "date": "2026/12/15(火) 17:04:22.433",
    "id": "7OYammgM0",
    "text": "頑張ってブルボンさん！去年しまったモミの木があとちょっとで全部出るよ！"
+  },
+  {
+   "no": 296,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 17:08:49.277",
+   "id": "QrO9roMu0",
+   "text": "何？じゃあジョナサン・ジョースター以外いらないって言いたいわけ？"
   }
  ]
 }
