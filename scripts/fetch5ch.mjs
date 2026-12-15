@@ -156,9 +156,12 @@ const isBodyPic = (t) => BODY_TOPIC.test(t.title) && !BODY_NG.test(t.title) && (
 // 元スレの題名は「【画像】＋女性・体の言葉」がほとんどで、>>1 は画像と一言だけ。カテゴリはアイドル・女優・モデル 40%、美女 10%、声優・フェチ・スポーツ・コスプレ・2次元 各3〜5%）
 const WOMAN = /女の子|女さん|女子|女性|美女|美人|お姉さん|ギャル|人妻|奥さん|彼女|嫁|ママ|OL|女医|看護師|グラドル|グラビア|アイドル|女優|モデル|レイヤー|コスプレ|女子アナ|Vtuber|VTuber|配信者|インフルエンサー|看板娘|チア|レースクイーン|ラウンドガール|キャラ|ヒロイン|水着|ビキニ/;
 const ERO_STRONG = /おっぱい|巨乳|爆乳|乳袋|乳|お胸|谷間|エロ|エ□|エッチ|えっち|えち|ドスケベ|スケベ|シコ|ケツ|お尻|美尻|太もも|ふともも|太腿|むちむち|ムチムチ|むっちり|生足|美脚|ビキニ|水着|グラビア|セクシー|色気|ボディ|体型|スタイル|性的|ｴｯ|エッッ|ドエ|デッ/;
+// 体・エロの言葉だけで十分な題名（キニ速型の「このおっぱいいいよな」「パンツ最高だよな」「この胸すき」等。【画像】や女性の言葉がなくても拾う）
+const ERO_CORE = /おっぱい|巨乳|爆乳|貧乳|ちっぱい|美乳|乳袋|乳揺れ|(?<![牛豆母粉授])乳(?!がん|癌|製品|業|酸|児|幼)|お胸|胸元|谷間|下乳|横乳|エロ|エッチ|えっち|えちえち|ドスケベ|スケベ|シコ|ケツ|お尻|美尻|デカ尻|太もも|ふともも|太腿|絶対領域|むちむち|ムチムチ|むっちり|パンツ|ぱんつ|パンチラ|下着|ランジェリー|黒タイツ|ニーソ|網タイツ|ガーター|イメージビデオ|イメージDVD|グラビアDVD|ドエ|ﾄﾞｴ|ｴｯ|エッッ|デッッ|たまらん|フェチ|性癖|ムラムラ|ドスケベ衣装/;
+const REAL_UNDER = /パンツ|ぱんつ|パンチラ|下着|ランジェリー/;
 const PICWORD = /【画像】|【動画】|画像|動画|ｶﾞｿﾞｳ|貼|うｐ/;
 const MINOR = /春高|高校|インハイ|高専|(?<!大)学生|部活|JK|JC|JS|女子高生|女子中学|中学生|小学生|高校生|幼女|ロリ|メスガキ|子供|子ども|児童|[（(]1[0-7][）)]|1[0-7]歳/;
-const isEro = (t) => !MINOR.test(t.title) && !BODY_NG_2D.test(t.title) && ((TWO_D.test(t.title) && ERO_STRONG.test(t.title)) || ERO_STRONG.test(t.title) && (PICWORD.test(t.title) || WOMAN.test(t.title)) || (PICWORD.test(t.title) && WOMAN.test(t.title)));
+const isEro = (t) => !MINOR.test(t.title) && !BODY_NG_2D.test(t.title) && !(REAL_UNDER.test(t.title) && !TWO_D.test(t.title) && (PICWORD.test(t.title) || WOMAN.test(t.title) || REAL.test(t.title))) && (ERO_CORE.test(t.title) || (TWO_D.test(t.title) && ERO_STRONG.test(t.title)) || ERO_STRONG.test(t.title) && (PICWORD.test(t.title) || WOMAN.test(t.title)) || (PICWORD.test(t.title) && WOMAN.test(t.title)));
 const score = (t) => {
   let s = 0;
   if (isEro(t)) { s += 4; t.ero = true; }
@@ -204,17 +207,30 @@ const CATS_ALL = ['anime', 'game', 'slot', 'baseball', 'mahjong', 'ana', 'idol',
 // 女子アナ・アイドルは「画像がたっぷり貼られたスレ」だけを記事にするので、本文を多めに取って画像の数を数える
 const PER_GAL = Number(process.env.PER_GAL || 10);
 const PER_CAT = Number(process.env.PER_CAT || 5);
-const ERO_N = Number(process.env.ERO_N || 15);
+// 運営者 2026-12-16「12本とか勝手に決めないで、端から端まで全部」：本数の上限はなし。Actions の月の予算（$30）を超えないよう、取りに行く時間（FETCH_MIN 分）で区切り、前回から伸びていないスレは本文を取り直さない
+const ERO_N = Number(process.env.ERO_N || 100000);
 // 事件・事故のニュース（「女性死亡」「勤務中にアダルト動画で減給」等）はエロ系の枠に入れない
 const ERO_NEWS_NG = /死亡|死去|逮捕|容疑|書類送検|減給|懲戒|事故|滑落|殺|被害|判決/;
 const eroCands = candidates.filter((t) => (t.ero || t.fanservice || t.bodypic) && !ERO_NEWS_NG.test(t.title)).slice(0, ERO_N);
 // エロキャラの多い作品（アズレン・ブラダス・NIKKE・麻雀一番街 等）の総合スレは、題名にエロの言葉がなくても本文で盛り上がる。
 // 本文を取って「画像レス＋それへのエロの反応」が集まっている所（eroHot）を探す
-const FAN_SCAN = Number(process.env.FAN_SCAN || 12);
+const FAN_SCAN = Number(process.env.FAN_SCAN || 100000);
 const fanScan = candidates.filter((t) => FAN_RX.test(t.title) && !BODY_NG_2D.test(t.title) && !eroCands.includes(t)).slice(0, FAN_SCAN);
-const toFetch = [...mustCands, ...eroCands, ...fanScan, ...CATS_ALL.flatMap((c) => candidates.filter((t) => t.cat === c).slice(0, ['ana', 'idol', 'athlete', 'seiyu'].includes(c) ? PER_GAL : PER_CAT))].filter((t, i, a) => a.findIndex((x) => x.id === t.id) === i);
-for (const t of toFetch.slice(0, FETCH_TOP + PER_GAL * 2 + mustCands.length + eroCands.length + fanScan.length)) {
-  await sleep(2000);
+const toFetch = [...mustCands, ...eroCands, ...CATS_ALL.flatMap((c) => candidates.filter((t) => t.cat === c).slice(0, ['ana', 'idol', 'athlete', 'seiyu'].includes(c) ? PER_GAL : PER_CAT))].filter((t, i, a) => a.findIndex((x) => x.id === t.id) === i);
+const coreN = FETCH_TOP + PER_GAL * 2 + mustCands.length;
+const fetchList = [...toFetch.filter((t) => mustCands.includes(t) || eroCands.includes(t)), ...toFetch.filter((t) => !mustCands.includes(t) && !eroCands.includes(t)).slice(0, coreN), ...fanScan].filter((t, i, a) => a.findIndex((x) => x.id === t.id) === i);
+const FETCH_MIN = Number(process.env.FETCH_MIN || 9);
+const t0 = Date.now();
+const scannedPath = path.join(DATA, 'scanned.json');
+const scanned = JSON.parse(await fs.readFile(scannedPath, 'utf8').catch(() => '{}'));
+for (const t of fetchList) {
+  if (Date.now() - t0 > FETCH_MIN * 60e3) { console.log('時間切れ：残り', fetchList.length - fetchList.indexOf(t), '本は次回'); break; }
+  // 前回取ってから 15 レス未満しか伸びていないスレは、保存済みの本文の数え方（画像数・反応・eroHot）を使い回す
+  const prev = scanned[t.id];
+  if (prev && t.res - prev < 15 && !mustCands.includes(t)) {
+    try { const o = JSON.parse(await fs.readFile(path.join(tdir, `${t.id}.json`), 'utf8')); for (const k of ['images', 'reactions', 'eroHot', 'eroOK', 'eroByContent']) if (o[k] !== undefined) t[k] = o[k]; if (t.eroByContent && !eroCands.some((x) => x.id === t.id)) { t.ero = true; eroCands.push(t); } fetched.push(t.id); continue; } catch {}
+  }
+  await sleep(1500);
   try {
     const th = parseThread(await get(t.url));
     if (!th.posts.length) continue;
@@ -239,6 +255,7 @@ for (const t of toFetch.slice(0, FETCH_TOP + PER_GAL * 2 + mustCands.length + er
     if (t.autoCat && !t.must && ['ana', 'athlete', 'seiyu'].includes(t.cat) && t.images < 10) t.cat = 'other';
     await fs.writeFile(path.join(tdir, `${t.id}.json`), JSON.stringify({ ...t, fetchedAt: new Date().toISOString(), ...th }, null, 1));
     fetched.push(t.id);
+    scanned[t.id] = t.res;
   } catch (e) { console.log(`NG thread ${t.url}: ${e.message}`); }
 }
 
@@ -249,6 +266,8 @@ for (const f of await fs.readdir(tdir)) {
 }
 
 await fs.writeFile(snapPath, JSON.stringify(newSnap));
+for (const k of Object.keys(scanned)) if (!candidates.some((t) => t.id === k)) delete scanned[k];
+await fs.writeFile(scannedPath, JSON.stringify(scanned));
 await fs.writeFile(path.join(DATA, 'trends.json'), JSON.stringify({ at: stamp, words: trends }, null, 1));
 await fs.writeFile(path.join(DATA, 'candidates.json'), JSON.stringify({ at: stamp, fetched, must: mustCands.map((t) => ({ id: t.id, must: t.must, cat: t.cat, title: t.title, res: t.res, url: t.url })), ero: eroCands.filter((t, i, a) => a.findIndex((x) => x.id === t.id) === i).map((t) => ({ id: t.id, title: t.title, res: t.res, url: t.url, board: t.board, images: t.images, reactions: t.reactions, eroOK: t.eroOK, fanservice: t.fanservice, byContent: t.eroByContent || false, eroHot: t.eroHot || [] })), top: CATS_ALL.flatMap((c) => candidates.filter((t) => t.cat === c).slice(0, 10)) }, null, 1));
 console.log(`kyokyo ${candidates.filter((t) => t.kyokyo).length}, fanservice ${candidates.filter((t) => t.fanservice).length}: ${candidates.filter((t) => t.kyokyo || t.fanservice).slice(0, 15).map((t) => t.title.slice(0, 30)).join(' / ')}`);
