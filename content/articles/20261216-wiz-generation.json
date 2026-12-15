@@ -1743,7 +1743,8 @@
    "name": "名無しですよ、名無し！",
    "date": "2026/12/02(水) 21:47:49.72",
    "id": "0O6X76+vS",
-   "text": "乳と尻がブルンブルンするだけの黒猫のウィズ"
+   "text": "乳と尻がブルンブルンするだけの黒猫のウィズ",
+   "style": "xl"
   },
   {
    "no": 241,
@@ -6699,5 +6700,38 @@
     "k": "staple"
    }
   ]
- }
+ },
+ "approvedImages": [
+  "https://i.imgur.com/YQe11Gn.jpeg",
+  "https://i.imgur.com/6qmwku6.jpeg",
+  "https://i.imgur.com/fXS4ZVX.jpeg",
+  "https://i.imgur.com/IcG03ev.jpeg",
+  "https://i.imgur.com/sQHps9H.png",
+  "https://i.imgur.com/i0RVYEu.jpeg",
+  "https://i.imgur.com/JDzaC7x.jpeg",
+  "https://i.imgur.com/tHgrivg.png",
+  "https://i.imgur.com/L1auFGX.jpeg",
+  "https://i.imgur.com/5zQz9FZ.png",
+  "https://i.imgur.com/EGH5wso.png",
+  "https://i.imgur.com/B8SrON9.jpeg",
+  "https://i.imgur.com/VDmBppt.jpeg",
+  "https://i.imgur.com/ZpL4j3M.jpeg",
+  "https://i.imgur.com/6BlbL9a.jpeg",
+  "https://i.imgur.com/kkpbpIw.jpeg",
+  "https://i.imgur.com/npTPszi.jpeg",
+  "https://i.imgur.com/ftQpOIr.png",
+  "https://i.imgur.com/yJBMGSB.jpeg",
+  "https://i.imgur.com/OlX4Wvr.jpeg",
+  "https://i.imgur.com/2IIOXlL.jpeg",
+  "https://i.imgur.com/mCFxSih.jpeg"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/FbPWtoW.jpeg",
+  "https://i.imgur.com/zP7D3YR.jpeg",
+  "https://i.imgur.com/J6TJccI.jpeg",
+  "https://i.imgur.com/vmazY3J.jpeg",
+  "https://i.imgur.com/mlBhjB3.jpeg",
+  "https://i.imgur.com/Vj3P6kU.jpeg"
+ ],
+ "thumb": "https://i.imgur.com/JDzaC7x.jpeg"
 }
