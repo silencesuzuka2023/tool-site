@@ -189,10 +189,11 @@ const candidates0 = all
   // アナウンサー板は流れがゆっくりで、ほぼ全部が個人ごとの続きスレ。1時間に10レス以上伸びていれば候補にする
   // 麻雀板：Mリーグ本スレ（実況）は夜のMリーグ実況まとめで扱うので毎時の候補から外す。Mリーガー・チームのスレは基本取り上げる（運営者の指示 2026-12-14）
   .filter((t) => !(t.bbs === 'mj' && /【プロ麻雀リーグ】Mリーグ Part/.test(t.title)))
-  .filter((t) => t.bbs === 'mj' ? (MLEAGUER.test(t.title) ? (t.res >= 30 && (t.growth ?? 0) >= 1) : (t.res >= 80 && (t.growth ?? 0) >= 10)) : true)
+  // エロキャラの作品（麻雀一番街・雀魂・アズレン等）の総合スレは、流れがゆっくりでも新しいレスがあれば候補に入れて本文を見る（2026-12-16 運営者「麻雀一番街もエロい画像多いから狙って」）
+  .filter((t) => (FAN_RX.test(t.title) && !BODY_NG_2D.test(t.title) && t.res >= 30 && (t.growth ?? 0) >= 1) || (t.bbs === 'mj' ? (MLEAGUER.test(t.title) ? (t.res >= 30 && (t.growth ?? 0) >= 1) : (t.res >= 80 && (t.growth ?? 0) >= 10)) : true))
   // 投資・マネー（2026-12-14 運営者の指示）：投資系の板は200レス以上を目安に、短くない限りまとめる
   .filter((t) => !INVEST_B.includes(t.bbs) || t.res >= 200)
-  .filter((t) => FAN_ONLY.includes(t.bbs) || INVEST_B.includes(t.bbs) || (t.bbs === 'mj' || ['ana', 'idol', 'nogizaka', 'keyakizaka46', 'morningcoffee', 'idolplus', 'volley', 'skate', 'athletics', 'gymnastics', 'pingpong', 'voiceactor', 'voice'].includes(t.bbs) ? (t.res >= 50 && (t.growth ?? 0) >= 3) : (t.res >= MIN_RES && t.ikioi >= MIN_IKIOI && (!t.periodic || (t.growth ?? 0) >= 150))))
+  .filter((t) => (FAN_RX.test(t.title) && t.res >= 30 && (t.growth ?? 0) >= 1) || FAN_ONLY.includes(t.bbs) || INVEST_B.includes(t.bbs) || (t.bbs === 'mj' || ['ana', 'idol', 'nogizaka', 'keyakizaka46', 'morningcoffee', 'idolplus', 'volley', 'skate', 'athletics', 'gymnastics', 'pingpong', 'voiceactor', 'voice'].includes(t.bbs) ? (t.res >= 50 && (t.growth ?? 0) >= 3) : (t.res >= MIN_RES && t.ikioi >= MIN_IKIOI && (!t.periodic || (t.growth ?? 0) >= 150))))
   .map((t) => { const sc = score(t); return { ...t, score: sc }; })
   .sort((a, b) => b.score - a.score || b.ikioi - a.ikioi);
 // 必ず追う人のスレは基準に関係なく先頭に（同じスレが両方にあれば must の方を残す）
