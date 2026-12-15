@@ -5278,5 +5278,13 @@
    "約2カ月半にわたり詳細な報告が上がらなかった",
    "我々として不備があったのではないか"
   ]
- }
+ },
+ "approvedImages": [
+  "https://i.imgur.com/0EqKAyU.jpg",
+  "https://imgur.com/mTmzBFg.jpeg",
+  "https://imgur.com/4bEttGD.jpeg"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/gC6DYSv.jpeg"
+ ]
 }
