@@ -3,19 +3,19 @@
  "key": "1796975173",
  "bbs": "livebase",
  "title": "巨専",
- "res": 371,
- "ageHours": 99.9,
+ "res": 372,
+ "ageHours": 100,
  "ikioi": 89,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1796975173/",
  "cat": "baseball",
  "board": "野球",
- "growth": 24,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 8,
- "fetchedAt": "2026-12-15T11:39:46.531Z",
+ "fetchedAt": "2026-12-15T11:48:44.296Z",
  "posts": [
   {
    "no": 1,
@@ -2613,6 +2613,13 @@
    "date": "2026/12/15(火) 20:32:35.43",
    "id": "xKghAXnY0",
    "text": "しかしウィットリー取られたのはマジで痛すぎるな\nダルベック抜けるより痛い"
+  },
+  {
+   "no": 372,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/15(火) 20:46:28.04",
+   "id": "DoXRQgH90",
+   "text": "マウントキャッスルが\n阪神入り秒読みらしいな"
   }
  ]
 }

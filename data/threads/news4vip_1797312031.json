@@ -3,20 +3,20 @@
  "key": "1797312031",
  "bbs": "news4vip",
  "title": "初パチンコっていくら持ってけばいいの？",
- "res": 107,
- "ageHours": 6.3,
- "ikioi": 408,
+ "res": 108,
+ "ageHours": 6.4,
+ "ikioi": 402,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797312031/",
  "cat": "slot",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 0,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 2,
  "images": 2,
- "fetchedAt": "2026-12-15T11:39:32.169Z",
+ "fetchedAt": "2026-12-15T11:48:30.965Z",
  "posts": [
   {
    "no": 1,
@@ -766,6 +766,13 @@
    "date": "2026/12/15(火) 19:23:46.804",
    "id": "PyzCX8yY0",
    "text": "トータルでは勝ってるよ"
+  },
+  {
+   "no": 108,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 20:39:42.184",
+   "id": "mYZjvxW60",
+   "text": "大したことある御方でしたね…"
   }
  ]
 }

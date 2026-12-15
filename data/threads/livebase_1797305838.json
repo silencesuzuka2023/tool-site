@@ -3,19 +3,19 @@
  "key": "1797305838",
  "bbs": "livebase",
  "title": "〓たかせん〓",
- "res": 112,
- "ageHours": 8,
- "ikioi": 336,
+ "res": 113,
+ "ageHours": 8.2,
+ "ikioi": 332,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1797305838/",
  "cat": "baseball",
  "board": "野球",
- "growth": 7,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 2,
  "images": 3,
- "fetchedAt": "2026-12-15T11:39:41.538Z",
+ "fetchedAt": "2026-12-15T11:48:39.739Z",
  "posts": [
   {
    "no": 1,
@@ -800,6 +800,13 @@
    "date": "2026/12/15(火) 20:36:20.02",
    "id": "3AXxFFMer",
    "text": "スペゴミスチュワートを切ってスペカスウイットリーに入れ替えやらセ・リーグで二流の森下に20億とかフロントも迷走してるな"
+  },
+  {
+   "no": 113,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/15(火) 20:43:16.44",
+   "id": "fX3aKXMO0",
+   "text": "杉谷背番号の候補1、16、18だったらしいよ\n荷が重いから16にしたって"
   }
  ]
 }
