@@ -267,32 +267,52 @@
  },
  {
   "n": 53,
-  "url": "https://1point02.jp/sitedoc/image/2016321Runmatrix/image002.png",
+  "url": "https://i.imgur.com/fs2Elr5.jpeg",
   "file": "review/img/0053"
  },
  {
   "n": 54,
-  "url": "https://i.imgur.com/wAt9O8l.jpeg",
-  "file": "review/img/0054"
+  "url": "https://gzo.ai/i/K5rtnc3.jpg",
+  "error": "HTTP Error 404: Not Found"
  },
  {
   "n": 55,
-  "url": "https://s.yimg.jp/images/news-web/versions/20261214-e697200/all/images/ogp_default.png",
+  "url": "https://i.imgur.com/M4kHrD2.jpeg",
   "file": "review/img/0055"
  },
  {
   "n": 56,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+  "url": "https://i.imgur.com/g3kzzcw.jpeg",
   "file": "review/img/0056"
  },
  {
   "n": 57,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00000058-mantan-000-1-view.jpg?exp=10800",
+  "url": "https://i.imgur.com/dbCk18B.jpeg",
   "file": "review/img/0057"
  },
  {
   "n": 58,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-42041282-nksports-000-3-view.jpg?exp=10800",
+  "url": "https://i.imgur.com/ZAKoXvx.jpeg",
   "file": "review/img/0058"
+ },
+ {
+  "n": 59,
+  "url": "https://s.yimg.jp/images/news-web/versions/20261214-e697200/all/images/ogp_default.png",
+  "file": "review/img/0059"
+ },
+ {
+  "n": 60,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+  "file": "review/img/0060"
+ },
+ {
+  "n": 61,
+  "url": "https://www.sponichi.co.jp/soccer/news/2026/12/15/jpeg/20261214s10002000348000p_view.webp",
+  "file": "review/img/0061"
+ },
+ {
+  "n": 62,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261215-42150314-nksports-000-3-view.jpg?exp=10800",
+  "file": "review/img/0062"
  }
 ]
