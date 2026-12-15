@@ -228,7 +228,9 @@
    "date": "2026/12/04(金) 01:30:35.35",
    "id": "FHZ9oMU8",
    "text": "愛ちゃんでいいから結婚したいお",
-   "style": "orange"
+   "style": "xl",
+   "react": true,
+   "under": 120
   },
   {
    "no": 123,
@@ -236,7 +238,9 @@
    "date": "2026/12/04(金) 01:49:00.33",
    "id": "lgNSaqM8",
    "text": "ハァ？\n愛ちゃんだからこそ結婚したいんだよ",
-   "style": "blue"
+   "style": "xl",
+   "react": true,
+   "under": 120
   },
   {
    "no": 132,

@@ -295,7 +295,9 @@
    "date": "2025/08/16(土) 21:53:22.96",
    "id": "c0PKkrMn",
    "text": "美桜は国宝、これは同意",
-   "style": "xl"
+   "style": "xl",
+   "react": true,
+   "under": 102
   },
   {
    "no": 125,

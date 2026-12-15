@@ -404,8 +404,9 @@
    "date": "2026/08/07(金) 12:59:38.55",
    "id": "kMxZxpgg0",
    "text": "たまらん",
-   "style": "red",
-   "react": true
+   "style": "xl",
+   "react": true,
+   "under": 281
   },
   {
    "no": 407,

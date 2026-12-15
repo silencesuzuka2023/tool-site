@@ -56,7 +56,9 @@ const decide = (p) => {
 // ・画像レスへの返信 → 基本は強調（40字以内は赤、長ければ橙）（2026-12-15 12:52 運営者）
 const PURE = /^[!！]*(ド|ﾄﾞ|ど)?([エｴえ][ッｯっ]+[ロろﾛチちﾁ]|[エｴえ][ッｯっ]{2,}|[デﾃでﾃﾞ][ッｯっ]+[カかｶ]?|ムホ|ﾑﾎ|むほ)[ッｯっぉォｫーｰ～〜。、…・]*[!！?？♡♥❤😍🥵🤤💦\s]*$/;
 // エロの反応（運営者 2026-12-16 07:34「エッッとかは全部MAX目立たせて」）：短い（40字以内）レスにエロの反応の言葉があれば、PURE と同じ特大・赤（xl）＋画像の下に集める
-const ERO_MAX = /[エｴえ][ッｯっ]|ドエ|ﾄﾞｴ|[デﾃで][ッｯっ]|でっか|デッカ|ﾃﾞｯｶ|デカ|でか乳|えっろ|エロ|ｴﾛ|えろ|えちえち|エチエチ|えっち|エッチ|たまらん|たまんね|いいべ|ええべ|ｲｲﾍﾞ|乳|おっぱい|ﾊﾟｲ|巨乳|爆乳|ケツ|けつ|尻|太もも|ふともも|ドスケベ|スケベ|むちむち|ムチムチ|むっちり|けしからん|たわわ|国宝|結婚したい|ムホ|むほ|おほ|♡/;
+const ERO_MAX = /[エｴえ][ッｯっ]{2,}|[エｴえ][ッｯっ]?[ロろﾛ](?!ン|ー)|[エｴ]ッチ|ドエ[ッｯ]|ﾄﾞｴ|[デﾃ][ッｯ]{2,}|[デﾃ]ｯ|でっっ|でっか|デッカ|ﾃﾞｯｶ|デカすぎ|でかすぎ|デカ乳|でか乳|デカ尻|デッカ|えっろ|エロ|ｴﾛ|えろ|えちえち|エチエチ|えっち|エッチ|たまらん|たまんね|いいべ|ええべ|ｲｲﾍﾞ|(?<![牛豆母粉授])乳(?!製品|業|酸|児|がん)|おっぱい|ﾊﾟｲ|巨乳|爆乳|ケツ|けつ|(?<!尻無)尻(?!無)|太もも|ふともも|ドスケベ|スケベ|むちむち|ムチムチ|むっちり|けしからん|たわわ|国宝|結婚したい|ムホ|むほ|おほ|♡/;
+// 麻雀・野球・スロット等では「尻（尻無濱）」などの愛称に当たるので使わない
+const ERO_ON = !['mahjong', 'baseball', 'slot', 'invest'].includes(art.cat);
 const IMGP = /https?:\/\/\S+\.(jpe?g|png|gif|webp|mp4)|imgur\.com|pbs\.twimg/i;
 const imgNos = new Set(posts.filter((p) => IMGP.test(p.text)).map((p) => p.no));
 const WEAK = (st) => !st || ['bold', 'small', 'blue', 'purple'].includes(st);
@@ -73,7 +75,7 @@ for (const p of [...posts].sort((a, b) => a.no - b.no)) {
     if (!anc.length) { const nx = [...imgNos].filter((n) => n > p.no).sort((a, b) => a - b)[0]; const u = lastImg || nx; if (u) p.under = u; }
     continue;
   }
-  if (ERO_MAX.test(tb) && len <= 40) {
+  if (ERO_ON && ERO_MAX.test(tb) && len <= 40) {
     if (!p.style || WEAK(p.style) || p.style === 'red' || p.style === 'orange') { if (!p.style) styled++; p.style = 'xl'; }
     p.react = true;
     if (!anc.length) { const u = lastImg || [...imgNos].filter((n) => n > p.no).sort((a, b) => a - b)[0]; if (u) p.under = u; }

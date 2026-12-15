@@ -183,8 +183,9 @@
    "date": "2025/02/24(月) 18:18:08.64",
    "id": "BGqqwmU/0",
    "text": "でっかくなっちゃった",
-   "style": "red",
-   "react": true
+   "style": "xl",
+   "react": true,
+   "under": 260
   },
   {
    "no": 312,

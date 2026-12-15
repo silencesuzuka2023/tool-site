@@ -235,8 +235,9 @@
    "date": "2026/06/13(土) 07:30:54.37",
    "id": "zq9iDRoOr",
    "text": "エッチだ",
-   "style": "red",
-   "react": true
+   "style": "xl",
+   "react": true,
+   "under": 327
   },
   {
    "no": 330,
@@ -491,7 +492,7 @@
    "date": "2026/11/28(土) 21:22:46.88",
    "id": "L1tMvVUV0",
    "text": ">>840\n結婚したい",
-   "style": "red",
+   "style": "xl",
    "react": true
   },
   {

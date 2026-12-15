@@ -384,7 +384,7 @@
    "date": "2026/02/24(火) 03:06:32.70",
    "id": "yfA5V7VD0",
    "text": ">>285\nたまらんち",
-   "style": "red",
+   "style": "xl",
    "react": true
   },
   {
@@ -452,7 +452,8 @@
    "date": "2026/04/22(水) 19:58:46.42",
    "id": "mUeYraiw0",
    "text": ">>411\nえろいよしこたむ",
-   "style": "red"
+   "style": "xl",
+   "react": true
   },
   {
    "no": 480,

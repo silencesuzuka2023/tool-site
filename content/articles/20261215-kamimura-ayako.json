@@ -51,8 +51,9 @@
    "date": "2026/08/10(月) 08:32:32.53",
    "id": "3one0FI1",
    "text": "たまらんね♡",
-   "style": "red",
-   "react": true
+   "style": "xl",
+   "react": true,
+   "under": 430
   },
   {
    "no": 518,
@@ -73,7 +74,10 @@
    "name": "名無しがお伝えします",
    "date": "2026/08/15(土) 15:10:52.03",
    "id": "GzSdUguk",
-   "text": "いいね♡"
+   "text": "いいね♡",
+   "style": "xl",
+   "react": true,
+   "under": 430
   },
   {
    "no": 563,

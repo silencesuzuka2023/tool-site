@@ -542,7 +542,10 @@
    "name": "名無しがお伝えします",
    "date": "2026/11/06(金) 19:52:21.26",
    "id": "ZtOvDwKu",
-   "text": "きっかけつかむとしゃべりがおもろくなる\nPodcastスタートは朗報"
+   "text": "きっかけつかむとしゃべりがおもろくなる\nPodcastスタートは朗報",
+   "style": "xl",
+   "react": true,
+   "under": 734
   }
  ],
  "approvedImages": [

@@ -196,8 +196,9 @@
    "date": "2026/12/09(水) 21:20:01.10",
    "id": "uF4mNMHU",
    "text": "けしからん！",
-   "style": "red",
-   "react": true
+   "style": "xl",
+   "react": true,
+   "under": 214
   }
  ],
  "approvedImages": [
