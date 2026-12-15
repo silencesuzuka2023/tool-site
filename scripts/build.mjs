@@ -78,6 +78,18 @@ const markup = (txt, src) => { let h = esc(txt).replace(/\n/g, '<br>');
   return h; };
 const sourceBox = (a, p1) => !a.source ? '' : `<div class="res" id="r1"><div class="rh">1：<span class="nm">${esc(p1?.name || '名無し')}</span> ：${esc(p1?.date || '')}${p1?.id ? ` ID:${esc(p1.id)}` : ''}</div>
 <div class="srcbox"><p class="st">${esc(a.source.title)}</p>${(a.source.images || []).filter((u) => APPROVED.has(u)).map((u) => `<p>${linkify(u)}</p>`).join('')}<p>${markup(a.source.text, a.source)}</p>${a.source.url ? `<p class="sl">全文はこちら<br><a href="${a.source.url}" target="_blank" rel="noopener">${esc(a.source.url)}</a></p>` : ''}</div></div>`;
+const heroOf = (a) => {
+  const ok = new Set(a.approvedImages || []);
+  const posts = a.posts || [];
+  const urlsOf = (p) => (p.text.match(/h?ttps?:\/\/[^\s"<>]+/g) || []).map((u) => (u.startsWith('ttp') ? 'h' + u : u)).filter((u) => ok.has(u));
+  let best = null, bestN = 0;
+  for (const p of posts) {
+    const us = urlsOf(p); if (!us.length) continue;
+    const n = posts.filter((q) => q.react && (q.under === p.no || new RegExp('>>' + p.no + '(?!\\d)').test(q.text))).length;
+    if (n > bestN) { bestN = n; best = us[0]; }
+  }
+  return best || a.thumb || (a.approvedImages || [])[0] || (a.clips || []).flatMap((c) => c.img || [])[0] || null;
+};
 const thumbWord = (a) => a.thumbText || (a.tags || [])[0] || a.title.replace(/【[^】]*】/g, '').split(/[、。「」！？!?→←\s　…]/).filter(Boolean)[0]?.slice(0, 10) || '';
 const thumb = (a) => { const img = a.thumb || (a.approvedImages || [])[0]; const c = cat(a.cat); const w = esc(thumbWord(a));
   return img ? `<span class="th" style="--c:${c.color}" data-w="${w}"><img src="${imgUrl(img)}" data-o="${img}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="if(this.dataset.o&&this.src!==this.dataset.o){this.src=this.dataset.o}else{this.parentNode.classList.add('th-word');this.remove()}"></span>`
@@ -146,7 +158,9 @@ async function write(p, html) { const f = path.join(OUT, p, 'index.html'); await
 for (const a of arts) {
   APPROVED = new Set(a.approvedImages || []);
   const c = cat(a.cat);
-  const head = `<div class="art-head"><p class="art-meta">${chip(c)}<time>${jst(a.publishedAt)}</time></p><h1>${esc(a.title)}</h1>${tagLinks(a)}</div>`;
+  // 代表サムネ（2026-12-16 運営者「記事を選んだら最初に題名の上に代表サムネ」）：エロの反応がいちばん多く付いた画像、なければサムネ
+  const hero = heroOf(a);
+  const head = `${hero ? `<a class="art-hero" href="${imgUrl(hero)}" target="_blank" rel="noopener"><img src="${imgUrl(hero)}" data-o="${esc(hero)}" alt="${esc(a.title)}" decoding="async" fetchpriority="high" referrerpolicy="no-referrer" ${IMG_ERR}></a>` : ''}<div class="art-head"><p class="art-meta">${chip(c)}<time>${jst(a.publishedAt)}</time></p><h1>${esc(a.title)}</h1>${tagLinks(a)}</div>`;
   const prNote = '<p class="pr-note">※当サイトはアフィリエイト広告を利用しています</p>';
   let main;
   if (a.type === 'live') {

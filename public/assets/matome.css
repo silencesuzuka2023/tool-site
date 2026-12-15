@@ -180,3 +180,5 @@ main{min-width:0}
 .shop-w{margin-top:10px;text-align:center;min-height:0}.shop-w iframe{max-width:100%}
 
 .srcbox a.img,.srcbox img,.srcbox video{display:block;max-width:100%;height:auto}.srcbox a.img img{width:100%;max-width:640px;max-height:none;border-radius:6px}.thread img,.thread video,.thread iframe{max-width:100%}
+
+.art-hero{display:block;margin:0 0 14px;border-radius:12px;overflow:hidden;background:#EEF0F4;text-align:center}.art-hero img{display:block;width:100%;max-height:78vh;object-fit:contain;margin:0 auto}
