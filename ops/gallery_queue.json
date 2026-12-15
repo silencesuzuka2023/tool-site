@@ -3296,82 +3296,91 @@
    "name": "黒沢ともよ",
    "images": 58,
    "last": "2026/12/11",
-   "status": "wip",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1704855296/",
-   "title": "黒沢ともよ Part14"
+   "title": "黒沢ともよ Part14",
+   "slug": "20261215-kurosawa-tomoyo"
   },
   {
    "id": "ana_1751369871",
    "name": "浦林凛",
    "images": 36,
    "last": "2026/12/08",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-urabayashi-rin"
   },
   {
    "id": "voiceactor_1702385632",
    "name": "星谷美緒",
    "images": 44,
    "last": "2026/12/11",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1702385632/",
-   "title": "星谷美緒 part16"
+   "title": "星谷美緒 part16",
+   "reason": "確認できた画像3枚（imgur の画像12枚が消えていた）＝画像10枚未満の線"
   },
   {
    "id": "ana_1715679478",
    "name": "紀真耶",
    "images": 36,
    "last": "2026/12/08",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-ki-maya"
   },
   {
    "id": "voiceactor_1718453456",
    "name": "髙橋ミナミ",
    "images": 126,
    "last": "2026/12/12",
-   "status": "wip",
+   "status": "done",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1718453456/",
-   "title": "&#39641;橋ミナミ(高橋未奈美) Part14"
+   "title": "&#39641;橋ミナミ(高橋未奈美) Part14",
+   "slug": "20261215-takahashi-minami"
   },
   {
    "id": "ana_1710312127",
    "name": "中島芽生",
    "images": 334,
    "last": "2026/12/08",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-nakajima-mei"
   },
   {
    "id": "voiceactor_1751066086",
    "name": "野口瑠璃子",
    "images": 26,
    "last": "2026/12/10",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1751066086/",
-   "title": "野口瑠璃子 Part7"
+   "title": "野口瑠璃子 Part7",
+   "reason": "貼られたのは X の投稿リンクが中心で画像7枚＝画像10枚未満の線"
   },
   {
    "id": "ana_1710992952",
    "name": "鈴木新彩",
    "images": 141,
    "last": "2026/12/10",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-suzuki-sarasa"
   },
   {
    "id": "voiceactor_1783693592",
    "name": "立石凛",
    "images": 16,
    "last": "2026/12/10",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1783693592/",
-   "title": "立石凛 part.1"
+   "title": "立石凛 part.1",
+   "reason": "画像6枚＝画像10枚未満の線"
   },
   {
    "id": "ana_1791718940",
@@ -3387,10 +3396,11 @@
    "name": "降幡愛",
    "images": 12,
    "last": "2026/12/10",
-   "status": "wip",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1702357326/",
-   "title": "降幡愛 part7"
+   "title": "降幡愛 part7",
+   "reason": "画像5枚＝画像10枚未満の線"
   },
   {
    "id": "ana_1749066142",
