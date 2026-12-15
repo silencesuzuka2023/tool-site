@@ -3,19 +3,19 @@
  "key": "1796390779",
  "bbs": "comic",
  "title": "【真鍋昌平】九条の大罪　第百六十条【でも、いつか連載する】",
- "res": 944,
- "ageHours": 269.7,
+ "res": 945,
+ "ageHours": 270.1,
  "ikioi": 84,
  "url": "https://fate.5ch.io/test/read.cgi/comic/1796390779/",
  "cat": "anime",
  "board": "漫画",
- "growth": 0,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 187,
- "fetchedAt": "2026-12-15T19:09:20.345Z",
+ "fetchedAt": "2026-12-15T19:36:28.726Z",
  "posts": [
   {
    "no": 1,
@@ -6624,6 +6624,13 @@
    "date": "2026/12/16(水) 03:27:03.06",
    "id": "2Wlw7CV60",
    "text": "あっという間に12月も下旬\nもう今年には後がねぇ…"
+  },
+  {
+   "no": 945,
+   "name": "名無しんぼ＠お腹いっぱい",
+   "date": "2026/12/16(水) 04:15:48.31",
+   "id": "qsQEgABT0",
+   "text": ">>943\n枕カバーをかぶってます"
   }
  ]
 }

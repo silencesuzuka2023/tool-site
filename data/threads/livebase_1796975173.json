@@ -3,8 +3,8 @@
  "key": "1796975173",
  "bbs": "livebase",
  "title": "巨専",
- "res": 574,
- "ageHours": 107.4,
+ "res": 575,
+ "ageHours": 107.8,
  "ikioi": 128,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1796975173/",
  "cat": "baseball",
@@ -15,7 +15,7 @@
  "must": null,
  "score": 0,
  "images": 9,
- "fetchedAt": "2026-12-15T19:09:43.258Z",
+ "fetchedAt": "2026-12-15T19:36:51.334Z",
  "posts": [
   {
    "no": 1,
@@ -4034,6 +4034,13 @@
    "date": "2026/12/16(水) 04:03:53.78",
    "id": "ut7c2gyf0",
    "text": "うぇるかむ織田くん🤗"
+  },
+  {
+   "no": 575,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/16(水) 04:15:52.90",
+   "id": "gSRw4eWN0",
+   "text": "ニュース23を見逃したけどTHE TIMEで見れるやろ"
   }
  ]
 }
