@@ -2537,18 +2537,20 @@
    "name": "森富美",
    "images": 322,
    "last": "2026/12/11",
-   "status": "todo",
-   "cat": "ana"
+   "status": "wip",
+   "cat": "ana",
+   "reason": "2026-12-15 18:20 の回が処理中"
   },
   {
    "id": "voiceactor_1765650407",
    "name": "井上喜久子",
    "images": 108,
    "last": "2026/12/13",
-   "status": "todo",
+   "status": "wip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1765650407/",
-   "title": "井上喜久子 part49"
+   "title": "井上喜久子 part49",
+   "reason": "2026-12-15 18:20 の回が処理中"
   },
   {
    "id": "ana_1791765609",
@@ -2592,8 +2594,9 @@
    "name": "佐藤ちひろ",
    "images": 56,
    "last": "2026/12/12",
-   "status": "todo",
-   "cat": "ana"
+   "status": "wip",
+   "cat": "ana",
+   "reason": "2026-12-15 18:20 の回が処理中"
   },
   {
    "id": "voiceactor_1766196023",
