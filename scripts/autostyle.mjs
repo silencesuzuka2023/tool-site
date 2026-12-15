@@ -55,6 +55,8 @@ const decide = (p) => {
 // ・短い感想（REACT）→ 赤（多ければ橙）
 // ・画像レスへの返信 → 基本は強調（40字以内は赤、長ければ橙）（2026-12-15 12:52 運営者）
 const PURE = /^[!！]*(ド|ﾄﾞ|ど)?([エｴえ][ッｯっ]+[ロろﾛチちﾁ]|[エｴえ][ッｯっ]{2,}|[デﾃでﾃﾞ][ッｯっ]+[カかｶ]?|ムホ|ﾑﾎ|むほ)[ッｯっぉォｫーｰ～〜。、…・]*[!！?？♡♥❤😍🥵🤤💦\s]*$/;
+// エロの反応（運営者 2026-12-16 07:34「エッッとかは全部MAX目立たせて」）：短い（40字以内）レスにエロの反応の言葉があれば、PURE と同じ特大・赤（xl）＋画像の下に集める
+const ERO_MAX = /[エｴえ][ッｯっ]|ドエ|ﾄﾞｴ|[デﾃで][ッｯっ]|でっか|デッカ|ﾃﾞｯｶ|デカ|でか乳|えっろ|エロ|ｴﾛ|えろ|えちえち|エチエチ|えっち|エッチ|たまらん|たまんね|いいべ|ええべ|ｲｲﾍﾞ|乳|おっぱい|ﾊﾟｲ|巨乳|爆乳|ケツ|けつ|尻|太もも|ふともも|ドスケベ|スケベ|むちむち|ムチムチ|むっちり|けしからん|たわわ|国宝|結婚したい|ムホ|むほ|おほ|♡/;
 const IMGP = /https?:\/\/\S+\.(jpe?g|png|gif|webp|mp4)|imgur\.com|pbs\.twimg/i;
 const imgNos = new Set(posts.filter((p) => IMGP.test(p.text)).map((p) => p.no));
 const WEAK = (st) => !st || ['bold', 'small', 'blue', 'purple'].includes(st);
@@ -69,6 +71,12 @@ for (const p of [...posts].sort((a, b) => a.no - b.no)) {
     if (!p.style) styled++;
     p.style = 'xl'; p.react = true;
     if (!anc.length) { const nx = [...imgNos].filter((n) => n > p.no).sort((a, b) => a - b)[0]; const u = lastImg || nx; if (u) p.under = u; }
+    continue;
+  }
+  if (ERO_MAX.test(tb) && len <= 40) {
+    if (!p.style || WEAK(p.style) || p.style === 'red' || p.style === 'orange') { if (!p.style) styled++; p.style = 'xl'; }
+    p.react = true;
+    if (!anc.length) { const u = lastImg || [...imgNos].filter((n) => n > p.no).sort((a, b) => a - b)[0]; if (u) p.under = u; }
     continue;
   }
   if (REACT.test(tb) && len <= 30) {
