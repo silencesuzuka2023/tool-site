@@ -13,3 +13,8 @@
 ## 効率化（19:25 追加）
 - localStorage 'mlk' に取り込み済みの status ID の配列を入れておき、取り出しでは K.includes(id) のものを除く。取り込んだら mlk に追記する。
 - 追記は `python3 scripts/mlx_merge.py ops/mleague/x_2026-12-15.json` に「user/status/id|枚数|HH:MM(UTC)|いいね|要約」の行を渡すだけ（JST変換・hot 付けは自動）。
+
+## いちばん取りこぼしが少ないやり方（19:58 運営者「本当に全部取ってる？少ない」を受けて）
+- 「メディア」タブで一気に取る：https://x.com/search?q=(Mリーグ OR %23Mリーグ OR %23Mリーグ速報) since:YYYY-MM-DD&f=media を開き、14回ほどスクロールしながら a[href*="/status/"] の user/status/id を集める（画像つき投稿だけが並ぶ）。
+- 取り出しは出力が千字で切れるので、document.body を <main><article><pre> に置き換えて一覧を書き、get_page_text で読む。
+- id から投稿時刻が出せる（(id>>22)+1288834974657 ミリ秒）。今夜の試合分（19:00 以降）だけ入れる。明らかに麻雀と関係ない（他競技・ポケカ等）アカウントは除く。同じ投稿は1回だけ（重複なし）。
