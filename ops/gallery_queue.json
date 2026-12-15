@@ -4945,80 +4945,90 @@
    "name": "瀧山あかね",
    "images": 106,
    "last": "2026/10/24",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-takiyama-akane"
   },
   {
    "id": "ana_1752365641",
    "name": "大江麻理子",
    "images": 28,
    "last": "2026/10/21",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "確認できた画像4枚（消えた画像が大半）＝10枚未満"
   },
   {
    "id": "ana_1710428580",
    "name": "三宅絹紗",
    "images": 34,
    "last": "2026/10/19",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "確認できた画像5枚（imgur の画像が消えている）＝10枚未満"
   },
   {
    "id": "ana_1717462147",
    "name": "古谷有美",
    "images": 22,
    "last": "2026/10/17",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "確認できた画像3枚＝10枚未満"
   },
   {
    "id": "ana_1710372874",
    "name": "澤田有也佳",
    "images": 56,
    "last": "2026/10/16",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "成人向け板からの転載の水着画像・子どもが写った家族写真・消えた画像を除くと6枚＝10枚未満（荒らしの連投と妊娠の憶測が中心）"
   },
   {
    "id": "ana_1710243983",
    "name": "森川夕貴",
    "images": 330,
    "last": "2026/10/16",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-morikawa-yuki"
   },
   {
    "id": "ana_1712433532",
    "name": "高見侑里",
    "images": 84,
    "last": "2026/10/13",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "画像5枚で、うち伊藤弘美のブログ画像＝10枚未満"
   },
   {
    "id": "ana_1717857245",
    "name": "山本萩子",
    "images": 24,
    "last": "2026/10/11",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "確認できた画像6枚＝10枚未満（元夫との私生活の書き込みが中心）"
   },
   {
    "id": "ana_1710618822",
    "name": "新美有加",
    "images": 70,
    "last": "2026/10/11",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "子どもや赤ちゃんが写った特番のキャプチャ（>>334ごと）を除くと6枚＝10枚未満"
   },
   {
    "id": "ana_1710325013",
    "name": "今井美桜",
    "images": 28,
    "last": "2026/10/07",
-   "status": "wip",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "確認できた画像3枚＝10枚未満（意味のない文字列の荒らしが中心）"
   },
   {
    "id": "ana_1710397732",
