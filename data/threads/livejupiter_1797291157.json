@@ -3,20 +3,20 @@
  "key": "1797291157",
  "bbs": "livejupiter",
  "title": "【📦】Amazonマンガ年末7DAYS祭（50%ポイント還元）当たりか？ハズレか？Day 2突入！！！",
- "res": 92,
- "ageHours": 0.6,
- "ikioi": 2208,
+ "res": 95,
+ "ageHours": 1,
+ "ikioi": 2194,
  "url": "https://eagle.5ch.io/test/read.cgi/livejupiter/1797291157/",
  "cat": "anime",
  "board": "なんJ",
  "autoCat": true,
- "growth": 152,
+ "growth": 7,
  "trend": null,
  "periodic": false,
  "must": null,
- "score": 7,
+ "score": 4,
  "images": 11,
- "fetchedAt": "2026-12-15T00:09:05.920Z",
+ "fetchedAt": "2026-12-15T00:36:08.047Z",
  "posts": [
   {
    "no": 1,
@@ -668,6 +668,20 @@
    "date": "2026/12/15(火) 09:08:39.02",
    "id": "6fQ5GRDf0",
    "text": ">>91\nまた明日〜〜〜〜〜〜〜〜"
+  },
+  {
+   "no": 94,
+   "name": "風吹けば名無し",
+   "date": "2026/12/15(火) 09:16:15.43",
+   "id": "cVx+/ehH0",
+   "text": ">>88\n死ね"
+  },
+  {
+   "no": 95,
+   "name": "風吹けば名無し",
+   "date": "2026/12/15(火) 09:33:11.28",
+   "id": "6fQ5GRDf0",
+   "text": ">>94\n生きてカレーを食べるんだ🍛😋"
   }
  ]
 }
