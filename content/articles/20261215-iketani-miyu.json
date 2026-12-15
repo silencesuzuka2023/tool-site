@@ -65,7 +65,8 @@
    "name": "名無しがお伝えします",
    "date": "2025/07/02(水) 23:16:32.04",
    "id": "dRlQjaQl0",
-   "text": ">>236\nおや？\nモヤ様"
+   "text": ">>236\nおや？\nモヤ様",
+   "style": "red"
   },
   {
    "no": 239,
@@ -79,7 +80,8 @@
    "name": "名無しがお伝えします",
    "date": "2025/07/22(火) 09:18:10.90",
    "id": "TvJUZDNe0",
-   "text": "https://i.imgur.com/Y4gfmic.jpeg\nhttps://i.imgur.com/rJBXqzE.jpeg\n\n退社しても後輩を弄り続けるスタンスええよな\n\n池谷のトレーナーだった秋元は\n面倒見が悪かったみたいだから\nその反動かな"
+   "text": "https://i.imgur.com/Y4gfmic.jpeg\nhttps://i.imgur.com/rJBXqzE.jpeg\n\n退社しても後輩を弄り続けるスタンスええよな\n\n池谷のトレーナーだった秋元は\n面倒見が悪かったみたいだから\nその反動かな",
+   "style": "green"
   },
   {
    "no": 241,
@@ -93,21 +95,24 @@
    "name": "名無しがお伝えします",
    "date": "2025/07/23(水) 08:25:01.69",
    "id": "CZZzctc90",
-   "text": "まさかのテレ東批評に登場w"
+   "text": "まさかのテレ東批評に登場w",
+   "style": "red"
   },
   {
    "no": 243,
    "name": "名無しがお伝えします",
    "date": "2025/08/26(火) 16:17:06.19",
    "id": "YaCPkyWH0",
-   "text": "キレイなのになんで売れなかったんだろ\n\nhttps://i.imgur.com/VetNaIa.jpeg"
+   "text": "キレイなのになんで売れなかったんだろ\n\nhttps://i.imgur.com/VetNaIa.jpeg",
+   "style": "xl"
   },
   {
    "no": 244,
    "name": "名無しがお伝えします",
    "date": "2025/08/26(火) 17:49:33.04",
    "id": "/unq6sE+M",
-   "text": ">>243\n森香澄「性格の問題じゃない？」"
+   "text": ">>243\n森香澄「性格の問題じゃない？」",
+   "style": "orange"
   },
   {
    "no": 246,
@@ -144,5 +149,20 @@
    "id": "OedOXP5u0",
    "text": "https://x.com/miyu_iketani/status/2092166213480923631"
   }
- ]
+ ],
+ "approvedImages": [
+  "https://i.imgur.com/mO3evv2.jpeg",
+  "https://i.imgur.com/NKUqf8L.jpeg",
+  "https://i.imgur.com/QtCfmyr.jpeg",
+  "https://i.imgur.com/WNZGQKc.jpeg",
+  "https://i.imgur.com/etLixP8.jpeg",
+  "https://i.imgur.com/Y4gfmic.jpeg",
+  "https://i.imgur.com/rJBXqzE.jpeg",
+  "https://i.imgur.com/L0COtjV.jpeg",
+  "https://i.imgur.com/uWgDQ0k.jpeg",
+  "https://i.imgur.com/VetNaIa.jpeg",
+  "https://i.imgur.com/eu6oTiD.jpeg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://i.imgur.com/WNZGQKc.jpeg"
 }
