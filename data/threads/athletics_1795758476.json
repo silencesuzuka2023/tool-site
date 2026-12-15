@@ -3,19 +3,19 @@
  "key": "1795758476",
  "bbs": "athletics",
  "title": "高校駅伝・長距離男子総合スレ「第424区」",
- "res": 967,
- "ageHours": 427.3,
+ "res": 969,
+ "ageHours": 427.8,
  "ikioi": 54,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1795758476/",
  "cat": "athlete",
  "board": "陸上競技",
- "growth": 6,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
  "score": 0,
  "images": 1,
- "fetchedAt": "2026-12-15T01:10:46.363Z",
+ "fetchedAt": "2026-12-15T01:37:23.480Z",
  "posts": [
   {
    "no": 1,
@@ -6785,6 +6785,20 @@
    "date": "2026/12/15(火) 10:07:04.46",
    "id": "xs2SBc8D",
    "text": "都大路で決着を付ける！"
+  },
+  {
+   "no": 968,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/15(火) 10:19:39.45",
+   "id": "i2qfOQ3V",
+   "text": "昨年の競技場（たけびしスタジアム京都）の気象状況\nスタート時\n気温：15.4℃\n天候：雨"
+  },
+  {
+   "no": 969,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/15(火) 10:21:02.32",
+   "id": "i2qfOQ3V",
+   "text": "今年の予想は\n8℃\n\n天候は小雨かな"
   }
  ]
 }

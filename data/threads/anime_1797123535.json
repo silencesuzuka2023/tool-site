@@ -3,19 +3,19 @@
  "key": "1797123535",
  "bbs": "anime",
  "title": "追放された転生重騎士はゲーム知識で無双する Part.24",
- "res": 242,
- "ageHours": 48.1,
- "ikioi": 121,
+ "res": 243,
+ "ageHours": 48.6,
+ "ikioi": 120,
  "url": "https://pug.5ch.io/test/read.cgi/anime/1797123535/",
  "cat": "anime",
  "board": "アニメ",
- "growth": 4,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 1,
- "fetchedAt": "2026-12-15T01:09:11.331Z",
+ "fetchedAt": "2026-12-15T01:36:03.257Z",
  "posts": [
   {
    "no": 1,
@@ -1710,6 +1710,13 @@
    "date": "2026/12/15(火) 09:55:02.92",
    "id": "N50r8kTu",
    "text": "無能乞食が自分で作ればいいのでは?"
+  },
+  {
+   "no": 243,
+   "name": "風の谷の名無しさん＠実況は実況板で",
+   "date": "2026/12/15(火) 10:23:39.72",
+   "id": "2oOAJGdC",
+   "text": "風来のシレンみたいなゲームだったのかもしれない。\n素早さは、敵が1ターン動く間に何m進めるか？何ターン動けるかに影響する。"
   }
  ]
 }
