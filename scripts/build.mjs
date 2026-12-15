@@ -216,7 +216,9 @@ async function writeList(dir, base, list, headHtml, meta) {
 }
 
 // トップ
-if (arts.length) await writeList('', '/', arts, '<h2 class="sec">新着</h2>', { title: SITE.name, desc: SITE.tagline, active: 'top' });
+// アクセス上位10（2026-12-16 運営者「新着の上にアクセス上位10個。幅は取りすぎるな」）：1行ずつ・小さめ
+const top10 = hot.length ? `<section class="top10"><h2 class="sec">アクセスランキング</h2><ol>${hot.map((a, i) => `<li><a href="/a/${a.slug}/"><b>${i + 1}</b><span>${esc(a.title)}</span></a></li>`).join('')}</ol></section>` : '';
+if (arts.length) await writeList('', '/', arts, `${top10}<h2 class="sec">新着</h2>`, { title: SITE.name, desc: SITE.tagline, active: 'top' });
 else await write('', layout({ title: SITE.name, desc: SITE.tagline, canonical: '/', active: 'top', body: `<div class="soon"><p class="big">近日オープン</p><p>5ちゃんねるで盛り上がっているスレッドを、いちばん読みやすくまとめるサイトです。</p></div>` }));
 
 // カテゴリ
