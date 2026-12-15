@@ -160,7 +160,7 @@ const ERO_STRONG = /おっぱい|巨乳|爆乳|乳袋|乳|お胸|谷間|エロ|�
 const ERO_CORE = /おっぱい|巨乳|爆乳|貧乳|ちっぱい|美乳|乳袋|乳揺れ|(?<![牛豆母粉授])乳(?!がん|癌|製品|業|酸|児|幼)|お胸|胸元|谷間|下乳|横乳|エロ|エッチ|えっち|えちえち|ドスケベ|スケベ|シコ|ケツ|お尻|美尻|デカ尻|太もも|ふともも|太腿|絶対領域|むちむち|ムチムチ|むっちり|パンツ|ぱんつ|パンチラ|下着|ランジェリー|黒タイツ|ニーソ|網タイツ|ガーター|イメージビデオ|イメージDVD|グラビアDVD|ドエ|ﾄﾞｴ|ｴｯ|エッッ|デッッ|たまらん|フェチ|性癖|ムラムラ|ドスケベ衣装/;
 const REAL_UNDER = /パンツ|ぱんつ|パンチラ|下着|ランジェリー/;
 const PICWORD = /【画像】|【動画】|画像|動画|ｶﾞｿﾞｳ|貼|うｐ/;
-const MINOR = /春高|高校|インハイ|高専|(?<!大)学生|部活|JK|JC|JS|女子高生|女子中学|中学生|小学生|高校生|幼女|ロリ|メスガキ|子供|子ども|児童|[（(]1[0-7][）)]|1[0-7]歳/;
+const MINOR = /幼|園児|赤ちゃん|ベビー|キッズ|春高|高校|インハイ|高専|(?<!大)学生|部活|JK|JC|JS|女子高生|女子中学|中学生|小学生|高校生|幼女|ロリ|メスガキ|子供|子ども|児童|[（(]1[0-7][）)]|1[0-7]歳/;
 const isEro = (t) => !MINOR.test(t.title) && !BODY_NG_2D.test(t.title) && !(REAL_UNDER.test(t.title) && !TWO_D.test(t.title) && (PICWORD.test(t.title) || WOMAN.test(t.title) || REAL.test(t.title))) && (ERO_CORE.test(t.title) || (TWO_D.test(t.title) && ERO_STRONG.test(t.title)) || ERO_STRONG.test(t.title) && (PICWORD.test(t.title) || WOMAN.test(t.title)) || (PICWORD.test(t.title) && WOMAN.test(t.title)));
 const score = (t) => {
   let s = 0;
@@ -211,7 +211,8 @@ const PER_CAT = Number(process.env.PER_CAT || 5);
 const ERO_N = Number(process.env.ERO_N || 100000);
 // 事件・事故のニュース（「女性死亡」「勤務中にアダルト動画で減給」等）はエロ系の枠に入れない
 const ERO_NEWS_NG = /死亡|死去|逮捕|容疑|書類送検|減給|懲戒|事故|滑落|殺|被害|判決/;
-const eroCands = candidates.filter((t) => (t.ero || t.fanservice || t.bodypic) && !ERO_NEWS_NG.test(t.title)).slice(0, ERO_N);
+// 題名でエロと分かるスレ。作品名だけのスレ（fanservice の印だけ）は fanScan で本文を見て、盛り上がっていれば byContent で入る
+const eroCands = candidates.filter((t) => (t.ero || t.bodypic || (t.fanservice && ERO_CORE.test(t.title))) && !ERO_NEWS_NG.test(t.title) && !MINOR.test(t.title)).slice(0, ERO_N);
 // エロキャラの多い作品（アズレン・ブラダス・NIKKE・麻雀一番街 等）の総合スレは、題名にエロの言葉がなくても本文で盛り上がる。
 // 本文を取って「画像レス＋それへのエロの反応」が集まっている所（eroHot）を探す
 const FAN_SCAN = Number(process.env.FAN_SCAN || 100000);
