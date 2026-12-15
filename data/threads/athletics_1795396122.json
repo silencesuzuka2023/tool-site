@@ -3,19 +3,19 @@
  "key": "1795396122",
  "bbs": "athletics",
  "title": "女子マラソン・長距離総合スレPart347",
- "res": 508,
- "ageHours": 538.2,
+ "res": 509,
+ "ageHours": 539,
  "ikioi": 23,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1795396122/",
  "cat": "athlete",
  "board": "陸上競技",
- "growth": 8,
+ "growth": 3,
  "trend": null,
  "periodic": true,
  "must": null,
  "score": 0,
  "images": 7,
- "fetchedAt": "2026-12-15T11:23:08.254Z",
+ "fetchedAt": "2026-12-15T12:10:58.602Z",
  "posts": [
   {
    "no": 1,
@@ -3572,6 +3572,13 @@
    "date": "2026/12/15(火) 20:20:47.14",
    "id": "oJun55BH0",
    "text": "来年のクイーンズで3区を走れるめどがたたないような怪我か体調不良ってことだよなこれ？"
+  },
+  {
+   "no": 509,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/15(火) 21:06:43.25",
+   "id": "yweIgOCH0",
+   "text": "織機に廣中五島荻谷まで勢揃いしたらオモロイのに"
   }
  ]
 }
