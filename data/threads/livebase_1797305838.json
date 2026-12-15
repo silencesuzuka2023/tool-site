@@ -3,19 +3,19 @@
  "key": "1797305838",
  "bbs": "livebase",
  "title": "〓たかせん〓",
- "res": 99,
- "ageHours": 6.5,
- "ikioi": 365,
+ "res": 101,
+ "ageHours": 7,
+ "ikioi": 348,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1797305838/",
  "cat": "baseball",
  "board": "野球",
- "growth": 14,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 2,
- "images": 1,
- "fetchedAt": "2026-12-15T10:09:49.248Z",
+ "images": 2,
+ "fetchedAt": "2026-12-15T10:36:46.000Z",
  "posts": [
   {
    "no": 1,
@@ -709,6 +709,27 @@
    "date": "2026/12/15(火) 18:54:24.98",
    "id": "J1OTalZL0",
    "text": "ウイットリーの背番号何番になるんだろ\n巨人時代は26\nMLBでは60 55 38をつけてたようだが"
+  },
+  {
+   "no": 100,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/15(火) 19:12:16.85",
+   "id": "G7fR5CwO0",
+   "text": ">>86\n戸郷ならおk"
+  },
+  {
+   "no": 101,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/15(火) 19:15:28.05",
+   "id": "3ClHf2uT0",
+   "text": "来週のさんま御殿に小久保監督の娘さんが出るみたいだな\n\nhttps://i.imgur.com/YW9yH71.jpeg"
+  },
+  {
+   "no": 102,
+   "name": "どうですか解説の名無しさん",
+   "date": "2026/12/15(火) 19:35:48.44",
+   "id": "4usK2Gpr0",
+   "text": "俺のタツル、アロハ！"
   }
  ]
 }

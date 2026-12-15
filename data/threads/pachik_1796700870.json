@@ -3,19 +3,19 @@
  "key": "1796700870",
  "bbs": "pachik",
  "title": "海物語シリーズ",
- "res": 335,
- "ageHours": 174.6,
+ "res": 336,
+ "ageHours": 175,
  "ikioi": 46,
  "url": "https://medaka.5ch.io/test/read.cgi/pachik/1796700870/",
  "cat": "slot",
  "board": "パチンコ機種",
- "growth": 4,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 1,
- "fetchedAt": "2026-12-15T10:09:41.932Z",
+ "fetchedAt": "2026-12-15T10:36:38.832Z",
  "posts": [
   {
    "no": 1,
@@ -2361,6 +2361,13 @@
    "date": "2026/12/15(火) 19:02:51.84",
    "id": "BtuFKVOe0",
    "text": ">>307\nステップ4は泡あるよ、その後ジャンプしても泡あった"
+  },
+  {
+   "no": 336,
+   "name": "名無しさん＠ドル箱いっぱい",
+   "date": "2026/12/15(火) 19:21:20.23",
+   "id": "1AcU9M9G0",
+   "text": "非等価のくせに海の釘が極悪すぎて笑えない"
   }
  ]
 }
