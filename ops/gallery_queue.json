@@ -2205,37 +2205,41 @@
    "id": "cosplayer_1708496452",
    "images": 44,
    "cat": "idol",
-   "status": "todo",
+   "status": "wip",
    "name": "サク",
    "last": "2026/12/15",
-   "slug": null
+   "slug": null,
+   "reason": "2026-12-15 18:20 の回が処理中"
   },
   {
    "id": "cosplayer_1620912166",
    "images": 41,
    "cat": "idol",
-   "status": "todo",
+   "status": "wip",
    "name": "霜月めあ",
    "last": "2026/12/15",
-   "slug": null
+   "slug": null,
+   "reason": "2026-12-15 18:20 の回が処理中"
   },
   {
    "id": "cosplayer_1587841152",
    "images": 20,
    "cat": "idol",
-   "status": "todo",
+   "status": "wip",
    "name": "九条ねぎ",
    "last": "2026/12/15",
-   "slug": null
+   "slug": null,
+   "reason": "2026-12-15 18:20 の回が処理中"
   },
   {
    "id": "cosplayer_1659801114",
    "images": 14,
    "cat": "idol",
-   "status": "todo",
+   "status": "wip",
    "name": "霧宮てん",
    "last": "2026/12/15",
-   "slug": null
+   "slug": null,
+   "reason": "2026-12-15 18:20 の回が処理中"
   },
   {
    "id": "voiceactor_1780785064",
@@ -2493,36 +2497,40 @@
    "name": "石渡花菜",
    "images": 20,
    "last": "2026/12/12",
-   "status": "todo",
-   "cat": "ana"
+   "status": "wip",
+   "cat": "ana",
+   "reason": "2026-12-15 18:20 の回が処理中"
   },
   {
    "id": "voiceactor_1725655815",
    "name": "三森すずこ",
    "images": 14,
    "last": "2026/12/14",
-   "status": "todo",
+   "status": "wip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1725655815/",
-   "title": "三森すずこ Part182"
+   "title": "三森すずこ Part182",
+   "reason": "2026-12-15 18:20 の回が処理中"
   },
   {
    "id": "ana_1791600176",
    "name": "津田理帆",
    "images": 34,
    "last": "2026/12/12",
-   "status": "todo",
-   "cat": "ana"
+   "status": "wip",
+   "cat": "ana",
+   "reason": "2026-12-15 18:20 の回が処理中"
   },
   {
    "id": "voiceactor_1717897548",
    "name": "稲垣好",
    "images": 36,
    "last": "2026/12/14",
-   "status": "todo",
+   "status": "wip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1717897548/",
-   "title": "稲垣好さんが好きなんだが"
+   "title": "稲垣好さんが好きなんだが",
+   "reason": "2026-12-15 18:20 の回が処理中"
   },
   {
    "id": "ana_1710341467",
