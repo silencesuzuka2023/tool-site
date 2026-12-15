@@ -41,202 +41,376 @@
   {
    "after": 4,
    "url": "https://x.com/MochaPuer/status/2132821752762040371",
-   "note": "@MochaPuer"
+   "note": "@MochaPuer",
+   "img": [
+    "https://pbs.twimg.com/media/HZlOE9za8AAIrGf.jpg"
+   ],
+   "by": "MochaPuer"
   },
   {
    "after": 4,
    "url": "https://x.com/mleague_results/status/2132821935562326362",
-   "note": "@mleague_results"
+   "note": "@mleague_results",
+   "img": [
+    "https://pbs.twimg.com/media/HZlOCxHaoAAde7Z.jpg"
+   ],
+   "by": "mleague_results"
   },
   {
    "after": 6,
    "url": "https://x.com/sanukichi_ml/status/2132821900426653814",
-   "note": "@sanukichi_ml"
+   "note": "@sanukichi_ml",
+   "img": [
+    "https://pbs.twimg.com/media/HZlOK7RaYAAJvNv.jpg",
+    "https://pbs.twimg.com/media/HZlOK7ZaEAEKtjH.jpg",
+    "https://pbs.twimg.com/media/HZlOK7oasAEtWHp.jpg",
+    "https://pbs.twimg.com/media/HZlOK7rbIAARjIg.jpg"
+   ],
+   "by": "sanukichi_ml"
   },
   {
    "after": 6,
    "url": "https://x.com/t_yoko6dan/status/2132821927425450245",
-   "note": "@t_yoko6dan"
+   "note": "@t_yoko6dan",
+   "img": [
+    "https://pbs.twimg.com/media/HZlOOhybsAA6ZuQ.jpg",
+    "https://pbs.twimg.com/media/HZlOOhwa0AA0LAD.jpg",
+    "https://pbs.twimg.com/media/HZlOOhtboAAZj_T.jpg",
+    "https://pbs.twimg.com/media/HZlOOhtaIAAYBn-.jpg"
+   ],
+   "by": "t_yoko6dan"
   },
   {
    "after": 7,
    "url": "https://x.com/mjnewsnet/status/2132822218526872004",
-   "note": "@mjnewsnet"
+   "note": "@mjnewsnet",
+   "img": [
+    "https://pbs.twimg.com/media/HZlNNm1a4AAXDL4.jpg",
+    "https://pbs.twimg.com/media/HZlOf9KasAA6Vf0.jpg"
+   ],
+   "by": "mjnewsnet"
   },
   {
    "after": 7,
    "url": "https://x.com/nIIwhBFcTStE7Pv/status/2132822058505806207",
-   "note": "@nIIwhBFcTStE7Pv"
+   "note": "@nIIwhBFcTStE7Pv",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132822049236328448/pu/img/sGlr8KXRSELgPMY0.jpg"
+   ],
+   "by": "nIIwhBFcTStE7Pv",
+   "video": true
   },
   {
    "after": 8,
    "url": "https://x.com/takemi00001222/status/2132822194027979168",
-   "note": "@takemi00001222"
+   "note": "@takemi00001222",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132813910650818560/pu/img/PXusd0qBsO_vbUwz.jpg"
+   ],
+   "by": "takemi00001222",
+   "video": true
   },
   {
    "after": 8,
    "url": "https://x.com/SEGASAMMY_PNX/status/2132822295970480488",
-   "note": "@SEGASAMMY_PNX"
+   "note": "@SEGASAMMY_PNX",
+   "img": [
+    "https://pbs.twimg.com/amplify_video_thumb/2132822082287493120/img/BkmGmit1GJJphp0s.jpg"
+   ],
+   "by": "SEGASAMMY_PNX",
+   "video": true
   },
   {
    "after": 9,
    "url": "https://x.com/yaginumatakao/status/2132822404590350377",
-   "note": "●2026-27 レギュラー ●2026年12月15日（火）"
+   "note": "●2026-27 レギュラー ●2026年12月15日（火）",
+   "img": [
+    "https://pbs.twimg.com/media/HZlOqv6aMAA9oM5.jpg"
+   ],
+   "by": "yaginumatakao"
   },
   {
    "after": 9,
    "url": "https://x.com/curesaint5292/status/2132822503118807540",
-   "note": "@curesaint5292"
+   "note": "@curesaint5292",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132822488614875137/pu/img/IgPfm7XpP0gv3VhA.jpg"
+   ],
+   "by": "curesaint5292",
+   "video": true
   },
   {
    "after": 11,
    "url": "https://x.com/hidekurorin87/status/2132822594126856248",
-   "note": "@hidekurorin87"
+   "note": "@hidekurorin87",
+   "img": [
+    "https://pbs.twimg.com/media/HZlO1vjbMAAm4VX.jpg"
+   ],
+   "by": "hidekurorin87"
   },
   {
    "after": 11,
    "url": "https://x.com/mleague_results/status/2132822598673457467",
-   "note": "@mleague_results"
+   "note": "@mleague_results",
+   "img": [
+    "https://pbs.twimg.com/media/HZlOz_Ba8AAf_VB.jpg",
+    "https://pbs.twimg.com/media/HZlO120aEAAOukB.jpg"
+   ],
+   "by": "mleague_results"
   },
   {
    "after": 12,
    "url": "https://x.com/satori_ss48/status/2132822574514208806",
-   "note": "@satori_ss48"
+   "note": "@satori_ss48",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132822559867785216/pu/img/sUOWavmSonu-YzGk.jpg"
+   ],
+   "by": "satori_ss48",
+   "video": true
   },
   {
    "after": 12,
    "url": "https://x.com/shotime1994/status/2132822587663327411",
-   "note": "@shotime1994"
+   "note": "@shotime1994",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132822573268586497/pu/img/aIlBPLNjjpkhufct.jpg"
+   ],
+   "by": "shotime1994",
+   "video": true
   },
   {
    "after": 13,
    "url": "https://x.com/shotime1994/status/2132822685013200899",
-   "note": "@shotime1994"
+   "note": "@shotime1994",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132822671549419520/pu/img/LfNtRA-XBN8EBQ4z.jpg"
+   ],
+   "by": "shotime1994",
+   "video": true
   },
   {
    "after": 13,
    "url": "https://x.com/sanukichi_ml/status/2132822927460741163",
-   "note": "@sanukichi_ml"
+   "note": "@sanukichi_ml",
+   "img": [
+    "https://pbs.twimg.com/media/HZlPHTXbcAAffEO.jpg",
+    "https://pbs.twimg.com/media/HZlPHTWbUAEpRjw.jpg",
+    "https://pbs.twimg.com/media/HZlPHTOaIAAt33i.jpg",
+    "https://pbs.twimg.com/media/HZlPHTTaoAAnStg.jpg"
+   ],
+   "by": "sanukichi_ml"
   },
   {
    "after": 14,
    "url": "https://x.com/shotime1994/status/2132822826499571816",
-   "note": "@shotime1994"
+   "note": "@shotime1994",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132822813069475840/pu/img/YfhjDvkLK-LK5aR9.jpg"
+   ],
+   "by": "shotime1994",
+   "video": true
   },
   {
    "after": 14,
    "url": "https://x.com/yaginumatakao/status/2132823509508477261",
-   "note": "●東1局 0本場 ★ロン 尻無濱←浅見 ★一気通貫・赤1（3"
+   "note": "●東1局 0本場 ★ロン 尻無濱←浅見 ★一気通貫・赤1（3",
+   "img": [
+    "https://pbs.twimg.com/media/HZlPrFHbcAAbTD4.jpg"
+   ],
+   "by": "yaginumatakao"
   },
   {
    "after": 31,
    "url": "https://x.com/yaginumatakao/status/2132825361369186333",
-   "note": "●東2局 0本場 ★ロン 尻無濱←本田 ★中（30符1翻）"
+   "note": "●東2局 0本場 ★ロン 尻無濱←本田 ★中（30符1翻）",
+   "img": [
+    "https://pbs.twimg.com/media/HZlRW2jacAAlK23.jpg"
+   ],
+   "by": "yaginumatakao"
   },
   {
    "after": 53,
    "url": "https://x.com/SEGASAMMY_PNX/status/2132826188687241405",
-   "note": "@SEGASAMMY_PNX"
+   "note": "@SEGASAMMY_PNX",
+   "img": [
+    "https://pbs.twimg.com/amplify_video_thumb/2132822082287493120/img/BkmGmit1GJJphp0s.jpg"
+   ],
+   "by": "SEGASAMMY_PNX",
+   "video": true
   },
   {
    "after": 65,
    "url": "https://x.com/yaginumatakao/status/2132826873382285746",
-   "note": "●東2局 1本場 ★ツモ 浅見 ★中（30符1翻）"
+   "note": "●東2局 1本場 ★ツモ 浅見 ★中（30符1翻）",
+   "img": [
+    "https://pbs.twimg.com/media/HZlSu4fa0AAe-Hz.jpg"
+   ],
+   "by": "yaginumatakao"
   },
   {
    "after": 90,
    "url": "https://x.com/MLEAGUE_GAHO/status/2132828144180896151",
-   "note": "@MLEAGUE_GAHO"
-  },
-  {
-   "after": 104,
-   "url": "https://x.com/yaginumatakao/status/2132828292323606901",
-   "note": "●東3局 0本場 ★ロン 浅見←尻無濱 ★ダブ東・赤1（30"
+   "note": "@MLEAGUE_GAHO",
+   "img": [
+    "https://pbs.twimg.com/media/HZlT4JdbwAELmCh.jpg",
+    "https://pbs.twimg.com/media/HZlT4kvbcAAbdie.jpg",
+    "https://pbs.twimg.com/media/HZlT40NaEAENRbB.jpg",
+    "https://pbs.twimg.com/media/HZlT5ExasAAvdHX.jpg"
+   ],
+   "by": "MLEAGUE_GAHO"
   },
   {
    "after": 136,
    "url": "https://x.com/MLEAGUE_GAHO/status/2132829537696375136",
-   "note": "@MLEAGUE_GAHO"
-  },
-  {
-   "after": 142,
-   "url": "https://x.com/yaginumatakao/status/2132830108432134650",
-   "note": "●東3局 1本場 ★ツモ 本田 ★タンヤオ・赤2・ドラ1（4"
+   "note": "@MLEAGUE_GAHO",
+   "img": [
+    "https://pbs.twimg.com/media/HZlVJoQbQAAgNIH.jpg",
+    "https://pbs.twimg.com/media/HZlVJ3FaYAAPFyt.jpg",
+    "https://pbs.twimg.com/media/HZlVKEcaoAE5J_1.jpg",
+    "https://pbs.twimg.com/media/HZlVKTwbIAAwycX.jpg"
+   ],
+   "by": "MLEAGUE_GAHO"
   },
   {
    "after": 247,
    "url": "https://x.com/m_league_jikkyo/status/2132832222818558434",
-   "note": "@m_league_jikkyo"
+   "note": "@m_league_jikkyo",
+   "img": [
+    "https://pbs.twimg.com/media/HZlXhkObYAI_XIc.jpg",
+    "https://pbs.twimg.com/media/HZlXlW_bEAE7zRY.jpg",
+    "https://pbs.twimg.com/media/HZlXl0YbYAALwpu.jpg",
+    "https://pbs.twimg.com/media/HZlXmeBasAAE8zs.jpg"
+   ],
+   "by": "m_league_jikkyo"
   },
   {
    "after": 251,
    "url": "https://x.com/m_league_jikkyo/status/2132832526339338305",
-   "note": "@m_league_jikkyo"
+   "note": "@m_league_jikkyo",
+   "img": [
+    "https://pbs.twimg.com/media/HZlX3zia8AASfPy.jpg"
+   ],
+   "by": "m_league_jikkyo"
   },
   {
    "after": 259,
    "url": "https://x.com/yaginumatakao/status/2132832654072684973",
-   "note": "●東3局 0本場 ★ロン 浅見←本田 ★ダブ東・赤1（30符"
+   "note": "●東3局 0本場 ★ロン 浅見←本田 ★ダブ東・赤1（30符",
+   "img": [
+    "https://pbs.twimg.com/media/HZlX_Uwa0AEo1GP.jpg"
+   ],
+   "by": "yaginumatakao"
   },
   {
    "after": 267,
    "url": "https://x.com/yaginumatakao/status/2132832850009567631",
-   "note": "●東3局 1本場 ★ツモ 本田 ★タンヤオ・赤2・ドラ1（4"
+   "note": "●東3局 1本場 ★ツモ 本田 ★タンヤオ・赤2・ドラ1（4",
+   "img": [
+    "https://pbs.twimg.com/media/HZlYKx0awAA8VOq.jpg"
+   ],
+   "by": "yaginumatakao"
   },
   {
    "after": 267,
    "url": "https://x.com/yaginumatakao/status/2132832978065899568",
-   "note": "●東4局 0本場 ★ロン 本田←白鳥 ★リーチ・七対子・赤1"
+   "note": "●東4局 0本場 ★ロン 本田←白鳥 ★リーチ・七対子・赤1",
+   "img": [
+    "https://pbs.twimg.com/media/HZlYSQ1b0AA80cu.jpg"
+   ],
+   "by": "yaginumatakao"
   },
   {
    "after": 284,
    "url": "https://x.com/yaginumatakao/status/2132833457290224018",
-   "note": "●南1局 0本場 ★ロン 浅見←尻無濱 ★タンヤオ・ドラ1（"
+   "note": "●南1局 0本場 ★ロン 浅見←尻無濱 ★タンヤオ・ドラ1（",
+   "img": [
+    "https://pbs.twimg.com/media/HZlYuEubMAA52Ov.jpg"
+   ],
+   "by": "yaginumatakao"
   },
   {
    "after": 346,
    "url": "https://x.com/yaginumatakao/status/2132834896100155616",
-   "note": "●南2局 0本場 ★ツモ 尻無濱 ★リーチ・ツモ・ドラ2（4"
+   "note": "●南2局 0本場 ★ツモ 尻無濱 ★リーチ・ツモ・ドラ2（4",
+   "img": [
+    "https://pbs.twimg.com/media/HZlaBu_aAAA59hP.jpg"
+   ],
+   "by": "yaginumatakao"
   },
   {
    "after": 410,
    "url": "https://x.com/yaginumatakao/status/2132836834799722815",
-   "note": "●南2局 1本場 ★ロン 尻無濱←浅見 ★東・赤2（30符3"
+   "note": "●南2局 1本場 ★ロン 尻無濱←浅見 ★東・赤2（30符3",
+   "img": [
+    "https://pbs.twimg.com/media/HZlbyLWbwAA7N8h.jpg"
+   ],
+   "by": "yaginumatakao"
   },
   {
    "after": 469,
    "url": "https://x.com/yaginumatakao/status/2132838729014493587",
-   "note": "●南2局 2本場 ★ロン 浅見←本田 ★ダブ南（30符2翻）"
+   "note": "●南2局 2本場 ★ロン 浅見←本田 ★ダブ南（30符2翻）",
+   "img": [
+    "https://pbs.twimg.com/media/HZldg1iaQAASElp.jpg"
+   ],
+   "by": "yaginumatakao"
   },
   {
    "after": 595,
    "url": "https://x.com/yaginumatakao/status/2132841772787396818",
-   "note": "●南3局 0本場 ★流局"
+   "note": "●南3局 0本場 ★流局",
+   "img": [
+    "https://pbs.twimg.com/media/HZlgR3zbAAALebX.jpg"
+   ],
+   "by": "yaginumatakao"
   },
   {
    "after": 633,
    "url": "https://x.com/yaginumatakao/status/2132843614904725626",
-   "note": "●南3局 1本場 ★ツモ 尻無濱 ★混一色・赤1・ドラ2（5"
+   "note": "●南3局 1本場 ★ツモ 尻無濱 ★混一色・赤1・ドラ2（5",
+   "img": [
+    "https://pbs.twimg.com/media/HZlh9WObQAAisaO.jpg"
+   ],
+   "by": "yaginumatakao"
   },
   {
    "after": 761,
    "url": "https://x.com/yaginumatakao/status/2132846332947963947",
-   "note": "●2026-27 レギュラー ●2026年12月15日（火）"
+   "note": "●2026-27 レギュラー ●2026年12月15日（火）",
+   "img": [
+    "https://pbs.twimg.com/media/HZlkbwIagAABBxg.png"
+   ],
+   "by": "yaginumatakao"
   },
   {
    "after": 782,
    "url": "https://x.com/yaginumatakao/status/2132846634769981881",
-   "note": "第2戦 結果"
+   "note": "第2戦 結果",
+   "img": [
+    "https://pbs.twimg.com/media/HZlkstZaIAEfAvB.jpg",
+    "https://pbs.twimg.com/media/HZlkstgawAA_3W1.jpg",
+    "https://pbs.twimg.com/media/HZlkstvaEAAdSBE.jpg",
+    "https://pbs.twimg.com/media/HZlkstmaUAEXPzO.jpg"
+   ],
+   "by": "yaginumatakao"
   },
   {
    "after": 798,
    "url": "https://x.com/yaginumatakao/status/2132846746002985258",
-   "note": "●南4局 0本場 ★ロン 浅見←本田 ★タンヤオ・赤2（30"
+   "note": "●南4局 0本場 ★ロン 浅見←本田 ★タンヤオ・赤2（30",
+   "img": [
+    "https://pbs.twimg.com/media/HZlkzsba0AE3Znq.jpg"
+   ],
+   "by": "yaginumatakao"
   },
   {
    "after": 807,
    "url": "https://x.com/mleague_results/status/2132846958192833001",
-   "note": "@mleague_results"
+   "note": "@mleague_results",
+   "img": [
+    "https://pbs.twimg.com/media/HZlkmxxaAAIinCN.jpg"
+   ],
+   "by": "mleague_results"
   }
  ],
  "posts": [

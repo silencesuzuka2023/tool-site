@@ -166,6 +166,7 @@ main{min-width:0}
 
 /* その瞬間の公式映像（clips） */
 .clip{margin:10px 0 14px;padding:10px 12px;border-left:4px solid #16C21C;background:#F4FBF4;border-radius:6px}.clip-h{margin:0 0 6px;font-weight:800;font-size:.85rem;color:#0B7A10}
+.clip-imgs img{display:block;width:100%;max-width:560px;height:auto;border-radius:6px;margin:4px 0}.clip-imgs.multi{display:grid;grid-template-columns:1fr 1fr;gap:4px;max-width:560px}.clip-imgs.multi img{margin:0;aspect-ratio:16/10;object-fit:cover}.clip-by{margin:4px 0 0;font-size:.75rem;color:#666}
 .cm-l{color:#868E96;font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:2px}.cm-l.has{color:#E8590C}.cm-l b{font-weight:700}
 /* 商品カード（2026-12-15） */
 .shop-btns .sb.sb-card{background:#fff;color:#212529;border:1px solid #E9ECEF;flex:1 1 140px;max-width:220px;padding:8px;align-items:stretch;text-align:left;gap:4px}
