@@ -3,19 +3,19 @@
  "key": "1797253571",
  "bbs": "livemarket2",
  "title": "金・銀⭐︎2742",
- "res": 576,
+ "res": 577,
  "ageHours": 14.5,
- "ikioi": 955,
+ "ikioi": 953,
  "url": "https://hayabusa9.5ch.io/test/read.cgi/livemarket2/1797253571/",
  "cat": "invest",
  "board": "市況2",
- "growth": 50,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
- "score": 4,
+ "score": 2,
  "images": 18,
- "fetchedAt": "2026-12-15T03:37:35.144Z",
+ "fetchedAt": "2026-12-15T03:41:04.105Z",
  "posts": [
   {
    "no": 1,
@@ -4055,6 +4055,27 @@
    "date": "2026/12/15(火) 12:35:54.67",
    "id": "3nr3xgaB0",
    "text": "↓かな"
+  },
+  {
+   "no": 578,
+   "name": "Trader＠Live!",
+   "date": "2026/12/15(火) 12:39:33.36",
+   "id": "ytB4iiog0",
+   "text": ">>573\nそう言わずにとりあえず全部突っ込んでレバ800でGo"
+  },
+  {
+   "no": 579,
+   "name": "Trader＠Live!",
+   "date": "2026/12/15(火) 12:39:39.01",
+   "id": "z6Nmp8dL0",
+   "text": "銀さんはわりかし想定内リバなのに対して金さん上げすぎなんだよな毎回\n金でSは無理だわ"
+  },
+  {
+   "no": 580,
+   "name": "Trader＠Live!",
+   "date": "2026/12/15(火) 12:40:25.95",
+   "id": "aCUg7Cpj0",
+   "text": "今日の天丼！"
   }
  ]
 }
