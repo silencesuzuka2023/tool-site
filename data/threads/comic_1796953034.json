@@ -3,19 +3,19 @@
  "key": "1796953034",
  "bbs": "comic",
  "title": "【灘神影流】TOUGH 第二章 【猿渡哲也】441 Round",
- "res": 663,
- "ageHours": 103,
- "ikioi": 154,
+ "res": 665,
+ "ageHours": 103.3,
+ "ikioi": 155,
  "url": "https://fate.5ch.io/test/read.cgi/comic/1796953034/",
  "cat": "anime",
  "board": "漫画",
- "growth": 4,
+ "growth": 8,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 31,
- "fetchedAt": "2026-12-15T08:39:58.025Z",
+ "fetchedAt": "2026-12-15T08:53:30.587Z",
  "posts": [
   {
    "no": 1,
@@ -4657,6 +4657,20 @@
    "date": "2026/12/15(火) 17:38:25.00",
    "id": "B3q7l7fg0",
    "text": "恐竜型戦隊ロボ玩具に熱い風評被害…"
+  },
+  {
+   "no": 664,
+   "name": "名無しんぼ＠お腹いっぱい",
+   "date": "2026/12/15(火) 17:45:16.15",
+   "id": "Ewt6D+G30",
+   "text": "尾田くんには「こっちのルフィは死刑になりません！」とか言ってほしいっスね"
+  },
+  {
+   "no": 665,
+   "name": "名無しんぼ＠お腹いっぱい",
+   "date": "2026/12/15(火) 17:49:54.19",
+   "id": "7IDyQLtz0",
+   "text": ">>663\n歴代戦隊の中でもトップクラスの人気作なのに"
   }
  ]
 }

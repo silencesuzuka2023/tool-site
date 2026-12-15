@@ -3,21 +3,21 @@
  "key": "1797298862",
  "bbs": "news4vip",
  "title": "VIPでウマ娘",
- "res": 310,
- "ageHours": 7,
- "ikioi": 1069,
+ "res": 315,
+ "ageHours": 7.2,
+ "ikioi": 1052,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797298862/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 4,
+ "growth": 20,
  "trend": null,
  "periodic": false,
  "must": null,
  "fanservice": true,
  "score": 6,
  "images": 35,
- "fetchedAt": "2026-12-15T08:40:07.429Z",
+ "fetchedAt": "2026-12-15T08:53:42.853Z",
  "posts": [
   {
    "no": 1,
@@ -2202,6 +2202,27 @@
    "date": "2026/12/15(火) 17:39:56.607",
    "id": "LQR9AsPM0",
    "text": "持てるかな\n僕よりデカそうだけど"
+  },
+  {
+   "no": 313,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 17:46:21.055",
+   "id": "hn1wxdBGM",
+   "text": "お前ちゃんかわいいね"
+  },
+  {
+   "no": 314,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 17:46:35.739",
+   "id": "HFXpxfog0",
+   "text": "45mってどキュートよりは全然ちっさいのね"
+  },
+  {
+   "no": 315,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/15(火) 17:49:34.491",
+   "id": "+6/1kqEA0",
+   "text": "余きゅーと出るのか"
   }
  ]
 }

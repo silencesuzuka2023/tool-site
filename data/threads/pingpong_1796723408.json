@@ -3,19 +3,19 @@
  "key": "1796723408",
  "bbs": "pingpong",
  "title": "スレ立てるほどでもない大会・海外卓球　女子326",
- "res": 522,
- "ageHours": 166.3,
+ "res": 524,
+ "ageHours": 167,
  "ikioi": 75,
  "url": "https://mao.5ch.io/test/read.cgi/pingpong/1796723408/",
  "cat": "athlete",
  "board": "卓球",
- "growth": 4,
+ "growth": 8,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 0,
- "fetchedAt": "2026-12-15T08:08:24.659Z",
+ "fetchedAt": "2026-12-15T08:55:04.642Z",
  "posts": [
   {
    "no": 1,
@@ -3670,6 +3670,20 @@
    "date": "2026/12/15(火) 16:46:31.46",
    "id": "uxqSQLxu0",
    "text": "バドミントン板ってないんだな"
+  },
+  {
+   "no": 523,
+   "name": "名無しＱ(･∀･)ﾉ゜ｻｧﾝ!!",
+   "date": "2026/12/15(火) 17:40:50.99",
+   "id": "6LZo/pZc0",
+   "text": "宮崎友花ちゃん6位なんだ　すげぇぇぇ\nカワイクて強いって理想の選手じゃん"
+  },
+  {
+   "no": 524,
+   "name": "名無しＱ(･∀･)ﾉ゜ｻｧﾝ!!",
+   "date": "2026/12/15(火) 17:52:30.02",
+   "id": "3N3W8CUO0",
+   "text": "バドミントンの評判落ちるだけだから勝手にやりゃいい"
   }
  ]
 }
