@@ -3,19 +3,19 @@
  "key": "1797123535",
  "bbs": "anime",
  "title": "追放された転生重騎士はゲーム知識で無双する Part.24",
- "res": 252,
- "ageHours": 52.2,
- "ikioi": 116,
+ "res": 253,
+ "ageHours": 52.6,
+ "ikioi": 115,
  "url": "https://pug.5ch.io/test/read.cgi/anime/1797123535/",
  "cat": "anime",
  "board": "アニメ",
- "growth": 0,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 1,
- "fetchedAt": "2026-12-15T05:09:15.774Z",
+ "fetchedAt": "2026-12-15T05:36:11.509Z",
  "posts": [
   {
    "no": 1,
@@ -1780,6 +1780,13 @@
    "date": "2026/12/15(火) 13:36:46.34",
    "id": "8fTy+86q",
    "text": "ボトラーかよ"
+  },
+  {
+   "no": 253,
+   "name": "風の谷の名無しさん＠実況は実況板で",
+   "date": "2026/12/15(火) 14:22:43.33",
+   "id": "R/24VHuL",
+   "text": "ごめんエルマさんが人気ゲームみたいなこと言ってた気がしたけど気の所為だったか…"
   }
  ]
 }
