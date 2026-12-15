@@ -2158,28 +2158,29 @@
    "id": "cosplayer_1573872902",
    "images": 396,
    "cat": "idol",
-   "status": "todo",
+   "status": "skip",
    "name": "けんけん",
    "last": "2026/12/15",
-   "slug": null
+   "slug": null,
+   "reason": "有料ファンクラブの流出・割れ画像と修正前動画の話題が中心（流出の線）"
   },
   {
    "id": "cosplayer_1520938336",
    "images": 143,
    "cat": "idol",
-   "status": "todo",
+   "status": "done",
    "name": "火将ロシエル",
    "last": "2026/12/15",
-   "slug": null
+   "slug": "20261215-kasho-losiel"
   },
   {
    "id": "cosplayer_1551353565",
    "images": 100,
    "cat": "idol",
-   "status": "todo",
+   "status": "done",
    "name": "リーユウ",
    "last": "2026/12/15",
-   "slug": null
+   "slug": "20261215-liyuu"
   },
   {
    "id": "cosplayer_1788187897",
@@ -2252,8 +2253,9 @@
    "name": "中田有紀",
    "images": 28,
    "last": "2026/12/12",
-   "status": "todo",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "貼られた画像の大半が荒らしのAAコピペで本人の画像は10枚未満"
   },
   {
    "id": "voiceactor_1757460799",
@@ -2471,18 +2473,20 @@
    "name": "有働由美子",
    "images": 64,
    "last": "2026/12/12",
-   "status": "todo",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-udo-yumiko"
   },
   {
    "id": "voiceactor_1793965225",
    "name": "鈴代紗弓",
    "images": 34,
    "last": "2026/12/14",
-   "status": "todo",
+   "status": "skip",
    "cat": "seiyu",
    "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1793965225/",
-   "title": "鈴代紗弓 11さゆ"
+   "title": "鈴代紗弓 11さゆ",
+   "reason": "本人の画像は10枚未満、中身は交際の噂が中心"
   },
   {
    "id": "ana_1791613922",
