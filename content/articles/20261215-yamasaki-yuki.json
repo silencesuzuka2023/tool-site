@@ -133,5 +133,30 @@
    "id": "5uiuFGKqd",
    "text": "https://funakamome.com/i/kkuthBn.jpg\nhttps://funakamome.com/i/wm0Bw45.jpg"
   }
- ]
+ ],
+ "approvedImages": [
+  "https://i.imgur.com/yt8Nd2U.jpeg",
+  "https://i.imgur.com/lZVO4d4.jpeg",
+  "https://i.imgur.com/X2kpCGG.jpeg",
+  "https://funakamome.com/i/781C392.jpg",
+  "https://funakamome.com/i/iozDaVl.jpg",
+  "https://funakamome.com/i/txTP3HF.jpg",
+  "https://funakamome.com/i/nLraU91.jpg",
+  "https://funakamome.com/i/E5YNuVQ.jpg",
+  "https://funakamome.com/i/QoKA7YU.jpg",
+  "https://funakamome.com/i/kkuthBn.jpg",
+  "https://funakamome.com/i/wm0Bw45.jpg"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/GVCAFDa.jpeg",
+  "https://funakamome.com/i/eOZtNy4.jpg",
+  "https://funakamome.com/i/5MPaMJo.jpg",
+  "https://funakamome.com/i/gqFm9ad.jpg",
+  "https://funakamome.com/i/oXHY18W.jpg",
+  "https://funakamome.com/i/bBclIdq.jpg",
+  "https://funakamome.com/i/Y0FcmX2.jpg",
+  "https://funakamome.com/i/ltE57uO.jpg",
+  "https://funakamome.com/i/RYOwtRM.jpg"
+ ],
+ "thumb": "https://funakamome.com/i/txTP3HF.jpg"
 }

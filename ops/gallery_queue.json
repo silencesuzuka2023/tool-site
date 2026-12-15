@@ -5077,80 +5077,90 @@
    "name": "山岸愛梨",
    "images": 2948,
    "last": "2026/07/17",
-   "status": "todo",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-yamagishi-airi"
   },
   {
    "id": "ana_1713594045",
    "name": "三上真奈",
    "images": 58,
    "last": "2026/06/29",
-   "status": "todo",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "使える画像が1枚：荒らしの汚物画像、八木莉可子の14歳当時の映像（未成年）、下着が映った写真を外すと残らない"
   },
   {
    "id": "ana_1716294207",
    "name": "今村涼子",
    "images": 12,
    "last": "2026/06/22",
-   "status": "todo",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "画像6枚で10枚未満"
   },
   {
    "id": "ana_1741180116",
    "name": "戸北美月",
    "images": 18,
    "last": "2026/06/17",
-   "status": "todo",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261214-tokita-mizuki"
   },
   {
    "id": "ana_1723942718",
    "name": "山崎夕貴",
    "images": 314,
    "last": "2026/06/12",
-   "status": "todo",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-yamasaki-yuki"
   },
   {
    "id": "ana_1716825478",
    "name": "椿原慶子",
    "images": 110,
    "last": "2026/06/04",
-   "status": "todo",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "貼られた画像17枚がすべて消えていて表示できる画像が0枚"
   },
   {
    "id": "ana_1710405738",
    "name": "伊藤弘美",
    "images": 434,
    "last": "2026/05/24",
-   "status": "todo",
-   "cat": "ana"
+   "status": "skip",
+   "cat": "ana",
+   "reason": "画像の大半が本人のインスタの子どもや家族の写真（子どもの線）"
   },
   {
    "id": "ana_1733132065",
    "name": "高木由梨奈",
    "images": 164,
    "last": "2026/05/23",
-   "status": "todo",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-takagi-yurina"
   },
   {
    "id": "ana_1710699300",
    "name": "西山喜久恵",
    "images": 396,
    "last": "2026/05/17",
-   "status": "todo",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-nishiyama-kikue"
   },
   {
    "id": "ana_1714656171",
    "name": "狩野恵里",
    "images": 116,
    "last": "2026/11/08",
-   "status": "todo",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-kano-eri"
   }
  ]
 }
