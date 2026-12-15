@@ -4,8 +4,8 @@
  "bbs": "livebase",
  "title": "巨専",
  "res": 325,
- "ageHours": 95.4,
- "ikioi": 82,
+ "ageHours": 95.8,
+ "ikioi": 81,
  "url": "https://tanuki.5ch.io/test/read.cgi/livebase/1796975173/",
  "cat": "baseball",
  "board": "野球",
@@ -15,7 +15,7 @@
  "must": null,
  "score": 0,
  "images": 8,
- "fetchedAt": "2026-12-15T07:09:48.640Z",
+ "fetchedAt": "2026-12-15T07:36:51.760Z",
  "posts": [
   {
    "no": 1,
