@@ -3748,9 +3748,9 @@
    "name": "林マオ",
    "images": 110,
    "last": "2026/12/07",
-   "status": "wip",
+   "status": "skip",
    "cat": "ana",
-   "reason": "2026-12-15 18:30 の回が処理中"
+   "reason": "貼られた画像55枚のうち51枚が消えていて、確認できたのは4枚（2026-12-15 18:50）"
   },
   {
    "id": "voiceactor_1702357358",
@@ -3767,9 +3767,9 @@
    "name": "竹上萌奈",
    "images": 692,
    "last": "2026/12/13",
-   "status": "wip",
+   "status": "done",
    "cat": "ana",
-   "reason": "2026-12-15 18:30 の回が処理中"
+   "slug": "20261215-takegami-mona"
   },
   {
    "id": "voiceactor_1701520980",
@@ -3786,9 +3786,9 @@
    "name": "滝菜月",
    "images": 528,
    "last": "2026/12/07",
-   "status": "wip",
+   "status": "done",
    "cat": "ana",
-   "reason": "2026-12-15 18:30 の回が処理中"
+   "slug": "20261215-taki-natsuki"
   },
   {
    "id": "voiceactor_1760693067",
@@ -3805,9 +3805,9 @@
    "name": "林田美学",
    "images": 2269,
    "last": "2026/12/07",
-   "status": "wip",
+   "status": "done",
    "cat": "ana",
-   "reason": "2026-12-15 18:30 の回が処理中"
+   "slug": "20261215-hayashida-miku"
   },
   {
    "id": "voiceactor_1701496838",
@@ -3878,9 +3878,9 @@
    "name": "冨田有紀",
    "images": 755,
    "last": "2026/12/12",
-   "status": "wip",
+   "status": "done",
    "cat": "ana",
-   "reason": "2026-12-15 18:30 の回が処理中"
+   "slug": "20261215-tomita-yuki"
   },
   {
    "id": "voiceactor_1752816771",
