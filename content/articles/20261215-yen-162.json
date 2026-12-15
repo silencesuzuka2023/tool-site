@@ -31,7 +31,23 @@
  "ikioi": 6377,
  "res": 590,
  "publishedAt": "2026-12-15T15:00:00+09:00",
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/c5cXRQ0.jpeg",
+  "https://i.imgur.com/OIVJmsl.png",
+  "https://i.imgur.com/vJJPb1E.png",
+  "https://i.imgur.com/SzeVt66.jpeg",
+  "https://i.imgur.com/gfnEdx7.jpg",
+  "https://i.imgur.com/gLDpizY.png",
+  "https://imgur.com/LbTS2pt.jpeg",
+  "https://i.imgur.com/fUZXZ02.jpeg",
+  "https://i.imgur.com/DAVoShI.jpeg",
+  "https://imgur.com/NxQW2mk.jpeg",
+  "https://imgur.com/0Zd3x9n.jpeg",
+  "https://i.imgur.com/qRAe8Jy.png",
+  "https://i.imgur.com/LpksIWK.jpeg",
+  "https://i.imgur.com/c2p1yWw.jpg",
+  "https://i.imgur.com/HhH4Q1r.jpg"
+ ],
  "posts": [
   {
    "no": 2,
@@ -3846,10 +3862,16 @@
   "title": "【為替】一時1ドル＝162円に迫る 米の追加利上げ観測で",
   "text": "15日の東京外国為替市場は、アメリカの追加の利上げ観測が高まりドルを買って円を売る動きが出て、円相場は一時1ドル＝162円台に迫る水準まで円安が進みました。\n\n外国為替市場では、アメリカのFRB＝連邦準備制度理事会が、今月に続いて来年1月の会合でも利上げに踏み切るという観測が一段と高まっています。\n\nこのため日米の金利差が広がるとの見方から、15日の東京市場でも午前中、ドルを買って円を売る動きが出て、一時1ドル＝162円台に迫る水準まで円安が進みました。\n\n市場関係者は「日銀は今週金融政策決定会合を開き、利上げの方向で議論すると伝わっているが、アメリカと同じペースで利上げを進めるのは難しいとの見方から、日米の金利差の拡大が意識されている。一方、1ドル＝162円台に近づくと政府・日銀の市場介入への警戒感から円を買い戻す動きもみられ、神経質な展開となっている」と話しています。\n\nNHK 2026年12月15日 12:17",
   "url": "https://news.web.nhk/newsweb/na/nd-20261215de91727",
-  "red": [],
+  "red": [
+   "一時1ドル＝162円台に迫る水準まで円安が進みました",
+   "来年1月の会合でも利上げに踏み切る",
+   "アメリカと同じペースで利上げを進めるのは難しい"
+  ],
   "bold": [
-   "15日の東京外国為替市場は、アメリカの追加の利上げ観測が高まりドルを買って円を売る動きが出て、円相場は一時1ドル＝162"
+   "日米の金利差が広がるとの見方",
+   "日銀は今週金融政策決定会合を開き"
   ]
  },
- "newsUrl": "https://news.web.nhk/newsweb/na/nd-20261215de91727"
+ "newsUrl": "https://news.web.nhk/newsweb/na/nd-20261215de91727",
+ "thumb": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91727/20261215de91727_E0000275535_1_l.jpg"
 }

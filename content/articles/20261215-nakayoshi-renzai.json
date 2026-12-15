@@ -30,7 +30,16 @@
  "ikioi": 693,
  "res": 95,
  "publishedAt": "2026-12-15T15:00:00+09:00",
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/c7Evqrp.jpeg",
+  "https://i.imgur.com/pxJn2Q6.jpeg",
+  "https://i.imgur.com/vm9cvj4.jpeg",
+  "https://i.imgur.com/eF88Ahw.jpeg",
+  "https://i.imgur.com/deBiFdf.jpeg",
+  "https://ogre.natalie.mu/media/pp/static/comic/gedouman/c_14.jpg",
+  "https://ogre.natalie.mu/media/pp/static/comic/gedouman/c_07.jpg",
+  "https://blog-imgs-114.fc2.com/n/e/a/nearfuture8/5-IMG_0006_20170822100434b2f.jpg"
+ ],
  "posts": [
   {
    "no": 1,
@@ -566,5 +575,6 @@
    "id": "jTEK9RrJ0",
    "text": ">>91\nほら始まった\n作者今お前見ながらニヤニヤしてるよ"
   }
- ]
+ ],
+ "thumb": "https://i.imgur.com/c7Evqrp.jpeg"
 }

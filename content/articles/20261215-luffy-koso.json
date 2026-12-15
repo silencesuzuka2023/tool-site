@@ -20,7 +20,9 @@
  "res": 110,
  "publishedAt": "2026-12-15T15:00:00+09:00",
  "newsUrl": "https://news.web.nhk/newsweb/na/nd-20261215de91748",
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/egWRgst.jpeg"
+ ],
  "posts": [
   {
    "no": 2,
@@ -862,5 +864,6 @@
    "id": "56KRyldp0",
    "text": ">>80\n永山基準関係なくね"
   }
- ]
+ ],
+ "thumb": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91748/20261215de91748_E0000276043_1_l.jpg"
 }

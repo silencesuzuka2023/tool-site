@@ -31,7 +31,10 @@
  "res": 141,
  "publishedAt": "2026-12-15T15:00:00+09:00",
  "newsUrl": "https://news.yahoo.co.jp/articles/1eb301f58aa6049255a64cee8bc86c72f98f50cd",
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/9UGrrju.jpeg",
+  "https://i.imgur.com/yhTCxUl.jpeg"
+ ],
  "posts": [
   {
    "no": 2,
@@ -1026,5 +1029,6 @@
    "id": "mE71fTTC0",
    "text": ">>105\n自分で考えて、判断して、選択して、結果を受け入れ対応する\nそういう人生歩いてれば、あまり影響は受けないわな\nでもなにも考えずに気分で生きてる人なら、胡乱な理屈でも信じてしまう"
   }
- ]
+ ],
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261215-00000125-spnannex-000-13-view.jpg"
 }
