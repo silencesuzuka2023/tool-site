@@ -3,20 +3,24 @@
  "key": "1737459886",
  "bbs": "gamesm",
  "title": "【BROWN DUST Ⅱ】ブラウンダスト2　　カセット2",
- "res": 907,
- "ageHours": 16630.9,
+ "res": 908,
+ "ageHours": 16642.3,
  "ikioi": 1,
  "url": "https://krsw.5ch.io/test/read.cgi/gamesm/1737459886/",
  "cat": "game",
  "board": "スマホゲーム",
  "growth": 0,
- "trend": "ブラウン",
+ "trend": null,
  "periodic": false,
  "must": null,
  "fanservice": true,
- "score": 6,
+ "score": 3,
  "images": 16,
- "fetchedAt": "2026-12-15T10:39:55.560Z",
+ "reactions": 119,
+ "eroHot": [
+  834
+ ],
+ "fetchedAt": "2026-12-15T22:06:10.205Z",
  "posts": [
   {
    "no": 1,
@@ -6366,6 +6370,13 @@
    "date": "2026/12/15(火) 15:27:44.47",
    "id": "TDjElRQw0",
    "text": "今のチンチクリン3Dならまだしもハイクオリティ3Dになると跳ね上がった開発費回収する為に課金圧高まるだろうから今のままが良いかな"
+  },
+  {
+   "no": 908,
+   "name": "名無しですよ、名無し！",
+   "date": "2026/12/16(水) 02:14:10.14",
+   "id": "PAWc7l18M",
+   "text": ">>633\nそのとうし\n結局のとこ完凸前提のバランス"
   }
  ]
 }

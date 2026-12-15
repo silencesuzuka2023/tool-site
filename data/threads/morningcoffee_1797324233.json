@@ -3,19 +3,21 @@
  "key": "1797324233",
  "bbs": "morningcoffee",
  "title": "【衝撃】5ちゃんねるに「Juice=Juice板」爆誕決定ｷﾀ━━━━(ﾟ∀ﾟ)━━━━!! ★2",
- "res": 570,
- "ageHours": 12.4,
- "ikioi": 1103,
+ "res": 572,
+ "ageHours": 13.3,
+ "ikioi": 1030,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1797324233/",
  "cat": "idol",
  "board": "モ娘（狼）",
- "growth": 4,
+ "growth": 5,
  "trend": null,
  "periodic": true,
  "must": null,
  "score": 3,
  "images": 64,
- "fetchedAt": "2026-12-15T21:10:02.416Z",
+ "reactions": 3,
+ "eroHot": [],
+ "fetchedAt": "2026-12-15T22:07:32.393Z",
  "posts": [
   {
    "no": 1,
@@ -4006,6 +4008,20 @@
    "date": "2026/12/16(水) 06:04:10.96",
    "id": "",
    "text": "逆にアンジュ板作ってくれたほうが平和になったかも"
+  },
+  {
+   "no": 571,
+   "name": "ガトリングゼロ",
+   "date": "2026/12/16(水) 06:40:57.33",
+   "id": "",
+   "text": "juiceヲタお疲れ\nこのまま狼は滅んでいく"
+  },
+  {
+   "no": 572,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/16(水) 06:51:16.45",
+   "id": "",
+   "text": "久々にアイドル板へ見に行ったら他所のが増えてて驚いた\nてかまだ無いのか残念"
   }
  ]
 }

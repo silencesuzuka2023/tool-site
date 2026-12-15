@@ -3,13 +3,13 @@
  "key": "1796101830",
  "bbs": "gamerpg",
  "title": "【PS/XB】原神 part613",
- "res": 614,
- "ageHours": 352.5,
+ "res": 615,
+ "ageHours": 352.9,
  "ikioi": 42,
  "url": "https://pug.5ch.io/test/read.cgi/gamerpg/1796101830/",
  "cat": "game",
  "board": "家ゲーRPG",
- "growth": 0,
+ "growth": 2,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -18,7 +18,7 @@
  "images": 40,
  "reactions": 63,
  "eroHot": [],
- "fetchedAt": "2026-12-15T21:40:11.233Z",
+ "fetchedAt": "2026-12-15T22:05:29.961Z",
  "posts": [
   {
    "no": 1,
@@ -4317,6 +4317,13 @@
    "date": "2026/12/16(水) 06:25:40.53",
    "id": "qfIfh1ac0",
    "text": "螺旋やっちまった"
+  },
+  {
+   "no": 615,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2026/12/16(水) 06:54:44.80",
+   "id": "7pMVEXOv0",
+   "text": ">>610\n星伝導リオセスリはワケワカランほど強くなってるな"
   }
  ]
 }
