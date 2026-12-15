@@ -9,3 +9,7 @@
 3. 取り出し（出力が切れるので15件ずつ。麻雀に関係ないものは正規表現で除く）：
    var R=/Mリーグ|M\.League|麻雀|卓|ツモ|ロン|リーチ|翻|満|試合|風林火山|JETS|フェニックス|ABEMAS|サクラナイツ|雷電|Pirates|BEAST|ドリブンズ|格闘倶楽部|選手名…/; Object.values(JSON.parse(localStorage.getItem('mlx'))).filter(s=>R.test(s.split('|')[4])).slice(0,15).join('\n')
 4. ops/mleague/x_YYYY-MM-DD.json の posts に、まだ無いもの（u=https://x.com/<user>/status/<id>, time=JST, n, t=要約, 山場は hot:true）を追記して push。
+
+## 効率化（19:25 追加）
+- localStorage 'mlk' に取り込み済みの status ID の配列を入れておき、取り出しでは K.includes(id) のものを除く。取り込んだら mlk に追記する。
+- 追記は `python3 scripts/mlx_merge.py ops/mleague/x_2026-12-15.json` に「user/status/id|枚数|HH:MM(UTC)|いいね|要約」の行を渡すだけ（JST変換・hot 付けは自動）。
