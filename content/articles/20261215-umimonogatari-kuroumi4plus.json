@@ -29,7 +29,7 @@
  "board": "パチンコ機種",
  "ikioi": 46,
  "res": 340,
- "publishedAt": null,
+ "publishedAt": "2026-12-15T23:05:00+09:00",
  "posts": [
   {
    "no": 1,
@@ -2404,5 +2404,10 @@
    "text": "４パチは、お金減りがエグいんで\n今は１パチ甘しか打たん\n\n軍資は2000円まで\nゲームセンターで遊ぶ感覚\n\nパチで儲けたいとか勝ちたいと\n思わなくなった\n\nたまたま運良く勝てたら\nラーメンとかカレーライス食べる",
    "style": "bold"
   }
- ]
+ ],
+ "approvedImages": [
+  "https://jpeg.men/1OlEt7UVV8Q.jpg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://jpeg.men/1OlEt7UVV8Q.jpg"
 }
