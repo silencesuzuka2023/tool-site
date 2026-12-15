@@ -8,7 +8,7 @@
   function marks() {
     [].slice.call(bar.querySelectorAll('.sk-m')).forEach(function (m) { m.remove(); });
     var g = range();
-    [].slice.call(document.querySelectorAll('.res')).forEach(function (r) {
+    [].slice.call(document.querySelectorAll('.res, .clip')).forEach(function (r) {
       if (!r.querySelector('a.img, video, iframe, .yt, .vid')) return;
       var p = (r.getBoundingClientRect().top + window.pageYOffset - g.top) / g.len; if (p < 0 || p > 1) return;
       var m = document.createElement('i'); m.className = 'sk-m'; m.style.top = (p * 100) + '%'; bar.appendChild(m);

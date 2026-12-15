@@ -1,6 +1,6 @@
 // 記事の中で「次の画像つきレス」へ飛ぶボタン（2026-12-15 運営者の指示）
 (function () {
-  var L = [].slice.call(document.querySelectorAll('.res')).filter(function (r) { return r.querySelector('a.img, video, iframe, .yt, .vid'); });
+  var L = [].slice.call(document.querySelectorAll('.res, .clip')).filter(function (r) { return r.querySelector('a.img, video, iframe, .yt, .vid'); });
   if (L.length < 2) return;
   var b = document.createElement('button');
   b.className = 'nx-img'; b.type = 'button';

@@ -14,7 +14,7 @@ const failed = JSON.parse(await fs.readFile(`${DATA}/store_failed.json`, 'utf8')
 const urls = new Set();
 for (const f of (await fs.readdir(SRC)).filter((x) => x.endsWith('.json'))) {
   const a = JSON.parse(await fs.readFile(`${SRC}/${f}`, 'utf8'));
-  for (const u of [...(a.approvedImages || []), ...(a.thumb ? [a.thumb] : [])]) urls.add(u);
+  for (const u of [...(a.approvedImages || []), ...(a.thumb ? [a.thumb] : []), ...(a.clips || []).flatMap((c) => c.img || [])]) urls.add(u);
 }
 const env = { ...process.env, AWS_ACCESS_KEY_ID: process.env.R2_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY: process.env.R2_SECRET_ACCESS_KEY, AWS_DEFAULT_REGION: 'auto' };
 const MAX = Number(process.env.MAX || 1500);

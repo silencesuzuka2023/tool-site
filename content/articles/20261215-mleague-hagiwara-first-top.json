@@ -42,8 +42,910 @@
  "clips": [
   {
    "after": 5,
+   "url": "https://x.com/matsumomo916/status/2132777445648719969",
+   "note": "18:59｜今日も19時からMリーグ",
+   "img": [
+    "https://pbs.twimg.com/media/HZklx9zaEAAuroF.jpg"
+   ],
+   "by": "matsumomo916"
+  },
+  {
+   "after": 5,
+   "url": "https://x.com/mahjongmetrics/status/2132777781008400403",
+   "note": "19:00｜試合前：チーム別のデータ",
+   "img": [
+    "https://pbs.twimg.com/media/HZkmE6ZbIAEtBkt.jpg"
+   ],
+   "by": "mahjongmetrics"
+  },
+  {
+   "after": 6,
+   "url": "https://x.com/nacs05jg/status/2132777868887470486",
+   "note": "19:00｜選手入場「かんぱーい！」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132777860423467008/pu/img/gQra2JWDZs3856-n.jpg"
+   ],
+   "by": "nacs05jg",
+   "video": true
+  },
+  {
+   "after": 6,
+   "url": "https://x.com/EX_Furinkazan/status/2132778013146394664",
+   "note": "19:01｜内川 いってらっしゃい（風林火山公式）",
+   "img": [
+    "https://pbs.twimg.com/amplify_video_thumb/2132777964555444225/img/F1YetLdBfuW494Vp.jpg"
+   ],
+   "by": "EX_Furinkazan",
+   "video": true
+  },
+  {
+   "after": 7,
+   "url": "https://x.com/mleague_results/status/2132778254562210159",
+   "note": "19:02｜白卓 第1試合 対局者",
+   "img": [
+    "https://pbs.twimg.com/media/HZkmRE_bIAAN4in.jpg",
+    "https://pbs.twimg.com/media/HZkmSS6bQAAAbqZ.jpg"
+   ],
+   "by": "mleague_results"
+  },
+  {
+   "after": 7,
+   "url": "https://x.com/mleague_results/status/2132778632955445467",
+   "note": "19:03｜黒卓 第1試合 対局者",
+   "img": [
+    "https://pbs.twimg.com/media/HZkm12BagAAc5T5.jpg",
+    "https://pbs.twimg.com/media/HZkm3Mxa0AEjuvi.jpg"
+   ],
+   "by": "mleague_results"
+  },
+  {
+   "after": 8,
+   "url": "https://x.com/SEGASAMMY_PNX/status/2132778747602612483",
+   "note": "19:04｜第1試合 選手入場（フェニックス公式）",
+   "img": [
+    "https://pbs.twimg.com/amplify_video_thumb/2132778646352138240/img/UMSYdfdELFO0fTzO.jpg"
+   ],
+   "by": "SEGASAMMY_PNX",
+   "video": true
+  },
+  {
+   "after": 8,
+   "url": "https://x.com/hiro0057x/status/2132778878737498115",
+   "note": "19:04｜試合前 キャンペーン開催日",
+   "img": [
+    "https://pbs.twimg.com/media/HZknE-xaMAAWa3y.jpg",
+    "https://pbs.twimg.com/media/HZknFZCbYAAGpDK.jpg"
+   ],
+   "by": "hiro0057x"
+  },
+  {
+   "after": 9,
+   "url": "https://x.com/shibuya_Abemas/status/2132779007204856233",
+   "note": "19:05｜本日登場（ABEMAS 公式）",
+   "img": [
+    "https://pbs.twimg.com/amplify_video_thumb/2132778962510360576/img/5zMHN3CZieNsoxSk.jpg"
+   ],
+   "by": "shibuya_Abemas",
+   "video": true
+  },
+  {
+   "after": 9,
+   "url": "https://x.com/BEAST_X_TEN/status/2132779025789800476",
+   "note": "19:05｜第1試合 登板（BEAST 公式）",
+   "img": [
+    "https://pbs.twimg.com/amplify_video_thumb/2132778992260497408/img/EwoKP9I2SM3nTsC4.jpg"
+   ],
+   "by": "BEAST_X_TEN",
+   "video": true
+  },
+  {
+   "after": 10,
+   "url": "https://x.com/nacs05jg/status/2132779184716165284",
+   "note": "19:05｜選手紹介「多井さんがんばれ」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132779176612798464/pu/img/j9-9jxYPBROw-8wX.jpg"
+   ],
+   "by": "nacs05jg",
+   "video": true
+  },
+  {
+   "after": 10,
+   "url": "https://x.com/met12snc45/status/2132779256480776435",
+   "note": "19:06｜選手紹介「ディエゴさんリベンジ頼む」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132779243369308160/pu/img/Vd_7yON-SZXuiCzO.jpg"
+   ],
+   "by": "met12snc45",
+   "video": true
+  },
+  {
+   "after": 11,
+   "url": "https://x.com/bcnc24z/status/2132779411657445447",
+   "note": "19:06｜選手紹介（BEAST）",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132779398290149376/pu/img/vseQOrPLYe2HikMi.jpg"
+   ],
+   "by": "bcnc24z",
+   "video": true
+  },
+  {
+   "after": 11,
+   "url": "https://x.com/ookami___/status/2132779721696137676",
+   "note": "19:08｜選手紹介「醍醐さんファイト」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132779707284541440/pu/img/3JDtIWTXfP9CCMiG.jpg"
+   ],
+   "by": "ookami___",
+   "video": true
+  },
+  {
+   "after": 12,
+   "url": "https://x.com/Yuyake_Akatonb0/status/2132779776918298782",
+   "note": "19:08｜選手紹介「多井さんトップ頼む」",
+   "img": [
+    "https://pbs.twimg.com/media/HZknnFTa8AARg5V.jpg"
+   ],
+   "by": "Yuyake_Akatonb0"
+  },
+  {
+   "after": 12,
+   "url": "https://x.com/tago1926/status/2132779855460827470",
+   "note": "19:08｜選手紹介「ハギーやれんのか」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132779841246388224/pu/img/mgLZPAP91NVvZgTw.jpg"
+   ],
+   "by": "tago1926",
+   "video": true
+  },
+  {
+   "after": 13,
+   "url": "https://x.com/kinmaweb/status/2132779908632039507",
+   "note": "19:08｜試合前のお知らせ",
+   "img": [
+    "https://pbs.twimg.com/media/HZkn7IfbwAAPx4b.jpg"
+   ],
+   "by": "kinmaweb"
+  },
+  {
+   "after": 13,
+   "url": "https://x.com/mjnewsnet/status/2132780016299827264",
+   "note": "19:09｜第1試合 対局者",
+   "img": [
+    "https://pbs.twimg.com/media/HZkoGK2aYAA22oV.jpg",
+    "https://pbs.twimg.com/media/HZkoHb1a4AAoJhE.jpg"
+   ],
+   "by": "mjnewsnet"
+  },
+  {
+   "after": 14,
+   "url": "https://x.com/10lecn17/status/2132780307036430828",
+   "note": "19:10｜選手紹介「とこちょー」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132780297976721408/pu/img/ZMBf8f297JD3i4AD.jpg"
+   ],
+   "by": "10lecn17",
+   "video": true
+  },
+  {
+   "after": 14,
+   "url": "https://x.com/yoivicma_fuchan/status/2132780377987297423",
+   "note": "19:10｜選手紹介「たかはる頑張れ」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132780365614067712/pu/img/vu-oOHBhaW_QKIOm.jpg"
+   ],
+   "by": "yoivicma_fuchan",
+   "video": true
+  },
+  {
+   "after": 15,
+   "url": "https://x.com/yaginumatakao/status/2132780380361314691",
+   "note": "19:10｜第1戦 開始（対局者）",
+   "img": [
+    "https://pbs.twimg.com/media/HZkoclwaAAAmjKS.jpg"
+   ],
+   "by": "yaginumatakao"
+  },
+  {
+   "after": 15,
+   "url": "https://x.com/Eisenstein44/status/2132780424808260073",
+   "note": "19:10｜選手紹介「内川さん頑張って」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132780410212081664/pu/img/afQEv1bGxzAh9qFM.jpg"
+   ],
+   "by": "Eisenstein44",
+   "video": true
+  },
+  {
+   "after": 16,
+   "url": "https://x.com/tago1926/status/2132780524951445858",
+   "note": "19:11｜「圧倒的過ぎるw」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132780511043129344/pu/img/_Kp96MGeEcxl_A_p.jpg"
+   ],
+   "by": "tago1926",
+   "video": true
+  },
+  {
+   "after": 16,
+   "url": "https://x.com/yaginumatakao/status/2132780526067228969",
+   "note": "19:11｜第1戦 開始（対局者）",
+   "img": [
+    "https://pbs.twimg.com/media/HZkolHFaEAA0Xr8.jpg"
+   ],
+   "by": "yaginumatakao"
+  },
+  {
+   "after": 17,
+   "url": "https://x.com/MLEAGUE_GAHO/status/2132780998308012420",
+   "note": "19:13｜第1試合 開始 A卓",
+   "img": [
+    "https://pbs.twimg.com/media/HZkpA_gaIAANm_a.jpg"
+   ],
+   "by": "MLEAGUE_GAHO"
+  },
+  {
+   "after": 17,
+   "url": "https://x.com/TABAKO343/status/2132781230441869754",
+   "note": "19:14｜「いーやースゴすぎる」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132781216797749248/pu/img/HLoUk8VcuwXJjWCk.jpg"
+   ],
+   "by": "TABAKO343",
+   "video": true
+  },
+  {
+   "after": 18,
+   "url": "https://x.com/wellcat05963/status/2132781923248509003",
+   "note": "19:16｜白卓 東1局「ないすう！」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132781907587088384/pu/img/_5rNVcMIuQevo6YE.jpg"
+   ],
+   "by": "wellcat05963",
+   "video": true
+  },
+  {
+   "after": 18,
+   "url": "https://x.com/m_league_jikkyo/status/2132781965355135123",
+   "note": "19:17｜1G 東1 親の風林火山が満貫ツモ",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132781951404904448/pu/img/-slXGEmBJlzAIt2c.jpg"
+   ],
+   "by": "m_league_jikkyo",
+   "video": true
+  },
+  {
+   "after": 19,
+   "url": "https://x.com/Eisenstein44/status/2132781983935922559",
+   "note": "19:17｜白卓 東1局 内川 4000オール",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132781970027679744/pu/img/yFV2ewJpKHmTNP-H.jpg"
+   ],
+   "by": "Eisenstein44",
+   "video": true
+  },
+  {
+   "after": 19,
+   "url": "https://x.com/ookami___/status/2132782015619723574",
+   "note": "19:17｜白卓 東1局「醍醐さん助かった」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132782001619116032/pu/img/uz-XBrfL26HbVeMn.jpg"
+   ],
+   "by": "ookami___",
+   "video": true
+  },
+  {
+   "after": 20,
+   "url": "https://x.com/yaginumatakao/status/2132782015967875114",
+   "note": "19:17｜●東1局 0本場 ★ツモ 内川 ★リーチ・ツモ・タンヤオ",
+   "img": [
+    "https://pbs.twimg.com/media/HZkp71PaAAApSR0.jpg"
+   ],
+   "by": "yaginumatakao"
+  },
+  {
+   "after": 20,
+   "url": "https://x.com/souri_5353/status/2132782433259196592",
+   "note": "19:18｜白卓 東1局1本場 河の画面",
+   "img": [
+    "https://pbs.twimg.com/media/HZkqUZ0bAAAc_KY.jpg"
+   ],
+   "by": "souri_5353"
+  },
+  {
+   "after": 21,
+   "url": "https://x.com/m_league_jikkyo/status/2132782713711259972",
+   "note": "19:19｜1G 東1-1 BEASTがアガりきる",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132782699714887680/pu/img/nG71OpKWxZEvssaN.jpg"
+   ],
+   "by": "m_league_jikkyo",
+   "video": true
+  },
+  {
+   "after": 21,
+   "url": "https://x.com/yaginumatakao/status/2132782751522910639",
+   "note": "19:20｜●東1局 1本場 ★ロン 鈴木大←柴田 ★白・發・赤1",
+   "img": [
+    "https://pbs.twimg.com/media/HZkqmmGbcAADpol.jpg"
+   ],
+   "by": "yaginumatakao"
+  },
+  {
+   "after": 22,
+   "url": "https://x.com/KAMPFER0810/status/2132783042720837918",
+   "note": "19:21｜白卓 東1局1本場 鈴木大介まずは1和了り",
+   "img": [
+    "https://pbs.twimg.com/media/HZkqytuagAA2q0S.jpg",
+    "https://pbs.twimg.com/media/HZkq2qrbQAED-cz.jpg"
+   ],
+   "by": "KAMPFER0810"
+  },
+  {
+   "after": 22,
+   "url": "https://x.com/yaginumatakao/status/2132783330483667262",
+   "note": "19:22｜●東1局 0本場 ★流局",
+   "img": [
+    "https://pbs.twimg.com/media/HZkrIUBbsAEhAoI.jpg"
+   ],
+   "by": "yaginumatakao"
+  },
+  {
+   "after": 23,
+   "url": "https://x.com/m_league_jikkyo/status/2132784093515669822",
+   "note": "19:25｜1G 東2 フェニックスがアガりきる",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132784078986637313/pu/img/IzAe9KQPvah0L8MH.jpg"
+   ],
+   "by": "m_league_jikkyo",
+   "video": true
+  },
+  {
+   "after": 23,
+   "url": "https://x.com/yaginumatakao/status/2132784129733431706",
+   "note": "19:25｜●東2局 0本場 ★ロン 醍醐←鈴木大 ★リーチ・ドラ1",
+   "img": [
+    "https://pbs.twimg.com/media/HZkr23dbgAAPhP_.jpg"
+   ],
+   "by": "yaginumatakao"
+  },
+  {
+   "after": 24,
+   "url": "https://x.com/zumiccho/status/2132784250957262968",
+   "note": "19:26｜「3p薄いの解ってたんかな？」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132784236860182528/pu/img/QmSnTNEWJwG-wInI.jpg"
+   ],
+   "by": "zumiccho",
+   "video": true
+  },
+  {
+   "after": 24,
+   "url": "https://x.com/matiosan/status/2132784490204602850",
+   "note": "19:27｜「脳汁プシャーツモ」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132784476057108480/pu/img/WdZFssbAJ2cteAZv.jpg"
+   ],
+   "by": "matiosan",
+   "video": true
+  },
+  {
+   "after": 25,
+   "url": "https://x.com/SEGASAMMY_PNX/status/2132784524094525891",
+   "note": "19:27｜第1試合 東2局 2600のアガリ",
+   "img": [
+    "https://pbs.twimg.com/amplify_video_thumb/2132784478192128000/img/7CKjCIEjwWhSuAZj.jpg"
+   ],
+   "by": "SEGASAMMY_PNX",
+   "video": true
+  },
+  {
+   "after": 25,
+   "url": "https://x.com/mflow_club/status/2132784626276106419",
+   "note": "19:27｜白卓 第1回戦の相性データ",
+   "img": [
+    "https://pbs.twimg.com/media/HZksT9lbcAA8337.jpg"
+   ],
+   "by": "mflow_club"
+  },
+  {
+   "after": 26,
+   "url": "https://x.com/mflow_club/status/2132784697403121990",
+   "note": "19:27｜黒卓 第1回戦の相性データ",
+   "img": [
+    "https://pbs.twimg.com/media/HZksYHEbwAAYiJo.jpg"
+   ],
+   "by": "mflow_club"
+  },
+  {
+   "after": 26,
+   "url": "https://x.com/qK88vm1Oet47115/status/2132784908045328414",
+   "note": "19:28｜黒卓 東2局1本場「無理だよこんなの」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132784894141243392/pu/img/cAy4I4Qzv9x_f0p3.jpg"
+   ],
+   "by": "qK88vm1Oet47115",
+   "video": true
+  },
+  {
+   "after": 27,
+   "url": "https://x.com/fAmijFvDbkeSj0b/status/2132784944053436865",
+   "note": "19:28｜黒卓 東2局1本場「だめだめやなｗ」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132784929880813568/pu/img/0dCVfSlaGHJ2Hj7h.jpg"
+   ],
+   "by": "fAmijFvDbkeSj0b",
+   "video": true
+  },
+  {
+   "after": 27,
+   "url": "https://x.com/tago1926/status/2132784970624385368",
+   "note": "19:28｜黒卓 東2局1本場 多井が渡辺に放銃「たかはるオワタ…」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132784957949194240/pu/img/M1GWcuz4AMIkbSH_.jpg"
+   ],
+   "by": "tago1926",
+   "video": true
+  },
+  {
+   "after": 28,
+   "url": "https://x.com/17FPKAREN/status/2132784990916411455",
+   "note": "19:29｜「多井さん最近どした」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132784976676655104/pu/img/ecIQcSrNqAglGKqH.jpg"
+   ],
+   "by": "17FPKAREN",
+   "video": true
+  },
+  {
+   "after": 28,
+   "url": "https://x.com/qK88vm1Oet47115/status/2132785019198579120",
+   "note": "19:29｜「今の止めたら麻雀にならない」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132785004921135104/pu/img/MuS2dcu-DAYmSzWa.jpg"
+   ],
+   "by": "qK88vm1Oet47115",
+   "video": true
+  },
+  {
+   "after": 29,
+   "url": "https://x.com/yaginumatakao/status/2132785029587841342",
+   "note": "19:29｜●東2局 1本場 ★ロン 渡辺←多井 ★リーチ・ピンフ",
+   "img": [
+    "https://pbs.twimg.com/media/HZksrOLbQAANhPr.jpg"
+   ],
+   "by": "yaginumatakao"
+  },
+  {
+   "after": 29,
+   "url": "https://x.com/_Z_mA_/status/2132785118205170176",
+   "note": "19:29｜「七索ポンされた時点でこの未来確定」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132785104330379264/pu/img/fl2GOUcbKcIgIv7p.jpg"
+   ],
+   "by": "_Z_mA_",
+   "video": true
+  },
+  {
+   "after": 30,
+   "url": "https://x.com/e2kGGfWYFhrfPLm/status/2132785143974883381",
+   "note": "19:29｜「またハギーのトップが遠のいた」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132785131576508416/pu/img/vea9qVomM-72K3eZ.jpg"
+   ],
+   "by": "e2kGGfWYFhrfPLm",
+   "video": true
+  },
+  {
+   "after": 30,
+   "url": "https://x.com/kuranchi_kuon/status/2132785176287830434",
+   "note": "19:29｜「鳴かなければ8s入ってメンゼンなのに」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132785162295631872/pu/img/4x21UIyP_13VNrFH.jpg"
+   ],
+   "by": "kuranchi_kuon",
+   "video": true
+  },
+  {
+   "after": 31,
+   "url": "https://x.com/m_league_jikkyo/status/2132785220600672744",
+   "note": "19:29｜1G 東3 JETSがアガりきる",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132785207036317696/pu/img/jP6QTowb5-1T4pSo.jpg"
+   ],
+   "by": "m_league_jikkyo",
+   "video": true
+  },
+  {
+   "after": 31,
+   "url": "https://x.com/yaginumatakao/status/2132785253295280396",
+   "note": "19:30｜●東3局 0本場 ★ロン 柴田←鈴木大 ★リーチ・タンヤオ",
+   "img": [
+    "https://pbs.twimg.com/media/HZks4TlacAA3Wm0.jpg"
+   ],
+   "by": "yaginumatakao"
+  },
+  {
+   "after": 32,
+   "url": "https://x.com/takachan550818/status/2132785261071491157",
+   "note": "19:30｜「親リーに無筋押すほどの手だったか？」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132785246781440000/pu/img/Tnc9fIjmCCMg2WIl.jpg"
+   ],
+   "by": "takachan550818",
+   "video": true
+  },
+  {
+   "after": 32,
+   "url": "https://x.com/e2kGGfWYFhrfPLm/status/2132786670818984410",
+   "note": "19:35｜黒卓 東2局2本場「ハギーテンパイあるか！？」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132786657023963136/pu/img/Cz-07oz1OcpRnQfv.jpg"
+   ],
+   "by": "e2kGGfWYFhrfPLm",
+   "video": true
+  },
+  {
+   "after": 33,
+   "url": "https://x.com/e2kGGfWYFhrfPLm/status/2132786908489253329",
+   "note": "19:36｜黒卓 東2局2本場「このケイテンは良いな」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132786899198803968/pu/img/ITdlQfGwN3xCSR63.jpg"
+   ],
+   "by": "e2kGGfWYFhrfPLm",
+   "video": true
+  },
+  {
+   "after": 33,
+   "url": "https://x.com/zumiccho/status/2132787061338095951",
+   "note": "19:37｜「喰いとった！」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132787044204355584/pu/img/JORMRHNGUGUU5czA.jpg"
+   ],
+   "by": "zumiccho",
+   "video": true
+  },
+  {
+   "after": 34,
+   "url": "https://x.com/chikuwaoyasumi/status/2132787087955087604",
+   "note": "19:37｜「ハギーは掴む定期」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132787073770008577/pu/img/YRvQYCGZMHAO6G3o.jpg"
+   ],
+   "by": "chikuwaoyasumi",
+   "video": true
+  },
+  {
+   "after": 34,
+   "url": "https://x.com/yaginumatakao/status/2132787141537353733",
+   "note": "19:37｜●東2局 2本場 ★流局",
+   "img": [
+    "https://pbs.twimg.com/media/HZkumLGbIAAmAwp.jpg"
+   ],
+   "by": "yaginumatakao"
+  },
+  {
+   "after": 35,
+   "url": "https://x.com/G0514_/status/2132787357367890365",
+   "note": "19:38｜Mリーグ観賞のお供",
+   "img": [
+    "https://pbs.twimg.com/media/HZkuyehakAA-zs8.jpg"
+   ],
+   "by": "G0514_"
+  },
+  {
+   "after": 35,
+   "url": "https://x.com/m_league_jikkyo/status/2132787790211621225",
+   "note": "19:40｜1G 東4 1人聴牌で流局",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132787776072679424/pu/img/SSmW73MyR6yszE2l.jpg"
+   ],
+   "by": "m_league_jikkyo",
+   "video": true
+  },
+  {
+   "after": 36,
+   "url": "https://x.com/yaginumatakao/status/2132787801653715301",
+   "note": "19:40｜●東4局 0本場 ★流局",
+   "img": [
+    "https://pbs.twimg.com/media/HZkvMlCagAA6PPV.jpg"
+   ],
+   "by": "yaginumatakao"
+  },
+  {
+   "after": 36,
+   "url": "https://x.com/zBihjw1746q1A99/status/2132788004632875077",
+   "note": "19:41｜「多井 申告負け」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132787990347104256/pu/img/Hf5193kkBG2FUm3N.jpg"
+   ],
+   "by": "zBihjw1746q1A99",
+   "video": true
+  },
+  {
+   "after": 37,
+   "url": "https://x.com/zumiccho/status/2132788915904106775",
+   "note": "19:44｜「ハギーの要牌流れる」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132788901366665216/pu/img/K8IiC_GlNs_eejD0.jpg"
+   ],
+   "by": "zumiccho",
+   "video": true
+  },
+  {
+   "after": 37,
+   "url": "https://x.com/M41_Sirius_Pder/status/2132789031138385972",
+   "note": "19:45｜「はった」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132789017070686208/pu/img/BXwJrjEiUPn71qFo.jpg"
+   ],
+   "by": "M41_Sirius_Pder",
+   "video": true
+  },
+  {
+   "after": 38,
+   "url": "https://x.com/M41_Sirius_Pder/status/2132789087094575322",
+   "note": "19:45｜「5！？」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132789072875937792/pu/img/fxBIPqMdSivlrOR9.jpg"
+   ],
+   "by": "M41_Sirius_Pder",
+   "video": true
+  },
+  {
+   "after": 38,
+   "url": "https://x.com/6R0KVYGYr988934/status/2132789173438550140",
+   "note": "19:45｜「これはむり」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132789159194677248/pu/img/By5ICUE7K4hun1Z-.jpg"
+   ],
+   "by": "6R0KVYGYr988934",
+   "video": true
+  },
+  {
+   "after": 39,
+   "url": "https://x.com/6R0KVYGYr988934/status/2132789478855213409",
+   "note": "19:46｜「切らないでしょ」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132789465722847232/pu/img/Y9TFXD6Ub9zVveJd.jpg"
+   ],
+   "by": "6R0KVYGYr988934",
+   "video": true
+  },
+  {
+   "after": 39,
+   "url": "https://x.com/4inryu/status/2132789776533368864",
+   "note": "19:48｜「ある方を選べたか」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132789762084003840/pu/img/7iFSggZznKyCme_Q.jpg"
+   ],
+   "by": "4inryu",
+   "video": true
+  },
+  {
+   "after": 40,
+   "url": "https://x.com/4inryu/status/2132790116741709878",
+   "note": "19:49｜「最後よｗｗｗ」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132790102615322624/pu/img/qq5aZi_EJ0AZrMcT.jpg"
+   ],
+   "by": "4inryu",
+   "video": true
+  },
+  {
+   "after": 40,
+   "url": "https://x.com/fAmijFvDbkeSj0b/status/2132790144877174931",
+   "note": "19:49｜黒卓 東2局3本場「太落としたのは偉い」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132790130381643778/pu/img/ybB35TwK9VQfV3XF.jpg"
+   ],
+   "by": "fAmijFvDbkeSj0b",
+   "video": true
+  },
+  {
+   "after": 41,
+   "url": "https://x.com/m_league_jikkyo/status/2132790189340967281",
+   "note": "19:49｜1G 南1-1 3人聴牌で流局",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132790174883205120/pu/img/Wnq7M0Ku9nm-T6FJ.jpg"
+   ],
+   "by": "m_league_jikkyo",
+   "video": true
+  },
+  {
+   "after": 41,
+   "url": "https://x.com/yaginumatakao/status/2132790191014445303",
+   "note": "19:49｜●東2局 3本場 ★流局",
+   "img": [
+    "https://pbs.twimg.com/media/HZkxXjCasAAvTEo.jpg"
+   ],
+   "by": "yaginumatakao"
+  },
+  {
+   "after": 42,
+   "url": "https://x.com/yaginumatakao/status/2132790272316920047",
+   "note": "19:50｜●南1局 1本場 ★流局",
+   "img": [
+    "https://pbs.twimg.com/media/HZkxcVua8AA66vd.jpg"
+   ],
+   "by": "yaginumatakao"
+  },
+  {
+   "after": 42,
+   "url": "https://x.com/klF92fsLLtuiw2C/status/2132790384120168492",
+   "note": "19:50｜「大介さん、トップお願いします！」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132790369909911553/pu/img/bSNstTuiHR_D2FJt.jpg"
+   ],
+   "by": "klF92fsLLtuiw2C",
+   "video": true
+  },
+  {
+   "after": 43,
+   "url": "https://x.com/papasu19/status/2132790418366775550",
+   "note": "19:50｜「南場が熱いメンツだなー」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132790403812540417/pu/img/D445U0zqfkz5IGFW.jpg"
+   ],
+   "by": "papasu19",
+   "video": true
+  },
+  {
+   "after": 43,
+   "url": "https://x.com/matiosan/status/2132790572780077248",
+   "note": "19:51｜「打牌したあと縮こまるの好き」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132790558175494144/pu/img/RI0TQOz3mZTqUtpS.jpg"
+   ],
+   "by": "matiosan",
+   "video": true
+  },
+  {
+   "after": 44,
+   "url": "https://x.com/m_league_jikkyo/status/2132791174423523706",
+   "note": "19:53｜1G 南2-2 BEASTが満貫ツモ",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132791159785439232/pu/img/R3GXguUb45U2IM-o.jpg"
+   ],
+   "by": "m_league_jikkyo",
+   "video": true
+  },
+  {
+   "after": 44,
+   "url": "https://x.com/yaginumatakao/status/2132791233886159114",
+   "note": "19:53｜●南2局 2本場 ★ツモ 鈴木大 ★西・赤1・ドラ2",
+   "img": [
+    "https://pbs.twimg.com/media/HZkyUavaAAA5BdE.jpg"
+   ],
+   "by": "yaginumatakao"
+  },
+  {
+   "after": 45,
+   "url": "https://x.com/m_league_jikkyo/status/2132791953003815301",
+   "note": "19:56｜1G 南3 風林火山がアガりきる",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132791938906824704/pu/img/4nq5l6_P1T6GIGCO.jpg"
+   ],
+   "by": "m_league_jikkyo",
+   "video": true
+  },
+  {
+   "after": 45,
+   "url": "https://x.com/yaginumatakao/status/2132791988424782139",
+   "note": "19:56｜●南3局 0本場 ★ロン 内川←柴田 ★南・ドラ1",
+   "img": [
+    "https://pbs.twimg.com/media/HZkzAMPbEAAeaRZ.jpg"
+   ],
+   "by": "yaginumatakao"
+  },
+  {
+   "after": 47,
+   "url": "https://x.com/yaginumatakao/status/2132792059086229815",
+   "note": "19:57｜●東3局 4本場 ★ツモ 渡辺 ★中",
+   "img": [
+    "https://pbs.twimg.com/media/HZkzEePaoAA6Y1S.jpg"
+   ],
+   "by": "yaginumatakao"
+  },
+  {
+   "after": 47,
+   "url": "https://x.com/m_league_jikkyo/status/2132793828428087462",
+   "note": "20:04｜1G 南4 親のBEASTが満貫ツモ",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132793814196826112/pu/img/PcFQY3XzY8fPxW7U.jpg"
+   ],
+   "by": "m_league_jikkyo",
+   "video": true
+  },
+  {
+   "after": 48,
+   "url": "https://x.com/yaginumatakao/status/2132793853401071939",
+   "note": "20:04｜●南4局 0本場 ★ツモ 鈴木大 ★白・対々和・赤1",
+   "img": [
+    "https://pbs.twimg.com/media/HZk0s3FbcAAUb7R.jpg"
+   ],
+   "by": "yaginumatakao"
+  },
+  {
+   "after": 48,
+   "url": "https://x.com/yaginumatakao/status/2132794571537142195",
+   "note": "20:07｜●東4局 0本場 ★流局",
+   "img": [
+    "https://pbs.twimg.com/media/HZk1WrgaIAAaL8g.jpg"
+   ],
+   "by": "yaginumatakao"
+  },
+  {
+   "after": 49,
+   "url": "https://x.com/yaginumatakao/status/2132795550571581565",
+   "note": "20:10｜●東4局 1本場 ★ロン 岡田←渡辺 ★發・混一色",
+   "img": [
+    "https://pbs.twimg.com/media/HZk2PoVaIAA--dG.jpg"
+   ],
+   "by": "yaginumatakao"
+  },
+  {
+   "after": 49,
+   "url": "https://x.com/m_league_jikkyo/status/2132796361762562388",
+   "note": "20:14｜1G 南4-1 流局決着でトップ獲得",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132796347858460672/pu/img/beVjBy6-v32IGjMI.jpg"
+   ],
+   "by": "m_league_jikkyo",
+   "video": true
+  },
+  {
+   "after": 50,
+   "url": "https://x.com/yaginumatakao/status/2132796536572837892",
+   "note": "20:14｜第1戦 結果",
+   "img": [
+    "https://pbs.twimg.com/media/HZk3JTRbsAE7E-c.png"
+   ],
+   "by": "yaginumatakao"
+  },
+  {
+   "after": 50,
+   "url": "https://x.com/yaginumatakao/status/2132796803032682582",
+   "note": "20:15｜第1戦 結果",
+   "img": [
+    "https://pbs.twimg.com/media/HZk3YDubQAEfY_X.jpg",
+    "https://pbs.twimg.com/media/HZk3YD6bwAA8epq.jpg",
+    "https://pbs.twimg.com/media/HZk3YDtaQAAcUYD.jpg",
+    "https://pbs.twimg.com/media/HZk3YD5bQAAmlRi.jpg"
+   ],
+   "by": "yaginumatakao"
+  },
+  {
+   "after": 51,
+   "url": "https://x.com/yaginumatakao/status/2132796920284504326",
+   "note": "20:16｜●南4局 1本場 ★流局",
+   "img": [
+    "https://pbs.twimg.com/media/HZk3fbea8AAyyX-.jpg"
+   ],
+   "by": "yaginumatakao"
+  },
+  {
+   "after": 51,
+   "url": "https://x.com/yaginumatakao/status/2132797013834223862",
+   "note": "20:16｜●東4局 2本場 ★ツモ 萩原 ★リーチ・ツモ・七対子・ドラ2",
+   "img": [
+    "https://pbs.twimg.com/media/HZk3kc0bgAAfstO.jpg"
+   ],
+   "by": "yaginumatakao"
+  },
+  {
+   "after": 52,
+   "url": "https://x.com/MLEAGUE_GAHO/status/2132797646872236150",
+   "note": "20:19｜A卓 第1試合 1着 鈴木大介",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132797617189027840/pu/img/g2bhzx1oP1q2azV9.jpg"
+   ],
+   "by": "MLEAGUE_GAHO",
+   "video": true
+  },
+  {
+   "after": 52,
    "url": "https://x.com/m_league_jikkyo/status/2132798202894295163",
-   "note": "@m_league_jikkyo",
+   "note": "20:21｜第1試合 東2局に18000を決めて…",
    "img": [
     "https://pbs.twimg.com/media/HZk4n0hbgAAjqQU.jpg",
     "https://pbs.twimg.com/media/HZk4o_vaMAENw4I.jpg",
@@ -53,18 +955,18 @@
    "by": "m_league_jikkyo"
   },
   {
-   "after": 5,
+   "after": 53,
    "url": "https://x.com/mleague_results/status/2132798407387550055",
-   "note": "@mleague_results",
+   "note": "20:22｜白卓 第1試合 結果",
    "img": [
     "https://pbs.twimg.com/media/HZk41KvbUAAUwL2.jpg"
    ],
    "by": "mleague_results"
   },
   {
-   "after": 6,
+   "after": 53,
    "url": "https://x.com/m_league_jikkyo/status/2132798969256489400",
-   "note": "@m_league_jikkyo",
+   "note": "20:24｜第1試合 終了",
    "img": [
     "https://pbs.twimg.com/media/HZk5UsCbcAAqbEb.jpg",
     "https://pbs.twimg.com/media/HZk5VeGbEAApdct.jpg",
@@ -74,9 +976,9 @@
    "by": "m_league_jikkyo"
   },
   {
-   "after": 6,
+   "after": 54,
    "url": "https://x.com/BEAST_X_TEN/status/2132799407318032662",
-   "note": "@BEAST_X_TEN",
+   "note": "20:26｜鈴木大介 逆転トップでおかえりなさい",
    "img": [
     "https://pbs.twimg.com/amplify_video_thumb/2132799357007405056/img/jstO5lrfZfn4FN_3.jpg"
    ],
@@ -84,27 +986,36 @@
    "video": true
   },
   {
-   "after": 7,
+   "after": 54,
    "url": "https://x.com/yaginumatakao/status/2132799689775100067",
-   "note": "@yaginumatakao",
+   "note": "20:27｜●南1局 0本場 ★流局",
    "img": [
     "https://pbs.twimg.com/media/HZk6ALOaYAA22_E.jpg"
    ],
    "by": "yaginumatakao"
   },
   {
-   "after": 7,
+   "after": 55,
    "url": "https://x.com/mleague_results/status/2132800094886092871",
-   "note": "@mleague_results",
+   "note": "20:29｜チーム成績順位表（第1試合後）",
    "img": [
     "https://pbs.twimg.com/media/HZk52SVbwAAz4jl.jpg"
    ],
    "by": "mleague_results"
   },
   {
-   "after": 8,
+   "after": 55,
+   "url": "https://x.com/m_league_jikkyo/status/2132800445739598109",
+   "note": "20:30｜第1試合 詳細結果",
+   "img": [
+    "https://pbs.twimg.com/media/HZk6norbgAAEWmw.jpg"
+   ],
+   "by": "m_league_jikkyo"
+  },
+  {
+   "after": 56,
    "url": "https://x.com/BEAST_X_TEN/status/2132800534000386084",
-   "note": "@BEAST_X_TEN",
+   "note": "20:30｜第2試合 出場選手発表",
    "img": [
     "https://pbs.twimg.com/amplify_video_thumb/2132800494339080192/img/ZUEuRqRuGAOsBQvN.jpg"
    ],
@@ -112,27 +1023,18 @@
    "video": true
   },
   {
-   "after": 8,
-   "url": "https://x.com/m_league_jikkyo/status/2132800445739598109",
-   "note": "@m_league_jikkyo",
-   "img": [
-    "https://pbs.twimg.com/media/HZk6norbgAAEWmw.jpg"
-   ],
-   "by": "m_league_jikkyo"
-  },
-  {
-   "after": 9,
+   "after": 56,
    "url": "https://x.com/yaginumatakao/status/2132801063115989092",
-   "note": "黒卓 南1局1本場 ロン 多井←岡田 タンヤオ（30符1翻）",
+   "note": "20:32｜●南1局 1本場 ★ロン 多井←岡田 ★タンヤオ",
    "img": [
     "https://pbs.twimg.com/media/HZk7QM3acAExiHG.jpg"
    ],
    "by": "yaginumatakao"
   },
   {
-   "after": 9,
+   "after": 57,
    "url": "https://x.com/shibuya_Abemas/status/2132801443983917418",
-   "note": "@shibuya_Abemas",
+   "note": "20:34｜南1局1本場 多井 1500のアガリ",
    "img": [
     "https://pbs.twimg.com/amplify_video_thumb/2132801387641831424/img/Lq_7HfbEG1yqYedf.jpg"
    ],
@@ -140,9 +1042,9 @@
    "video": true
   },
   {
-   "after": 10,
+   "after": 57,
    "url": "https://x.com/SEGASAMMY_PNX/status/2132801823799148875",
-   "note": "@SEGASAMMY_PNX",
+   "note": "20:35｜第2試合 選手入場",
    "img": [
     "https://pbs.twimg.com/amplify_video_thumb/2132801778458804224/img/bRVfyNHNBYic7OMm.jpg"
    ],
@@ -150,9 +1052,27 @@
    "video": true
   },
   {
-   "after": 10,
+   "after": 58,
+   "url": "https://x.com/kinmaweb/status/2132802668057993394",
+   "note": "20:39｜第1試合 結果",
+   "img": [
+    "https://pbs.twimg.com/media/HZk8sQ3aAAAy8Hy.jpg"
+   ],
+   "by": "kinmaweb"
+  },
+  {
+   "after": 58,
+   "url": "https://x.com/mjnewsnet/status/2132802742834106398",
+   "note": "20:39｜第1試合 結果",
+   "img": [
+    "https://pbs.twimg.com/media/HZk8yYUaMAAiVGB.jpg"
+   ],
+   "by": "mjnewsnet"
+  },
+  {
+   "after": 59,
    "url": "https://x.com/BEAST_X_TEN/status/2132803059541811466",
-   "note": "@BEAST_X_TEN",
+   "note": "20:40｜第2試合 登板",
    "img": [
     "https://pbs.twimg.com/amplify_video_thumb/2132803016030101504/img/Bb4uAAZ0D6KrGohm.jpg"
    ],
@@ -160,45 +1080,36 @@
    "video": true
   },
   {
-   "after": 11,
+   "after": 59,
    "url": "https://x.com/yaginumatakao/status/2132803152458236282",
-   "note": "@yaginumatakao",
+   "note": "20:41｜●南1局 2本場 ★流局",
    "img": [
     "https://pbs.twimg.com/media/HZk9KKubcAELiHK.jpg"
    ],
    "by": "yaginumatakao"
   },
   {
-   "after": 11,
+   "after": 60,
    "url": "https://x.com/yaginumatakao/status/2132803448693457286",
-   "note": "白卓 第2戦 開始（勝又・三浦・茅森・下石）",
+   "note": "20:42｜第2戦 開始（対局者）",
    "img": [
     "https://pbs.twimg.com/media/HZk9bRAasAAXG4d.jpg"
    ],
    "by": "yaginumatakao"
   },
   {
-   "after": 12,
+   "after": 60,
    "url": "https://x.com/yaginumatakao/status/2132803569963483554",
-   "note": "@yaginumatakao",
+   "note": "20:42｜●南1局 3本場 ★ロン 多井←岡田 ★リーチ・一発・發",
    "img": [
     "https://pbs.twimg.com/media/HZk9iaEbAAAxZPg.jpg"
    ],
    "by": "yaginumatakao"
   },
   {
-   "after": 12,
-   "url": "https://x.com/mleague_results/status/2132804024093290690",
-   "note": "@mleague_results",
-   "img": [
-    "https://pbs.twimg.com/media/HZk96eXbsAANGHi.jpg"
-   ],
-   "by": "mleague_results"
-  },
-  {
-   "after": 13,
+   "after": 61,
    "url": "https://x.com/shibuya_Abemas/status/2132803944636461513",
-   "note": "@shibuya_Abemas",
+   "note": "20:44｜南1局3本場 多井 12000のアガリ",
    "img": [
     "https://pbs.twimg.com/amplify_video_thumb/2132803899883155456/img/ez1fb2uWKtSL9Pit.jpg"
    ],
@@ -206,63 +1117,112 @@
    "video": true
   },
   {
-   "after": 13,
+   "after": 61,
+   "url": "https://x.com/mleague_results/status/2132804024093290690",
+   "note": "20:44｜白卓 第2試合 対局者",
+   "img": [
+    "https://pbs.twimg.com/media/HZk96eXbsAANGHi.jpg"
+   ],
+   "by": "mleague_results"
+  },
+  {
+   "after": 62,
+   "url": "https://x.com/m_league_jikkyo/status/2132804405552697742",
+   "note": "20:46｜2G 東1 JETSがアガりきる",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132804391547854848/pu/img/oIoz_uiBu4vQeTZj.jpg"
+   ],
+   "by": "m_league_jikkyo",
+   "video": true
+  },
+  {
+   "after": 62,
    "url": "https://x.com/yaginumatakao/status/2132804435541954705",
-   "note": "@yaginumatakao",
+   "note": "20:46｜●東1局 0本場 ★ロン 三浦←茅森 ★リーチ・ドラ1",
    "img": [
     "https://pbs.twimg.com/media/HZk-U0YbQAArwR5.jpg"
    ],
    "by": "yaginumatakao"
   },
   {
-   "after": 14,
+   "after": 63,
    "url": "https://x.com/yaginumatakao/status/2132805680306458947",
-   "note": "黒卓 南1局4本場 ロン 萩原←岡田 タンヤオ・赤1（30符",
+   "note": "20:51｜●南1局 4本場 ★ロン 萩原←岡田 ★タンヤオ・赤1",
    "img": [
     "https://pbs.twimg.com/media/HZk_dPnbYAArS-O.jpg"
    ],
    "by": "yaginumatakao"
   },
   {
-   "after": 57,
+   "after": 63,
+   "url": "https://x.com/BEAST_X_TEN/status/2132806286937100357",
+   "note": "20:53｜BEAST 応援の差し入れ",
+   "img": [
+    "https://pbs.twimg.com/amplify_video_thumb/2132806079306436608/img/xynKXteSMaIPHsOp.jpg"
+   ],
+   "by": "BEAST_X_TEN",
+   "video": true
+  },
+  {
+   "after": 65,
    "url": "https://x.com/yaginumatakao/status/2132806497365320058",
-   "note": "@yaginumatakao",
+   "note": "20:54｜●東2局 0本場 ★流局",
    "img": [
     "https://pbs.twimg.com/media/HZlAMuVacAAQpuD.jpg"
    ],
    "by": "yaginumatakao"
   },
   {
-   "after": 117,
+   "after": 130,
    "url": "https://x.com/yaginumatakao/status/2132806911695491095",
-   "note": "@yaginumatakao",
+   "note": "20:56｜●南2局 0本場 ★ロン 萩原←多井 ★ピンフ",
    "img": [
     "https://pbs.twimg.com/media/HZlAlAYaoAEhlyR.jpg"
    ],
    "by": "yaginumatakao"
   },
   {
-   "after": 214,
+   "after": 226,
+   "url": "https://x.com/m_league_jikkyo/status/2132807750799565049",
+   "note": "20:59｜2G 東2-1 風林火山が満貫のアガリ",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132807737105145856/pu/img/q3BPbpm5KAyBojVe.jpg"
+   ],
+   "by": "m_league_jikkyo",
+   "video": true
+  },
+  {
+   "after": 241,
    "url": "https://x.com/yaginumatakao/status/2132807773671092453",
-   "note": "@yaginumatakao",
+   "note": "20:59｜●東2局 1本場 ★ロン 勝又←三浦 ★リーチ・發・裏3",
    "img": [
     "https://pbs.twimg.com/media/HZlBXL-acAAaFJF.jpg"
    ],
    "by": "yaginumatakao"
   },
   {
-   "after": 368,
+   "after": 365,
+   "url": "https://x.com/m_league_jikkyo/status/2132809127005155474",
+   "note": "21:04｜2G 東3 BEASTがアガりきる",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132809113688313857/pu/img/yweCEZSLS3DiBCw6.jpg"
+   ],
+   "by": "m_league_jikkyo",
+   "video": true
+  },
+  {
+   "after": 370,
    "url": "https://x.com/yaginumatakao/status/2132809151927717889",
-   "note": "白卓 第2戦 東3局 ロン 下石←三浦 リーチ・七対子・赤1",
+   "note": "21:05｜●東3局 0本場 ★ロン 下石←三浦 ★リーチ・七対子",
    "img": [
     "https://pbs.twimg.com/media/HZlCnVsaUAAY2Eg.jpg"
    ],
    "by": "yaginumatakao"
   },
   {
-   "after": 394,
+   "after": 405,
    "url": "https://x.com/MLEAGUE_GAHO/status/2132809597421527399",
-   "note": "@MLEAGUE_GAHO",
+   "note": "21:06｜NAGA レポート A卓 第1試合",
    "img": [
     "https://pbs.twimg.com/media/HZlDBAZaYAEp7o9.jpg",
     "https://pbs.twimg.com/media/HZlDBKobUAED5xC.jpg",
@@ -272,83 +1232,84 @@
    "by": "MLEAGUE_GAHO"
   },
   {
-   "after": 430,
+   "after": 422,
+   "url": "https://x.com/m_league_jikkyo/status/2132810109055291529",
+   "note": "21:08｜2G 東4 風林火山がアガりきる",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132810096048795649/pu/img/EkiWuHdxJjvSB51m.jpg"
+   ],
+   "by": "m_league_jikkyo",
+   "video": true
+  },
+  {
+   "after": 432,
    "url": "https://x.com/yaginumatakao/status/2132810181004390419",
-   "note": "@yaginumatakao",
+   "note": "21:09｜●東4局 0本場 ★ロン 勝又←三浦 ★東",
    "img": [
     "https://pbs.twimg.com/media/HZlDjJaacAASecE.jpg"
    ],
    "by": "yaginumatakao"
   },
   {
-   "after": 506,
+   "after": 518,
    "url": "https://x.com/yaginumatakao/status/2132810988680511736",
-   "note": "@yaginumatakao",
+   "note": "21:12｜●南3局 0本場 ★ツモ 岡田 ★タンヤオ・三色同順・赤1",
    "img": [
     "https://pbs.twimg.com/media/HZlESR1bEAIHQjE.jpg"
    ],
    "by": "yaginumatakao"
   },
   {
-   "after": 506,
+   "after": 531,
+   "url": "https://x.com/m_league_jikkyo/status/2132811032150311141",
+   "note": "21:12｜2G 南1 JETSがアガりきる",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132811017864503296/pu/img/clMvQ2TE6cV5CWjR.jpg"
+   ],
+   "by": "m_league_jikkyo",
+   "video": true
+  },
+  {
+   "after": 543,
    "url": "https://x.com/yaginumatakao/status/2132811095949852728",
-   "note": "@yaginumatakao",
+   "note": "21:12｜●南1局 0本場 ★ツモ 三浦 ★リーチ・ツモ・七対子",
    "img": [
     "https://pbs.twimg.com/media/HZlEYjbbAAA0Nbj.jpg"
    ],
    "by": "yaginumatakao"
   },
   {
-   "after": 1048,
+   "after": 921,
+   "url": "https://x.com/Sazae_pirates/status/2132813967483679144",
+   "note": "21:24｜カッケええええええ",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132813953835335680/pu/img/G2lcjI-DJ_SWI9xB.jpg"
+   ],
+   "by": "Sazae_pirates",
+   "video": true
+  },
+  {
+   "after": 1050,
    "url": "https://x.com/yaginumatakao/status/2132814192449302774",
-   "note": "●South 2, 0 honba ★Exhaustive ",
+   "note": "21:25｜●南2局 0本場 ★流局",
    "img": [
     "https://pbs.twimg.com/media/HZlHMvPaMAASBla.jpg"
    ],
    "by": "yaginumatakao"
   },
   {
-   "after": 1048,
+   "after": 1089,
    "url": "https://x.com/yaginumatakao/status/2132814333109498351",
-   "note": "●2026-27 レギュラー ●2026年12月15日（火）",
+   "note": "21:25｜黒卓 第1戦 結果",
    "img": [
     "https://pbs.twimg.com/media/HZlHVKlbEAAY_Ue.png"
    ],
    "by": "yaginumatakao"
   },
   {
-   "after": 1056,
-   "url": "https://x.com/RaidenTeam/status/2132816585312362820",
-   "note": "TEAM雷電 公式（試合後）",
-   "img": [
-    "https://pbs.twimg.com/amplify_video_thumb/2132814413224886272/img/sS2KU4zWqUZpdCbX.jpg"
-   ],
-   "by": "RaidenTeam",
-   "video": true
-  },
-  {
-   "after": 1094,
-   "url": "https://x.com/shibuya_Abemas/status/2132816353325437156",
-   "note": "渋谷ABEMAS 公式（試合後）",
-   "img": [
-    "https://pbs.twimg.com/amplify_video_thumb/2132816311713693696/img/Uu93tUQf4l3Y6_op.jpg"
-   ],
-   "by": "shibuya_Abemas",
-   "video": true
-  },
-  {
-   "after": 1094,
-   "url": "https://x.com/AkasakaDrivens/status/2132817679832789426",
-   "note": "赤坂ドリブンズ 公式（試合後）",
-   "img": [
-    "https://pbs.twimg.com/media/HZlKKQ1bAAAW3tj.jpg"
-   ],
-   "by": "AkasakaDrivens"
-  },
-  {
-   "after": 1102,
+   "after": 1122,
    "url": "https://x.com/yaginumatakao/status/2132814553729896771",
-   "note": "第1戦 結果",
+   "note": "21:26｜黒卓 第1戦 最終結果",
    "img": [
     "https://pbs.twimg.com/media/HZlHhTgbsAA54yZ.jpg",
     "https://pbs.twimg.com/media/HZlHhTgbwAAB_0t.jpg",
@@ -358,18 +1319,27 @@
    "by": "yaginumatakao"
   },
   {
-   "after": 1102,
+   "after": 1142,
    "url": "https://x.com/yaginumatakao/status/2132814676123906291",
-   "note": "●南4局 0本場 ★ロン 萩原←岡田 ★リーチ・一発・赤1・",
+   "note": "21:26｜●南4局 0本場 ★ロン 萩原←岡田 ★リーチ・一発・赤1・ドラ2・裏",
    "img": [
     "https://pbs.twimg.com/media/HZlHoy_bgAEKMpw.jpg"
    ],
    "by": "yaginumatakao"
   },
   {
+   "after": 1195,
+   "url": "https://x.com/mleague_results/status/2132815117599506474",
+   "note": "21:28｜黒卓 第2試合 対局者",
+   "img": [
+    "https://pbs.twimg.com/media/HZlIC6lbMAAMnwI.jpg"
+   ],
+   "by": "mleague_results"
+  },
+  {
    "after": 1226,
    "url": "https://x.com/MLEAGUE_GAHO/status/2132815680697507917",
-   "note": "@MLEAGUE_GAHO",
+   "note": "21:30｜B卓 第1試合 1着 萩原聖人",
    "img": [
     "https://pbs.twimg.com/ext_tw_video_thumb/2132815645825990656/pu/img/vVONGDkSmDSrO-UN.jpg"
    ],
@@ -378,8 +1348,18 @@
   },
   {
    "after": 1226,
+   "url": "https://x.com/m_league_jikkyo/status/2132816174723547390",
+   "note": "21:32｜2G 南3-1 風林火山がアガりきる",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132816160756568064/pu/img/PcT0ZliS1z6IZ0Ws.jpg"
+   ],
+   "by": "m_league_jikkyo",
+   "video": true
+  },
+  {
+   "after": 1226,
    "url": "https://x.com/yaginumatakao/status/2132816237457793221",
-   "note": "●南3局 1本場 ★ツモ 勝又 ★リーチ・ツモ・ピンフ・裏（",
+   "note": "21:33｜●南3局 1本場 ★ツモ 勝又 ★リーチ・ツモ・ピンフ・裏",
    "img": [
     "https://pbs.twimg.com/media/HZlJDywbYAAKG59.jpg"
    ],
@@ -387,8 +1367,37 @@
   },
   {
    "after": 1226,
+   "url": "https://x.com/shibuya_Abemas/status/2132816353325437156",
+   "note": "21:33｜多井隆晴 1試合目 3位 -22.1pt",
+   "img": [
+    "https://pbs.twimg.com/amplify_video_thumb/2132816311713693696/img/Uu93tUQf4l3Y6_op.jpg"
+   ],
+   "by": "shibuya_Abemas",
+   "video": true
+  },
+  {
+   "after": 1226,
+   "url": "https://x.com/RaidenTeam/status/2132816585312362820",
+   "note": "21:34｜雷電 出場選手発表",
+   "img": [
+    "https://pbs.twimg.com/amplify_video_thumb/2132814413224886272/img/sS2KU4zWqUZpdCbX.jpg"
+   ],
+   "by": "RaidenTeam",
+   "video": true
+  },
+  {
+   "after": 1226,
+   "url": "https://x.com/mleague_results/status/2132816595076755909",
+   "note": "21:34｜チーム成績順位表",
+   "img": [
+    "https://pbs.twimg.com/media/HZlI5xpbAAA8Qtf.jpg"
+   ],
+   "by": "mleague_results"
+  },
+  {
+   "after": 1226,
    "url": "https://x.com/shibuya_Abemas/status/2132816607802175681",
-   "note": "@shibuya_Abemas",
+   "note": "21:34｜本日登場（2試合目）",
    "img": [
     "https://pbs.twimg.com/amplify_video_thumb/2132816497714360320/img/5hk1-NtS8dQcIq1L.jpg"
    ],
@@ -397,8 +1406,58 @@
   },
   {
    "after": 1226,
+   "url": "https://x.com/Sazae_pirates/status/2132816633664299350",
+   "note": "21:34｜RMO！",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132816619013550082/pu/img/5LuegKZxbeIHR1AW.jpg"
+   ],
+   "by": "Sazae_pirates",
+   "video": true
+  },
+  {
+   "after": 1226,
+   "url": "https://x.com/m_league_jikkyo/status/2132817284100202871",
+   "note": "21:37｜第1試合 終了（萩原 今季初トップ）",
+   "img": [
+    "https://pbs.twimg.com/media/HZlJ9o1a8AANwFR.jpg",
+    "https://pbs.twimg.com/media/HZlJ-UvbQAA4Fe4.jpg",
+    "https://pbs.twimg.com/media/HZlKAFLaEAAgg_D.jpg",
+    "https://pbs.twimg.com/media/HZlKAzzbEAARhnj.jpg"
+   ],
+   "by": "m_league_jikkyo"
+  },
+  {
+   "after": 1226,
+   "url": "https://x.com/mjnewsnet/status/2132817436231741824",
+   "note": "21:37｜黒卓 第1試合 結果",
+   "img": [
+    "https://pbs.twimg.com/media/HZlKIEBbkAAuWBo.jpg"
+   ],
+   "by": "mjnewsnet"
+  },
+  {
+   "after": 1226,
+   "url": "https://x.com/AkasakaDrivens/status/2132817679832789426",
+   "note": "21:38｜第2試合 浅見真紀 出場",
+   "img": [
+    "https://pbs.twimg.com/media/HZlKKQ1bAAAW3tj.jpg"
+   ],
+   "by": "AkasakaDrivens"
+  },
+  {
+   "after": 1226,
+   "url": "https://x.com/m_league_jikkyo/status/2132817921307267218",
+   "note": "21:39｜2G 南4 2着浮上・トップ獲得",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132817908799868928/pu/img/VrEUr5CUDANnojIw.jpg"
+   ],
+   "by": "m_league_jikkyo",
+   "video": true
+  },
+  {
+   "after": 1226,
    "url": "https://x.com/yaginumatakao/status/2132818102023074021",
-   "note": "●2026-27 レギュラー ●2026年12月15日（火）",
+   "note": "21:40｜白卓 第2戦 結果",
    "img": [
     "https://pbs.twimg.com/media/HZlKwh5aUAAeJOt.png"
    ],
@@ -406,8 +1465,17 @@
   },
   {
    "after": 1226,
+   "url": "https://x.com/mleague_results/status/2132818221317427653",
+   "note": "21:41｜個人成績順位表",
+   "img": [
+    "https://pbs.twimg.com/media/HZlKLAvbkAAhWAD.jpg"
+   ],
+   "by": "mleague_results"
+  },
+  {
+   "after": 1226,
    "url": "https://x.com/yaginumatakao/status/2132818383519547456",
-   "note": "第1戦 結果",
+   "note": "21:41｜白卓 第2戦 最終結果",
    "img": [
     "https://pbs.twimg.com/media/HZlLAHlb0AAMRvn.jpg",
     "https://pbs.twimg.com/media/HZlLAHobwAAYZA8.jpg",
@@ -419,11 +1487,40 @@
   {
    "after": 1226,
    "url": "https://x.com/yaginumatakao/status/2132818519108821486",
-   "note": "●South 4, 0 honba ★Ron Kayamor",
+   "note": "21:42｜●南4局 0本場 ★ロン 茅森←三浦 ★リーチ・一発・赤",
    "img": [
     "https://pbs.twimg.com/media/HZlLIVRa8AEQUz-.jpg"
    ],
    "by": "yaginumatakao"
+  },
+  {
+   "after": 1226,
+   "url": "https://x.com/SEGASAMMY_PNX/status/2132818981635735928",
+   "note": "21:44｜第2試合 南4局 見事な満貫",
+   "img": [
+    "https://pbs.twimg.com/amplify_video_thumb/2132818352548839424/img/vzb-X9mBWLIt14vr.jpg"
+   ],
+   "by": "SEGASAMMY_PNX",
+   "video": true
+  },
+  {
+   "after": 1226,
+   "url": "https://x.com/MLEAGUE_GAHO/status/2132819170949783811",
+   "note": "21:44｜A卓 第2試合 1着 勝又健志",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132819138976653312/pu/img/GvL9O4lDKcJGYTkl.jpg"
+   ],
+   "by": "MLEAGUE_GAHO",
+   "video": true
+  },
+  {
+   "after": 1226,
+   "url": "https://x.com/m_league_jikkyo/status/2132819209210200403",
+   "note": "21:44｜第1試合 詳細結果",
+   "img": [
+    "https://pbs.twimg.com/media/HZlLwRBagAEaC3h.jpg"
+   ],
+   "by": "m_league_jikkyo"
   }
  ],
  "posts": [
