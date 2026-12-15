@@ -29,7 +29,7 @@
  "board": "ニュース",
  "ikioi": 2740,
  "res": 226,
- "publishedAt": "2026-12-15T16:30:00+09:00",
+ "publishedAt": "2026-12-15T16:00:00+09:00",
  "posts": [
   {
    "no": 2,
@@ -1555,5 +1555,13 @@
    "鹿やイノシシ、ウサギなどを食べる"
   ]
  },
- "newsUrl": "https://www.yomiuri.co.jp/national/20261215-GYT1T00183/"
+ "newsUrl": "https://www.yomiuri.co.jp/national/20261215-GYT1T00183/",
+ "approvedImages": [
+  "https://i.imgur.com/Vn9z5EF.jpeg",
+  "https://i.imgur.com/xv5Tlr8.jpeg"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/Xfe3AUh.jpeg"
+ ],
+ "thumb": "https://www.yomiuri.co.jp/media/2026/12/20261215-GYT1I00184-1.jpg?type=ogp"
 }

@@ -29,7 +29,7 @@
  "board": "ニュース",
  "ikioi": 3192,
  "res": 136,
- "publishedAt": "2026-12-15T16:30:00+09:00",
+ "publishedAt": "2026-12-15T16:00:00+09:00",
  "posts": [
   {
    "no": 2,
@@ -1008,5 +1008,10 @@
    "年末年始のご褒美をテーマにしたプレミアムな牛丼"
   ]
  },
- "newsUrl": "https://ascii.jp/elem/000/004/461/4461148/"
+ "newsUrl": "https://ascii.jp/elem/000/004/461/4461148/",
+ "approvedImages": [
+  "https://i.imgur.com/J9yje01.jpeg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://ascii.jp/img/2026/12/15/4565714/xl/fdbafd0d73d35ecd.jpg?20200122"
 }

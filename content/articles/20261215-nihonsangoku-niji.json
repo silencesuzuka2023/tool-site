@@ -30,7 +30,7 @@
  "board": "芸スポ速報+",
  "ikioi": 1585,
  "res": 118,
- "publishedAt": "2026-12-15T16:30:00+09:00",
+ "publishedAt": "2026-12-15T16:00:00+09:00",
  "posts": [
   {
    "no": 2,
@@ -805,5 +805,8 @@
    "「R18が明確に禁止されたな」"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/65e556242abd6373417172efc02e8a7117d0aa50"
+ "newsUrl": "https://news.yahoo.co.jp/articles/65e556242abd6373417172efc02e8a7117d0aa50",
+ "approvedImages": [],
+ "rejectedImages": [],
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261215-01116546-encount-000-3-view.jpg"
 }

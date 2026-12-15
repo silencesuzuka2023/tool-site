@@ -35,7 +35,7 @@
  "board": "芸スポ速報+",
  "ikioi": 7822,
  "res": 591,
- "publishedAt": "2026-12-15T16:30:00+09:00",
+ "publishedAt": "2026-12-15T16:00:00+09:00",
  "posts": [
   {
    "no": 2,
@@ -3930,5 +3930,10 @@
    "国内外から批判の声が相次いだ"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/0a6c71d5646473efc1527b47f4723086faee785f"
+ "newsUrl": "https://news.yahoo.co.jp/articles/0a6c71d5646473efc1527b47f4723086faee785f",
+ "approvedImages": [
+  "https://i.imgur.com/X6ofdEr.jpeg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261215-00015008-jct-000-2-view.jpg"
 }

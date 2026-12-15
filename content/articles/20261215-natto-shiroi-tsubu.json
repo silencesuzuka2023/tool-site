@@ -28,7 +28,7 @@
  "board": "ニュース",
  "ikioi": 2327,
  "res": 133,
- "publishedAt": "2026-12-15T12:53:00+09:00",
+ "publishedAt": "2026-12-15T16:00:00+09:00",
  "posts": [
   {
    "no": 3,
@@ -1025,5 +1025,6 @@
    "12/15(火) 8:15\n\nオトナンサー\n\n冷蔵庫の奥から賞味期限切れの納豆が出てくることがあります"
   ]
  },
- "newsUrl": "https://topics.smt.docomo.ne.jp/article/otonanswer/life/otonanswer-418232"
+ "newsUrl": "https://topics.smt.docomo.ne.jp/article/otonanswer/life/otonanswer-418232",
+ "thumb": "https://img.topics.smt.news.goo.ne.jp/picture/otonanswer/m_otonanswer-418232.jpg"
 }
