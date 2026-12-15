@@ -178,3 +178,5 @@ main{min-width:0}
 .sk-m{position:absolute;left:4px;width:7px;height:2px;background:#F76707;border-radius:1px}
 @media(max-width:860px){.sk{top:70px;bottom:170px}}
 .shop-w{margin-top:10px;text-align:center;min-height:0}.shop-w iframe{max-width:100%}
+
+.srcbox a.img,.srcbox img,.srcbox video{display:block;max-width:100%;height:auto}.srcbox a.img img{width:100%;max-width:640px;max-height:none;border-radius:6px}.thread img,.thread video,.thread iframe{max-width:100%}
