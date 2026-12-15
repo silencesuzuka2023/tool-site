@@ -39,50 +39,14 @@
  },
  "clips": [
   {
-   "after": 4,
-   "url": "https://x.com/MochaPuer/status/2132821752762040371",
-   "note": "21:55｜白卓 第2試合のトップ 勝又健志",
+   "after": 7,
+   "url": "https://x.com/takemi00001222/status/2132822194027979168",
+   "note": "21:56｜対局の画面　視聴者「やっぱ持ってるオトコ」",
    "img": [
-    "https://pbs.twimg.com/media/HZlOE9za8AAIrGf.jpg"
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132813910650818560/pu/img/PXusd0qBsO_vbUwz.jpg"
    ],
-   "by": "MochaPuer"
-  },
-  {
-   "after": 4,
-   "url": "https://x.com/sanukichi_ml/status/2132821900426653814",
-   "note": "21:55｜萩原 今季初トップのインタビュー",
-   "img": [
-    "https://pbs.twimg.com/media/HZlOK7RaYAAJvNv.jpg",
-    "https://pbs.twimg.com/media/HZlOK7ZaEAEKtjH.jpg",
-    "https://pbs.twimg.com/media/HZlOK7oasAEtWHp.jpg",
-    "https://pbs.twimg.com/media/HZlOK7rbIAARjIg.jpg",
-    "https://pbs.twimg.com/media/HZlOK7vbwAA9Hbc.jpg",
-    "https://pbs.twimg.com/media/HZlOK8PakAAArCe.jpg",
-    "https://pbs.twimg.com/media/HZlOK8KaMAAjjrM.jpg",
-    "https://pbs.twimg.com/media/HZlOK8QaUAAviFu.jpg"
-   ],
-   "by": "sanukichi_ml"
-  },
-  {
-   "after": 6,
-   "url": "https://x.com/t_yoko6dan/status/2132821927425450245",
-   "note": "21:55｜黒卓 第1試合 対局者まとめ",
-   "img": [
-    "https://pbs.twimg.com/media/HZlOOhybsAA6ZuQ.jpg",
-    "https://pbs.twimg.com/media/HZlOOhwa0AA0LAD.jpg",
-    "https://pbs.twimg.com/media/HZlOOhtboAAZj_T.jpg",
-    "https://pbs.twimg.com/media/HZlOOhtaIAAYBn-.jpg"
-   ],
-   "by": "t_yoko6dan"
-  },
-  {
-   "after": 6,
-   "url": "https://x.com/mleague_results/status/2132821935562326362",
-   "note": "21:55｜Mリーグ成績：チーム成績順位表（白卓 第2試合後）",
-   "img": [
-    "https://pbs.twimg.com/media/HZlOCxHaoAAde7Z.jpg"
-   ],
-   "by": "mleague_results"
+   "by": "takemi00001222",
+   "video": true
   },
   {
    "after": 7,
@@ -96,12 +60,12 @@
   },
   {
    "after": 7,
-   "url": "https://x.com/takemi00001222/status/2132822194027979168",
-   "note": "21:56｜対局の画面　視聴者「やっぱ持ってるオトコ」",
+   "url": "https://x.com/curesaint5292/status/2132822503118807540",
+   "note": "21:58｜対局の画面　視聴者「ハギーがくれた配牌だな？」",
    "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2132813910650818560/pu/img/PXusd0qBsO_vbUwz.jpg"
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132822488614875137/pu/img/IgPfm7XpP0gv3VhA.jpg"
    ],
-   "by": "takemi00001222",
+   "by": "curesaint5292",
    "video": true
   },
   {
@@ -134,14 +98,14 @@
    "by": "yaginumatakao"
   },
   {
-   "after": 9,
-   "url": "https://x.com/curesaint5292/status/2132822503118807540",
-   "note": "21:58｜対局の画面　視聴者「ハギーがくれた配牌だな？」",
+   "after": 11,
+   "url": "https://x.com/mleague_results/status/2132822598673457467",
+   "note": "21:58｜Mリーグ成績：黒卓 第2試合 対局者",
    "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2132822488614875137/pu/img/IgPfm7XpP0gv3VhA.jpg"
+    "https://pbs.twimg.com/media/HZlOz_Ba8AAf_VB.jpg",
+    "https://pbs.twimg.com/media/HZlO120aEAAOukB.jpg"
    ],
-   "by": "curesaint5292",
-   "video": true
+   "by": "mleague_results"
   },
   {
    "after": 11,
@@ -154,16 +118,6 @@
    "video": true
   },
   {
-   "after": 11,
-   "url": "https://x.com/mleague_results/status/2132822598673457467",
-   "note": "21:58｜Mリーグ成績：黒卓 第2試合 対局者",
-   "img": [
-    "https://pbs.twimg.com/media/HZlOz_Ba8AAf_VB.jpg",
-    "https://pbs.twimg.com/media/HZlO120aEAAOukB.jpg"
-   ],
-   "by": "mleague_results"
-  },
-  {
    "after": 12,
    "url": "https://x.com/shotime1994/status/2132822826499571816",
    "note": "21:59｜黒卓 第2試合 東1局ごろの画面　視聴者「川上さん実況！」",
@@ -172,22 +126,6 @@
    ],
    "by": "shotime1994",
    "video": true
-  },
-  {
-   "after": 12,
-   "url": "https://x.com/sanukichi_ml/status/2132822927460741163",
-   "note": "21:59｜萩原 今季初トップの場面",
-   "img": [
-    "https://pbs.twimg.com/media/HZlPHTXbcAAffEO.jpg",
-    "https://pbs.twimg.com/media/HZlPHTWbUAEpRjw.jpg",
-    "https://pbs.twimg.com/media/HZlPHTOaIAAt33i.jpg",
-    "https://pbs.twimg.com/media/HZlPHTTaoAAnStg.jpg",
-    "https://pbs.twimg.com/media/HZlPHThbEAAocy-.jpg",
-    "https://pbs.twimg.com/media/HZlPHTbbsAAw_Hk.jpg",
-    "https://pbs.twimg.com/media/HZlPHTHbIAA-7DN.jpg",
-    "https://pbs.twimg.com/media/HZlPHTTbsAAa9Lg.jpg"
-   ],
-   "by": "sanukichi_ml"
   },
   {
    "after": 13,
@@ -232,15 +170,6 @@
   },
   {
    "after": 15,
-   "url": "https://x.com/yaginumatakao/status/2132823509508477261",
-   "note": "22:02｜黒卓 東1局 尻無濱が浅見からロン（一気通貫・赤1）",
-   "img": [
-    "https://pbs.twimg.com/media/HZlPrFHbcAAbTD4.jpg"
-   ],
-   "by": "yaginumatakao"
-  },
-  {
-   "after": 15,
    "url": "https://x.com/sanukichi_ml/status/2132823663850467715",
    "note": "22:02｜対局の画面　視聴者「行くところは行く、止めるところは止める」",
    "img": [
@@ -256,6 +185,15 @@
    "by": "sanukichi_ml"
   },
   {
+   "after": 15,
+   "url": "https://x.com/yaginumatakao/status/2132823509508477261",
+   "note": "22:02｜黒卓 東1局 尻無濱が浅見からロン（一気通貫・赤1）",
+   "img": [
+    "https://pbs.twimg.com/media/HZlPrFHbcAAbTD4.jpg"
+   ],
+   "by": "yaginumatakao"
+  },
+  {
    "after": 16,
    "url": "https://x.com/ytt_nyan/status/2132823776849277376",
    "note": "22:03｜黒卓 第2試合 東2局ごろの画面　視聴者「西単騎待ちリーチなの？」",
@@ -263,31 +201,6 @@
     "https://pbs.twimg.com/media/HZlP66NaUAA-bDF.jpg"
    ],
    "by": "ytt_nyan"
-  },
-  {
-   "after": 19,
-   "url": "https://x.com/sanukichi_ml/status/2132824237304070210",
-   "note": "22:04｜萩原 インタビューの続き",
-   "img": [
-    "https://pbs.twimg.com/media/HZlQRNpbEAIIIvY.jpg",
-    "https://pbs.twimg.com/media/HZlQRNTaIAA0l08.jpg",
-    "https://pbs.twimg.com/media/HZlQRNsbAAAqGo5.jpg",
-    "https://pbs.twimg.com/media/HZlQRNfaIAA0x0b.jpg",
-    "https://pbs.twimg.com/media/HZlQRNubEAATLws.jpg",
-    "https://pbs.twimg.com/media/HZlQRNraQAA8KRk.jpg",
-    "https://pbs.twimg.com/media/HZlQRN8bAAAsN6G.jpg",
-    "https://pbs.twimg.com/media/HZlQRNtbcAAZdlq.jpg"
-   ],
-   "by": "sanukichi_ml"
-  },
-  {
-   "after": 28,
-   "url": "https://x.com/mahjongmetrics/status/2132824949190803902",
-   "note": "22:07｜麻雀メトリクス：風林火山 火曜2週分の差を一晩で取り返した",
-   "img": [
-    "https://pbs.twimg.com/media/HZlQrHsa0AADYo-.jpg"
-   ],
-   "by": "mahjongmetrics"
   },
   {
    "after": 28,
@@ -338,7 +251,7 @@
    "by": "yaginumatakao"
   },
   {
-   "after": 38,
+   "after": 42,
    "url": "https://x.com/fAmijFvDbkeSj0b/status/2132825362723905993",
    "note": "22:09｜対局の画面　視聴者「1戦目のハギーがいちいち遅かったのが悪い」",
    "img": [
@@ -346,27 +259,6 @@
    ],
    "by": "fAmijFvDbkeSj0b",
    "video": true
-  },
-  {
-   "after": 44,
-   "url": "https://x.com/ASARIkun0901/status/2132825526922613076",
-   "note": "22:10｜萩原聖人トップ記念",
-   "img": [
-    "https://pbs.twimg.com/amplify_video_thumb/2132821174682042368/img/a6Sww40Kf7mi9Y5g.jpg"
-   ],
-   "by": "ASARIkun0901",
-   "video": true
-  },
-  {
-   "after": 57,
-   "url": "https://x.com/jackrb1024/status/2132826238297506019",
-   "note": "22:12｜風林火山 内川2着・勝又1着 お疲れ様でした",
-   "img": [
-    "https://pbs.twimg.com/media/HZlSJgdaEAA59sA.jpg",
-    "https://pbs.twimg.com/media/HZlSJ4Ja8AEvkzr.jpg",
-    "https://pbs.twimg.com/media/HZlSKM8aQAAnh_m.jpg"
-   ],
-   "by": "jackrb1024"
   },
   {
    "after": 65,
@@ -407,28 +299,6 @@
    "video": true
   },
   {
-   "after": 89,
-   "url": "https://x.com/RmKanae/status/2132827908846617068",
-   "note": "22:19｜萩原 リーチ一発のハイライト",
-   "img": [
-    "https://pbs.twimg.com/amplify_video_thumb/2132827867260272640/img/0CMjqVWH63cRAfxm.jpg"
-   ],
-   "by": "RmKanae",
-   "video": true
-  },
-  {
-   "after": 91,
-   "url": "https://x.com/MLEAGUE_GAHO/status/2132828144180896151",
-   "note": "22:20｜Mリーグ画報：NAGA レポート A卓 第2試合",
-   "img": [
-    "https://pbs.twimg.com/media/HZlT4JdbwAELmCh.jpg",
-    "https://pbs.twimg.com/media/HZlT4kvbcAAbdie.jpg",
-    "https://pbs.twimg.com/media/HZlT40NaEAENRbB.jpg",
-    "https://pbs.twimg.com/media/HZlT5ExasAAvdHX.jpg"
-   ],
-   "by": "MLEAGUE_GAHO"
-  },
-  {
    "after": 122,
    "url": "https://x.com/morittcy/status/2132828564928299365",
    "note": "22:22｜黒卓 第2試合 東3局ごろの画面　視聴者「本田さーん！」",
@@ -456,29 +326,6 @@
     "https://pbs.twimg.com/media/HZlU6k5aYAECt0m.jpg"
    ],
    "by": "_Zakapa"
-  },
-  {
-   "after": 136,
-   "url": "https://x.com/MLEAGUE_GAHO/status/2132829537696375136",
-   "note": "22:26｜Mリーグ画報：NAGA レポート B卓 第1試合",
-   "img": [
-    "https://pbs.twimg.com/media/HZlVJoQbQAAgNIH.jpg",
-    "https://pbs.twimg.com/media/HZlVJ3FaYAAPFyt.jpg",
-    "https://pbs.twimg.com/media/HZlVKEcaoAE5J_1.jpg",
-    "https://pbs.twimg.com/media/HZlVKTwbIAAwycX.jpg"
-   ],
-   "by": "MLEAGUE_GAHO"
-  },
-  {
-   "after": 137,
-   "url": "https://x.com/S3JHHnXuC1kEfJP/status/2132829615857266941",
-   "note": "22:26｜第1試合 1位 雷電 萩原聖人",
-   "img": [
-    "https://pbs.twimg.com/amplify_video_thumb/2132826932895158272/img/px4EIwWVWwoCSY7J.jpg",
-    "https://pbs.twimg.com/amplify_video_thumb/2132827001224650752/img/ugRdi7MXagAky5ox.jpg"
-   ],
-   "by": "S3JHHnXuC1kEfJP",
-   "video": true
   },
   {
    "after": 142,
@@ -610,30 +457,6 @@
    "video": true
   },
   {
-   "after": 250,
-   "url": "https://x.com/m_league_jikkyo/status/2132832222818558434",
-   "note": "22:36｜Mリーグ実況：白卓 第2試合 終了",
-   "img": [
-    "https://pbs.twimg.com/media/HZlXhkObYAI_XIc.jpg",
-    "https://pbs.twimg.com/media/HZlXlW_bEAE7zRY.jpg",
-    "https://pbs.twimg.com/media/HZlXl0YbYAALwpu.jpg",
-    "https://pbs.twimg.com/media/HZlXmeBasAAE8zs.jpg"
-   ],
-   "by": "m_league_jikkyo"
-  },
-  {
-   "after": 256,
-   "url": "https://x.com/t_yoko6dan/status/2132832447649952080",
-   "note": "22:37｜白卓 第2試合 対局者まとめ",
-   "img": [
-    "https://pbs.twimg.com/media/HZlXxndaUAAIyUy.jpg",
-    "https://pbs.twimg.com/media/HZlXxm2a4AEu3nd.jpg",
-    "https://pbs.twimg.com/media/HZlXxmibAAAGDSF.jpg",
-    "https://pbs.twimg.com/media/HZlXxn8bwAA4UTm.jpg"
-   ],
-   "by": "t_yoko6dan"
-  },
-  {
    "after": 259,
    "url": "https://x.com/m_league_jikkyo/status/2132832526339338305",
    "note": "22:37｜Mリーグ実況：第2試合 詳細結果",
@@ -687,15 +510,6 @@
    ],
    "by": "M41_Sirius_Pder",
    "video": true
-  },
-  {
-   "after": 327,
-   "url": "https://x.com/19parade/status/2132834394851377232",
-   "note": "22:45｜萩原 今季初トップおめでとう",
-   "img": [
-    "https://pbs.twimg.com/media/HZlZlAta8AAJ_6z.jpg"
-   ],
-   "by": "19parade"
   },
   {
    "after": 354,
@@ -786,16 +600,6 @@
    "video": true
   },
   {
-   "after": 444,
-   "url": "https://x.com/elie0401/status/2132838012203769932",
-   "note": "22:59｜第1試合の振り返り",
-   "img": [
-    "https://pbs.twimg.com/media/HZlc3RYaUAAu268.jpg",
-    "https://pbs.twimg.com/media/HZlc3RRawAA40XY.jpg"
-   ],
-   "by": "elie0401"
-  },
-  {
    "after": 448,
    "url": "https://x.com/taketo05018/status/2132838229732978718",
    "note": "23:00｜黒卓 第2試合 南2局2本場ごろの画面　視聴者「いけー！！！」",
@@ -804,15 +608,6 @@
    ],
    "by": "taketo05018",
    "video": true
-  },
-  {
-   "after": 451,
-   "url": "https://x.com/hago1326/status/2132838263375433979",
-   "note": "23:00｜黒卓 第1試合 追っかけ再生",
-   "img": [
-    "https://pbs.twimg.com/media/HZldGDHaYAA20xI.jpg"
-   ],
-   "by": "hago1326"
   },
   {
    "after": 484,
@@ -903,22 +698,22 @@
   },
   {
    "after": 647,
-   "url": "https://x.com/kanda0920/status/2132843606193115404",
-   "note": "23:21｜黒卓 第2試合 南3局1本場ごろの画面　視聴者「浅見つきすぎやろ笑」",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2132843593236889601/pu/img/vYr7TO5oq8gGpWDJ.jpg"
-   ],
-   "by": "kanda0920",
-   "video": true
-  },
-  {
-   "after": 647,
    "url": "https://x.com/bakafishwave/status/2132843611968651443",
    "note": "23:21｜黒卓 第2試合 南3局1本場ごろの画面　視聴者「ツモヴァース」",
    "img": [
     "https://pbs.twimg.com/ext_tw_video_thumb/2132843598257479680/pu/img/yN3uU9r4GSNpYZ0w.jpg"
    ],
    "by": "bakafishwave",
+   "video": true
+  },
+  {
+   "after": 647,
+   "url": "https://x.com/kanda0920/status/2132843606193115404",
+   "note": "23:21｜黒卓 第2試合 南3局1本場ごろの画面　視聴者「浅見つきすぎやろ笑」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132843593236889601/pu/img/vYr7TO5oq8gGpWDJ.jpg"
+   ],
+   "by": "kanda0920",
    "video": true
   },
   {
@@ -942,22 +737,22 @@
   },
   {
    "after": 651,
-   "url": "https://x.com/satori_ss48/status/2132843646575943756",
-   "note": "23:22｜黒卓 第2試合 南3局1本場ごろの画面　視聴者「🍚🍚🍚」",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2132843633938518016/pu/img/_yakGpT3zeOH9WD_.jpg"
-   ],
-   "by": "satori_ss48",
-   "video": true
-  },
-  {
-   "after": 651,
    "url": "https://x.com/Kaku0818Y/status/2132843651575505015",
    "note": "23:22｜黒卓 第2試合 南3局1本場ごろの画面　視聴者「あさげ？」",
    "img": [
     "https://pbs.twimg.com/ext_tw_video_thumb/2132843637952352256/pu/img/3XFUdw5CIB8sU0ZQ.jpg"
    ],
    "by": "Kaku0818Y",
+   "video": true
+  },
+  {
+   "after": 651,
+   "url": "https://x.com/satori_ss48/status/2132843646575943756",
+   "note": "23:22｜黒卓 第2試合 南3局1本場ごろの画面　視聴者「🍚🍚🍚」",
+   "img": [
+    "https://pbs.twimg.com/ext_tw_video_thumb/2132843633938518016/pu/img/_yakGpT3zeOH9WD_.jpg"
+   ],
+   "by": "satori_ss48",
    "video": true
   },
   {
@@ -1134,18 +929,6 @@
    "by": "KarkunRR"
   },
   {
-   "after": 818,
-   "url": "https://x.com/HisayoshiHorii/status/2132847209792295083",
-   "note": "23:36｜第2試合 A卓B卓 終了",
-   "img": [
-    "https://pbs.twimg.com/media/HZllA25bsAA7144.jpg",
-    "https://pbs.twimg.com/amplify_video_thumb/2132847163558547456/img/0jZ3bIPxTMLGux1h.jpg",
-    "https://pbs.twimg.com/amplify_video_thumb/2132847187055026176/img/-XpvxZ4SBE5t7nmU.jpg"
-   ],
-   "by": "HisayoshiHorii",
-   "video": true
-  },
-  {
    "after": 824,
    "url": "https://x.com/Kaku0818Y/status/2132847381590966729",
    "note": "23:36｜黒卓 第2試合の画面　視聴者「あさげのごはん www」",
@@ -1157,6 +940,18 @@
   },
   {
    "after": 825,
+   "url": "https://x.com/HisayoshiHorii/status/2132847209792295083",
+   "note": "23:36｜第2試合 A卓B卓 終了",
+   "img": [
+    "https://pbs.twimg.com/media/HZllA25bsAA7144.jpg",
+    "https://pbs.twimg.com/amplify_video_thumb/2132847163558547456/img/0jZ3bIPxTMLGux1h.jpg",
+    "https://pbs.twimg.com/amplify_video_thumb/2132847187055026176/img/-XpvxZ4SBE5t7nmU.jpg"
+   ],
+   "by": "HisayoshiHorii",
+   "video": true
+  },
+  {
+   "after": 825,
    "url": "https://x.com/Genjack1Hi/status/2132847394966720994",
    "note": "23:37｜黒卓 第2試合の画面　視聴者「航さんありがとう」",
    "img": [
@@ -1164,19 +959,6 @@
    ],
    "by": "Genjack1Hi",
    "video": true
-  },
-  {
-   "after": 832,
-   "url": "https://x.com/TsumoruCoffee/status/2132847495487377628",
-   "note": "23:37｜対局の画面　視聴者「今日は最高！ハギートップ！」",
-   "img": [
-    "https://pbs.twimg.com/media/HZllRJjasAAF8Zx.jpg",
-    "https://pbs.twimg.com/media/HZllRJXaIAAQUt7.jpg",
-    "https://pbs.twimg.com/media/HZllRKQaAAE0n7M.jpg",
-    "https://pbs.twimg.com/media/HZllRKJbIAAtNLa.jpg",
-    "https://pbs.twimg.com/media/HZllRJ4bsAEphxp.jpg"
-   ],
-   "by": "TsumoruCoffee"
   },
   {
    "after": 836,
