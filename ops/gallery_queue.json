@@ -4271,8 +4271,9 @@
    "name": "内田侑希",
    "images": 252,
    "last": "2026/12/13",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-uchida-yuki"
   },
   {
    "id": "voiceactor_1704669415",
@@ -4289,8 +4290,9 @@
    "name": "松崎涼佳",
    "images": 482,
    "last": "2026/12/04",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-matsuzaki-suzuka"
   },
   {
    "id": "voiceactor_1701639531",
@@ -4325,8 +4327,9 @@
    "name": "上田まりえ",
    "images": 208,
    "last": "2026/12/03",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-ueda-marie"
   },
   {
    "id": "ana_1710294259",
@@ -4351,8 +4354,9 @@
    "name": "内田嶺衣奈",
    "images": 166,
    "last": "2026/12/02",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-uchida-reina"
   },
   {
    "id": "voiceactor_1702206945",
@@ -4369,8 +4373,9 @@
    "name": "武藤彩芽",
    "images": 268,
    "last": "2026/12/02",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-muto-ayame"
   },
   {
    "id": "voiceactor_1705204595",
@@ -4405,8 +4410,9 @@
    "name": "小高茉緒",
    "images": 1000,
    "last": "2026/12/02",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-odaka-mao"
   },
   {
    "id": "voiceactor_1750083309",
