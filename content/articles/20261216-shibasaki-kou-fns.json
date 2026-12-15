@@ -1425,5 +1425,14 @@
    "https://i.imgur.com/xj5gFsC.jpeg"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/9de5f98a33d33b4e2e2ff37678000fd126a15306"
+ "newsUrl": "https://news.yahoo.co.jp/articles/9de5f98a33d33b4e2e2ff37678000fd126a15306",
+ "approvedImages": [
+  "https://i.imgur.com/oeXzNVC.jpeg",
+  "https://i.imgur.com/tqCipI0.jpeg",
+  "https://i.imgur.com/GUIoXZ2.jpeg",
+  "https://i.imgur.com/xj5gFsC.jpeg",
+  "https://www.crank-in.net/img/db/1242448_1200.jpg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://i.imgur.com/tqCipI0.jpeg"
 }

@@ -603,5 +603,10 @@
    "https://i.imgur.com/je8Scdv.jpeg"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/825df9b7478711ba5a4cd0521eb51c02bd45436d"
+ "newsUrl": "https://news.yahoo.co.jp/articles/825df9b7478711ba5a4cd0521eb51c02bd45436d",
+ "approvedImages": [
+  "https://i.imgur.com/je8Scdv.jpeg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://i.imgur.com/je8Scdv.jpeg"
 }
