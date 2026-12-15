@@ -4663,16 +4663,18 @@
    "name": "繁田美貴",
    "images": 188,
    "last": "2026/11/29",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-shigeta-miki"
   },
   {
    "id": "ana_1754147192",
    "name": "中川絵美里",
    "images": 722,
    "last": "2026/12/12",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-nakagawa-emiri"
   },
   {
    "id": "voiceactor_1701717407",
@@ -4719,8 +4721,9 @@
    "name": "松本圭世",
    "images": 880,
    "last": "2026/12/10",
-   "status": "wip",
-   "cat": "ana"
+   "status": "done",
+   "cat": "ana",
+   "slug": "20261215-matsumoto-kayo"
   },
   {
    "id": "ana_1762596050",
