@@ -1,6 +1,7 @@
 # 記事内の画像URLを集めてダウンロードし、番号付きの一覧画像（コンタクトシート）を作る
 # 使い方: python3 scripts/image_sheets.py <articlesディレクトリ> <出力ディレクトリ>
 import json,glob,re,sys,os,urllib.request,subprocess
+import html as html_lib
 src,out=sys.argv[1],sys.argv[2]
 os.makedirs(out+'/img',exist_ok=True)
 urls=[]
@@ -20,8 +21,9 @@ for f in sorted(glob.glob(src+'/*.json')+glob.glob(os.path.join(os.path.dirname(
         html=urllib.request.urlopen(req,timeout=20).read(800_000).decode('utf-8','ignore')
         m=re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)',html) or re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image',html)
         if m:
-            thumbs[a['slug']]=m.group(1)
-            if m.group(1) not in urls: urls.append(m.group(1))
+            og=html_lib.unescape(m.group(1))  # &amp; のままだと 400 になる（2026-12-16 産経で発生）
+            thumbs[a['slug']]=og
+            if og not in urls: urls.append(og)
     except Exception as e: print('og NG',a['slug'],e)
 json.dump(thumbs,open(out+'/thumbs.json','w'),indent=1,ensure_ascii=False)
 index=[]
