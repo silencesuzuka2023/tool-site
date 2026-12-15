@@ -28,7 +28,7 @@
  "board": "ニュース",
  "ikioi": 2808,
  "res": 117,
- "publishedAt": "",
+ "publishedAt": "2026-12-15T10:51:38+09:00",
  "posts": [
   {
    "no": 2,
@@ -831,5 +831,8 @@
    "12月8日頃からX上で拡散"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/5ea333b42f1a129c44ab5389b7362686c1a544bb"
+ "newsUrl": "https://news.yahoo.co.jp/articles/5ea333b42f1a129c44ab5389b7362686c1a544bb",
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00015018-jct-000-2-view.jpg",
+ "approvedImages": [],
+ "rejectedImages": []
 }

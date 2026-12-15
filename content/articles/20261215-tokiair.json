@@ -29,7 +29,7 @@
  "board": "ニュース",
  "ikioi": 2785,
  "res": 122,
- "publishedAt": "",
+ "publishedAt": "2026-12-15T10:50:38+09:00",
  "posts": [
   {
    "no": 2,
@@ -921,5 +921,8 @@
    "新潟を拠点に神戸、名古屋（中部）、札幌（丘珠）を結ぶ定期路線"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/cdf7bdc332c3b84a789869365c8b40d5b862526b"
+ "newsUrl": "https://news.yahoo.co.jp/articles/cdf7bdc332c3b84a789869365c8b40d5b862526b",
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000011-niigatatvv-000-5-view.jpg",
+ "approvedImages": [],
+ "rejectedImages": []
 }

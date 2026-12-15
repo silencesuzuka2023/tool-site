@@ -29,7 +29,7 @@
  "board": "芸スポ速報+",
  "ikioi": 0,
  "res": 636,
- "publishedAt": "",
+ "publishedAt": "2026-12-15T10:53:38+09:00",
  "posts": [
   {
    "no": 2,
@@ -45,13 +45,6 @@
    "id": "mEaKgVBn0",
    "text": "反対0は、北朝鮮や中国のような独裁だ",
    "style": "bold"
-  },
-  {
-   "no": 4,
-   "name": "社説＋で新規スレ立て人募集中",
-   "date": "2026/12/07(月) 00:11:05.12",
-   "id": "p5K0+x+k0",
-   "text": "https://i.imgur.com/G8Idobq.jpeg"
   },
   {
    "no": 6,
@@ -1763,13 +1756,6 @@
    "date": "2026/12/07(月) 04:28:16.01",
    "id": "BxsMTF9q0",
    "text": "さすが恥豚様"
-  },
-  {
-   "no": 262,
-   "name": "社説＋で新規スレ立て人募集中",
-   "date": "2026/12/07(月) 04:32:33.95",
-   "id": "o55pCxip0",
-   "text": "https://i.imgur.com/AwgXGwt.mp4"
   },
   {
    "no": 263,
@@ -4343,5 +4329,11 @@
    "サクリファイスヒット"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/ee53b302dab771c0edf2ab98aa10465e54a8b6f4"
+ "newsUrl": "https://news.yahoo.co.jp/articles/ee53b302dab771c0edf2ab98aa10465e54a8b6f4",
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-12061267-sph-000-2-view.jpg",
+ "approvedImages": [],
+ "rejectedImages": [
+  "https://i.imgur.com/G8Idobq.jpeg",
+  "https://i.imgur.com/AwgXGwt.mp4"
+ ]
 }

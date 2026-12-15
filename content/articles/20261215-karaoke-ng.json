@@ -29,7 +29,7 @@
  "board": "芸スポ速報+",
  "ikioi": 4140,
  "res": 448,
- "publishedAt": "",
+ "publishedAt": "2026-12-15T10:52:38+09:00",
  "posts": [
   {
    "no": 2,
@@ -579,13 +579,6 @@
    "id": "k65jBKnZ0",
    "text": "パチ屋で他人の台が図柄揃いする度にテーゼが流れて耳に残り嫌いになったわ",
    "style": "green"
-  },
-  {
-   "no": 79,
-   "name": "名無しさん＠恐縮です",
-   "date": "2026/12/15(火) 08:22:47.50",
-   "id": "4indHrof0",
-   "text": "https://i.imgur.com/Wiy8oiP.mp4"
   },
   {
    "no": 80,
@@ -2530,13 +2523,6 @@
    "text": ">>1\n> 《「First Love」、宇多田ヒカル。道ならぬ恋をした人と別れた時にリアルタイムで聞いていたからツライ》（64歳女性）\n\nこんな事平気で言うんだ\n反省してない証拠"
   },
   {
-   "no": 357,
-   "name": "名無しさん＠恐縮です",
-   "date": "2026/12/15(火) 09:53:47.70",
-   "id": "s26t7M5Y0",
-   "text": "https://i.imgur.com/ioLArmK.mp4"
-  },
-  {
    "no": 358,
    "name": "名無しさん＠恐縮です",
    "date": "2026/12/15(火) 09:53:49.77",
@@ -3242,5 +3228,13 @@
    "「自分が気持ちよくなる曲」と「まわりも楽しめる曲」を間違えないこと"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/79f3ae84de9de07faef00306ad62c676e59f1bbf"
+ "newsUrl": "https://news.yahoo.co.jp/articles/79f3ae84de9de07faef00306ad62c676e59f1bbf",
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261215-01534011-shincho-000-2-view.jpg",
+ "approvedImages": [
+  "https://i.imgur.com/MY6ZTlc.jpg"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/Wiy8oiP.mp4",
+  "https://i.imgur.com/ioLArmK.mp4"
+ ]
 }
