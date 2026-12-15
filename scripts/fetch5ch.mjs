@@ -22,7 +22,8 @@ const MIN_IKIOI = 20;
 // 転載禁止・実況・性的な話題・嫌儲・晒しは取得しない
 const EXCLUDE = /転載禁止|【転載】.*【禁止】|実況|セックス|ちんこ|まんこ|AV女優|風俗|嫌儲|ワッチョイ|IPあり|晒し|盗撮|ロリ|JC|JK|小学生|中学生|女子高生|児童|[中小][1-6１-６]女子|[中小][1-6１-６]男子|女子中学|女子小学/i;
 // 実在の人の体・下着・露出を話題にするスレは拾わない（運営方針。アナウンサーの「かわいい」「好き」等は拾う）
-const REAL = /アナ|キャスター|予報士|アイドル|声優|女優|グラドル|モデル|タレント|乃木坂|欅坂|櫻坂|日向坂|AKB|NMB|SKE|HKT|=LOVE|ハロプロ/;
+// 体の言葉と並んだら外す人（本人が性的な仕事をしていない人）。グラドル・女優・モデル・コスプレイヤーは外さない（2026-12-16 ラビット速報の分析：エロ系記事の4割がアイドル・女優・モデルの画像スレ）
+const REAL = /アナ|キャスター|予報士|声優|乃木坂|欅坂|櫻坂|日向坂|AKB|NMB|SKE|HKT|=LOVE|ハロプロ/;
 const BODY = /巨乳|爆乳|おっぱい|胸元|横乳|乳揺れ|谷間|尻|ケツ|パンチラ|パンツ|下着|透け|腋|脇|ボディライン|エロ|ｴﾛ|えち|太もも|ふともも|股|むっちり|ムチムチ|ピチピチ|乳/;
 const PERIODIC = /総合|part\s*\d+|★\s*\d+|\d+(台目|店目|人目|スレ目|杯目|号)|[\s　][0-9０-９]{1,4}\s*$|[＋+]\d+$|せん\b|せん$|アンチスレ|雑談|^\s*\d+\s*$/i;
 // 政治・国際の対立をあおりやすい話題は点を下げる
@@ -150,8 +151,16 @@ const BODY_NG_2D = /盗撮|逆さ|乳首|ロリ|幼女|小学生|中学生|JS|JC
 const BODY_NG = { test: (s) => (TWO_D.test(s) ? BODY_NG_2D.test(s) : BODY_NG_REAL.test(s)) };
 const GRAV_RX = new RegExp(JSON.parse(await fs.readFile(new URL('../config/keywords.json', import.meta.url)))._gravure.join('|'));
 const isBodyPic = (t) => BODY_TOPIC.test(t.title) && !BODY_NG.test(t.title) && (/画像|ｶﾞｿﾞｳ|貼って|貼れ|うｐ|好き|最高|いいよな|エロすぎ|えっちすぎ|スケベすぎ/.test(t.title) || TWO_D.test(t.title));
+// キニ速・ラビット速報型のエロ系スレ（2026-12-16。ラビット速報 2025-07〜2026-12 の 15,100 記事を分析：エロ系 3,858 本の元スレは なんJ 49%・なんG 30%・VIP 9%・ニュー速 3%、ニュース板はほぼ 0。
+// 元スレの題名は「【画像】＋女性・体の言葉」がほとんどで、>>1 は画像と一言だけ。カテゴリはアイドル・女優・モデル 40%、美女 10%、声優・フェチ・スポーツ・コスプレ・2次元 各3〜5%）
+const WOMAN = /女の子|女さん|女子|女性|美女|美人|お姉さん|ギャル|人妻|奥さん|彼女|嫁|ママ|OL|女医|看護師|グラドル|グラビア|アイドル|女優|モデル|レイヤー|コスプレ|女子アナ|Vtuber|VTuber|配信者|インフルエンサー|看板娘|チア|レースクイーン|ラウンドガール|キャラ|ヒロイン|水着|ビキニ/;
+const ERO_STRONG = /おっぱい|巨乳|爆乳|乳袋|乳|お胸|谷間|エロ|エ□|エッチ|えっち|えち|ドスケベ|スケベ|シコ|ケツ|お尻|美尻|太もも|ふともも|太腿|むちむち|ムチムチ|むっちり|生足|美脚|ビキニ|水着|グラビア|セクシー|色気|ボディ|体型|スタイル|性的|ｴｯ|エッッ|ドエ|デッ/;
+const PICWORD = /【画像】|【動画】|画像|動画|ｶﾞｿﾞｳ|貼|うｐ/;
+const MINOR = /JK|JC|JS|女子高生|女子中学|中学生|小学生|高校生|幼女|ロリ|メスガキ|子供|子ども|児童|[（(]1[0-7][）)]|1[0-7]歳/;
+const isEro = (t) => !MINOR.test(t.title) && (ERO_STRONG.test(t.title) && (PICWORD.test(t.title) || WOMAN.test(t.title)) || (PICWORD.test(t.title) && WOMAN.test(t.title)));
 const score = (t) => {
   let s = 0;
+  if (isEro(t)) { s += 4; t.ero = true; }
   if (isBodyPic(t)) { s += 3; if (TWO_D.test(t.title)) t.fanservice = true; else t.bodypic = true; }
   // グラドル・コスプレイヤーの名前やグラビアの話題（【巨胸】の対象。2026-12-15 運営者の指示）
   if (GRAV_RX.test(t.title) && !BODY_NG.test(t.title)) { s += 3; t.kyokyo = true; }
@@ -194,14 +203,19 @@ const CATS_ALL = ['anime', 'game', 'slot', 'baseball', 'mahjong', 'ana', 'idol',
 // 女子アナ・アイドルは「画像がたっぷり貼られたスレ」だけを記事にするので、本文を多めに取って画像の数を数える
 const PER_GAL = Number(process.env.PER_GAL || 10);
 const PER_CAT = Number(process.env.PER_CAT || 5);
-const toFetch = [...mustCands, ...CATS_ALL.flatMap((c) => candidates.filter((t) => t.cat === c).slice(0, ['ana', 'idol', 'athlete', 'seiyu'].includes(c) ? PER_GAL : PER_CAT))].filter((t, i, a) => a.findIndex((x) => x.id === t.id) === i);
-for (const t of toFetch.slice(0, FETCH_TOP + PER_GAL * 2 + mustCands.length)) {
+const ERO_N = Number(process.env.ERO_N || 15);
+const eroCands = candidates.filter((t) => t.ero || t.fanservice || t.bodypic).slice(0, ERO_N);
+const toFetch = [...mustCands, ...eroCands, ...CATS_ALL.flatMap((c) => candidates.filter((t) => t.cat === c).slice(0, ['ana', 'idol', 'athlete', 'seiyu'].includes(c) ? PER_GAL : PER_CAT))].filter((t, i, a) => a.findIndex((x) => x.id === t.id) === i);
+for (const t of toFetch.slice(0, FETCH_TOP + PER_GAL * 2 + mustCands.length + eroCands.length)) {
   await sleep(2000);
   try {
     const th = parseThread(await get(t.url));
     if (!th.posts.length) continue;
     const IMG = /h?ttps?:\/\/[^\s"<>]+\.(?:jpe?g|png|gif|webp)/gi;
     t.images = new Set(th.posts.flatMap((p) => p.text.match(IMG) || [])).size;
+    // エロ系の反応（ドエッ・デッッ・シコ・たまらん等）の数。ラビット速報型の記事は >>1 の画像＋この反応で成り立つ
+    t.reactions = th.posts.filter((p) => /ｴｯ|エッ|ドエ|デッ|でっか|デカ|シコ|たまらん|たまんね|最高|ええやん|ええな|すこ|抜け|エロ|えっろ|えち|乳|ケツ|ムホ|けしからん/.test(p.text.replace(/>>\d+/g, ''))).length;
+    if (t.ero) t.eroOK = t.images >= 3 && t.reactions >= 5;
     // 芸スポ等で女子アナ・選手の名前から分類されたスレでも、画像10枚未満なら画像記事にならないので「その他」（発言・話題の記事）
     if (t.autoCat && !t.must && ['ana', 'athlete', 'seiyu'].includes(t.cat) && t.images < 10) t.cat = 'other';
     await fs.writeFile(path.join(tdir, `${t.id}.json`), JSON.stringify({ ...t, fetchedAt: new Date().toISOString(), ...th }, null, 1));
@@ -217,6 +231,6 @@ for (const f of await fs.readdir(tdir)) {
 
 await fs.writeFile(snapPath, JSON.stringify(newSnap));
 await fs.writeFile(path.join(DATA, 'trends.json'), JSON.stringify({ at: stamp, words: trends }, null, 1));
-await fs.writeFile(path.join(DATA, 'candidates.json'), JSON.stringify({ at: stamp, fetched, must: mustCands.map((t) => ({ id: t.id, must: t.must, cat: t.cat, title: t.title, res: t.res, url: t.url })), top: CATS_ALL.flatMap((c) => candidates.filter((t) => t.cat === c).slice(0, 10)) }, null, 1));
+await fs.writeFile(path.join(DATA, 'candidates.json'), JSON.stringify({ at: stamp, fetched, must: mustCands.map((t) => ({ id: t.id, must: t.must, cat: t.cat, title: t.title, res: t.res, url: t.url })), ero: eroCands.map((t) => ({ id: t.id, title: t.title, res: t.res, url: t.url, board: t.board, images: t.images, reactions: t.reactions, eroOK: t.eroOK, fanservice: t.fanservice })), top: CATS_ALL.flatMap((c) => candidates.filter((t) => t.cat === c).slice(0, 10)) }, null, 1));
 console.log(`kyokyo ${candidates.filter((t) => t.kyokyo).length}, fanservice ${candidates.filter((t) => t.fanservice).length}: ${candidates.filter((t) => t.kyokyo || t.fanservice).slice(0, 15).map((t) => t.title.slice(0, 30)).join(' / ')}`);
 console.log(`boards ${BOARDS.length}, threads ${all.length}, candidates ${candidates.length}, fetched ${fetched.length}, trends ${trends.length}`);

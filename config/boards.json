@@ -163,5 +163,15 @@
   "cat": "invest",
   "label": "仮想通貨実況",
   "url": "https://hayabusa9.5ch.io/livecoin/"
+ },
+ {
+  "cat": "auto",
+  "label": "なんG",
+  "url": "https://nova.5ch.io/livegalileo/"
+ },
+ {
+  "cat": "auto",
+  "label": "ニュー速",
+  "url": "https://hayabusa9.5ch.io/news/"
  }
 ]
