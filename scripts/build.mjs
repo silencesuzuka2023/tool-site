@@ -92,8 +92,12 @@ const heroOf = (a) => {
   return best || a.thumb || (a.approvedImages || [])[0] || (a.clips || []).flatMap((c) => c.img || [])[0] || null;
 };
 const thumbWord = (a) => a.thumbText || (a.tags || [])[0] || a.title.replace(/【[^】]*】/g, '').split(/[、。「」！？!?→←\s　…]/).filter(Boolean)[0]?.slice(0, 10) || '';
-const thumb = (a) => { const img = heroOf(a); const c = cat(a.cat); const w = esc(thumbWord(a));
-  return img ? `<span class="th" style="--c:${c.color}" data-w="${w}"><img src="${imgUrl(img)}" data-o="${img}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="if(this.dataset.o&&this.src!==this.dataset.o){this.src=this.dataset.o}else{this.parentNode.classList.add('th-word');this.remove()}"></span>`
+// サムネ：代表画像が読めないとき（元画像の期限切れ・保存失敗）は、記事のほかの画像を順に試す（2026-12-17 運営者「サムネないよ」）
+const thumbCands = (a) => { const h = heroOf(a); const list = [h, a.thumb, ...(a.approvedImages || []).filter((u) => IS_IMG.test(fixUrl(u))).map(fixUrl), ...(a.clips || []).flatMap((c) => c.img || [])].filter(Boolean); return [...new Set(list)].slice(0, 6); };
+const THUMB_ERR = `onerror="var a=(this.dataset.alt||'').split('|').filter(Boolean);if(this.dataset.o&&this.src!==this.dataset.o){this.src=this.dataset.o}else if(a.length){var n=a.shift();this.dataset.alt=a.join('|');this.dataset.o=n.split('^')[1];this.src=n.split('^')[0]}else{this.parentNode.classList.add('th-word');this.remove()}"`;
+const thumb = (a) => { const cs = thumbCands(a); const img = cs[0]; const c = cat(a.cat); const w = esc(thumbWord(a));
+  const alt = cs.slice(1).map((u) => `${imgUrl(u)}^${u}`).join('|');
+  return img ? `<span class="th" style="--c:${c.color}" data-w="${w}"><img src="${imgUrl(img)}" data-o="${img}" data-alt="${esc(alt)}" alt="" loading="lazy" referrerpolicy="no-referrer" ${THUMB_ERR}></span>`
     : `<span class="th th-word" style="--c:${c.color}" data-w="${w}"></span>`; };
 // 広告枠：config/ads.json の html が空なら何も出さない
 const GAL = ['ana', 'idol', 'athlete', 'seiyu'];
@@ -162,7 +166,7 @@ for (const a of arts) {
   const c = cat(a.cat);
   // 代表サムネ（2026-12-16 運営者「記事を選んだら最初に題名の上に代表サムネ」）：エロの反応がいちばん多く付いた画像、なければサムネ
   const hero = heroOf(a);
-  const head = `${hero ? `<a class="art-hero" href="${imgUrl(hero)}" target="_blank" rel="noopener"><img src="${imgUrl(hero)}" data-o="${esc(hero)}" alt="${esc(a.title)}" decoding="async" fetchpriority="high" referrerpolicy="no-referrer" ${IMG_ERR}></a>` : ''}<div class="art-head"><p class="art-meta">${chip(c)}<time>${jst(a.publishedAt)}</time></p><h1>${esc(a.title)}</h1>${tagLinks(a)}</div>`;
+  const head = `${hero ? `<a class="art-hero" href="${imgUrl(hero)}" target="_blank" rel="noopener"><img src="${imgUrl(hero)}" data-o="${esc(hero)}" data-alt="${esc(thumbCands(a).filter((u) => u !== hero).map((u) => `${imgUrl(u)}^${u}`).join('|'))}" alt="${esc(a.title)}" decoding="async" fetchpriority="high" referrerpolicy="no-referrer" ${THUMB_ERR.replace("this.parentNode.classList.add('th-word');this.remove()", "this.parentNode.remove()")}></a>` : ''}<div class="art-head"><p class="art-meta">${chip(c)}<time>${jst(a.publishedAt)}</time></p><h1>${esc(a.title)}</h1>${tagLinks(a)}</div>`;
   const prNote = '<p class="pr-note">※当サイトはアフィリエイト広告を利用しています</p>';
   let main;
   if (a.type === 'live') {
