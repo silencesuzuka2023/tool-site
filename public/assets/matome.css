@@ -184,3 +184,13 @@ main{min-width:0}
 .art-hero{display:block;margin:0 0 14px;border-radius:12px;overflow:hidden;background:#EEF0F4;text-align:center}.art-hero img{display:block;width:100%;max-height:78vh;object-fit:contain;margin:0 auto}
 
 .top10{margin:0 0 8px}.top10 ol{list-style:none;margin:0;padding:0;background:#fff;border-radius:10px;overflow:hidden}.top10 li{border-top:1px solid #EEF0F2}.top10 li:first-child{border-top:0}.top10 a{display:flex;align-items:center;gap:8px;padding:6px 10px;color:#111;text-decoration:none;font-size:.86rem;line-height:1.35}.top10 a span{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600}.top10 b{flex:none;width:20px;height:20px;border-radius:4px;background:#ADB5BD;color:#fff;font-size:.75rem;display:flex;align-items:center;justify-content:center}.top10 li:nth-child(1) b{background:#E8170C}.top10 li:nth-child(2) b{background:#F76707}.top10 li:nth-child(3) b{background:#F59F00}
+
+/* ヘッダー：デザイン案1（2026-12-16 運営者採用。ロゴ左のスラッシュはなし） */
+.hd .sbox{display:flex;align-items:center;background:#F1F4F1;border-radius:999px;padding:0 5px 0 14px;height:42px;box-sizing:border-box}
+.hd .sbox input{flex:1;min-width:0;border:0;background:transparent;border-radius:0;padding:0;font-size:.9rem;outline:none}
+.hd .sbox input:focus{border:0}
+.hd .sbox button{flex:none;width:34px;height:34px;padding:0;border-radius:50%;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center}
+.gnav{border-bottom:0}
+.gnav .wrap{display:flex;flex-wrap:wrap;gap:6px;padding:10px 12px 14px;overflow:visible}
+.gnav a{padding:6px 12px;border-radius:999px;background:#EEF3EE;color:#2E3A2E;font-size:.82rem;font-weight:700;border-bottom:0;line-height:1.4}
+.gnav a.on{background:#111;color:#fff;border-bottom:0}
