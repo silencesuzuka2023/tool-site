@@ -103,14 +103,15 @@ const AFF = ADS.affiliate || {};
 // 物販ボックス（2026-12-14 運営者の指示＋Museと相談）：人名ではなく「スレを読んだ直後の読者の欲求」に合わせる
 //  記事を作る Claude がスレを読んで a.shop = { title: 'スレの言葉の見出し', items: [{ t: 'ボタン', q: '楽天の検索語', k: 'thread|solve|deep|staple' }] } を決める（ops/SELECTION.md 5.5）
 //  a.shop.none = true なら出さない（事件・訃報・政治など物販が不謹慎なもの）。a.shop がない記事だけ下の自動選択
+// 定番の物販（2026-12-16 運営者「〜の入門書的、とかダサい。ズバリの売れてる商品名にしつつユーモア」）：実在の売れ筋の商品名＋ひと言
 const STAPLE = {
-  baseball: [['パワプロ', 'eBASEBALLパワフルプロ野球'], ['プロスピ', 'プロ野球スピリッツ'], ['グローブ', '軟式 グローブ'], ['バッティング練習ネット', 'バッティング 練習 ネット']],
-  anime: [['話題のコミック', 'コミック 全巻セット 人気'], ['アニメ Blu-ray', 'アニメ Blu-ray BOX'], ['フィギュア', 'フィギュア 人気']],
-  game: [['PS5 本体', 'PlayStation5 本体'], ['ゲーミングヘッドセット', 'ゲーミングヘッドセット'], ['Switch コントローラー', 'プロコントローラー Switch']],
-  slot: [['パチスロ攻略誌', 'パチスロ必勝ガイド'], ['家計簿ノート', '家計簿 ノート']],
-  mahjong: [['麻雀 戦術本', '麻雀 戦術 本'], ['全自動麻雀卓', '全自動麻雀卓'], ['麻雀牌', '麻雀牌']],
-  invest: [['新NISAの入門書', '新NISA 入門 本'], ['インデックス投資の本', 'インデックス投資 本'], ['会社四季報', '会社四季報 最新号']],
-  news: [['話題のベストセラー', 'ベストセラー 本 新書']], other: [['話題のベストセラー', 'ベストセラー 本']],
+  baseball: [['パワプロ2024-2025（栄冠ナインで徹夜コース）', 'パワフルプロ野球2024-2025'], ['プロスピ2024-2025（気づいたら朝）', 'プロ野球スピリッツ2024-2025']],
+  anime: [['『チェンソーマン』全巻（一気読みで夜が溶ける）', 'チェンソーマン 全巻セット'], ['『葬送のフリーレン』全巻（泣く準備を）', '葬送のフリーレン 全巻セット']],
+  game: [['PS5本体（積みゲーが増える未来しか見えん）', 'PlayStation5 本体'], ['Switch 2本体（嫁の許可は自己責任で）', 'Nintendo Switch 2 本体']],
+  slot: [['パチスロ必勝ガイド（読むだけなら負けない）', 'パチスロ必勝ガイド']],
+  mahjong: [['家庭用 全自動麻雀卓（雀荘代が浮く…はず）', '全自動麻雀卓 家庭用'], ['麻雀牌（まずは形から入る派）', '麻雀牌']],
+  invest: [['『お金の大学』（両学長の例のやつ）', '本当の自由を手に入れる お金の大学'], ['会社四季報 最新号（分厚さは鈍器級）', '会社四季報 最新号']],
+  news: [['『嫌われる勇気』（レスバで心が折れない）', '嫌われる勇気']], other: [['『嫌われる勇気』（レスバで心が折れない）', '嫌われる勇気']],
 };
 const GAL_WORD = { ana: ['写真集', '写真集'], idol: ['写真集・CD', '写真集'], athlete: ['写真集', '写真集'], seiyu: ['写真集・CD', '写真集'] };
 const hashN = (s) => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
@@ -119,13 +120,13 @@ const shopBox = (a) => {
   if (!AFF.rakutenId || a.shop?.none) return '';
   let title, items;
   if (a.shop?.items?.length) { title = a.shop.title; items = a.shop.items; }
-  else if (GAL_WORD[a.cat] && (a.tags || [])[0]) { const n = a.tags[0]; title = `${n}の${GAL_WORD[a.cat][0]}`; items = [{ t: `${n}の${GAL_WORD[a.cat][1]}`, q: `${n} ${GAL_WORD[a.cat][1]}`, k: 'deep' }]; }
+  else if (GAL_WORD[a.cat] && (a.tags || [])[0]) { const n = a.tags[0]; title = `${n}の${GAL_WORD[a.cat][0]}`; items = [{ t: `${n}の${GAL_WORD[a.cat][1]}（家宝にするやつ）`, q: `${n} ${GAL_WORD[a.cat][1]}`, k: 'deep' }]; }
   else { const L = STAPLE[a.cat] || STAPLE.other; const h = hashN(a.slug); items = [L[h % L.length], L[(h + 1) % L.length]].filter((x, i, arr) => arr.indexOf(x) === i).map(([t, q]) => ({ t, q, k: 'staple' })); title = `${cat(a.cat).label}好きの定番`; }
   const links = items.slice(0, 3).map((x) => [x.t, rkUrl(x.q), 'rk', '', x.k, x.q]);
   // A8 の提携案件（作品を観る・読むなど）は、枠が空いていれば1件だけ足す
   const a8 = (AFF.a8 || []).find((x) => x.cats.includes(a.cat));
   if (a8 && links.length < 3) links.push([a8.text, `https://px.a8.net/svt/ejp?a8mat=${a8.mat}`, 'a8', `<img border="0" width="1" height="1" src="https://${a8.img}.a8.net/0.gif?a8mat=${a8.mat}" alt="">`, 'a8']);
-  return `<section class="shop" data-slug="${a.slug}"><p class="shop-pr"><span class="pr">PR</span></p><div class="shop-btns">${links.map(([t, u, c, px, k, q]) => `<a class="sb sb-${c}" href="${u}" target="_blank" rel="sponsored noopener" data-k="${k}"${q ? ` data-q="${esc(q)}"` : ''}>${esc(t)}<small>${c === 'rk' ? '楽天で見る' : 'PR'}</small></a>${px || ''}`).join('')}</div><div class="shop-w"><iframe width="300" height="250" frameborder="0" scrolling="no" loading="lazy" title="楽天の商品" src="https://static.affiliate.rakuten.co.jp/widget/html/mw_dynamic_view.html?rakuten_design=slide&amp;rakuten_affiliateId=${ADS.affiliate.rakutenId}&amp;rakuten_items=ctsmatch&amp;rakuten_genreId=0&amp;rakuten_size=300x250&amp;rakuten_pattern=H2A&amp;rakuten_target=_blank&amp;rakuten_theme=gray&amp;rakuten_border=off&amp;rakuten_auto_mode=on&amp;rakuten_genre_title=off&amp;rakuten_recommend=on&amp;rakuten_pointbackId=_RTmtlk20000102&amp;rakuten_pUrl=${encodeURIComponent(`https://reco-soku.com/a/${a.slug}/`)}&amp;rakuten_deviceType=SP&amp;rakuten_version=20230106&amp;rakuten_datatype=json&amp;rakuten_deeplink=on"></iframe></div></section><script src="/assets/shopcard.js?v=${CSSV}" defer></script><script>document.querySelector('.shop[data-slug]')?.addEventListener('click',function(e){var b=e.target.closest('a.sb');if(!b)return;try{navigator.sendBeacon('/api/shopclick',JSON.stringify({s:this.dataset.slug,k:b.dataset.k,t:b.childNodes[0].textContent}))}catch(_){}})</script>`;
+  return `<section class="shop" data-slug="${a.slug}"><p class="shop-pr"><span class="pr">PR</span></p><div class="shop-btns">${links.map(([t, u, c, px, k, q]) => `<a class="sb sb-${c}" href="${u}" target="_blank" rel="sponsored noopener" data-k="${k}"${q ? ` data-q="${esc(q)}"` : ''}>${esc(t)}<small>${c === 'rk' ? '楽天で見る' : 'PR'}</small></a>${px || ''}`).join('')}</div><div class="shop-w"><iframe width="300" height="250" frameborder="0" scrolling="no" title="楽天の商品" src="https://static.affiliate.rakuten.co.jp/widget/html/mw_dynamic_view.html?rakuten_design=slide&amp;rakuten_affiliateId=${ADS.affiliate.rakutenId}&amp;rakuten_items=ctsmatch&amp;rakuten_genreId=0&amp;rakuten_size=300x250&amp;rakuten_pattern=H2A&amp;rakuten_target=_blank&amp;rakuten_theme=gray&amp;rakuten_border=off&amp;rakuten_auto_mode=on&amp;rakuten_genre_title=off&amp;rakuten_recommend=on&amp;rakuten_pointbackId=_RTmtlk20000102&amp;rakuten_pUrl=${encodeURIComponent(`https://reco-soku.com/a/${a.slug}/`)}&amp;rakuten_deviceType=SP&amp;rakuten_version=20230106&amp;rakuten_datatype=json&amp;rakuten_deeplink=on"></iframe></div></section><script src="/assets/shopcard.js?v=${CSSV}" defer></script><script>document.querySelector('.shop[data-slug]')?.addEventListener('click',function(e){var b=e.target.closest('a.sb');if(!b)return;try{navigator.sendBeacon('/api/shopclick',JSON.stringify({s:this.dataset.slug,k:b.dataset.k,t:b.childNodes[0].textContent}))}catch(_){}})</script>`;
 };
 const commentBox = (a) => `<section class="cmts" id="comments" data-slug="${a.slug}"><h2 class="sec">コメント<span class="cm-cnt"></span></h2><div class="cm-top"></div><div class="cm-list"><p class="cm-empty">読み込み中…</p></div>
 <form class="cm-form" autocomplete="off"><h3 class="cm-sub">コメントを書く</h3><input name="nm" maxlength="20" placeholder="名前（空欄で「名無しのレコ速民」）"><textarea name="body" maxlength="1000" rows="4" required placeholder="コメント（1000文字まで）。>>番号 で返信できます"></textarea><input name="website" class="cm-hp" tabindex="-1" aria-hidden="true"><div class="cm-row"><button type="submit">書き込む</button><span class="cm-msg" aria-live="polite"></span></div><p class="cm-rule">URL・殺害予告・差別語・個人情報を含む書き込みはできません。通報が3件集まったコメントは自動で非表示になります。</p></form></section><script src="/assets/comments.js?v=${CSSV}" defer></script>`;
