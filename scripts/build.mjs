@@ -207,7 +207,10 @@ const sceneOf = (no) => {
       const resHtml = (p) => `<div class="res" id="r${p.no}"><div class="rh">${p.part ? `<span class="pt">前スレ</span>` : ''}${p.dno ?? p.no}：<span class="nm">${esc(p.name)}</span> ：${esc(p.date)} ID:${esc(p.id)}</div><div class="rb${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div></div>`;
       // 画像の一言：時刻と、見出しと重なる卓・局は消す。「対局中」だけなら動画のひと言（cap）を出す（雷電観戦記の一言キャプションの型）
       const shortNote = (c) => { let t = (c.note || '').replace(/^\d\d:\d\d｜/, '').replace(/^(白卓|黒卓)?\s*([東南]\d局(\d+本場)?)?\s*/, '').trim(); if ((!t || /^対局中$/.test(t)) && c.cap) t = `「${c.cap}」`; return t || (c.note || '').replace(/^\d\d:\d\d｜/, ''); };
-      body = mleagueBody(a, ordered.filter((p) => (p.text || '').trim()), { clipHtml: (c, kind) => clipHtml({ ...c, note: shortNote(c) }).replace('<div class="clip">', `<div class="clip k-${kind}">`), resHtml, esc });
+      const APPR = new Set(a.approvedImages || []);
+      // 中身のないレス（承認していない画像のURLだけ・アンカーだけ）は出さない（Muse「空レスが残っている」）
+      const hasBody = (p) => { const t = p.text || ''; const imgs = t.match(/h?ttps?:\/\/\S+/g) || []; const rest = t.replace(/h?ttps?:\/\/\S+/g, '').replace(/>>\d+(-\d+)?/g, '').replace(/[\s\-ー・.。、]/g, ''); return rest.length > 0 || imgs.some((u) => APPR.has(u.replace(/^ttp/, 'http'))); };
+      body = mleagueBody(a, ordered.filter(hasBody), { clipHtml: (c, kind) => clipHtml({ ...c, note: shortNote(c) }).replace('<div class="clip">', `<div class="clip k-${kind}">`), resHtml, esc });
     }
     main = `${head}${news}${ad('5ch-required')}<div class="thread">${sourceBox(a, a.source?.p1)}${body}</div>${src}${prNote}${ad('article-bottom')}${shopBox(a)}${commentBox(a)}${/twitter-tweet/.test(body) ? '<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>' : ''}`;
   } else {
