@@ -497,17 +497,37 @@
  },
  {
   "n": 99,
-  "url": "https://i.imgur.com/BbHt23K.jpeg",
-  "file": "review/img/0099"
+  "url": "https://35-45.net/wp-content/uploads/kga0303a.jpg",
+  "error": "HTTP Error 403: Forbidden"
  },
  {
   "n": 100,
-  "url": "https://s.yimg.jp/images/news-web/versions/20261215-c33a793/all/images/ogp_default.png",
+  "url": "https://image.space.rakuten.co.jp/lg01/39/0000527239/84/img2c42f554zik9zj.jpeg",
   "file": "review/img/0100"
  },
  {
   "n": 101,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261215-00010009-nishispo-000-1-view.jpg?exp=10800",
+  "url": "https://www.jalps.net/mountain/myougi/_src/60/sign.png",
   "file": "review/img/0101"
+ },
+ {
+  "n": 102,
+  "url": "https://i.imgur.com/T5IQ3GH.jpeg",
+  "file": "review/img/0102"
+ },
+ {
+  "n": 103,
+  "url": "https://s.yimg.jp/images/news-web/versions/20261216-db2c24b/all/images/ogp_default.png",
+  "file": "review/img/0103"
+ },
+ {
+  "n": 104,
+  "url": "https://www.yomiuri.co.jp/media/2026/12/20261212-GYT1I00499-1.jpg?type=ogp",
+  "file": "review/img/0104"
+ },
+ {
+  "n": 105,
+  "url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261216de92291/20261216de92291_E0000003804_1_l.jpg",
+  "file": "review/img/0105"
  }
 ]
