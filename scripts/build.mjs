@@ -156,7 +156,8 @@ const shopBox = (a) => {
 };
 const commentBox = (a) => `<section class="cmts" id="comments" data-slug="${a.slug}"><h2 class="sec">コメント<span class="cm-cnt"></span></h2><div class="cm-top"></div><div class="cm-list"><p class="cm-empty">読み込み中…</p></div>
 <form class="cm-form" autocomplete="off"><h3 class="cm-sub">コメントを書く</h3><input name="nm" maxlength="20" placeholder="名前（空欄で「名無しのレコ速民」）"><textarea name="body" maxlength="1000" rows="4" required placeholder="コメント（1000文字まで）。>>番号 で返信できます"></textarea><input name="website" class="cm-hp" tabindex="-1" aria-hidden="true"><div class="cm-row"><button type="submit">書き込む</button><span class="cm-msg" aria-live="polite"></span></div><p class="cm-rule">URL・殺害予告・差別語・個人情報を含む書き込みはできません。通報が3件集まったコメントは自動で非表示になります。</p></form></section><script src="/assets/comments.js?v=${CSSV}" defer></script>`;
-const row = (a) => `<li class="row${isEroArt(a) ? ' big' : ''}"><a href="/a/${a.slug}/">${thumb(a)}<span class="rt"><span class="ttl">${esc(a.title)}</span><span class="meta">${badges(a)}${jst(a.publishedAt)}<i style="--c:${cat(a.cat).color}">${esc(cat(a.cat).label)}</i><span class="cm-l" data-s="${a.slug}" role="link">コメント(<b>0</b>)</span></span></span></a></li>`;
+const bigRow = (a) => isEroArt(a) || (GAL.includes(a.cat) && !!thumbCands(a)[0]) || ((a.tags || []).some((t) => /グラビア|グラドル|コスプレ|水着/.test(t)) && !!thumbCands(a)[0]); // 女性・エロ系は全部デカサムネ（2026-12-17 06:48 運営者）
+const row = (a) => `<li class="row${bigRow(a) ? ' big' : ''}"><a href="/a/${a.slug}/">${thumb(a)}<span class="rt"><span class="ttl">${esc(a.title)}</span><span class="meta">${badges(a)}${jst(a.publishedAt)}<i style="--c:${cat(a.cat).color}">${esc(cat(a.cat).label)}</i><span class="cm-l" data-s="${a.slug}" role="link">コメント(<b>0</b>)</span></span></span></a></li>`;
 
 const PARTNERS = JSON.parse(await fs.readFile('config/antennas.json', 'utf8')).partners.filter((p) => p.active || p.link);
 const sidebar = () => `<aside class="side">
