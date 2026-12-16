@@ -198,3 +198,5 @@ main{min-width:0}
 .top10 a{height:32px;box-sizing:border-box;padding-top:0;padding-bottom:0}
 .top10 ol{max-height:164px;overflow-y:scroll;-webkit-overflow-scrolling:touch;touch-action:pan-y;scrollbar-width:thin;scrollbar-color:#9AA39A #EEF1EE}.top10 ol::-webkit-scrollbar{width:6px}.top10 ol::-webkit-scrollbar-track{background:#EEF1EE}.top10 ol::-webkit-scrollbar-thumb{background:#9AA39A;border-radius:3px}
 .top10 h2.sec{display:flex;align-items:center;gap:8px}.t10b{margin-left:auto;display:flex;gap:6px}.t10b button{font:inherit;font-size:.75rem;font-weight:700;border:0;border-radius:999px;background:rgba(255,255,255,.92);color:#1E5E1E;padding:5px 10px;cursor:pointer}
+/* スマホ：本文の白い枠を広く（運営者 2026-12-16「ギリギリ後ろの緑が見えるくらい」） */
+@media (max-width:640px){.wrap.grid{padding-left:4px;padding-right:4px}.art{padding:14px 10px 22px;border-radius:6px}}
