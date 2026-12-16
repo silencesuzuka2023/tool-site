@@ -137,7 +137,8 @@ export function scenes(a, posts) {
     // 爆発の終わり：結果の30秒後から、レスの勢いが落ち着くまで（最長4分）
     let until = at + 60e3; for (let i = Math.floor((at + 30e3 - t0) / BIN); i < nb && t0 + i * BIN < at + 240e3; i++) { until = t0 + i * BIN; if (s30[i] < Math.max(base * 1.2, thr * 0.5)) break; }
     for (const x of xs) x.s.until = isDraw(xs) ? at + 60e3 : Math.max(until, at + 100e3);
-    for (const x of xs) { if (!(x.c.scene && x.c.scene.at)) x.s.at = at; const by = x.c.by || (x.c.url || '').split('/')[3]; (delays[by] = delays[by] || []).push(x.tw - at); }
+    // 結果を伝える実況・公式の動画は、柳沼さんのカードの後に（2026-12-17 Muse「実況動画がカード直前でネタバレ」）
+    for (const x of xs) { if (!(x.c.scene && x.c.scene.at)) x.s.at = at + (/yaginuma/.test(x.c.url || '') ? 0 : 3e3); const by = x.c.by || (x.c.url || '').split('/')[3]; (delays[by] = delays[by] || []).push(x.tw - at); }
   }
   const med = (v) => { const w = [...v].sort((p, q) => p - q); return w[Math.floor(w.length / 2)]; };
   for (const x of cs) {
