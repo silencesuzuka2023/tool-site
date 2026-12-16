@@ -299,6 +299,23 @@ export function mleagueBody(a, ordered, { clipHtml, resHtml, esc }) {
   for (const tb of tables.filter((t) => t !== focus)) html += `<h2 class="taku-h side">資料編：その頃の${esc(tb)}</h2>` + tableHtml(tb, false);
   // 卓がつかめない無関係の画像（他の卓だけの試合）
   if (old.length || side.length) html += `<section class="kyoku end"><h3 class="kyoku-h">資料編：試合が始まる前のスレ<span>${old.length + side.length}レス</span></h3>${old.concat(side).sort((x, y) => postTime(x) - postTime(y)).map(resHtml).join('\n')}</section>`;
+  // 自信度の低い局（Museとの壁打ち 2026-12-16）。MLCHECK=1 node scripts/build.mjs で一覧を出し、当たった局だけ目で確かめる
+  if (process.env.MLCHECK) {
+    const RWX = /ロン(?!しろ|して|せ|牌|待)|ツモ(?![れっ切ら])|あがっ|アガっ|上がっ|放銃|振り込/;
+    for (const gm of realGames(focus)) {
+      const per = gm.list.filter((h) => h.res && !/流局/.test(h.res.c.note || '')).map((h) => h.res.ps.filter((p) => postTime(p) - h.res.at < 60e3).length).sort((x, y) => x - y); const medN = per[Math.floor(per.length / 2)] || 0;
+      for (const hd of gm.list) {
+        if (!hd.res) continue; const flags = []; const draw = /流局/.test(hd.res.c.note || '');
+        const names = who(hd.res.c.note || ''); const after = hd.res.ps.filter((p) => postTime(p) - hd.res.at < 30e3);
+        if (!draw && names.length && !after.some((p) => who(p.text).some((n) => names.includes(n)))) flags.push('カード直後30秒に和了者・放銃者の名前なし');
+        if (!draw && hd.res.ps.filter((p) => postTime(p) - hd.res.at < 60e3).length < medN / 3) flags.push('爆発が小さい（中央値の1/3未満）');
+        const before = [...hd.lead, ...hd.imgs.filter((i) => i !== hd.res && i.at < hd.res.at).flatMap((i) => i.ps)].filter((p) => hd.res.at - postTime(p) < 20e3 && RWX.test(p.text));
+        if (!draw && before.length >= 2) flags.push(`カード直前20秒に結果語${before.length}件（カードが遅い疑い）`);
+        const all = [...hd.lead, ...hd.imgs.flatMap((i) => i.ps)].map(postTime); if (all.some((t) => t > (hd.res.until || hd.res.at + 90e3) + 60e3)) flags.push('局の区間外のレスあり');
+        if (flags.length) console.error(`要確認 ${a.slug} ${gm.tb} ${hd.h}：${flags.join('／')}`);
+      }
+    }
+  }
   if (process.env.DEBUG_KY) for (const v of games.values()) console.error(v.tb, v.g, v.list.map((h) => `${h.h}[${hhmm(h.start)}-${hhmm(h.end)}] ${h.imgs.length}枚 前${h.lead.length} ` + h.imgs.sort(byT).map((i) => `${i.kind[0]}${i.ps.length}`).join(',')).join('\n  '), '\n  終局', nps(v.between));
   return html;
 }
