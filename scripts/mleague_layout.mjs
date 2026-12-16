@@ -79,6 +79,9 @@ export function scenes(a, posts) {
   const nameShare = (tb, i) => { let a2 = 0, b2 = 0; for (const [k, arr] of Object.entries(tcnt)) for (let j = i; j < i + 6 && j < nb; j++) { if (k === tb) a2 += arr[j]; else b2 += arr[j]; } return (a2 - b2) / (a2 + b2 + 2); };
   const s30 = cnt.map((_, i) => cnt[i] + (cnt[i + 1] || 0) + (cnt[i + 2] || 0));
   const base = [...s30].sort((p, q) => p - q)[Math.floor(s30.length / 2)] || 3; const thr = Math.max(base * 2.2, base + 8);
+  const RW = /ロン(?!しろ|して|せ|牌|待)|ツモ(?![れっ切ら])|あがっ|アガっ|上がっ|和了っ|放銃|振り込|満貫|跳満|倍満|三倍満|役満|流局|\d{1,2}[,，]?[0-9]00(?:点|オール)?(?!\d)/;
+  const sortedPosts = posts.map((p) => ({ t: postTime(p), p })).filter((x) => x.t).sort((x, y) => x.t - y.t);
+  const resultWordAt = (from, to, tb) => { for (const x of sortedPosts) { if (x.t < from) continue; if (x.t > to) break; if (!RW.test(x.p.text) || x.p.text.length > 60 || /^>>/.test(x.p.text)) continue; const t2 = tableOfText(x.p.text); if (t2 && t2 !== tb) continue; return x.t; } return 0; };
   const claimed = [];
   const onsetNear = (T, lo, tb) => {
     let best = null;
@@ -109,6 +112,8 @@ export function scenes(a, posts) {
       const T = nt < twMin && nt >= lo + 120e3 ? nt : twMin; // 注記の時刻（手で直した場面時刻）は前の結果から2分以上あとのときだけ信じる
       const on = onsetNear(T, lo, k.split('|')[0]);
       at = on ? on - 10e3 : T - 120e3;
+      // 二段判定（Muse 2026-12-16）：急増の前後に出る結果語（ロン／ツモ／あがった／放銃…）の初出を瞬間にする。リーチの急増と重なっても外しにくい
+      if (on) { const rw = resultWordAt(on - 20e3, on + 45e3, k.split('|')[0]); if (rw) at = rw - 1e3; }
       if (at < lo) at = lo;
     }
     lastRes[tg] = at;
@@ -227,7 +232,18 @@ export function mleagueBody(a, ordered, { clipHtml, resHtml, esc }) {
   const nps = (imgs) => imgs.reduce((s, i) => s + i.ps.length, 0);
   const scoreOf = (tb, g, h) => (a.handScores || {})[`${tb}${g > 1 ? ` 第${g}試合` : ''} ${h}`] || (a.handScores || {})[`${tb} ${h}`];
   let secN = 0;
-  const sec = (title, ctx, imgs, cls = '', lead = [], sc = '', id = '') => imgs.length || lead.length ? `<section class="kyoku${cls}"${id ? ` id="${id}"` : ''}><h3 class="kyoku-h">${esc(title)}${ctx ? `<em class="ctx">${esc(ctx)}</em>` : `<span>${imgs.length}枚・${nps(imgs) + lead.length}レス</span>`}</h3>${sc ? `<p class="kyoku-sc">${sc.split(/\s+/).map((x) => `<b>${esc(x)}</b>`).join('')}</p>` : ''}${lead.sort((x, y) => postTime(x) - postTime(y)).map(resHtml).join('\n')}${imgsHtml(imgs)}</section>` : '';
+  // 点数推移（Muse 2026-12-16「その局の開始時点までの推移だけを小さく。未来は描かない。全体は終局の後」）
+  const COLORS = ['#D7263D', '#1B6FD8', '#0E8A3E', '#C77700'];
+  const parseSc = (str) => (str || '').split(/\s+/).map((x) => { const m = x.match(/^(.+?)(-?[\d,]+)$/); return m ? [m[1], +m[2].replace(/,/g, '')] : null; }).filter(Boolean);
+  const spark = (key, big) => {
+    const keys = Object.keys(a.handScores || {}); const idx = keys.indexOf(key); if (idx < 1) return '';
+    const hist = keys.slice(0, idx + 1).map((k) => parseSc(a.handScores[k])); const names = hist[0].map((x) => x[0]);
+    const W = big ? 320 : 120, H = big ? 120 : 30, all = hist.flat().map((x) => x[1]); const mn = Math.min(...all, 0), mx = Math.max(...all);
+    const X = (i) => (i / Math.max(1, hist.length - 1)) * (W - 4) + 2, Y = (v) => H - 2 - ((v - mn) / Math.max(1, mx - mn)) * (H - 4);
+    const lines = names.map((n, j) => `<polyline fill="none" stroke="${COLORS[j]}" stroke-width="${big ? 2.5 : 1.6}" points="${hist.map((h, i) => `${X(i).toFixed(1)},${Y((h.find((x) => x[0] === n) || [0, 0])[1]).toFixed(1)}`).join(' ')}"/>`).join('');
+    return `<svg class="sc-spark${big ? ' big' : ''}" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" aria-label="点数の推移">${lines}</svg>`;
+  };
+  const sec = (title, ctx, imgs, cls = '', lead = [], sc = '', id = '', spk = '') => imgs.length || lead.length ? `<section class="kyoku${cls}"${id ? ` id="${id}"` : ''}><h3 class="kyoku-h">${esc(title)}${ctx ? `<em class="ctx">${esc(ctx)}</em>` : `<span>${imgs.length}枚・${nps(imgs) + lead.length}レス</span>`}</h3>${sc ? `<p class="kyoku-sc">${parseSc(sc).map(([n, v], j) => `<b style="border-color:${COLORS[j]}"><i style="background:${COLORS[j]}"></i>${esc(n)} ${v.toLocaleString('en-US')}</b>`).join('')}${spk}</p>` : ''}${lead.sort((x, y) => postTime(x) - postTime(y)).map(resHtml).join('\n')}${imgsHtml(imgs)}</section>` : '';
   const ctxOf = (tb, g, h) => (a.handCtx || {})[`${tb}${g > 1 ? ` 第${g}試合` : ''} ${h}`] || (a.handCtx || {})[`${tb} ${h}`];
   const realGames = (tb) => gamesOf(tb).filter((v) => v.list.length);
   const tables = [...new Set([...games.values()].filter((v) => v.list.length).map((v) => v.tb))].sort((x, y) => (y === focus) - (x === focus));
@@ -245,10 +261,10 @@ export function mleagueBody(a, ordered, { clipHtml, resHtml, esc }) {
         const n = nps(hd.imgs) + hd.lead.length;
         if (!n && hd !== gm.list[gm.list.length - 1]) { carry.push(...hd.imgs); from = from || hd.h; continue; }
         const id = `k${++secN}`; items.push([gl + hd.h, id]);
-        h += sec(gl + (from ? `${from}〜${hd.h}` : hd.h), ctxOf(tb, gm.g, hd.h), carry.concat(hd.imgs), '', hd.lead, scoreOf(tb, gm.g, hd.h), id); carry = []; from = '';
+        h += sec(gl + (from ? `${from}〜${hd.h}` : hd.h), ctxOf(tb, gm.g, hd.h), carry.concat(hd.imgs), '', hd.lead, scoreOf(tb, gm.g, hd.h), id, spark(`${tb}${multi && gm.g > 1 ? ` 第${gm.g}試合` : ''} ${hd.h}`)); carry = []; from = '';
       }
       const eg = gamesOf(tb).filter((v) => v.g === gm.g || (!v.list.length && v.g === gm.g + 1));
-      h += sec(`${gl}終局`, ctxOf(tb, gm.g, '終局'), eg.flatMap((v) => v.between), ' end');
+      h += sec(`${gl}終局`, ctxOf(tb, gm.g, '終局'), eg.flatMap((v) => v.between), ' end', [], scoreOf(tb, gm.g, '終局'), '', spark(`${tb} 終局`, true));
     }
     // 局へ飛ぶ目次（オーラスへ）
     const navHtml = nav && items.length > 4 ? `<nav class="kyoku-nav">${items.map(([t, id], i) => `<a href="#${id}"${i === items.length - 1 ? ' class="last"' : ''}>${esc(i === items.length - 1 ? 'オーラスへ' : t.replace(/局(\d+)本場/, '-$1').replace('局', ''))}</a>`).join('')}</nav>` : '';

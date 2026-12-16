@@ -224,3 +224,8 @@ main{min-width:0}
 .kyoku-nav a{font-size:.75rem;padding:3px 8px;border-radius:999px;background:#EEF6EF;color:#0E5A1E;text-decoration:none;font-weight:700}
 .kyoku-nav a.last{background:#D7263D;color:#fff}
 .taku-h.side{background:#5b6470;font-size:1rem}
+.kyoku-sc{align-items:center}
+.kyoku-sc b{border-left-width:3px;display:inline-flex;align-items:center;gap:4px}
+.kyoku-sc b i{display:inline-block;width:7px;height:7px;border-radius:50%}
+.sc-spark{margin-left:4px;background:#fafafa;border:1px solid #e3e3e3;border-radius:4px}
+.sc-spark.big{display:block;margin:6px 0 0;width:100%;max-width:420px;height:auto}
