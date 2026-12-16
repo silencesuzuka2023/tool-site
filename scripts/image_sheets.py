@@ -9,7 +9,7 @@ for f in sorted(glob.glob(src+'/*.json')+glob.glob(os.path.join(os.path.dirname(
     a=json.load(open(f,encoding='utf-8'))
     done=set(a.get('approvedImages',[]))|set(a.get('rejectedImages',[]))
     for p in [{'text':' '.join(a.get('source',{}).get('images',[]))}]+a.get('posts',[])+[x for sc in a.get('scenes',[]) for x in ([sc['head']] if sc.get('head') else [])+sc.get('posts',[])]:
-        for u in [('h'+x if x.startswith('ttp') else x) for x in re.findall(r'h?ttps?://(?:(?!h?ttps?://)[^\s"<>])+',p['text']) if re.search(r'\.(jpe?g|png|gif|webp)(:(orig|large|medium|small))?(\?.*)?$',x,re.I) or re.search(r'\.mp4(\?.*)?$',x,re.I)]:
+        for u in [('h'+x if x.startswith('ttp') else 'https'+x if x.startswith('://') else x) for x in re.findall(r'(?:h?ttps?|(?<![\w.:/])):\/\/(?:(?!h?ttps?://)[^\s"<>])+',p['text']) if re.search(r'\.(jpe?g|png|gif|webp)(:(orig|large|medium|small))?(\?.*)?$',x,re.I) or re.search(r'\.mp4(\?.*)?$',x,re.I)]:
             if u not in done and u not in urls: urls.append(u)
 # ニュース記事の代表画像（og:image）をサムネ候補にする
 thumbs={}
