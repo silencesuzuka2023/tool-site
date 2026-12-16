@@ -37,8 +37,8 @@ function threadOrder(posts) {
   const children = new Map();
   const roots = [];
   for (const p of posts) {
-    const anchors = (p.text.match(/>>(\d+)/g) || []).map((x) => Number(x.slice(2)));
-    const parent = anchors.find((n) => n !== 1 && n < p.no && by.has(n)) || (p.under && p.under !== p.no && by.has(p.under) ? p.under : undefined);
+    const anchors = (p.text.match(/>>(\d+)/g) || []).map((x) => Number(x.slice(2)) + (p.part || 0) * 10000); // 次スレの続き（part）はその part の中の番号
+    const parent = anchors.find((n) => n % 10000 !== 1 && n < p.no && by.has(n)) || (p.under && p.under !== p.no && by.has(p.under) ? p.under : undefined);
     if (parent) { if (!children.has(parent)) children.set(parent, []); children.get(parent).push(p); } else roots.push(p);
   }
   const out = [];
@@ -52,7 +52,7 @@ function threadOrder(posts) {
 
 const files = (await fs.readdir('content/articles').catch(() => [])).filter((f) => f.endsWith('.json'));
 const arts = (await Promise.all(files.map(async (f) => JSON.parse(await fs.readFile(path.join('content/articles', f), 'utf8')))))
-  .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+  .sort((a, b) => (b.updatedAt || b.publishedAt).localeCompare(a.updatedAt || a.publishedAt)); // 次スレの続きを追記した記事は上に上がる（機能7）
 const threads = arts.filter((a) => a.type === 'thread');
 // 取り下げた記事のページを残さない（content/articles に無い public/a/◯◯ を消す）
 { const keep = new Set(arts.map((a) => a.slug));
@@ -101,6 +101,26 @@ const thumb = (a) => { const cs = thumbCands(a); const img = cs[0]; const c = ca
     : `<span class="th th-word" style="--c:${c.color}" data-w="${w}"></span>`; };
 // 広告枠：config/ads.json の html が空なら何も出さない
 const GAL = ['ana', 'idol', 'athlete', 'seiyu'];
+// ── エロ系の見せ方（2026-12-17 運営者が選んだ機能 9〜14・1。ops/FEATURES.md） ──
+const URL_RX = /(?:h?ttps?|(?<![\w.:/])):\/\/[^\s"<>]+/g;
+const ERX = /[エｴえ][ッｯっ]{2,}|ドエ[ッｯ]|デ[ッｯ]{2,}|たまらん|でっっ|でっか|でかすぎ|国宝|えちえち|エッチ|ドスケベ|けしからん|いいべ|ええべ/;
+const imgPosts = (a) => { if (a._ip) return a._ip; const ok = new Set(a.approvedImages || []); const posts = a.posts || [];
+  const out = []; for (const p of posts) { const us = (p.text.match(URL_RX) || []).filter((u) => ok.has(u) || ok.has(fixUrl(u))).map(fixUrl).filter((u) => IS_IMG.test(u)); if (!us.length) continue;
+    const re = new RegExp('>>' + p.no + '(?!\\d)'); const n = posts.filter((q) => q !== p && (q.under === p.no || re.test(q.text)) && (q.react || (ERX.test(q.text) && q.text.length <= 40))).length; out.push({ no: p.no, us, n }); }
+  return (a._ip = out); };
+const statsOf = (a) => { if (a._st) return a._st; const ip = imgPosts(a); const img = ip.reduce((s, x) => s + x.us.length, 0) + (a.clips || []).length; const ero = (a.posts || []).filter((p) => p.react || (ERX.test(p.text) && p.text.length <= 40)).length; return (a._st = { img, ero }); };
+const isEroArt = (a) => a.cat !== 'mahjong' && (statsOf(a).ero >= 3 || (GAL.includes(a.cat) && statsOf(a).img >= 10));
+const NOWB = Date.now();
+const badges = (a) => { const s = statsOf(a); return `${a.updatedAt && NOWB - new Date(a.updatedAt).getTime() < 6 * 3600e3 ? '<b class="bd bd-new">続きを追記</b>' : NOWB - new Date(a.publishedAt).getTime() < 6 * 3600e3 ? '<b class="bd bd-new">新着</b>' : ''}${s.img ? `<b class="bd bd-img">画像${s.img}枚</b>` : ''}${s.ero ? `<b class="bd bd-ero">エッッ${s.ero}</b>` : ''}`; };
+const is2D = (a) => ['anime', 'game'].includes(a.cat);
+// 今日のエッッ画像（機能10）：直近3日の記事の画像を、ぶら下がった反応レス（エッッ・たまらん等）の数で並べる。1記事2枚まで
+const eroRank = (days = 3, lim = 20) => { const since = NOWB - days * 86400e3; const all = [];
+  for (const a of arts) { if (new Date(a.publishedAt).getTime() < since || a.cat === 'mahjong') continue; imgPosts(a).filter((x) => x.n > 0).sort((x, y) => y.n - x.n).slice(0, 2).forEach((x) => all.push({ a, no: x.no, u: x.us[0], n: x.n })); }
+  return all.sort((x, y) => y.n - x.n).slice(0, lim); };
+const rankStrip = (list, title, more = '') => list.length ? `<section class="ero-rank"><h2 class="sec">${esc(title)}${more}</h2><div class="er-strip">${list.map((x, i) => `<a href="/a/${x.a.slug}/#r${x.no}" title="${esc(x.a.title)}"><span class="er-img"><img src="${imgUrl(x.u)}" data-o="${esc(x.u)}" alt="${esc((x.a.tags || [])[0] || x.a.title)}" loading="lazy" referrerpolicy="no-referrer" ${IMG_ERR}></span><b class="er-no">${i + 1}</b><span class="er-n">エッッ${x.n}</span></a>`).join('')}</div></section>` : '';
+// 画像タイルの入口（機能12）：カテゴリごとに、いちばん新しいエロ系記事の代表画像
+const tileOf = (href, label, list) => { const a = list.find((x) => thumbCands(x)[0]); if (!a) return ''; const u = thumbCands(a)[0]; return `<a class="tile" href="${href}"><img src="${imgUrl(u)}" data-o="${esc(u)}" alt="${esc(label)}" loading="lazy" referrerpolicy="no-referrer" ${IMG_ERR}><span>${esc(label)}<i>${list.length}</i></span></a>`; };
+
 const ADS = JSON.parse(await fs.readFile('config/ads.json', 'utf8').catch(() => '{}'));
 const ad = (k) => { const h = ADS.slots?.[k]?.html; return h ? `<div class="ad ad-${k}" data-slot="${k}">${h}</div>` : ''; };
 // 記事下の関連商品（PR）：主人物・作品名で楽天／Amazon／DMMの検索結果へ。ID が無いものは出さない
@@ -135,7 +155,7 @@ const shopBox = (a) => {
 };
 const commentBox = (a) => `<section class="cmts" id="comments" data-slug="${a.slug}"><h2 class="sec">コメント<span class="cm-cnt"></span></h2><div class="cm-top"></div><div class="cm-list"><p class="cm-empty">読み込み中…</p></div>
 <form class="cm-form" autocomplete="off"><h3 class="cm-sub">コメントを書く</h3><input name="nm" maxlength="20" placeholder="名前（空欄で「名無しのレコ速民」）"><textarea name="body" maxlength="1000" rows="4" required placeholder="コメント（1000文字まで）。>>番号 で返信できます"></textarea><input name="website" class="cm-hp" tabindex="-1" aria-hidden="true"><div class="cm-row"><button type="submit">書き込む</button><span class="cm-msg" aria-live="polite"></span></div><p class="cm-rule">URL・殺害予告・差別語・個人情報を含む書き込みはできません。通報が3件集まったコメントは自動で非表示になります。</p></form></section><script src="/assets/comments.js?v=${CSSV}" defer></script>`;
-const row = (a) => `<li class="row"><a href="/a/${a.slug}/">${thumb(a)}<span class="rt"><span class="ttl">${esc(a.title)}</span><span class="meta">${jst(a.publishedAt)}<i style="--c:${cat(a.cat).color}">${esc(cat(a.cat).label)}</i><span class="cm-l" data-s="${a.slug}" role="link">コメント(<b>0</b>)</span></span></span></a></li>`;
+const row = (a) => `<li class="row${isEroArt(a) ? ' big' : ''}"><a href="/a/${a.slug}/">${thumb(a)}<span class="rt"><span class="ttl">${esc(a.title)}</span><span class="meta">${badges(a)}${jst(a.publishedAt)}<i style="--c:${cat(a.cat).color}">${esc(cat(a.cat).label)}</i><span class="cm-l" data-s="${a.slug}" role="link">コメント(<b>0</b>)</span></span></span></a></li>`;
 
 const PARTNERS = JSON.parse(await fs.readFile('config/antennas.json', 'utf8')).partners.filter((p) => p.active || p.link);
 const sidebar = () => `<aside class="side">
@@ -161,6 +181,7 @@ const layout = ({ title, desc, canonical, body, active, wide, noindex }) => `<!D
 async function write(p, html) { const f = path.join(OUT, p, 'index.html'); await fs.mkdir(path.dirname(f), { recursive: true }); await fs.writeFile(f, html); }
 
 // 記事ページ
+const todayRankA = eroRank(3, 20);
 for (const a of arts) {
   APPROVED = new Set(a.approvedImages || []);
   const c = cat(a.cat);
@@ -180,7 +201,7 @@ for (const a of arts) {
     const line = (p, cls) => `<div class="lv-r ${cls}"><div class="lv-b${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div><span class="lv-t">${esc((p.date.match(/\d{2}:\d{2}:\d{2}/) || [''])[0])}</span></div>`;
     const body = scenes.map((s, i) => `<section class="lv-scene" id="m${i}"><p class="lv-at">${hm(s.at)}</p>${s.head ? line(s.head, 'lv-head') : ''}${s.posts.map((p) => line(p, '')).join('')}</section>`).join('');
     const srcs = `<p class="src">引用元：${(a.parts || [{ url: a.threadUrl, title: a.threadTitle }]).map((x) => `<a href="${x.url}" target="_blank">${esc(x.title)}</a>`).join('、')}（5ちゃんねる ${esc(a.board)}板）</p>`;
-    main = `${head}${ad('5ch-required')}${chart}<div class="lv">${body}</div>${srcs}${prNote}${ad('article-bottom')}${shopBox(a)}${commentBox(a)}${/twitter-tweet/.test(body) ? '<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>' : ''}`;
+    main = `${head}${ad('5ch-required')}${chart}<div class="lv">${body}</div>${srcs}${prNote}${ad('article-bottom')}${shopBox(a)}${commentBox(a)}${/twitter-tweet/.test(body) ? '<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>' : ''}${/class="rx"/.test(body) ? `<script src="/assets/rx.js?v=${CSSV}" defer></script>` : ''}`;
   } else if (a.type === 'thread') {
     const news = a.newsUrl && !a.source ? `<p class="src">元記事：<a href="${a.newsUrl}" target="_blank" rel="noopener">${esc(a.newsUrl.replace(/^https?:\/\//, '').slice(0, 40))}…</a></p>` : '';
     const src = `<p class="src">引用元：${(a.parts && a.parts.length > 1 ? a.parts : [{ title: a.threadTitle || a.title, url: a.threadUrl }]).map((x) => `<a href="${x.url}" target="_blank">${esc(x.title || '')}</a>`).join('、')}（5ちゃんねる ${esc(a.board)}板）</p>`;
@@ -203,7 +224,17 @@ const sceneOf = (no) => {
     const isGal = GAL.includes(a.cat); const cut = new Set();
     if (isGal) { let n = 0, k = 0; ordered.forEach((p, i) => { n += (p.text.match(/h?ttps?:\/\/\S+\.(?:jpe?g|png|gif|webp)/gi) || []).length; if (n >= 18 * (k + 1) && k < 2 && i < ordered.length - 3) { cut.add(i + 1); k++; } }); }
     else if (ordered.length >= 15) { cut.add(Math.floor(ordered.length * 0.4)); cut.add(Math.floor(ordered.length * 0.7)); }
-    const posts = ordered.map((p, i) => (i === 3 && !ad('5ch-required') ? ad('article-early') : '') + (cut.has(i) ? ad(i === Math.min(...cut) ? 'article-mid' : 'article-mid2') : '') + `<div class="res" id="r${p.no}"><div class="rh">${p.no}：<span class="nm">${esc(p.name)}</span> ：${esc(p.date)} ID:${esc(p.id)}</div><div class="rb${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div></div>` + sceneOf(p.no)).join('\n');
+    // 機能13：画像10枚ごとに「同じ人の他の記事」を挟む。機能14：画像レスの下に「エッッ」「草」ボタン。機能7：次スレの続きは区切りを入れる
+    const tag0 = (a.tags || [])[0]; const sameE = tag0 ? arts.filter((x) => x.slug !== a.slug && (x.tags || []).includes(tag0)) : [];
+    const imgNos = new Set(imgPosts(a).map((x) => x.no)); let imgSeen = 0, relK = 0, lastPart = ordered[0]?.part || 0;
+    const inlineRel = () => { if (!sameE.length || !isEroArt(a)) return ''; const pick = sameE.slice(relK * 3, relK * 3 + 3); relK++; if (!pick.length) return ''; return `<aside class="inline-rel"><h3>${esc(tag0)}の他の記事</h3><div class="ir">${pick.map((x) => `<a href="/a/${x.slug}/">${thumb(x)}${esc(x.title.replace(/【[^】]*】/g, '').slice(0, 34))}</a>`).join('')}</div></aside>`; };
+    const posts = ordered.map((p, i) => {
+      let pre = (i === 3 && !ad('5ch-required') ? ad('article-early') : '') + (cut.has(i) ? ad(i === Math.min(...cut) ? 'article-mid' : 'article-mid2') : '');
+      if ((p.part || 0) !== lastPart && !p.parent) { pre += `<p class="next-part">ここから次のスレ${p.partTitle ? `：${esc(p.partTitle)}` : ''}</p>`; lastPart = p.part || 0; }
+      let post = '';
+      if (imgNos.has(p.no)) { const k = imgPosts(a).find((x) => x.no === p.no).us.length; const before = Math.floor(imgSeen / 10); imgSeen += k; post += `<div class="rx" data-s="${a.slug}" data-n="${p.no}"><button type="button" data-k="e">エッッ <b></b></button><button type="button" data-k="w">草 <b></b></button></div>`; if (Math.floor(imgSeen / 10) > before) post += inlineRel(); }
+      return pre + `<div class="res" id="r${p.no}"><div class="rh">${p.dno ?? p.no}：<span class="nm">${esc(p.name)}</span> ：${esc(p.date)} ID:${esc(p.id)}</div><div class="rb${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div></div>` + post + sceneOf(p.no);
+    }).join('\n');
     // Mリーグ記事は「局ごと」に組む（2026-12-16 運営者「局ごとという考え方は素晴らしい。横でなく縦に。画像の時間とレスの内容からどの局のどのシーンへのレスか判断して、対応する画像の下にレスを並べて」）
     let body = posts;
     if ((a.clips || []).length >= 15) {
@@ -216,7 +247,7 @@ const sceneOf = (no) => {
       const hasBody = (p) => { const t = p.text || ''; const imgs = t.match(/h?ttps?:\/\/\S+/g) || []; const rest = t.replace(/h?ttps?:\/\/\S+/g, '').replace(/>>\d+(-\d+)?/g, '').replace(/[\s\-ー・.。、]/g, ''); return rest.length > 0 || imgs.some((u) => APPR.has(u.replace(/^ttp/, 'http'))); };
       body = mleagueBody(a, ordered.filter(hasBody), { clipHtml: (c, kind) => clipHtml({ ...c, note: shortNote(c) }).replace('<div class="clip">', `<div class="clip k-${kind}">`), resHtml, esc });
     }
-    main = `${head}${news}${ad('5ch-required')}<div class="thread">${sourceBox(a, a.source?.p1)}${body}</div>${src}${prNote}${ad('article-bottom')}${shopBox(a)}${commentBox(a)}${/twitter-tweet/.test(body) ? '<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>' : ''}`;
+    main = `${head}${news}${ad('5ch-required')}<div class="thread">${sourceBox(a, a.source?.p1)}${body}</div>${src}${prNote}${ad('article-bottom')}${shopBox(a)}${commentBox(a)}${/twitter-tweet/.test(body) ? '<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>' : ''}${/class="rx"/.test(body) ? `<script src="/assets/rx.js?v=${CSSV}" defer></script>` : ''}`;
   } else {
     const body = a.sections.map((s) => `<h2>${esc(s.h)}</h2>${s.items ? `<ul>${s.items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : ''}${s.text ? `<p>${esc(s.text)}</p>` : ''}`).join('');
     main = `${head}<div class="orig-body">${body}<div class="sources"><h2>情報元</h2><ul>${a.sources.map((s) => `<li><a href="${s.url}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join('')}</ul></div></div>`;
@@ -226,7 +257,7 @@ const sceneOf = (no) => {
   const related = same.length ? `<section class="list-sec"><h2 class="sec">${esc(person)}の関連記事</h2><ul class="list">${same.slice(0, 12).map(row).join('')}</ul>${same.length > 12 ? `<p class="more-link"><a href="${tagUrl(person)}">${esc(person)}の記事をすべて見る（${same.length}本）</a></p>` : ''}</section>` : '';
   const more = arts.filter((x) => x.slug !== a.slug && !same.includes(x) && x.cat === a.cat).slice(0, 8);
   await write(`a/${a.slug}`, layout({ title: `${a.title}｜${SITE.name}`, desc: a.lead || a.title, canonical: `/a/${a.slug}/`, active: a.cat,
-    body: `<article class="art${['ana', 'idol', 'athlete', 'seiyu'].includes(a.cat) ? ' gal' : ''}">${main}</article>${related}${more.length ? `<section class="list-sec"><h2 class="sec">次に読む</h2><ul class="list">${more.map(row).join('')}</ul></section>` : ''}<section class="list-sec others" data-g="${GAL.includes(a.cat) ? 'gallery' : (['anime', 'game'].includes(a.cat) ? 'anime' : 'general')}" hidden><h2 class="sec">他のまとめサイトの新着</h2><ul class="list ext"></ul></section><script src="/assets/others.js?v=${CSSV}" defer></script>` }));
+    body: `<article class="art${['ana', 'idol', 'athlete', 'seiyu'].includes(a.cat) ? ' gal' : ''}">${main}</article>${isEroArt(a) ? rankStrip(todayRankA, '今日のエッッ画像', ' <a class="sec-more" href="/ero/">もっと見る</a>') : ''}${related}${more.length ? `<section class="list-sec"><h2 class="sec">次に読む</h2><ul class="list">${more.map(row).join('')}</ul></section>` : ''}<section class="list-sec others" data-g="${GAL.includes(a.cat) ? 'gallery' : (['anime', 'game'].includes(a.cat) ? 'anime' : 'general')}" hidden><h2 class="sec">他のまとめサイトの新着</h2><ul class="list ext"></ul></section><script src="/assets/others.js?v=${CSSV}" defer></script>` }));
 }
 
 // 一覧のページ分け：30本ずつ。1ページ目は base、2ページ目以降は base/page/N/
@@ -244,8 +275,25 @@ async function writeList(dir, base, list, headHtml, meta) {
 // トップ
 // アクセス上位10（2026-12-16 運営者「新着の上にアクセス上位10個。幅は取りすぎるな」）：1行ずつ・小さめ
 const top10 = hot.length ? `<section class="top10"><h2 class="sec">アクセスランキング<span class="t10b"><button type="button" onclick="this.closest('.top10').querySelector('ol').scrollTo({top:0,behavior:'smooth'})">1〜5位</button><button type="button" onclick="var o=this.closest('.top10').querySelector('ol');o.scrollTo({top:o.scrollHeight,behavior:'smooth'})">6〜10位</button></span></h2><ol>${hot.map((a, i) => `<li><a href="/a/${a.slug}/"><b>${i + 1}</b><span>${esc(a.title)}</span></a></li>`).join('')}</ol></section>` : '';
-if (arts.length) await writeList('', '/', arts, `${top10}<h2 class="sec">新着</h2>`, { title: SITE.name, desc: SITE.tagline, active: 'top' });
+const eroArts = arts.filter(isEroArt);
+const tiles = `<nav class="tiles">${[
+  tileOf('/ero/', 'エッッ画像ランキング', eroRank(3, 60).map((x) => x.a)),
+  tileOf('/c/idol/', 'グラドル・アイドル', eroArts.filter((a) => a.cat === 'idol')),
+  tileOf('/2d/', '2次元のエッッ', eroArts.filter(is2D)),
+  tileOf('/c/ana/', '女子アナ', arts.filter((a) => a.cat === 'ana' && thumbCands(a)[0])),
+  tileOf('/c/seiyu/', '声優', arts.filter((a) => a.cat === 'seiyu' && thumbCands(a)[0])),
+  tileOf('/c/athlete/', 'スポーツ選手', arts.filter((a) => a.cat === 'athlete' && thumbCands(a)[0])),
+].join('')}</nav>`;
+const todayRank = eroRank(3, 20);
+if (arts.length) await writeList('', '/', arts, `${tiles}${rankStrip(todayRank, '今日のエッッ画像', ' <a class="sec-more" href="/ero/">もっと見る</a>')}${top10}<h2 class="sec">新着</h2>`, { title: SITE.name, desc: SITE.tagline, active: 'top' });
 else await write('', layout({ title: SITE.name, desc: SITE.tagline, canonical: '/', active: 'top', body: `<div class="soon"><p class="big">近日オープン</p><p>5ちゃんねるで盛り上がっているスレッドを、いちばん読みやすくまとめるサイトです。</p></div>` }));
+// エッッ画像ランキングのページ（直近3日・7日）
+{ const d3 = eroRank(3, 60), d7 = eroRank(7, 60);
+  const grid = (list) => `<div class="er-grid">${list.map((x, i) => `<a href="/a/${x.a.slug}/#r${x.no}"><span class="er-img"><img src="${imgUrl(x.u)}" data-o="${esc(x.u)}" alt="${esc((x.a.tags || [])[0] || x.a.title)}" loading="lazy" referrerpolicy="no-referrer" ${IMG_ERR}></span><b class="er-no">${i + 1}</b><span class="er-n">エッッ${x.n}</span><span class="er-t">${esc(x.a.title)}</span></a>`).join('')}</div>`;
+  await write('ero', layout({ title: `エッッ画像ランキング｜${SITE.name}`, desc: '5ちゃんねるで「エッッ」「たまらん」の反応がいちばん多く付いた画像のランキング', canonical: '/ero/', active: '', body: `<h1 class="cat-h" style="--c:#E03131">エッッ画像ランキング</h1><p class="lead-s">スレで「エッッ」「たまらん」などの反応がいちばん多く付いた画像の順です。画像を押すと、そのレスの場所に飛びます。</p><h2 class="sec">ここ3日</h2>${grid(d3)}<h2 class="sec">ここ1週間</h2>${grid(d7)}` }));
+  // 2次元のエッッ（アニメ・ゲームのエロ系記事）
+  await writeList('2d', '/2d/', eroArts.filter(is2D), `<h1 class="cat-h" style="--c:#7048E8">2次元のエッッ</h1>`, { title: `2次元のエッッな画像まとめ｜${SITE.name}`, desc: 'アニメ・ゲームのキャラのエッッな画像まとめ', active: '' });
+}
 
 // カテゴリ
 for (const c of CATS) {
@@ -259,7 +307,13 @@ const TAGS = [...new Set(arts.flatMap((a) => a.tags || []))];
 const TAG_MIN = 5; const tagCount = (t) => arts.filter((a) => (a.tags || []).includes(t)).length;
 for (const t of TAGS) {
   const list = arts.filter((a) => (a.tags || []).includes(t));
-  await writeList(`t/${t.replace(/[\/\\?#%]/g, "")}`, tagUrl(t), list, `<h1 class="cat-h" style="--c:#E64980">#${esc(t)}<span class="cnt">${list.length}本</span></h1>`, { title: `${t}の記事一覧｜${SITE.name}`, desc: `${t}の記事一覧`, active: '', noindex: list.length < TAG_MIN });
+  // 機能1：人物・キャラのページを検索の受け皿に（Muse 2026-12-17）。いちばん反応の多い画像を大きく、続いて画像、記事一覧
+  const pics = list.flatMap((x) => imgPosts(x).map((y) => ({ x, no: y.no, u: y.us[0], n: y.n }))).sort((p1, p2) => p2.n - p1.n || new Date(p2.x.publishedAt) - new Date(p1.x.publishedAt)).slice(0, 13);
+  const twoD = list.filter(is2D).length > list.length / 2; const eroy = list.some(isEroArt);
+  const h1 = twoD && eroy ? `${t}のエロい画像まとめ` : pics.length >= 3 ? `${t}の画像まとめ` : `${t}の記事一覧`;
+  const hero = pics.length >= 3 ? `<div class="tag-hero">${pics.map((y) => `<a href="/a/${y.x.slug}/#r${y.no}"><img src="${imgUrl(y.u)}" data-o="${esc(y.u)}" alt="${esc(t)}の画像（${esc(y.x.title.replace(/【[^】]*】/g, '').slice(0, 30))}）" loading="lazy" referrerpolicy="no-referrer" ${IMG_ERR}></a>`).join('')}</div>` : '';
+  const upd = list[0] ? `<p class="lead-s">最終更新 ${jst(list[0].publishedAt)}・記事${list.length}本・画像${list.reduce((n, x) => n + statsOf(x).img, 0)}枚</p>` : '';
+  await writeList(`t/${t.replace(/[\/\\?#%]/g, "")}`, tagUrl(t), list, `<h1 class="cat-h" style="--c:#E64980">${esc(h1)}<span class="cnt">${list.length}本</span></h1>${upd}${hero}`, { title: `${h1}｜${SITE.name}`, desc: `${t}の${pics.length >= 3 ? '画像と' : ''}記事${list.length}本をまとめています。最新：${(list[0]?.title || '').slice(0, 60)}`, active: '', noindex: list.length < TAG_MIN });
 }
 
 // サイト内検索：/search/ の画面と索引。サーバーがないので、読者のブラウザで部分一致検索する

@@ -231,3 +231,50 @@ main{min-width:0}
 .sc-spark.big{display:block;margin:6px 0 0;width:100%;max-width:420px;height:auto}
 .recap .recap-h{margin:10px 0 0;font-size:.78rem;font-weight:800;color:#0E5A1E}
 .honpen-end{margin:28px 0 8px;padding:10px 12px;border-top:3px double #0E5A1E;font-weight:800;color:#0E5A1E;font-size:.9rem}
+/* ── エロ系の見せ方（2026-12-17 機能9〜14） ── */
+.bd{font-style:normal;font-size:.72rem;font-weight:800;border-radius:3px;padding:1px 5px;line-height:1.5}
+.bd-new{background:#E03131;color:#fff}.bd-img{background:#E7F5FF;color:#1864AB}.bd-ero{background:#FFE3E3;color:#C92A2A}
+.row.big a{flex-direction:column;gap:8px;padding:10px}
+.row.big .th{width:100%;height:auto;aspect-ratio:4/3;border-radius:6px}
+.row.big .th img{object-position:center 22%}
+.row.big .ttl{font-size:1.12rem}
+@media(min-width:900px){.row.big .th{aspect-ratio:16/9}}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:4px 0 14px}
+.tile{position:relative;display:block;aspect-ratio:1/1;border-radius:8px;overflow:hidden;background:#222;text-decoration:none}
+.tile img{width:100%;height:100%;object-fit:cover;object-position:center 22%;display:block;opacity:.9}
+.tile span{position:absolute;left:0;right:0;bottom:0;padding:14px 6px 5px;background:linear-gradient(transparent,rgba(0,0,0,.78));color:#fff;font-weight:900;font-size:.82rem;line-height:1.25}
+.tile span i{font-style:normal;font-size:.68rem;font-weight:700;opacity:.85;margin-left:4px}
+@media(min-width:900px){.tiles{grid-template-columns:repeat(6,1fr)}}
+.ero-rank{margin:0 0 14px}
+.sec-more{font-size:.75rem;font-weight:700;margin-left:8px;color:inherit;opacity:.85}
+.er-strip{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.er-strip a{position:relative;flex:none;width:118px;scroll-snap-align:start;text-decoration:none}
+.er-img{display:block;width:118px;height:158px;border-radius:6px;overflow:hidden;background:#222}
+.er-img img{width:100%;height:100%;object-fit:cover;object-position:center 22%;display:block}
+.er-no{position:absolute;top:4px;left:4px;background:#E03131;color:#fff;font-size:.75rem;border-radius:3px;padding:0 5px}
+.er-n{position:absolute;bottom:4px;right:4px;background:rgba(0,0,0,.7);color:#fff;font-size:.68rem;font-weight:800;border-radius:3px;padding:0 4px}
+.er-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-bottom:18px}
+.er-grid a{position:relative;display:block;background:var(--card);border-radius:8px;overflow:hidden;text-decoration:none;color:var(--ink)}
+.er-grid .er-img{width:100%;height:auto;aspect-ratio:3/4;border-radius:0}
+.er-grid .er-t{display:block;font-size:.75rem;line-height:1.4;padding:5px 6px;font-weight:700}
+.er-grid .er-n{bottom:auto;top:4px;right:4px}
+@media(min-width:900px){.er-grid{grid-template-columns:repeat(4,1fr)}}
+.lead-s{font-size:.85rem;color:var(--sub);margin:0 0 12px}
+.rx{display:flex;gap:6px;margin:-2px 0 10px 4px}
+.rx button{font:inherit;font-size:.78rem;font-weight:800;border:1px solid #F1C0C0;background:#fff;color:#C92A2A;border-radius:999px;padding:2px 10px;cursor:pointer}
+.rx button[data-k="w"]{border-color:#C3E6CB;color:#2B8A3E}
+.rx button.on{background:#C92A2A;color:#fff}.rx button[data-k="w"].on{background:#2B8A3E;color:#fff}
+.rx button.pop{animation:rxpop .3s}
+@keyframes rxpop{50%{transform:scale(1.25)}}
+@media(prefers-reduced-motion:reduce){.rx button.pop{animation:none}}
+.inline-rel{margin:14px 0;padding:10px;border-radius:8px;background:#FFF5F5;border:1px solid #FFE3E3}
+.inline-rel h3{margin:0 0 8px;font-size:.85rem;color:#C92A2A}
+.inline-rel .ir{display:flex;gap:8px;overflow-x:auto}
+.inline-rel .ir a{flex:none;width:140px;text-decoration:none;color:var(--ink);font-size:.75rem;font-weight:700;line-height:1.35}
+.inline-rel .ir .th{width:140px;height:105px;margin-bottom:4px}
+.tag-hero{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin:0 0 14px}
+.tag-hero a{display:block;aspect-ratio:3/4;overflow:hidden;border-radius:4px;background:#222}
+.tag-hero img{width:100%;height:100%;object-fit:cover;object-position:center 22%;display:block}
+.tag-hero a:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+@media(min-width:900px){.tag-hero{grid-template-columns:repeat(6,1fr)}}
+.next-part{margin:18px 0 10px;padding:8px 12px;border-radius:6px;background:#212529;color:#fff;font-weight:800;font-size:.9rem}
