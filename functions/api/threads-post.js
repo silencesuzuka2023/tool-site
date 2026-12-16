@@ -58,3 +58,17 @@ export async function onRequestPost({ request, env }) {
   await db.prepare('INSERT INTO threads_posts (slug, at, post_id) VALUES (?, ?, ?)').bind(pick.slug, now, pub.id).run();
   return out({ ok: true, posted: pick.slug });
 }
+
+// 状態の確認（投稿はしない）：GET /api/threads-post?check=1
+export async function onRequestGet({ request, env }) {
+  const db = env.DB; const out = (o) => new Response(JSON.stringify(o), { headers: { 'content-type': 'application/json' } });
+  if (!db) return out({ ok: false, error: 'no db' });
+  const get = async (k) => (await db.prepare('SELECT v FROM kv WHERE k = ?').bind(k).first().catch(() => null))?.v;
+  const token = (await get('threads_token')) || env.THREADS_TOKEN || '';
+  const last = await db.prepare('SELECT slug, at FROM threads_posts ORDER BY at DESC LIMIT 3').all().catch(() => ({ results: [] }));
+  let me = null;
+  if (token) me = await (await fetch(`${API}/me?fields=id,username&access_token=${encodeURIComponent(token)}`)).json().catch((e) => ({ error: String(e) }));
+  const rss = await (await fetch(new URL('/rss-general.xml', request.url))).text();
+  const newest = (rss.match(/<pubDate>([^<]*)<\/pubDate>/) || [])[1];
+  return out({ ok: true, hasToken: !!token, envToken: !!env.THREADS_TOKEN, tokenAt: Number((await get('threads_token_at')) || 0), me: me && (me.error ? { error: me.error.message || me.error } : { username: me.username }), last: last.results, rssNewest: newest });
+}
