@@ -20,6 +20,7 @@ const YT = (u) => (u.match(/^https:\/\/(?:www\.|m\.)?(?:youtube\.com\/(?:watch\?
 const IS_IMG = /\.(jpe?g|png|gif|webp)(:(orig|large|medium|small))?(\?.*)?$/i;
 // 画像は自前の保存先（R2、config/site.json の imgBase）から出す。まだ保存されていない・読めないときは元のURL、それもだめなら隠す
 const imgUrl = (u) => { if (!SITE.imgBase) return u; const ext = (u.match(/\.(jpe?g|png|gif|webp)/i) || ['.jpg'])[0].toLowerCase(); return `${SITE.imgBase}/${createHash('sha1').update(u).digest('hex')}${ext}`; };
+const GONE_ERR = `onerror="if(this.dataset.o&&this.src!==this.dataset.o){this.src=this.dataset.o}else{var a=this.closest('a');if(a)a.remove()}"`; // 読めない画像は枠ごと消す（ランキング・タイル）
 const IMG_ERR = `onerror="if(this.dataset.o&&this.src!==this.dataset.o){this.src=this.dataset.o}else{this.parentNode.classList.add('broken')}"`;
 const linkify = (s) => esc(s)
   .replace(/(?:h?ttps?|(?<![\w.:/])):\/\/(?:(?!h?ttps?:\/\/)[^\s<])+/g, (raw) => { const u = fixUrl(raw); return IS_IMG.test(u) && (APPROVED.has(u) || APPROVED.has(raw))
@@ -109,7 +110,7 @@ const imgPosts = (a) => { if (a._ip) return a._ip; const ok = new Set(a.approved
     const re = new RegExp('>>' + p.no + '(?!\\d)'); const n = posts.filter((q) => q !== p && (q.under === p.no || re.test(q.text)) && (q.react || (ERX.test(q.text) && q.text.length <= 40))).length; out.push({ no: p.no, us, n }); }
   return (a._ip = out); };
 const statsOf = (a) => { if (a._st) return a._st; const ip = imgPosts(a); const img = ip.reduce((s, x) => s + x.us.length, 0) + (a.clips || []).length; const ero = (a.posts || []).filter((p) => p.react || (ERX.test(p.text) && p.text.length <= 40)).length; return (a._st = { img, ero }); };
-const isEroArt = (a) => a.cat !== 'mahjong' && (statsOf(a).ero >= 3 || (GAL.includes(a.cat) && statsOf(a).img >= 10));
+const isEroArt = (a) => a.cat !== 'mahjong' && statsOf(a).img >= 3 && (statsOf(a).ero >= 3 || (GAL.includes(a.cat) && statsOf(a).img >= 10)); // 画像のない記事を大きくしない
 const NOWB = Date.now();
 const badges = (a) => { const s = statsOf(a); return `${a.updatedAt && NOWB - new Date(a.updatedAt).getTime() < 6 * 3600e3 ? '<b class="bd bd-new">続きを追記</b>' : NOWB - new Date(a.publishedAt).getTime() < 6 * 3600e3 ? '<b class="bd bd-new">新着</b>' : ''}${s.img ? `<b class="bd bd-img">画像${s.img}枚</b>` : ''}${s.ero ? `<b class="bd bd-ero">エッッ${s.ero}</b>` : ''}`; };
 const is2D = (a) => ['anime', 'game'].includes(a.cat);
@@ -117,7 +118,7 @@ const is2D = (a) => ['anime', 'game'].includes(a.cat);
 const eroRank = (days = 3, lim = 20) => { const since = NOWB - days * 86400e3; const all = [];
   for (const a of arts) { if (new Date(a.publishedAt).getTime() < since || a.cat === 'mahjong') continue; imgPosts(a).filter((x) => x.n > 0).sort((x, y) => y.n - x.n).slice(0, 2).forEach((x) => all.push({ a, no: x.no, u: x.us[0], n: x.n })); }
   return all.sort((x, y) => y.n - x.n).slice(0, lim); };
-const rankStrip = (list, title, more = '') => list.length ? `<section class="ero-rank"><h2 class="sec">${esc(title)}${more}</h2><div class="er-strip">${list.map((x, i) => `<a href="/a/${x.a.slug}/#r${x.no}" title="${esc(x.a.title)}"><span class="er-img"><img src="${imgUrl(x.u)}" data-o="${esc(x.u)}" alt="${esc((x.a.tags || [])[0] || x.a.title)}" loading="lazy" referrerpolicy="no-referrer" ${IMG_ERR}></span><b class="er-no">${i + 1}</b><span class="er-n">エッッ${x.n}</span></a>`).join('')}</div></section>` : '';
+const rankStrip = (list, title, more = '') => list.length ? `<section class="ero-rank"><h2 class="sec">${esc(title)}${more}</h2><div class="er-strip">${list.map((x, i) => `<a href="/a/${x.a.slug}/#r${x.no}" title="${esc(x.a.title)}"><span class="er-img"><img src="${imgUrl(x.u)}" data-o="${esc(x.u)}" alt="${esc((x.a.tags || [])[0] || x.a.title)}" loading="lazy" referrerpolicy="no-referrer" ${GONE_ERR}></span><b class="er-no"></b><span class="er-n">エッッ${x.n}</span></a>`).join('')}</div></section>` : '';
 // 画像タイルの入口（機能12）：カテゴリごとに、いちばん新しいエロ系記事の代表画像
 const tileOf = (href, label, list) => { const a = list.find((x) => thumbCands(x)[0]); if (!a) return ''; const u = thumbCands(a)[0]; return `<a class="tile" href="${href}"><img src="${imgUrl(u)}" data-o="${esc(u)}" alt="${esc(label)}" loading="lazy" referrerpolicy="no-referrer" ${IMG_ERR}><span>${esc(label)}<i>${list.length}</i></span></a>`; };
 
@@ -289,7 +290,7 @@ if (arts.length) await writeList('', '/', arts, `${tiles}${rankStrip(todayRank, 
 else await write('', layout({ title: SITE.name, desc: SITE.tagline, canonical: '/', active: 'top', body: `<div class="soon"><p class="big">近日オープン</p><p>5ちゃんねるで盛り上がっているスレッドを、いちばん読みやすくまとめるサイトです。</p></div>` }));
 // エッッ画像ランキングのページ（直近3日・7日）
 { const d3 = eroRank(3, 60), d7 = eroRank(7, 60);
-  const grid = (list) => `<div class="er-grid">${list.map((x, i) => `<a href="/a/${x.a.slug}/#r${x.no}"><span class="er-img"><img src="${imgUrl(x.u)}" data-o="${esc(x.u)}" alt="${esc((x.a.tags || [])[0] || x.a.title)}" loading="lazy" referrerpolicy="no-referrer" ${IMG_ERR}></span><b class="er-no">${i + 1}</b><span class="er-n">エッッ${x.n}</span><span class="er-t">${esc(x.a.title)}</span></a>`).join('')}</div>`;
+  const grid = (list) => `<div class="er-grid">${list.map((x, i) => `<a href="/a/${x.a.slug}/#r${x.no}"><span class="er-img"><img src="${imgUrl(x.u)}" data-o="${esc(x.u)}" alt="${esc((x.a.tags || [])[0] || x.a.title)}" loading="lazy" referrerpolicy="no-referrer" ${GONE_ERR}></span><b class="er-no"></b><span class="er-n">エッッ${x.n}</span><span class="er-t">${esc(x.a.title)}</span></a>`).join('')}</div>`;
   await write('ero', layout({ title: `エッッ画像ランキング｜${SITE.name}`, desc: '5ちゃんねるで「エッッ」「たまらん」の反応がいちばん多く付いた画像のランキング', canonical: '/ero/', active: '', body: `<h1 class="cat-h" style="--c:#E03131">エッッ画像ランキング</h1><p class="lead-s">スレで「エッッ」「たまらん」などの反応がいちばん多く付いた画像の順です。画像を押すと、そのレスの場所に飛びます。</p><h2 class="sec">ここ3日</h2>${grid(d3)}<h2 class="sec">ここ1週間</h2>${grid(d7)}` }));
   // 2次元のエッッ（アニメ・ゲームのエロ系記事）
   await writeList('2d', '/2d/', eroArts.filter(is2D), `<h1 class="cat-h" style="--c:#7048E8">2次元のエッッ</h1>`, { title: `2次元のエッッな画像まとめ｜${SITE.name}`, desc: 'アニメ・ゲームのキャラのエッッな画像まとめ', active: '' });
@@ -311,7 +312,7 @@ for (const t of TAGS) {
   const pics = list.flatMap((x) => imgPosts(x).map((y) => ({ x, no: y.no, u: y.us[0], n: y.n }))).sort((p1, p2) => p2.n - p1.n || new Date(p2.x.publishedAt) - new Date(p1.x.publishedAt)).slice(0, 13);
   const twoD = list.filter(is2D).length > list.length / 2; const eroy = list.some(isEroArt);
   const h1 = twoD && eroy ? `${t}のエロい画像まとめ` : pics.length >= 3 ? `${t}の画像まとめ` : `${t}の記事一覧`;
-  const hero = pics.length >= 3 ? `<div class="tag-hero">${pics.map((y) => `<a href="/a/${y.x.slug}/#r${y.no}"><img src="${imgUrl(y.u)}" data-o="${esc(y.u)}" alt="${esc(t)}の画像（${esc(y.x.title.replace(/【[^】]*】/g, '').slice(0, 30))}）" loading="lazy" referrerpolicy="no-referrer" ${IMG_ERR}></a>`).join('')}</div>` : '';
+  const hero = pics.length >= 3 ? `<div class="tag-hero">${pics.map((y) => `<a href="/a/${y.x.slug}/#r${y.no}"><img src="${imgUrl(y.u)}" data-o="${esc(y.u)}" alt="${esc(t)}の画像（${esc(y.x.title.replace(/【[^】]*】/g, '').slice(0, 30))}）" loading="lazy" referrerpolicy="no-referrer" ${GONE_ERR}></a>`).join('')}</div>` : '';
   const upd = list[0] ? `<p class="lead-s">最終更新 ${jst(list[0].publishedAt)}・記事${list.length}本・画像${list.reduce((n, x) => n + statsOf(x).img, 0)}枚</p>` : '';
   await writeList(`t/${t.replace(/[\/\\?#%]/g, "")}`, tagUrl(t), list, `<h1 class="cat-h" style="--c:#E64980">${esc(h1)}<span class="cnt">${list.length}本</span></h1>${upd}${hero}`, { title: `${h1}｜${SITE.name}`, desc: `${t}の${pics.length >= 3 ? '画像と' : ''}記事${list.length}本をまとめています。最新：${(list[0]?.title || '').slice(0, 60)}`, active: '', noindex: list.length < TAG_MIN });
 }

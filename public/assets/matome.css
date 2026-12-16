@@ -278,3 +278,4 @@ main{min-width:0}
 .tag-hero a:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
 @media(min-width:900px){.tag-hero{grid-template-columns:repeat(6,1fr)}}
 .next-part{margin:18px 0 10px;padding:8px 12px;border-radius:6px;background:#212529;color:#fff;font-weight:800;font-size:.9rem}
+.er-strip,.er-grid{counter-reset:er}.er-strip a,.er-grid a{counter-increment:er}.er-no::before{content:counter(er)}
