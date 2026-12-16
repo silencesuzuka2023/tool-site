@@ -212,3 +212,4 @@ main{min-width:0}
 .kyoku-h{position:sticky;top:0;z-index:5;margin:0 0 8px;background:#fff;padding:6px 0;font-size:1.05rem;font-weight:900;color:#0E5A1E;display:flex;align-items:baseline;gap:8px}
 .kyoku-h span{font-size:.75rem;font-weight:700;color:#7A867A}
 .taku-h{margin:26px 0 4px;padding:8px 12px;background:#111;color:#fff;font-size:1.15rem;font-weight:900;border-radius:6px}
+.rh .pt{background:#EEF1EE;color:#4A5A4A;font-size:.7rem;border-radius:3px;padding:0 4px;margin-right:4px}

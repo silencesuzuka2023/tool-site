@@ -178,7 +178,7 @@ for (const a of arts) {
     main = `${head}${ad('5ch-required')}${chart}<div class="lv">${body}</div>${srcs}${prNote}${ad('article-bottom')}${shopBox(a)}${commentBox(a)}${/twitter-tweet/.test(body) ? '<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>' : ''}`;
   } else if (a.type === 'thread') {
     const news = a.newsUrl && !a.source ? `<p class="src">元記事：<a href="${a.newsUrl}" target="_blank" rel="noopener">${esc(a.newsUrl.replace(/^https?:\/\//, '').slice(0, 40))}…</a></p>` : '';
-    const src = `<p class="src">引用元：<a href="${a.threadUrl}" target="_blank">${esc(a.threadTitle || a.title)}</a>（5ちゃんねる ${esc(a.board)}板）</p>`;
+    const src = `<p class="src">引用元：${(a.parts && a.parts.length > 1 ? a.parts : [{ title: a.threadTitle || a.title, url: a.threadUrl }]).map((x) => `<a href="${x.url}" target="_blank">${esc(x.title || '')}</a>`).join('、')}（5ちゃんねる ${esc(a.board)}板）</p>`;
     const REJECTED = new Set(a.rejectedImages || []);
     const visible = a.posts.filter((p) => ![...REJECTED].some((u) => p.text.includes(u)) && !(a.source && p.no === 1));
     const ordered = threadOrder(visible);
@@ -241,6 +241,7 @@ const sceneOf = (no) => {
         for (const s2 of list) { const r = s2.cs.filter(isRes).map(tw); s2.end = (r.length ? Math.max(...r) : Math.max(...s2.cs.map(tw))) + 90e3; }
         list.sort((x, y) => x.end - y.end);
         list.forEach((s2, i) => { s2.t = i ? list[i - 1].end : Math.min(s2.t, s2.end - 30 * 60e3); });
+        if (process.env.DEBUG_KY) console.log(list.map((s2) => s2.k + " " + new Date(s2.t + 9 * 3600e3).toISOString().slice(11, 16) + "-" + new Date(s2.end + 9 * 3600e3).toISOString().slice(11, 16)).join("\n"));
       }
       // 試合前は先頭、試合後は最後。試合後の開始時刻は、最後の局の開始より後
       const after = byKey.get('試合後'); if (after) after.t = Math.max(...hands.map((s2) => s2.end || s2.t), 0);
@@ -250,7 +251,7 @@ const sceneOf = (no) => {
       // 選手名→卓（注釈から）
       const secOf = new Map(); const top = [];
       for (const p of ordered) {
-        const anc = (p.text.match(/^>>(\d+)/) || [])[1];
+        const anc0 = (p.text.match(/^>>(\d+)/) || [])[1]; const anc = anc0 && String(+anc0 + (p.part || 0) * 10000);
         if (anc && secOf.has(+anc)) { const s2 = secOf.get(+anc); s2.ps.push(p); secOf.set(p.no, s2); continue; }
         const t = pt(p) - 60e3; const tb = Object.keys(nameTable).find((n) => p.text.includes(n));
         let cand = secs.filter((s2) => s2.t <= t).sort((x, y) => x.t - y.t);
@@ -258,14 +259,14 @@ const sceneOf = (no) => {
         const s2 = cand[cand.length - 1];
         if (s2) { s2.ps.push(p); secOf.set(p.no, s2); } else top.push(p);
       }
-      const resHtml = (p) => `<div class="res" id="r${p.no}"><div class="rh">${p.no}：<span class="nm">${esc(p.name)}</span> ：${esc(p.date)} ID:${esc(p.id)}</div><div class="rb${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div></div>`;
+      const resHtml = (p) => `<div class="res" id="r${p.no}"><div class="rh">${p.part ? `<span class="pt">前スレ</span>` : ''}${p.dno ?? p.no}：<span class="nm">${esc(p.name)}</span> ：${esc(p.date)} ID:${esc(p.id)}</div><div class="rb${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div></div>`;
       // 局の中では、レスを「その場面の画像」の下に付ける（運営者 2026-12-16「画像①→レス→レス→画像②みたいにちゃんと対応させて」）
       // 画像の場面の時刻＝投稿時刻の60秒前（結果速報は局の終わり）。レスは、場面の時刻がそのレスより前で一番新しい画像へ。選手名が出るレスは、その選手が注釈にある画像を優先
       const secHtml = (s2) => {
         const imgs = s2.cs.map((c) => ({ c, t: isRes(c) && /yaginuma/.test(c.url || '') ? (s2.end || tw(c)) - 120e3 : tw(c) - 60e3, ps: [] })).sort((x, y) => x.t - y.t);
         const head2 = [];
         for (const p of s2.ps) {
-          const tp = pt(p); const anc = (p.text.match(/^>>(\d+)/) || [])[1];
+          const tp = pt(p); const anc0 = (p.text.match(/^>>(\d+)/) || [])[1]; const anc = anc0 && String(+anc0 + (p.part || 0) * 10000);
           const parent = anc && imgs.find((x) => x.ps.some((q) => q.no === +anc));
           if (parent) { parent.ps.push(p); continue; }
           let cand = imgs.filter((x) => x.t <= tp);
