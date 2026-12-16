@@ -196,4 +196,5 @@ main{min-width:0}
 .gnav a.on{background:#111;color:#fff;border-bottom:0}
 /* アクセスランキング：5位まで見せて、6〜10位は枠の中でスクロール */
 .top10 a{height:32px;box-sizing:border-box;padding-top:0;padding-bottom:0}
-.top10 ol{max-height:164px;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+.top10 ol{max-height:164px;overflow-y:scroll;-webkit-overflow-scrolling:touch;touch-action:pan-y;scrollbar-width:thin;scrollbar-color:#9AA39A #EEF1EE}.top10 ol::-webkit-scrollbar{width:6px}.top10 ol::-webkit-scrollbar-track{background:#EEF1EE}.top10 ol::-webkit-scrollbar-thumb{background:#9AA39A;border-radius:3px}
+.top10 h2.sec{display:flex;align-items:center;gap:8px}.t10b{margin-left:auto;display:flex;gap:6px}.t10b button{font:inherit;font-size:.75rem;font-weight:700;border:0;border-radius:999px;background:rgba(255,255,255,.92);color:#1E5E1E;padding:5px 10px;cursor:pointer}
