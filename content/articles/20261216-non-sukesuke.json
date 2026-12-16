@@ -257,5 +257,23 @@
    "2026/11/20\n\n俳優でアーティストののんさんが11月19日、自身のInstagram（@non_kamo_ne）"
   ]
  },
- "newsUrl": "https://www.instagram.com/p/Df6yxSeTGJH/"
+ "newsUrl": "https://www.instagram.com/p/Df6yxSeTGJH/",
+ "approvedImages": [
+  "https://i.imgur.com/YodeTqW.jpeg",
+  "https://pbs.twimg.com/media/HXkOjCNbYAIhJtp.jpg",
+  "https://i.imgur.com/Smy538n.jpeg",
+  "https://pbs.twimg.com/media/HXvZraVaIAANHzC.jpg",
+  "https://pbs.twimg.com/media/HXvW0nYakAAZdyr.jpg",
+  "https://i.imgur.com/OXsW2wz.jpg",
+  "https://i.imgur.com/hQvAjF1.jpeg",
+  "https://pbs.twimg.com/media/Dmt8j5CUcAAsNS0.jpg",
+  "https://etb-media-photo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2025/03/07180544/1non0307-510x680.jpg",
+  "https://pbs.twimg.com/media/HYSJVZBaQAAjeeY.jpg"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/ged6Jdy.jpeg",
+  "https://i.imgur.com/f0TvXrw.jpg",
+  "https://i.imgur.com/cqc5aSS.jpeg"
+ ],
+ "thumb": "https://pbs.twimg.com/media/HXkOjCNbYAIhJtp.jpg"
 }

@@ -52,5 +52,21 @@
    "text": "https://i.imgur.com/C5yKmoE.jpeg\nhttps://i.imgur.com/5BVw3J3.jpeg\nhttps://i.imgur.com/4h9URcN.jpeg\nhttps://i.imgur.com/Yf0PW1V.jpeg\nhttps://i.imgur.com/RpJCS8p.jpeg\nhttps://i.imgur.com/Emv0bkH.jpeg\nhttps://i.imgur.com/vdiegHo.jpeg",
    "style": "bold"
   }
- ]
+ ],
+ "approvedImages": [
+  "https://i.imgur.com/dfLTV2h.jpeg",
+  "https://i.imgur.com/AFRbDzJ.jpeg",
+  "https://i.imgur.com/KeAyjKb.jpeg",
+  "https://i.imgur.com/1aB5M4Q.jpeg",
+  "https://i.imgur.com/x6Tfzsg.jpeg",
+  "https://i.imgur.com/C5yKmoE.jpeg",
+  "https://i.imgur.com/5BVw3J3.jpeg",
+  "https://i.imgur.com/4h9URcN.jpeg",
+  "https://i.imgur.com/Yf0PW1V.jpeg",
+  "https://i.imgur.com/RpJCS8p.jpeg",
+  "https://i.imgur.com/Emv0bkH.jpeg",
+  "https://i.imgur.com/vdiegHo.jpeg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://i.imgur.com/C5yKmoE.jpeg"
 }
