@@ -211,6 +211,7 @@ export function mleagueBody(a, ordered, { clipHtml, resHtml, esc }) {
   const results = []; for (const v of games.values()) for (const hd of v.list) if (hd.res) results.push({ tb: v.tb, t: hd.res.at, u: hd.res.until || hd.res.at + 90e3 });
   const firstStart = Math.min(...[...games.values()].map((v) => v.start).filter(Boolean));
   const byNo = new Map();
+  const replyN = new Map(); for (const p of ordered) for (const m of p.text.matchAll(/>>(\d+)/g)) { const k = +m[1] + (p.part || 0) * 10000; replyN.set(k, (replyN.get(k) || 0) + 1); }
   // 4. レス → 卓
   const tableOf = (p, t) => {
     const ex = tableOfText(p.text); if (ex) return ex;
@@ -304,7 +305,15 @@ export function mleagueBody(a, ordered, { clipHtml, resHtml, esc }) {
       const eg = gamesOf(tb).filter((v) => v.g === gm.g || (!v.list.length && v.g === gm.g + 1));
       h += sec(`${gl}終局`, ctxOf(tb, gm.g, '終局'), eg.flatMap((v) => v.between), ' end', [], scoreOf(tb, gm.g, '終局'), '', spark(`${tb} 終局`, true));
       // 振り返り（Muse「回想編」の代わり）：各局でいちばん盛り上がったレスを1件ずつ、局名を付けて再掲
-      if (nav) { const SW = { xl: 5, red: 4, orange: 3, blue: 2, green: 2, purple: 2, bold: 1 }; const rows = gm.list.filter((hd) => hd.res && !/流局/.test(hd.res.c.note || '')).map((hd) => { const rs = hd.imgs.filter((i) => i.kind === 'result'); const y = rs.find((i) => /yaginuma/.test(i.c.url || '')) || hd.res; const ws = who(y.c.note || ''); const sc = (p) => (SW[p.style] || 0) * 2 + (who(p.text).some((n) => ws.includes(n)) ? 4 : 0) + (/[!！ｗwｷﾀ━]|きた|キタ/.test(p.text) ? 1 : 0) - p.text.length / 25; const cand = rs.flatMap((i) => i.ps).filter((p) => !/^>>/.test(p.text) && p.text.length <= 40 && postTime(p) - hd.res.at < 45e3); cand.sort((x, y) => sc(y) - sc(x)); return cand[0] ? [hd.h + '　' + (y.c.note || '').replace(/^\d\d:\d\d｜(白卓|黒卓)?\s*[東南]\d局(\d+本場)?\s*/, '').replace(/（.*$/, ''), cand[0]] : null; }).filter(Boolean);
+      if (nav) { const SW = { xl: 5, red: 4, orange: 3, blue: 2, green: 2, purple: 2, bold: 1 }; const rows = gm.list.filter((hd) => hd.res).map((hd) => {
+          // Museの条件：結果の瞬間から60秒以内・群衆が拾った言葉（返信・同じ言い回しの連鎖）・短さと固有名。強調の強さは使わない
+          const rs = hd.imgs.filter((i) => i.kind === 'result'); const y = rs.find((i) => /yaginuma/.test(i.c.url || '')) || hd.res; const ws = who(y.c.note || '');
+          const pool = rs.flatMap((i) => i.ps).filter((p) => postTime(p) - hd.res.at < 60e3 && postTime(p) >= hd.res.at);
+          const core = (t) => t.replace(/[ｗwＷW笑！!？?。、…ー〜～\s]+/g, '').slice(0, 4);
+          const sc = (p) => { const c = core(p.text); const rep = c.length >= 2 ? pool.filter((q) => q !== p && q.text.includes(c)).length : 0; const replies = replyN.get(p.no) || 0;
+            return replies * 3 + rep * 2 + (who(p.text).some((n) => ws.includes(n)) ? 2 : 0) + (/[ｗw]{2,}|[!！]{2,}|ｷﾀ|きた[ぁあー]/.test(p.text) ? 1 : 0) - Math.max(0, p.text.length - 15) / 5; };
+          const cand = pool.filter((p) => !/^>>|https?:|\d+(\.\d+)?%|乳|エロ|抱|美脚|スケベ|イケメン|ブス|ビジュ|顔/.test(p.text) && p.text.length <= 30 && !(who(p.text).length && !who(p.text).some((n) => fPlayers.has(n))));
+          cand.sort((x, z) => sc(z) - sc(x)); return cand[0] ? [hd.h + '　' + (y.c.note || '').replace(/^\d\d:\d\d｜(白卓|黒卓)?\s*[東南]\d局(\d+本場)?\s*/, '').replace(/（.*$/, ''), cand[0]] : null; }).filter(Boolean);
         if (rows.length >= 4) h += `<section class="kyoku end recap"><h3 class="kyoku-h">振り返り<span>各局のいちばん沸いたレス（再掲）</span></h3>${rows.map(([hn, p]) => `<p class="recap-h">${esc(hn)}</p>` + resHtml(p).replace(/ id="r\d+"/, '')).join('')}</section>`; }
     }
     // 局へ飛ぶ目次（オーラスへ）
