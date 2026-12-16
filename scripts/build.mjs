@@ -93,7 +93,7 @@ const heroOf = (a) => {
 };
 const thumbWord = (a) => a.thumbText || (a.tags || [])[0] || a.title.replace(/【[^】]*】/g, '').split(/[、。「」！？!?→←\s　…]/).filter(Boolean)[0]?.slice(0, 10) || '';
 // サムネ：代表画像が読めないとき（元画像の期限切れ・保存失敗）は、記事のほかの画像を順に試す（2026-12-17 運営者「サムネないよ」）
-const thumbCands = (a) => { const h = heroOf(a); const list = [h, a.thumb, ...(a.approvedImages || []).filter((u) => IS_IMG.test(fixUrl(u))).map(fixUrl), ...(a.clips || []).flatMap((c) => c.img || [])].filter(Boolean); return [...new Set(list)].slice(0, 6); };
+const thumbCands = (a) => { const h = heroOf(a); const list = [h, a.thumb, ...(a.approvedImages || []).filter((u) => IS_IMG.test(fixUrl(u))).map(fixUrl), ...(a.clips || []).flatMap((c) => c.img || [])].filter(Boolean); return [...new Set(list)].slice(0, 10); };
 const THUMB_ERR = `onerror="var a=(this.dataset.alt||'').split('|').filter(Boolean);if(this.dataset.o&&this.src!==this.dataset.o){this.src=this.dataset.o}else if(a.length){var n=a.shift();this.dataset.alt=a.join('|');this.dataset.o=n.split('^')[1];this.src=n.split('^')[0]}else{this.parentNode.classList.add('th-word');this.remove()}"`;
 const thumb = (a) => { const cs = thumbCands(a); const img = cs[0]; const c = cat(a.cat); const w = esc(thumbWord(a));
   const alt = cs.slice(1).map((u) => `${imgUrl(u)}^${u}`).join('|');
