@@ -59,7 +59,7 @@ const threads = arts.filter((a) => a.type === 'thread');
 { const keep = new Set(arts.map((a) => a.slug));
   for (const d of await fs.readdir(path.join(OUT, 'a')).catch(() => [])) if (!keep.has(d)) await fs.rm(path.join(OUT, 'a', d), { recursive: true, force: true }); }
 let views = {};
-try { views = JSON.parse(await fs.readFile('config/popular.json', 'utf8')).views || {}; } catch {}
+try { const pj = JSON.parse(await fs.readFile('config/popular.json', 'utf8')); views = pj.day || {}; } catch {} // アクセスランキングは過去24時間（2026-12-17 運営者「日次単位に」）
 const hasViews = Object.keys(views).length > 0;
 const hot = [...threads].sort((a, b) => hasViews ? (views[`/a/${b.slug}/`] || 0) - (views[`/a/${a.slug}/`] || 0) : (b.ikioi || 0) - (a.ikioi || 0)).slice(0, 10);
 
@@ -296,7 +296,7 @@ async function writeList(dir, base, list, headHtml, meta) {
 
 // トップ
 // アクセス上位10（2026-12-16 運営者「新着の上にアクセス上位10個。幅は取りすぎるな」）：1行ずつ・小さめ
-const top10 = hot.length ? `<section class="top10"><h2 class="sec">アクセスランキング<span class="t10b"><button type="button" onclick="this.closest('.top10').querySelector('ol').scrollTo({top:0,behavior:'smooth'})">1〜5位</button><button type="button" onclick="var o=this.closest('.top10').querySelector('ol');o.scrollTo({top:o.scrollHeight,behavior:'smooth'})">6〜10位</button></span></h2><ol>${hot.map((a, i) => `<li><a href="/a/${a.slug}/"><b>${i + 1}</b><span>${esc(a.title)}</span></a></li>`).join('')}</ol></section>` : '';
+const top10 = hot.length ? `<section class="top10"><h2 class="sec">今日のアクセスランキング<span class="t10b"><button type="button" onclick="this.closest('.top10').querySelector('ol').scrollTo({top:0,behavior:'smooth'})">1〜5位</button><button type="button" onclick="var o=this.closest('.top10').querySelector('ol');o.scrollTo({top:o.scrollHeight,behavior:'smooth'})">6〜10位</button></span></h2><ol>${hot.map((a, i) => `<li><a href="/a/${a.slug}/"><b>${i + 1}</b><span>${esc(a.title)}</span></a></li>`).join('')}</ol></section>` : '';
 const eroArts = arts.filter(isEroArt);
 const tiles = `<nav class="tiles">${[
   tileOf('/ero/', 'エッッ記事ランキング', eroArtRank(7, 60).map((x) => x.a)),
@@ -307,7 +307,7 @@ const tiles = `<nav class="tiles">${[
   tileOf('/c/athlete/', 'スポーツ選手', arts.filter((a) => a.cat === 'athlete' && thumbCands(a)[0])),
 ].join('')}</nav>`;
 const todayRank = eroArtRank(7, 20);
-if (arts.length) await writeList('', '/', arts, `${tiles}${rankStrip(todayRank, '今週のエッッ記事', ' <a class="sec-more" href="/ero/">もっと見る</a>')}${top10}<h2 class="sec">新着</h2>`, { title: SITE.name, desc: SITE.tagline, active: 'top' });
+if (arts.length) await writeList('', '/', arts, `${rankStrip(todayRank, '今週のエッッ記事', ' <a class="sec-more" href="/ero/">もっと見る</a>')}${top10}<h2 class="sec">新着</h2>`, { title: SITE.name, desc: SITE.tagline, active: 'top' });
 else await write('', layout({ title: SITE.name, desc: SITE.tagline, canonical: '/', active: 'top', body: `<div class="soon"><p class="big">近日オープン</p><p>5ちゃんねるで盛り上がっているスレッドを、いちばん読みやすくまとめるサイトです。</p></div>` }));
 // エッッ画像ランキングのページ（直近3日・7日）
 { const d3 = eroArtRank(3, 60), d7 = eroArtRank(7, 60);
