@@ -103,15 +103,15 @@ const AFF = ADS.affiliate || {};
 // 物販ボックス（2026-12-14 運営者の指示＋Museと相談）：人名ではなく「スレを読んだ直後の読者の欲求」に合わせる
 //  記事を作る Claude がスレを読んで a.shop = { title: 'スレの言葉の見出し', items: [{ t: 'ボタン', q: '楽天の検索語', k: 'thread|solve|deep|staple' }] } を決める（ops/SELECTION.md 5.5）
 //  a.shop.none = true なら出さない（事件・訃報・政治など物販が不謹慎なもの）。a.shop がない記事だけ下の自動選択
-// 定番の物販（2026-12-16 運営者「〜の入門書的、とかダサい。ズバリの売れてる商品名にしつつユーモア」）：実在の売れ筋の商品名＋ひと言
+// 定番の物販（2026-12-16 運営者「〜の入門書的、とかダサい。ズバリの売れてる商品名」「（）の言葉はダサいからいらない」）：実在の売れ筋の商品名だけ
 const STAPLE = {
-  baseball: [['パワプロ2024-2025（栄冠ナインで徹夜コース）', 'パワフルプロ野球2024-2025'], ['プロスピ2024-2025（気づいたら朝）', 'プロ野球スピリッツ2024-2025']],
-  anime: [['『チェンソーマン』全巻（一気読みで夜が溶ける）', 'チェンソーマン 全巻セット'], ['『葬送のフリーレン』全巻（泣く準備を）', '葬送のフリーレン 全巻セット']],
-  game: [['PS5本体（積みゲーが増える未来しか見えん）', 'PlayStation5 本体'], ['Switch 2本体（嫁の許可は自己責任で）', 'Nintendo Switch 2 本体']],
-  slot: [['パチスロ必勝ガイド（読むだけなら負けない）', 'パチスロ必勝ガイド']],
-  mahjong: [['家庭用 全自動麻雀卓（雀荘代が浮く…はず）', '全自動麻雀卓 家庭用'], ['麻雀牌（まずは形から入る派）', '麻雀牌']],
-  invest: [['『お金の大学』（両学長の例のやつ）', '本当の自由を手に入れる お金の大学'], ['会社四季報 最新号（分厚さは鈍器級）', '会社四季報 最新号']],
-  news: [['『嫌われる勇気』（レスバで心が折れない）', '嫌われる勇気']], other: [['『嫌われる勇気』（レスバで心が折れない）', '嫌われる勇気']],
+  baseball: [['パワプロ2024-2025', 'パワフルプロ野球2024-2025'], ['プロスピ2024-2025', 'プロ野球スピリッツ2024-2025']],
+  anime: [['『チェンソーマン』全巻', 'チェンソーマン 全巻セット'], ['『葬送のフリーレン』全巻', '葬送のフリーレン 全巻セット']],
+  game: [['PS5本体', 'PlayStation5 本体'], ['Switch 2本体', 'Nintendo Switch 2 本体']],
+  slot: [['パチスロ必勝ガイド', 'パチスロ必勝ガイド']],
+  mahjong: [['家庭用 全自動麻雀卓', '全自動麻雀卓 家庭用'], ['麻雀牌', '麻雀牌']],
+  invest: [['『お金の大学』', '本当の自由を手に入れる お金の大学'], ['会社四季報 最新号', '会社四季報 最新号']],
+  news: [['『嫌われる勇気』', '嫌われる勇気']], other: [['『嫌われる勇気』', '嫌われる勇気']],
 };
 const GAL_WORD = { ana: ['写真集', '写真集'], idol: ['写真集・CD', '写真集'], athlete: ['写真集', '写真集'], seiyu: ['写真集・CD', '写真集'] };
 const hashN = (s) => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
@@ -120,7 +120,7 @@ const shopBox = (a) => {
   if (!AFF.rakutenId || a.shop?.none) return '';
   let title, items;
   if (a.shop?.items?.length) { title = a.shop.title; items = a.shop.items; }
-  else if (GAL_WORD[a.cat] && (a.tags || [])[0]) { const n = a.tags[0]; title = `${n}の${GAL_WORD[a.cat][0]}`; items = [{ t: `${n}の${GAL_WORD[a.cat][1]}（家宝にするやつ）`, q: `${n} ${GAL_WORD[a.cat][1]}`, k: 'deep' }]; }
+  else if (GAL_WORD[a.cat] && (a.tags || [])[0]) { const n = a.tags[0]; title = `${n}の${GAL_WORD[a.cat][0]}`; items = [{ t: `${n}の${GAL_WORD[a.cat][1]}`, q: `${n} ${GAL_WORD[a.cat][1]}`, k: 'deep' }]; }
   else { const L = STAPLE[a.cat] || STAPLE.other; const h = hashN(a.slug); items = [L[h % L.length], L[(h + 1) % L.length]].filter((x, i, arr) => arr.indexOf(x) === i).map(([t, q]) => ({ t, q, k: 'staple' })); title = `${cat(a.cat).label}好きの定番`; }
   const links = items.slice(0, 3).map((x) => [x.t, rkUrl(x.q), 'rk', '', x.k, x.q]);
   // A8 の提携案件（作品を観る・読むなど）は、枠が空いていれば1件だけ足す
