@@ -165,7 +165,7 @@ export function mleagueBody(a, ordered, { clipHtml, resHtml, esc }) {
   for (const x of cs) {
     { const u = (x.c.img || [])[0] || x.c.url; if (seenImg.has(u)) continue; seenImg.add(u);
       // 同じ局の同じ結果を伝えるファンの静止画（注記が同じ）は1枚だけ（Muse「同一画像5回」）。動画は残す
-      const nb2 = (x.c.note || '').replace(/^\d\d:\d\d｜/, ''); if (x.s.kind === 'result' && !x.c.video && !/yaginuma/.test(x.c.url || '') && seenImg.has('N' + nb2)) continue; seenImg.add('N' + nb2); }
+      const nb2 = (x.c.note || '').replace(/^\d\d:\d\d｜/, ''); if (x.s.kind === 'result' && !/yaginuma/.test(x.c.url || '') && seenImg.has('N' + nb2)) continue; seenImg.add('N' + nb2); }
     const s = x.s; const img = { c: x.c, at: s.at, until: s.until, kind: s.kind, ps: [], w: who((x.c.note || '') + ' ' + (x.c.cap || '')) };
     if ((s.kind === 'pre' || s.kind === 'post') && s.at < firstHandAt - 60e3) { pre.push(img); continue; }
     if (s.kind === 'pre' && !(s.tb ? [...games.values()].some((v) => v.tb === s.tb && v.hands.size) : games.size && [...games.values()].some((v) => v.hands.size) && s.g >= 2)) { pre.push(img); continue; }
@@ -295,12 +295,13 @@ export function mleagueBody(a, ordered, { clipHtml, resHtml, esc }) {
     const items = [];
     for (const gm of rg.sort((x, y) => x.g - y.g)) {
       const gl = multi ? `第${gm.g}試合 ` : '';
-      let carry = [], from = '';
+      let carry = [], carryLead = [], from = '';
       for (const hd of gm.list) {
         const n = nps(hd.imgs) + hd.lead.length;
-        if (!n && hd !== gm.list[gm.list.length - 1]) { carry.push(...hd.imgs); from = from || hd.h; continue; }
+        // レスの少ない局（5件未満）は次の局とまとめる（Muse「薄い局を短く畳んで山場に紙面を寄せる」）。結果カードと少ないレスはそのまま残る
+        if (n < 5 && hd !== gm.list[gm.list.length - 1]) { carry.push(...hd.imgs); carryLead.push(...hd.lead); from = from || hd.h; continue; }
         const id = `k${++secN}`; items.push([gl + hd.h, id]);
-        h += sec(gl + (from ? `${from}〜${hd.h}` : hd.h), ctxOf(tb, gm.g, hd.h), carry.concat(hd.imgs), '', hd.lead, scoreOf(tb, gm.g, hd.h), id, spark(`${tb}${multi && gm.g > 1 ? ` 第${gm.g}試合` : ''} ${hd.h}`)); carry = []; from = '';
+        h += sec(gl + (from ? `${from}〜${hd.h}` : hd.h), ctxOf(tb, gm.g, from || hd.h), carry.concat(hd.imgs), '', carryLead.concat(hd.lead), scoreOf(tb, gm.g, from || hd.h), id, spark(`${tb}${multi && gm.g > 1 ? ` 第${gm.g}試合` : ''} ${from || hd.h}`)); carry = []; carryLead = []; from = '';
       }
       const eg = gamesOf(tb).filter((v) => v.g === gm.g || (!v.list.length && v.g === gm.g + 1));
       h += sec(`${gl}終局`, ctxOf(tb, gm.g, '終局'), eg.flatMap((v) => v.between), ' end', [], scoreOf(tb, gm.g, '終局'), '', spark(`${tb} 終局`, true));
@@ -328,7 +329,8 @@ export function mleagueBody(a, ordered, { clipHtml, resHtml, esc }) {
   html += `<h2 class="taku-h">${esc(focus)}</h2>` + focusHtml;
   for (const v of [...games.values()].filter((v) => !v.list.length && !tables.includes(v.tb))) post.push(...v.between);
   html += sec('試合後', (a.handCtx || {})['試合後'], post, ' end');
-  html += `<p class="honpen-end">本編はここまで。ここから下は資料編（同じ時間の別の卓・試合前の画像・前の試合のスレ）</p>`;
+  const restN = [...games.values()].filter((v) => v.tb !== focus).reduce((n2, v) => n2 + v.list.reduce((m2, h2) => m2 + h2.lead.length + nps(h2.imgs), 0) + nps(v.between), 0) + old.length + side.length;
+  html += `<p class="honpen-end">本編はここまで。ここから下は資料編（同じ時間の別の卓・試合前の画像・前の試合のスレ／約${restN}レス）</p>`;
   for (const tb of tables.filter((t) => t !== focus)) html += `<h2 class="taku-h side">資料編：その頃の${esc(tb)}</h2>` + tableHtml(tb, false);
   html += sec('資料編：試合前の画像', '', preMore, ' end');
   // 卓がつかめない無関係の画像（他の卓だけの試合）
