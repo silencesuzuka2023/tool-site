@@ -3,13 +3,13 @@
  "key": "1792725807",
  "bbs": "mj",
  "title": "麻雀一番街 35丁目",
- "res": 624,
- "ageHours": 1292.7,
+ "res": 625,
+ "ageHours": 1303.2,
  "ikioi": 12,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1792725807/",
  "cat": "mahjong",
  "board": "麻雀・他",
- "growth": 2,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -18,7 +18,7 @@
  "images": 9,
  "reactions": 20,
  "eroHot": [],
- "fetchedAt": "2026-12-16T00:09:30.484Z",
+ "fetchedAt": "2026-12-16T10:39:20.449Z",
  "posts": [
   {
    "no": 1,
@@ -4387,6 +4387,13 @@
    "date": "2026/12/16(水) 08:59:47.63",
    "id": "/th7lCGm",
    "text": "🌼㊗🌸  ジャン爺👴復活！\nいつもありがとう雀じい"
+  },
+  {
+   "no": 625,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/16(水) 19:35:50.79",
+   "id": "pzUiMBne",
+   "text": "そもそも50歳ってじいさんなかな？？？"
   }
  ]
 }
