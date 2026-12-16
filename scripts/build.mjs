@@ -118,7 +118,11 @@ const is2D = (a) => ['anime', 'game'].includes(a.cat);
 const eroRank = (days = 3, lim = 20) => { const since = NOWB - days * 86400e3; const all = [];
   for (const a of arts) { if (new Date(a.publishedAt).getTime() < since || a.cat === 'mahjong') continue; imgPosts(a).filter((x) => x.n > 0).sort((x, y) => y.n - x.n).slice(0, 2).forEach((x) => all.push({ a, no: x.no, u: x.us[0], n: x.n })); }
   return all.sort((x, y) => y.n - x.n).slice(0, lim); };
-const rankStrip = (list, title, more = '') => list.length ? `<section class="ero-rank" data-wk="strip"><h2 class="sec">${esc(title)}${more}</h2><div class="er-strip">${list.map((x, i) => `<a href="/a/${x.a.slug}/#r${x.no}" title="${esc(x.a.title)}"><span class="er-img"><img src="${imgUrl(x.u)}" data-o="${esc(x.u)}" alt="${esc((x.a.tags || [])[0] || x.a.title)}" loading="lazy" referrerpolicy="no-referrer" ${GONE_ERR}></span><b class="er-no"></b><span class="er-n">エッッ${x.n}</span></a>`).join('')}</div></section>` : '';
+// エッッ記事ランキング（2026-12-17 運営者「画像ではなく記事のランキングに」）：直近N日の記事を、スレの反応レス（エッッ・たまらん等）の数で
+const eroArtRank = (days = 7, lim = 20) => { const since = NOWB - days * 86400e3;
+  return arts.filter((a) => a.cat !== 'mahjong' && new Date(a.updatedAt || a.publishedAt).getTime() >= since && thumbCands(a)[0] && statsOf(a).ero > 0 && (isEroArt(a) || GAL.includes(a.cat) || is2D(a)))
+    .map((a) => ({ a, u: thumbCands(a)[0], n: statsOf(a).ero })).sort((x, y) => y.n - x.n).slice(0, lim); };
+const rankStrip = (list, title, more = '') => list.length ? `<section class="ero-rank" data-wk="strip"><h2 class="sec">${esc(title)}${more}</h2><div class="er-strip">${list.map((x, i) => `<a href="/a/${x.a.slug}/${x.no ? `#r${x.no}` : ''}" title="${esc(x.a.title)}"><span class="er-img"><img src="${imgUrl(x.u)}" data-o="${esc(x.u)}" alt="${esc((x.a.tags || [])[0] || x.a.title)}" loading="lazy" referrerpolicy="no-referrer" ${GONE_ERR}></span><b class="er-no"></b><span class="er-n">エッッ${x.n}</span><span class="er-t">${esc(x.a.title)}</span></a>`).join('')}</div></section>` : '';
 // 画像タイルの入口（機能12）：カテゴリごとに、いちばん新しいエロ系記事の代表画像
 const tileOf = (href, label, list) => { const a = list.find((x) => thumbCands(x)[0]); if (!a) return ''; const u = thumbCands(a)[0]; return `<a class="tile" href="${href}"><img src="${imgUrl(u)}" data-o="${esc(u)}" alt="${esc(label)}" loading="lazy" referrerpolicy="no-referrer" ${IMG_ERR}><span>${esc(label)}<i>${list.length}</i></span></a>`; };
 
@@ -183,7 +187,7 @@ const layout = ({ title, desc, canonical, body, active, wide, noindex }) => `<!D
 async function write(p, html) { const f = path.join(OUT, p, 'index.html'); await fs.mkdir(path.dirname(f), { recursive: true }); await fs.writeFile(f, html); }
 
 // 記事ページ
-const todayRankA = eroRank(7, 20);
+const todayRankA = eroArtRank(7, 20);
 for (const a of arts) {
   APPROVED = new Set(a.approvedImages || []);
   const c = cat(a.cat);
@@ -259,7 +263,7 @@ const sceneOf = (no) => {
   const related = same.length ? `<section class="list-sec"><h2 class="sec">${esc(person)}の関連記事</h2><ul class="list">${same.slice(0, 12).map(row).join('')}</ul>${same.length > 12 ? `<p class="more-link"><a href="${tagUrl(person)}">${esc(person)}の記事をすべて見る（${same.length}本）</a></p>` : ''}</section>` : '';
   const more = arts.filter((x) => x.slug !== a.slug && !same.includes(x) && x.cat === a.cat).slice(0, 8);
   await write(`a/${a.slug}`, layout({ title: `${a.title}｜${SITE.name}`, desc: a.lead || a.title, canonical: `/a/${a.slug}/`, active: a.cat,
-    body: `<article class="art${['ana', 'idol', 'athlete', 'seiyu'].includes(a.cat) ? ' gal' : ''}">${main}</article>${isEroArt(a) ? rankStrip(todayRankA, '今週のエッッ画像', ' <a class="sec-more" href="/ero/">もっと見る</a>') : ''}${related}${more.length ? `<section class="list-sec"><h2 class="sec">次に読む</h2><ul class="list">${more.map(row).join('')}</ul></section>` : ''}<section class="list-sec others" data-g="${GAL.includes(a.cat) ? 'gallery' : (['anime', 'game'].includes(a.cat) ? 'anime' : 'general')}" hidden><h2 class="sec">他のまとめサイトの新着</h2><ul class="list ext"></ul></section><script src="/assets/others.js?v=${CSSV}" defer></script>` }));
+    body: `<article class="art${['ana', 'idol', 'athlete', 'seiyu'].includes(a.cat) ? ' gal' : ''}">${main}</article>${isEroArt(a) ? rankStrip(todayRankA, '今週のエッッ記事', ' <a class="sec-more" href="/ero/">もっと見る</a>') : ''}${related}${more.length ? `<section class="list-sec"><h2 class="sec">次に読む</h2><ul class="list">${more.map(row).join('')}</ul></section>` : ''}<section class="list-sec others" data-g="${GAL.includes(a.cat) ? 'gallery' : (['anime', 'game'].includes(a.cat) ? 'anime' : 'general')}" hidden><h2 class="sec">他のまとめサイトの新着</h2><ul class="list ext"></ul></section><script src="/assets/others.js?v=${CSSV}" defer></script>` }));
 }
 
 // 一覧のページ分け：30本ずつ。1ページ目は base、2ページ目以降は base/page/N/
@@ -279,20 +283,20 @@ async function writeList(dir, base, list, headHtml, meta) {
 const top10 = hot.length ? `<section class="top10"><h2 class="sec">アクセスランキング<span class="t10b"><button type="button" onclick="this.closest('.top10').querySelector('ol').scrollTo({top:0,behavior:'smooth'})">1〜5位</button><button type="button" onclick="var o=this.closest('.top10').querySelector('ol');o.scrollTo({top:o.scrollHeight,behavior:'smooth'})">6〜10位</button></span></h2><ol>${hot.map((a, i) => `<li><a href="/a/${a.slug}/"><b>${i + 1}</b><span>${esc(a.title)}</span></a></li>`).join('')}</ol></section>` : '';
 const eroArts = arts.filter(isEroArt);
 const tiles = `<nav class="tiles">${[
-  tileOf('/ero/', 'エッッ画像ランキング', eroRank(7, 60).map((x) => x.a)),
+  tileOf('/ero/', 'エッッ記事ランキング', eroArtRank(7, 60).map((x) => x.a)),
   tileOf('/c/idol/', 'グラドル・アイドル', eroArts.filter((a) => a.cat === 'idol')),
   tileOf('/2d/', '2次元のエッッ', eroArts.filter(is2D)),
   tileOf('/c/ana/', '女子アナ', arts.filter((a) => a.cat === 'ana' && thumbCands(a)[0])),
   tileOf('/c/seiyu/', '声優', arts.filter((a) => a.cat === 'seiyu' && thumbCands(a)[0])),
   tileOf('/c/athlete/', 'スポーツ選手', arts.filter((a) => a.cat === 'athlete' && thumbCands(a)[0])),
 ].join('')}</nav>`;
-const todayRank = eroRank(7, 20);
-if (arts.length) await writeList('', '/', arts, `${tiles}${rankStrip(todayRank, '今週のエッッ画像', ' <a class="sec-more" href="/ero/">もっと見る</a>')}${top10}<h2 class="sec">新着</h2>`, { title: SITE.name, desc: SITE.tagline, active: 'top' });
+const todayRank = eroArtRank(7, 20);
+if (arts.length) await writeList('', '/', arts, `${tiles}${rankStrip(todayRank, '今週のエッッ記事', ' <a class="sec-more" href="/ero/">もっと見る</a>')}${top10}<h2 class="sec">新着</h2>`, { title: SITE.name, desc: SITE.tagline, active: 'top' });
 else await write('', layout({ title: SITE.name, desc: SITE.tagline, canonical: '/', active: 'top', body: `<div class="soon"><p class="big">近日オープン</p><p>5ちゃんねるで盛り上がっているスレッドを、いちばん読みやすくまとめるサイトです。</p></div>` }));
 // エッッ画像ランキングのページ（直近3日・7日）
-{ const d3 = eroRank(3, 60), d7 = eroRank(7, 60);
-  const grid = (list) => `<div class="er-grid">${list.map((x, i) => `<a href="/a/${x.a.slug}/#r${x.no}"><span class="er-img"><img src="${imgUrl(x.u)}" data-o="${esc(x.u)}" alt="${esc((x.a.tags || [])[0] || x.a.title)}" loading="lazy" referrerpolicy="no-referrer" ${GONE_ERR}></span><b class="er-no"></b><span class="er-n">エッッ${x.n}</span><span class="er-t">${esc(x.a.title)}</span></a>`).join('')}</div>`;
-  await write('ero', layout({ title: `エッッ画像ランキング｜${SITE.name}`, desc: '5ちゃんねるで「エッッ」「たまらん」の反応がいちばん多く付いた画像のランキング', canonical: '/ero/', active: '', body: `<h1 class="cat-h" style="--c:#E03131">エッッ画像ランキング</h1><p class="lead-s">読者のみなさんがエッッボタンを押した数で、1週間ごとに並べています。押された数がまだ少ないうちは、スレで「エッッ」「たまらん」の反応が多かった画像を出しています。画像を押すと、そのレスの場所に飛びます。</p><div id="wk-ero" hidden><h2 class="sec">今週エッッボタンがいちばん押された画像</h2><div class="er-grid wk-img"></div><h2 class="sec">今週エッッボタンがいちばん押された記事</h2><ol class="wk-art"></ol></div><div id="wk-fb"><h2 class="sec">ここ3日</h2>${grid(d3)}<h2 class="sec">ここ1週間</h2>${grid(d7)}</div>` }));
+{ const d3 = eroArtRank(3, 60), d7 = eroArtRank(7, 60);
+  const grid = (list) => `<div class="er-grid">${list.map((x, i) => `<a href="/a/${x.a.slug}/"><span class="er-img"><img src="${imgUrl(x.u)}" data-o="${esc(x.u)}" alt="${esc((x.a.tags || [])[0] || x.a.title)}" loading="lazy" referrerpolicy="no-referrer" ${GONE_ERR}></span><b class="er-no"></b><span class="er-n">エッッ${x.n}</span><span class="er-t">${esc(x.a.title)}</span></a>`).join('')}</div>`;
+  await write('ero', layout({ title: `エッッ記事ランキング｜${SITE.name}`, desc: '5ちゃんねるで「エッッ」「たまらん」の反応がいちばん多く付いた記事の週間ランキング', canonical: '/ero/', active: '', body: `<h1 class="cat-h" style="--c:#E03131">エッッ記事ランキング</h1><p class="lead-s">読者のみなさんがエッッボタンを押した数で、1週間ごとに記事を並べています。押された数がまだ少ないうちは、スレで「エッッ」「たまらん」の反応が多かった記事を出しています。</p><div id="wk-ero" hidden><h2 class="sec">今週エッッボタンがいちばん押された記事</h2><div class="er-grid wk-art"></div></div><div id="wk-fb"><h2 class="sec">ここ3日</h2>${grid(d3)}<h2 class="sec">ここ1週間</h2>${grid(d7)}</div>` }));
   // 週間ランキング用：記事ごとの画像（レス番号→画像）。ボタンの数はブラウザがAPIから取る
   const map = {}; for (const a of arts) { if (a.cat === 'mahjong') continue; const ip = imgPosts(a); if (!ip.length) continue; const o = {}; ip.forEach((x) => { o[x.no] = [imgUrl(x.us[0])]; }); map[a.slug] = [a.title, (a.tags || [])[0] || '', o, thumbCands(a)[0] ? imgUrl(thumbCands(a)[0]) : '']; }
   await fs.writeFile('public/rxmap.json', JSON.stringify(map));
