@@ -82,14 +82,21 @@ export function scenes(a, posts) {
   const RW = /ロン(?!しろ|して|せ|牌|待)|ツモ(?![れっ切ら])|あがっ|アガっ|上がっ|和了っ|放銃|振り込|満貫|跳満|倍満|三倍満|役満|流局|\d{1,2}[,，]?[0-9]00(?:点|オール)?(?!\d)/;
   const sortedPosts = posts.map((p) => ({ t: postTime(p), p })).filter((x) => x.t).sort((x, y) => x.t - y.t);
   const resultWordAt = (from, to, tb) => { for (const x of sortedPosts) { if (x.t < from) continue; if (x.t > to) break; if (!RW.test(x.p.text) || x.p.text.length > 60 || /^>>/.test(x.p.text)) continue; const t2 = tableOfText(x.p.text); if (t2 && t2 !== tb) continue; return x.t; } return 0; };
+  const TAME = /リーチ|立直|ダマ|テンパイ|聴牌|テンパ|待ち|来い|こい|出る|出ろ|刺さ|危な|ピンチ|追っかけ/;
+  const tameRatio = (t) => { let tm = 0, rs = 0; for (const x of sortedPosts) { if (x.t < t) continue; if (x.t > t + 30e3) break; if (TAME.test(x.p.text)) tm++; if (RW.test(x.p.text) || /やった|きた[ぁあー]|ｷﾀ|おめ|ナイス|ｗｗｗ|www/.test(x.p.text)) rs++; } return tm >= 3 && tm > rs * 1.5; };
   const claimed = [];
   const onsetNear = (T, lo, tb, exact) => {
     let best = null;
-    for (let i = Math.max(0, Math.floor((T - (exact ? 90e3 : 240e3) - t0) / BIN)); i <= Math.min(nb - 1, Math.floor((T + (exact ? 40e3 : 20e3) - t0) / BIN)); i++) {
+    for (let i = Math.max(0, Math.floor((T - (exact ? 90e3 : +(process.env.MLW || 200) * 1e3) - t0) / BIN)); i <= Math.min(nb - 1, Math.floor((T + (exact ? +(process.env.MLE || 120) * 1e3 : 10e3) - t0) / BIN)); i++) {
       const t = t0 + i * BIN; if (t < lo) continue;
       // 急増＝直前30秒より直後30秒のレスが大きく増えた瞬間（盛り上がりが続いている途中でも拾える）
       const jump = s30[i] - (i >= 3 ? s30[i - 3] : 0);
-      if (s30[i] >= thr && jump >= base) { const score = jump / base - Math.abs(T - (exact ? 30e3 : 75e3) - t) / 45e3 + 3 * nameShare(tb, i); if (!best || score > best.score) best = { t, score }; }
+      // 急増＝直前1分の勢いの2倍以上（遅い時間帯のスレでも拾えるよう、全体の平均ではなく直前と比べる）
+      const prev = i >= 6 ? (s30[i - 3] + s30[i - 6]) / 2 : base; const LM = +(process.env.MLL || 1.8);
+      if (s30[i] >= Math.max(5, prev * LM) && jump >= Math.max(3, prev * (LM - 1))) { const tame = tameRatio(t); // 溜め語（リーチ／ダマ／テンパイ…）ばかりの急増は「溜め」。瞬間の候補から外す（Muse 2026-12-16）
+        let pk = 0; for (let j = i; j < i + 6 && j < nb; j++) pk = Math.max(pk, s30[j]);
+        const PW = +(process.env.MLP || 1), DW = +(process.env.MLD || 60);
+        const score = jump / Math.max(3, prev) + PW * pk / base - Math.abs(T - (exact ? 30e3 : 35e3) - t) / (DW * 1e3) + 3 * nameShare(tb, i) - (tame ? 6 : 0); if (!best || score > best.score) best = { t, score }; }
     }
     if (best) claimed.push(best.t);
     return best && best.t;
@@ -112,12 +119,12 @@ export function scenes(a, posts) {
     if (fixed) at = fixed.s.at;
     else if (isDraw(xs)) {
       const twMin = Math.min(...xs.map((x) => x.tw)); const nt0 = Math.min(...xs.map((x) => x.s._nt || Infinity));
-      const d = yDelays.length ? [...yDelays].sort((p, q) => p - q)[Math.floor(yDelays.length / 2)] : 75e3;
+      const d = yDelays.length ? [...yDelays].sort((p, q) => p - q)[Math.floor(yDelays.length / 2)] : 35e3;
       at = Math.max(lo, (nt0 < twMin && nt0 >= lo + 120e3 ? nt0 : twMin - d));
     }
     else {
       const twMin = Math.min(...xs.map((x) => x.tw)); const nt = Math.min(...xs.map((x) => x.s._nt || Infinity));
-      const T = nt < twMin && nt >= lo + 120e3 ? nt : twMin; // 注記の時刻（手で直した場面時刻）は前の結果から2分以上あとのときだけ信じる
+      const T = !process.env.MLNONOTE && nt < twMin && nt >= lo + 120e3 ? nt : twMin; // 注記の時刻（手で直した場面時刻）は前の結果から2分以上あとのときだけ信じる
       const on = onsetNear(T, lo, k.split('|')[0], T === nt);
       at = on ? on - 10e3 : T - 120e3;
       // 二段判定（Muse 2026-12-16）：急増の前後に出る結果語（ロン／ツモ／あがった／放銃…）の初出を瞬間にする。リーチの急増と重なっても外しにくい
