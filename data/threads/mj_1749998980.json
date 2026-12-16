@@ -3,8 +3,8 @@
  "key": "1749998980",
  "bbs": "mj",
  "title": "九品院殿希譽英徳雀魂巨聖茂雄大居士",
- "res": 779,
- "ageHours": 13170.8,
+ "res": 780,
+ "ageHours": 13174.8,
  "ikioi": 1,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1749998980/",
  "cat": "mahjong",
@@ -15,7 +15,7 @@
  "must": null,
  "fanservice": true,
  "score": 3,
- "images": 1111,
+ "images": 1112,
  "reactions": 1,
  "eroHot": [
   243,
@@ -31,7 +31,7 @@
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2026-12-16T09:38:28.950Z",
+ "fetchedAt": "2026-12-16T13:37:41.360Z",
  "posts": [
   {
    "no": 1,
@@ -5485,6 +5485,13 @@
    "date": "2026/12/16(水) 18:21:59.47",
    "id": "jVz8zpO7",
    "text": "https://pbs.twimg.com/media/HZiOKuHbYAAzu0p.jpg:orig#.jpg"
+  },
+  {
+   "no": 780,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/16(水) 22:26:16.40",
+   "id": "SHKZz5pH",
+   "text": "https://i.imgur.com/cO0QcOc.jpeg"
   }
  ]
 }
