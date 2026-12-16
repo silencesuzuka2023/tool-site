@@ -13,6 +13,13 @@ export async function onRequestGet({ request, env }) {
     const d = await db(env); const r = await d.prepare("SELECT slug, no, n FROM reacts WHERE kind = 'e' ORDER BY n DESC LIMIT 200").all();
     return new Response(JSON.stringify(r.results || []), { headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=300' } });
   }
+  const sums = u.searchParams.get('sums'); // 一覧用：記事ごとのエッッボタン合計
+  if (sums) {
+    const list = sums.split(',').filter(okSlug).slice(0, 80); if (!list.length) return json({});
+    const d = await db(env); const r = await d.prepare(`SELECT slug, SUM(n) AS n FROM reacts WHERE kind = 'e' AND slug IN (${list.map(() => '?').join(',')}) GROUP BY slug`).bind(...list).all();
+    const o = {}; for (const x of r.results || []) o[x.slug] = x.n;
+    return new Response(JSON.stringify(o), { headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=120' } });
+  }
   if (!okSlug(slug)) return json({ error: 'bad' }, 400);
   const d = await db(env); const r = await d.prepare('SELECT no, kind, n FROM reacts WHERE slug = ?').bind(slug).all();
   return json(r.results || []);
