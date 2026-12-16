@@ -3,13 +3,13 @@
  "key": "1792725807",
  "bbs": "mj",
  "title": "麻雀一番街 35丁目",
- "res": 625,
- "ageHours": 1303.2,
+ "res": 627,
+ "ageHours": 1304.7,
  "ikioi": 12,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1792725807/",
  "cat": "mahjong",
  "board": "麻雀・他",
- "growth": 4,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -18,7 +18,7 @@
  "images": 9,
  "reactions": 20,
  "eroHot": [],
- "fetchedAt": "2026-12-16T10:39:20.449Z",
+ "fetchedAt": "2026-12-16T12:09:31.830Z",
  "posts": [
   {
    "no": 1,
@@ -4394,6 +4394,20 @@
    "date": "2026/12/16(水) 19:35:50.79",
    "id": "pzUiMBne",
    "text": "そもそも50歳ってじいさんなかな？？？"
+  },
+  {
+   "no": 626,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/16(水) 19:55:24.30",
+   "id": "LsnLMcjy",
+   "text": "雀にい"
+  },
+  {
+   "no": 627,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/16(水) 20:57:49.23",
+   "id": "K1J1zw8G",
+   "text": "イカサマ無ければ言う事無しなんだがな\nまあそんな事したら無課金勢だらけになって儲からんから\nしょうがないけどな"
   }
  ]
 }
