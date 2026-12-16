@@ -16,7 +16,12 @@
   "none": true
  },
  "publishedAt": "2026-12-17T04:05:00+09:00",
- "approvedImages": [],
+ "approvedImages": [
+  "https://imgur.com/X87Uyjl.jpeg",
+  "https://pbs.twimg.com/media/HZg6BHEXUAAgsxn.jpg",
+  "https://i.imgur.com/SOTLjzf.jpeg",
+  "https://i.imgur.com/WmIkHP6.jpg"
+ ],
  "rejectedImages": [],
  "newsUrl": "https://news.yahoo.co.jp/articles/fb0ca579904de16eff2880014312b8de9edef329",
  "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261216-00000011-jij-000-13-view.jpg",
