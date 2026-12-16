@@ -190,7 +190,7 @@ export function mleagueBody(a, ordered, { clipHtml, resHtml, esc }) {
   }
   const focusName = Object.keys(nameTable).find((n) => (a.title + (a.tags || []).join(' ')).includes(n) || (a.title).includes(n.slice(0, 2)));
   const tcount = {}; for (const v of games.values()) tcount[v.tb] = (tcount[v.tb] || 0) + v.list.reduce((s, h) => s + h.imgs.length, 0);
-  const focus = (focusName && nameTable[focusName]) || Object.keys(tcount).sort((x, y) => tcount[y] - tcount[x])[0] || '';
+  const focus = a.focusTb || (focusName && nameTable[focusName]) || Object.keys(tcount).sort((x, y) => tcount[y] - tcount[x])[0] || '';
   // 局の印がない「対局中」の画像：卓が分かればその卓の進行中の局へ、分からなければレスの急増が近い卓へ
   const handAt = (gm, t) => gm.list.find((hd) => t > hd.start && t <= hd.end + 5e3);
   const gamesOf = (tb) => [...games.values()].filter((v) => v.tb === tb);
