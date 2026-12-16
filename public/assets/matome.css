@@ -200,3 +200,10 @@ main{min-width:0}
 .top10 h2.sec{display:flex;align-items:center;gap:8px}.t10b{margin-left:auto;display:flex;gap:6px}.t10b button{font:inherit;font-size:.75rem;font-weight:700;border:0;border-radius:999px;background:rgba(255,255,255,.92);color:#1E5E1E;padding:5px 10px;cursor:pointer}
 /* スマホ：本文の白い枠を広く（運営者 2026-12-16「ギリギリ後ろの緑が見えるくらい」） */
 @media (max-width:640px){.wrap.grid{padding-left:4px;padding-right:4px}.art{padding:14px 10px 22px;border-radius:6px}}
+/* Mリーグ記事：続く画像は横スワイプの帯に */
+.clip-strip-w{margin:14px 0 18px}
+.clip-strip-h{margin:0 0 6px;font-size:.8rem;color:#2B6B2B;font-weight:700}.clip-strip-h b{background:#1FBF2A;color:#fff;border-radius:999px;padding:1px 8px;margin:0 2px}
+.clip-strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding-bottom:6px;scrollbar-width:thin}
+.clip-strip .clip{flex:0 0 86%;max-width:420px;scroll-snap-align:start;margin:0}
+.clip-strip .clip-imgs img{max-height:240px;object-fit:cover}
+.clip-strip .clip-by{font-size:.78rem}

@@ -185,7 +185,15 @@ for (const a of arts) {
     // その瞬間の公式映像（a.clips = [{after: レス番号, url: X の投稿 or YouTube, note: 一言}]）。麻雀の実況まとめなどで、山場のレスの直後に差し込む（2026-12-15 運営者の指示）
     // X の画像は自前の保存先（R2）から出す（imgUrl。保存前は元の画像）。見出しは「いつ・どの場面か」の注釈だけ（2026-12-16 運営者「この瞬間は不要」「すべての画像にいつのどのシーンか」「切り抜いて自前で保存」）
     const clipBody = (c) => c.img && c.img.length ? `<div class="clip-imgs${c.img.length > 1 ? ' multi' : ''}">${c.img.map((u) => `<a class="img" href="${imgUrl(u)}" target="_blank" rel="noopener"><img src="${imgUrl(u)}" data-o="${esc(u)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" alt="${esc(c.note || '')}" ${IMG_ERR}></a>`).join('')}</div><p class="clip-by">${c.video ? `▶ 動画${c.cap ? `「${esc(c.cap)}」` : ''}：` : '出典：'}<a href="${esc(c.url)}" target="_blank" rel="noopener">@${esc(c.by || c.url.split('/')[3])} の投稿${c.video ? '（Xで再生）' : ''}</a></p>` : linkify(c.url);
-    const sceneOf = (no) => (a.clips || []).filter((c) => c.after === no).map((c) => `<div class="clip">${c.note ? `<p class="clip-h">${esc(c.note)}</p>` : ''}${clipBody(c)}</div>`).join('');
+    // 同じ場所に3枚以上続く画像は、横にスワイプする帯にまとめる（運営者 2026-12-16「画像ばっかりでバランスが悪い。キンマWebみたいな見せ方を」）
+const clipHtml = (c) => `<div class="clip">${c.note ? `<p class="clip-h">${esc(c.note)}</p>` : ''}${clipBody(c)}</div>`;
+const sceneOf = (no) => {
+  const cs = (a.clips || []).filter((c) => c.after === no); if (!cs.length) return '';
+  // 局ごとにまとめる（注釈に局がない画像は直前の局に入れる）
+  const groups = []; let key = '';
+  for (const c of cs) { const m = (c.note || '').match(/(白卓|黒卓)?\s*[東南]\d局(\d本場)?/); const k = m ? m[0].trim() : key || ((c.note || '').split('｜')[1] || '').slice(0, 12); if (!groups.length || k !== key) groups.push({ k, cs: [] }); key = k; groups[groups.length - 1].cs.push(c); }
+  return groups.map((g) => g.cs.length < 2 ? g.cs.map(clipHtml).join('') : `<section class="clip-strip-w"><p class="clip-strip-h">${esc(g.k || 'この間の場面')}　<b>${g.cs.length}枚</b>　横にスワイプ ▶</p><div class="clip-strip">${g.cs.map(clipHtml).join('')}</div></section>`).join('');
+};
     // 広告の位置：3レス目の後／途中2か所（画像記事は画像約18枚ごと、通常記事は40%・70%）
     const isGal = GAL.includes(a.cat); const cut = new Set();
     if (isGal) { let n = 0, k = 0; ordered.forEach((p, i) => { n += (p.text.match(/h?ttps?:\/\/\S+\.(?:jpe?g|png|gif|webp)/gi) || []).length; if (n >= 18 * (k + 1) && k < 2 && i < ordered.length - 3) { cut.add(i + 1); k++; } }); }
