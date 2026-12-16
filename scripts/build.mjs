@@ -199,7 +199,64 @@ const sceneOf = (no) => {
     if (isGal) { let n = 0, k = 0; ordered.forEach((p, i) => { n += (p.text.match(/h?ttps?:\/\/\S+\.(?:jpe?g|png|gif|webp)/gi) || []).length; if (n >= 18 * (k + 1) && k < 2 && i < ordered.length - 3) { cut.add(i + 1); k++; } }); }
     else if (ordered.length >= 15) { cut.add(Math.floor(ordered.length * 0.4)); cut.add(Math.floor(ordered.length * 0.7)); }
     const posts = ordered.map((p, i) => (i === 3 && !ad('5ch-required') ? ad('article-early') : '') + (cut.has(i) ? ad(i === Math.min(...cut) ? 'article-mid' : 'article-mid2') : '') + `<div class="res" id="r${p.no}"><div class="rh">${p.no}：<span class="nm">${esc(p.name)}</span> ：${esc(p.date)} ID:${esc(p.id)}</div><div class="rb${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div></div>` + sceneOf(p.no)).join('\n');
-    main = `${head}${news}${ad('5ch-required')}<div class="thread">${sourceBox(a, a.source?.p1)}${posts}</div>${src}${prNote}${ad('article-bottom')}${shopBox(a)}${commentBox(a)}${/twitter-tweet/.test(posts) ? '<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>' : ''}`;
+    // Mリーグ記事は「局ごと」に組む（2026-12-16 運営者「局ごとという考え方は素晴らしい。横でなく縦に。画像の時間とレスの内容からどの局のどのシーンへのレスか判断して、対応する画像の下にレスを並べて」）
+    let body = posts;
+    if ((a.clips || []).length >= 15) {
+      const tw = (c) => { const m = (c.url || '').match(/status\/(\d+)/); return m ? Number(BigInt(m[1]) >> 22n) + 1288834974657 : 0; };
+      const pt = (p) => { const m = (p.date || '').match(/(\d{4})\/(\d\d)\/(\d\d)\D+(\d\d):(\d\d):(\d\d)/); return m ? Date.UTC(+m[1], m[2] - 1, +m[3], m[4] - 9, +m[5], +m[6]) : 0; };
+      const KY = /(白卓|黒卓)?\s*[東南]\d局(\d本場)?/;
+      const cs = [...a.clips].map((c) => ({ c, t: tw(c) })).sort((x, y) => x.t - y.t);
+      const secs = []; const byKey = new Map(); let key = '', table = '', started = false;
+      const KI = (k) => { const m = k.match(/([東南])(\d)局(?:(\d)本場)?/); return m ? (m[1] === '南' ? 4 : 0) * 100 + (+m[2]) * 10 + (+(m[3] || 0)) : -1; };
+      const game = {}, lastKI = {}, lastT = {};
+      for (const x of cs) {
+        const body = (x.c.note || '').split('｜').slice(1).join('｜');
+        const m = body.match(KY); let k = m ? m[0].trim() : '';
+        if (k && !/^[白黒]卓/.test(k)) k = (table ? table + ' ' : '') + k;
+        if (k) {
+          table = (k.match(/^[白黒]卓/) || [table])[0]; started = true;
+          const ki = KI(k); game[table] = game[table] || 1;
+          if (lastKI[table] !== undefined && ki < lastKI[table] - 15 && x.t - lastT[table] > 15 * 60e3) game[table]++;
+          lastKI[table] = Math.max(ki, game[table] > 1 && ki < (lastKI[table] || 0) ? ki : (lastKI[table] ?? ki)); lastKI[table] = ki; lastT[table] = x.t;
+          if (game[table] > 1) k = k.replace(/^([白黒]卓)/, `$1 第${game[table]}試合`);
+        }
+        else if (!started || /試合前|開始前|対局者|選手入場/.test(body)) k = started ? key : '試合前';
+        else if (/第\d試合\s*(詳細)?結果|試合\s*終了|最終結果|トップの?インタビュー|振り返り|ふり返り|おめでとう/.test(body)) k = '試合後';
+        else k = key;
+        let sec = byKey.get(k);
+        if (!sec) { sec = { k, t: x.t, cs: [], ps: [] }; byKey.set(k, sec); secs.push(sec); }
+        key = k; sec.cs.push(x.c);
+      }
+      // 局の区間：その卓の前の局の結果（柳沼さんの速報）から、この局の結果まで。レスは結果の90秒後までをその局への反応とみなす
+      const hands = secs.filter((s2) => s2.k !== '試合前' && s2.k !== '試合後');
+      const isRes = (c) => /yaginuma/.test(c.url || '') || /流局|ロン|ツモ/.test(c.note || '');
+      const byTable = {}; for (const s2 of hands) { const tb = (s2.k.match(/^[白黒]卓( 第\d試合)?/) || [''])[0]; (byTable[tb] = byTable[tb] || []).push(s2); }
+      for (const list of Object.values(byTable)) {
+        for (const s2 of list) { const r = s2.cs.filter(isRes).map(tw); s2.end = (r.length ? Math.max(...r) : Math.max(...s2.cs.map(tw))) + 90e3; }
+        list.sort((x, y) => x.end - y.end);
+        list.forEach((s2, i) => { s2.t = i ? list[i - 1].end : Math.min(s2.t, s2.end - 30 * 60e3); });
+      }
+      // 試合前は先頭、試合後は最後。試合後の開始時刻は、最後の局の開始より後
+      const after = byKey.get('試合後'); if (after) after.t = Math.max(...hands.map((s2) => s2.end || s2.t), 0);
+      secs.sort((x, y) => (x.k === '試合前' ? -1 : y.k === '試合前' ? 1 : x.k === '試合後' ? 1 : y.k === '試合後' ? -1 : x.t - y.t));
+      const tc = {}; for (const s2 of hands) { const tb = (s2.k.match(/^[白黒]卓/) || [''])[0]; tc[tb] = (tc[tb] || 0) + s2.cs.length; }
+      const focus = Object.keys(tc).sort((x, y) => tc[y] - tc[x])[0] || '';
+      // 選手名→卓（注釈から）
+      const nameTable = {}; for (const x of cs) { const m = (x.c.note || '').match(/(白卓|黒卓)/); if (!m) continue; for (const n of (x.c.note.match(/[一-龥]{2,3}(?=が|から|の|（)/g) || [])) nameTable[n] = m[1]; }
+      const secOf = new Map(); const top = [];
+      for (const p of ordered) {
+        const anc = (p.text.match(/^>>(\d+)/) || [])[1];
+        if (anc && secOf.has(+anc)) { const s2 = secOf.get(+anc); s2.ps.push(p); secOf.set(p.no, s2); continue; }
+        const t = pt(p) - 60e3; const tb = Object.keys(nameTable).find((n) => p.text.includes(n));
+        let cand = secs.filter((s2) => s2.t <= t).sort((x, y) => x.t - y.t);
+        const want = tb ? nameTable[tb] : focus; { const c2 = cand.filter((s2) => s2.k.includes(want) || s2.k === '試合後'); if (c2.length) cand = c2; }
+        const s2 = cand[cand.length - 1];
+        if (s2) { s2.ps.push(p); secOf.set(p.no, s2); } else top.push(p);
+      }
+      const resHtml = (p) => `<div class="res" id="r${p.no}"><div class="rh">${p.no}：<span class="nm">${esc(p.name)}</span> ：${esc(p.date)} ID:${esc(p.id)}</div><div class="rb${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div></div>`;
+      body = top.map(resHtml).join('\n') + secs.map((s2) => `<section class="kyoku"><h3 class="kyoku-h">${esc(s2.k)}<span>${s2.cs.length}枚・${s2.ps.length}レス</span></h3>${s2.cs.map(clipHtml).join('')}${s2.ps.map(resHtml).join('\n')}</section>`).join('');
+    }
+    main = `${head}${news}${ad('5ch-required')}<div class="thread">${sourceBox(a, a.source?.p1)}${body}</div>${src}${prNote}${ad('article-bottom')}${shopBox(a)}${commentBox(a)}${/twitter-tweet/.test(body) ? '<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>' : ''}`;
   } else {
     const body = a.sections.map((s) => `<h2>${esc(s.h)}</h2>${s.items ? `<ul>${s.items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : ''}${s.text ? `<p>${esc(s.text)}</p>` : ''}`).join('');
     main = `${head}<div class="orig-body">${body}<div class="sources"><h2>情報元</h2><ul>${a.sources.map((s) => `<li><a href="${s.url}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join('')}</ul></div></div>`;

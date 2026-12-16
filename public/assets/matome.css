@@ -207,3 +207,7 @@ main{min-width:0}
 .clip-strip .clip{flex:0 0 86%;max-width:420px;scroll-snap-align:start;margin:0}
 .clip-strip .clip-imgs img{max-height:240px;object-fit:cover}
 .clip-strip .clip-by{font-size:.78rem}
+/* Mリーグ記事：局ごとの区切り */
+.kyoku{margin:18px 0 6px;border-top:3px solid #1FBF2A;padding-top:6px}
+.kyoku-h{position:sticky;top:0;z-index:5;margin:0 0 8px;background:#fff;padding:6px 0;font-size:1.05rem;font-weight:900;color:#0E5A1E;display:flex;align-items:baseline;gap:8px}
+.kyoku-h span{font-size:.75rem;font-weight:700;color:#7A867A}
