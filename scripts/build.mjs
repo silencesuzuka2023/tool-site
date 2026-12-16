@@ -122,6 +122,22 @@ const eroRank = (days = 3, lim = 20) => { const since = NOWB - days * 86400e3; c
 const eroArtRank = (days = 7, lim = 20) => { const since = NOWB - days * 86400e3;
   return arts.filter((a) => a.cat !== 'mahjong' && new Date(a.updatedAt || a.publishedAt).getTime() >= since && thumbCands(a)[0] && statsOf(a).ero > 0 && (isEroArt(a) || GAL.includes(a.cat) || is2D(a)))
     .map((a) => ({ a, u: thumbCands(a)[0], n: statsOf(a).ero })).sort((x, y) => y.n - x.n).slice(0, lim); };
+// 画像レスへの反応レス（本文はそのまま。URL入りは除く）
+const reactsOf = (a, no) => { const re = new RegExp('>>' + no + '(?!\\d)'); return (a.posts || []).filter((q) => q.no !== no && (q.under === no || re.test(q.text)) && !/h?ttps?:\/\//.test(q.text) && (q.react || ERX.test(q.text) || q.text.replace(/>>\d+\s*/g, '').length <= 25)).map((q) => q.text.replace(/>>\d+\s*/g, '').trim()).filter(Boolean).slice(0, 5); };
+// 機能（2026-12-17 運営者「1/4/6」）1：画像だけ縦スワイプ。画像と、その画像への反応レスを字幕に
+const swipeData = (a) => { const ip = imgPosts(a); const n = ip.reduce((k, x) => k + x.us.length, 0); if (n < 6 || a.cat === 'mahjong' || !(isEroArt(a) || GAL.includes(a.cat) || is2D(a))) return '';
+  const slides = ip.flatMap((x) => x.us.map((u, i) => ({ u: imgUrl(u), o: u, no: x.no, rx: i ? [] : reactsOf(a, x.no) })));
+  const tag0 = (a.tags || [])[0]; const nx = (tag0 && arts.find((y) => y.slug !== a.slug && (y.tags || []).includes(tag0) && thumbCands(y)[0])) || eroArtRank(7, 5).map((y) => y.a).find((y) => y.slug !== a.slug);
+  const d = { slides, next: nx ? { s: nx.slug, t: nx.title, u: imgUrl(thumbCands(nx)[0]) } : null };
+  return `<button class="sw-open" type="button">▶ 画像だけ縦スワイプで見る（${slides.length}枚）</button><script type="application/json" id="sw-data">${JSON.stringify(d).replace(/</g, '\\u003c')}</script><script src="/assets/swipe.js?v=${CSSV}" defer></script>`; };
+// 4：衣装・シーン別アルバム（スレの書き込みと題名の言葉で自動で分ける）
+const ALBUM = [['水着', /水着|ビキニ|競泳|ハイレグ/], ['コスプレ', /コスプレ|コス(?![トパメ])|レイヤー/], ['浴衣・ドレス', /浴衣|振袖|着物|ドレス|和装/], ['私服・オフショ', /私服|普段着|オフショ/], ['グラビア誌', /グラビア|表紙|写真集|雑誌|週プレ|ヤンジャン|FRIDAY|FLASH/]];
+const albumOf = (t, list) => { const items = []; if (list.filter((x) => isEroArt(x) || GAL.includes(x.cat) || is2D(x)).length * 2 < list.length) return '';
+  for (const x of list) { if (x.cat === 'mahjong') continue; for (const y of imgPosts(x)) { const p = (x.posts || []).find((q) => q.no === y.no); const txt = (p ? p.text : '') + ' ' + reactsOf(x, y.no).join(' ');
+    const c = (ALBUM.find(([, rx]) => rx.test(txt)) || ALBUM.slice(0, 3).find(([, rx]) => rx.test(x.title)) || ['その他'])[0]; items.push({ c, x, no: y.no, u: y.us[0] }); } }
+  const cats = ALBUM.map(([k]) => k).filter((k) => items.filter((i) => i.c === k).length >= 3); if (!cats.length) return '';
+  const shown = items.filter((i) => cats.includes(i.c)); const per = {}; const keep = shown.filter((i) => (per[i.c] = (per[i.c] || 0) + 1) <= 60);
+  return `<section class="album"><h2 class="sec">${esc(t)}のアルバム</h2><p class="al-note">スレの書き込みと題名から自動で分けています</p><div class="al-tabs">${cats.map((k, i) => `<button type="button" data-c="${k}"${i ? '' : ' class="on"'}>${k}<i>${keep.filter((j) => j.c === k).length}</i></button>`).join('')}</div><div class="al-grid">${keep.map((i) => `<a href="/a/${i.x.slug}/#r${i.no}" data-c="${i.c}"${i.c === cats[0] ? '' : ' hidden'}><img src="${imgUrl(i.u)}" data-o="${esc(i.u)}" alt="${esc(t)}の${i.c}の画像" loading="lazy" referrerpolicy="no-referrer" ${GONE_ERR}></a>`).join('')}</div><script>(function(){var s=document.currentScript.parentNode;s.querySelectorAll('.al-tabs button').forEach(function(b){b.onclick=function(){s.querySelectorAll('.al-tabs button').forEach(function(x){x.classList.toggle('on',x===b)});s.querySelectorAll('.al-grid a').forEach(function(a){a.hidden=a.getAttribute('data-c')!==b.getAttribute('data-c')})}})})()</script></section>`; };
 const rankStrip = (list, title, more = '') => list.length ? `<section class="ero-rank" data-wk="strip"><h2 class="sec">${esc(title)}${more}</h2><div class="er-strip">${list.map((x, i) => `<a href="/a/${x.a.slug}/${x.no ? `#r${x.no}` : ''}" title="${esc(x.a.title)}"><span class="er-img"><img src="${imgUrl(x.u)}" data-o="${esc(x.u)}" alt="${esc((x.a.tags || [])[0] || x.a.title)}" loading="lazy" referrerpolicy="no-referrer" ${GONE_ERR}></span><b class="er-no"></b><span class="er-n">エッッ${x.n}</span><span class="er-t">${esc(x.a.title)}</span></a>`).join('')}</div></section>` : '';
 // 画像タイルの入口（機能12）：カテゴリごとに、いちばん新しいエロ系記事の代表画像
 const tileOf = (href, label, list) => { const a = list.find((x) => thumbCands(x)[0]); if (!a) return ''; const u = thumbCands(a)[0]; return `<a class="tile" href="${href}"><img src="${imgUrl(u)}" data-o="${esc(u)}" alt="${esc(label)}" loading="lazy" referrerpolicy="no-referrer" ${IMG_ERR}><span>${esc(label)}<i>${list.length}</i></span></a>`; };
@@ -253,7 +269,7 @@ const sceneOf = (no) => {
       const hasBody = (p) => { const t = p.text || ''; const imgs = t.match(/h?ttps?:\/\/\S+/g) || []; const rest = t.replace(/h?ttps?:\/\/\S+/g, '').replace(/>>\d+(-\d+)?/g, '').replace(/[\s\-ー・.。、]/g, ''); return rest.length > 0 || imgs.some((u) => APPR.has(u.replace(/^ttp/, 'http'))); };
       body = mleagueBody(a, ordered.filter(hasBody), { clipHtml: (c, kind) => clipHtml({ ...c, note: shortNote(c) }).replace('<div class="clip">', `<div class="clip k-${kind}">`), resHtml, esc });
     }
-    main = `${head}${news}${ad('5ch-required')}<div class="thread">${sourceBox(a, a.source?.p1)}${body}</div>${src}${prNote}${ad('article-bottom')}${shopBox(a)}${commentBox(a)}${/twitter-tweet/.test(body) ? '<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>' : ''}${/class="rx"/.test(body) ? `<script src="/assets/rx.js?v=${CSSV}" defer></script>` : ''}`;
+    main = `${head}${swipeData(a)}${(a.clips || []).length >= 15 ? `<button class="rp-open" type="button">▶ スレで追体験（試合を早送りで再生）</button><script src="/assets/replay.js?v=${CSSV}" defer></script>` : ''}${news}${ad('5ch-required')}<div class="thread">${sourceBox(a, a.source?.p1)}${body}</div>${src}${prNote}${ad('article-bottom')}${shopBox(a)}${commentBox(a)}${/twitter-tweet/.test(body) ? '<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>' : ''}${/class="rx"/.test(body) ? `<script src="/assets/rx.js?v=${CSSV}" defer></script>` : ''}`;
   } else {
     const body = a.sections.map((s) => `<h2>${esc(s.h)}</h2>${s.items ? `<ul>${s.items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : ''}${s.text ? `<p>${esc(s.text)}</p>` : ''}`).join('');
     main = `${head}<div class="orig-body">${body}<div class="sources"><h2>情報元</h2><ul>${a.sources.map((s) => `<li><a href="${s.url}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join('')}</ul></div></div>`;
@@ -322,7 +338,7 @@ for (const t of TAGS) {
   const h1 = twoD && eroy ? `${t}のエロい画像まとめ` : pics.length >= 3 ? `${t}の画像まとめ` : `${t}の記事一覧`;
   const hero = pics.length >= 3 ? `<div class="tag-hero">${pics.map((y) => `<a href="/a/${y.x.slug}/#r${y.no}"><img src="${imgUrl(y.u)}" data-o="${esc(y.u)}" alt="${esc(t)}の画像（${esc(y.x.title.replace(/【[^】]*】/g, '').slice(0, 30))}）" loading="lazy" referrerpolicy="no-referrer" ${GONE_ERR}></a>`).join('')}</div>` : '';
   const upd = list[0] ? `<p class="lead-s">最終更新 ${jst(list[0].publishedAt)}・記事${list.length}本・画像${list.reduce((n, x) => n + statsOf(x).img, 0)}枚</p>` : '';
-  await writeList(`t/${t.replace(/[\/\\?#%]/g, "")}`, tagUrl(t), list, `<h1 class="cat-h" style="--c:#E64980">${esc(h1)}<span class="cnt">${list.length}本</span></h1>${upd}${hero}`, { title: `${h1}｜${SITE.name}`, desc: `${t}の${pics.length >= 3 ? '画像と' : ''}記事${list.length}本をまとめています。最新：${(list[0]?.title || '').slice(0, 60)}`, active: '', noindex: list.length < TAG_MIN });
+  await writeList(`t/${t.replace(/[\/\\?#%]/g, "")}`, tagUrl(t), list, `<h1 class="cat-h" style="--c:#E64980">${esc(h1)}<span class="cnt">${list.length}本</span></h1>${upd}${hero}${albumOf(t, list)}`, { title: `${h1}｜${SITE.name}`, desc: `${t}の${pics.length >= 3 ? '画像と' : ''}記事${list.length}本をまとめています。最新：${(list[0]?.title || '').slice(0, 60)}`, active: '', noindex: list.length < TAG_MIN });
 }
 
 // サイト内検索：/search/ の画面と索引。サーバーがないので、読者のブラウザで部分一致検索する
