@@ -249,11 +249,14 @@ const sceneOf = (no) => {
       const tc = {}; for (const s2 of hands) { const tb = (s2.k.match(/^[白黒]卓/) || [''])[0]; tc[tb] = (tc[tb] || 0) + s2.cs.length; }
       const tn = Object.keys(nameTable).find((n) => (a.title + (a.tags || []).join(' ')).includes(n)); const focus = (tn && nameTable[tn]) || Object.keys(tc).sort((x, y) => tc[y] - tc[x])[0] || '';
       // 選手名→卓（注釈から）
+      // 選手の呼び名（レスは愛称で書かれることが多い）
+      const ALIAS = { '多井': ['多井', 'たかはる', 'タカハル', 'たかはる'], '渡辺': ['渡辺', '太', 'ふとし'], '萩原': ['萩原', 'ハギ', 'はぎ', '萩'], '岡田': ['岡田', 'さやか', 'おかだ', 'オカダ'], '内川': ['内川', 'うっちー', 'ウッチー'], '鈴木大': ['大介', 'ダイスケ', 'だいすけ', '鈴木大'], '醍醐': ['醍醐', 'だいご'], '柴田': ['HIRO', '柴田', 'ヒロ'], '三浦': ['三浦'], '勝又': ['勝又', 'かつまた'], '茅森': ['茅森', 'かやもり', 'カヤモリ'], '下石': ['下石', 'げき'], '本田': ['本田', 'ほんだ'], '尻無濱': ['尻無濱', '尻', 'しりなし'], '浅見': ['浅見', 'あさみ'], '白鳥': ['白鳥', 'しらとり', 'ショー'] };
+      const who = (txt) => Object.keys(ALIAS).filter((n) => ALIAS[n].some((w) => txt.includes(w)));
       const secOf = new Map(); const top = [];
       for (const p of ordered) {
         const anc0 = (p.text.match(/^>>(\d+)/) || [])[1]; const anc = anc0 && String(+anc0 + (p.part || 0) * 10000);
         if (anc && secOf.has(+anc)) { const s2 = secOf.get(+anc); s2.ps.push(p); secOf.set(p.no, s2); continue; }
-        const t = pt(p) - 60e3; const tb = Object.keys(nameTable).find((n) => p.text.includes(n));
+        const t = pt(p) - 60e3; const tb0 = Object.keys(nameTable).find((n) => p.text.includes(n)); const pw0 = who(p.text).map((n) => Object.keys(nameTable).find((k2) => k2.includes(n) || n.includes(k2))).filter(Boolean); const tb = tb0 || pw0[0];
         let cand = secs.filter((s2) => s2.t <= t).sort((x, y) => x.t - y.t);
         const want = tb ? nameTable[tb] : focus; { const c2 = cand.filter((s2) => s2.k.includes(want) || s2.k === '試合後'); if (c2.length) cand = c2; }
         const s2 = cand[cand.length - 1];
@@ -262,20 +265,22 @@ const sceneOf = (no) => {
       const resHtml = (p) => `<div class="res" id="r${p.no}"><div class="rh">${p.part ? `<span class="pt">前スレ</span>` : ''}${p.dno ?? p.no}：<span class="nm">${esc(p.name)}</span> ：${esc(p.date)} ID:${esc(p.id)}</div><div class="rb${p.style ? ' s-' + p.style : ''}">${linkify(p.text)}</div></div>`;
       // 局の中では、レスを「その場面の画像」の下に付ける（運営者 2026-12-16「画像①→レス→レス→画像②みたいにちゃんと対応させて」）
       // 画像の場面の時刻＝投稿時刻の60秒前（結果速報は局の終わり）。レスは、場面の時刻がそのレスより前で一番新しい画像へ。選手名が出るレスは、その選手が注釈にある画像を優先
+      // 局の中では、レスを「その場面の画像」の下に付ける（運営者 2026-12-16「画像①→レス→レス→画像②みたいにちゃんと対応させて」「このレスたちは画像のあとに来ないとだめ。ちゃんと画像まで判別して」）
+      // 画像の場面の時刻＝投稿時刻の2分半前（X の切り抜きは場面から1〜3分遅れて出る）。結果速報は局の終わり。
+      // レスは、場面の時刻がそのレスより前で一番新しい画像へ。局の最初の画像より前に書かれたレスも、最初の画像の下（画像が先、レスが後）。
+      // 選手名・愛称・動画のひと言（cap）が重なる画像があれば、そちらを優先
       const secHtml = (s2) => {
-        const imgs = s2.cs.map((c) => ({ c, t: isRes(c) && /yaginuma/.test(c.url || '') ? (s2.end || tw(c)) - 120e3 : tw(c) - 60e3, ps: [] })).sort((x, y) => x.t - y.t);
-        const head2 = [];
+        const imgs = s2.cs.map((c) => ({ c, t: isRes(c) && /yaginuma/.test(c.url || '') ? (s2.end || tw(c)) - 120e3 : tw(c) - 150e3, ps: [], w: who((c.note || '') + ' ' + (c.cap || '')) })).sort((x, y) => x.t - y.t);
         for (const p of s2.ps) {
-          const tp = pt(p); const anc0 = (p.text.match(/^>>(\d+)/) || [])[1]; const anc = anc0 && String(+anc0 + (p.part || 0) * 10000);
-          const parent = anc && imgs.find((x) => x.ps.some((q) => q.no === +anc));
+          const tp = pt(p); const anc0 = (p.text.match(/^>>(\d+)/) || [])[1]; const anc = anc0 && +anc0 + (p.part || 0) * 10000;
+          const parent = anc && imgs.find((x) => x.ps.some((q) => q.no === anc));
           if (parent) { parent.ps.push(p); continue; }
           let cand = imgs.filter((x) => x.t <= tp);
-          const nm = Object.keys(nameTable).filter((n) => p.text.includes(n));
-          if (nm.length) { const c2 = imgs.filter((x) => x.t <= tp + 120e3 && nm.some((n) => (x.c.note || '').includes(n))); if (c2.length) cand = c2; }
-          const im = cand[cand.length - 1];
-          (im ? im.ps : head2).push(p);
+          const pw = who(p.text);
+          if (pw.length) { const c2 = imgs.filter((x) => x.t <= tp + 180e3 && x.w.some((n) => pw.includes(n))); if (c2.length) cand = c2; }
+          (cand[cand.length - 1] || imgs[0]).ps.push(p);
         }
-        return `<section class="kyoku"><h3 class="kyoku-h">${esc(s2.k.replace(/^[白黒]卓 ?/, ''))}<span>${s2.cs.length}枚・${s2.ps.length}レス</span></h3>${head2.map(resHtml).join('\n')}${imgs.map((x) => clipHtml(x.c) + x.ps.sort((a1, b1) => a1.no - b1.no).map(resHtml).join('\n')).join('')}</section>`;
+        return `<section class="kyoku"><h3 class="kyoku-h">${esc(s2.k.replace(/^[白黒]卓 ?/, ''))}<span>${s2.cs.length}枚・${s2.ps.length}レス</span></h3>${imgs.map((x) => clipHtml(x.c) + x.ps.sort((a1, b1) => pt(a1) - pt(b1)).map(resHtml).join('\n')).join('')}</section>`;
       };
       // 卓ごとに分ける（運営者 2026-12-16「卓ごとに分けて。混ざってる」）：試合前 → 画像の多い卓 → もう一方の卓 → 試合後
       const tbOf = (s2) => (s2.k.match(/^[白黒]卓/) || [''])[0];
