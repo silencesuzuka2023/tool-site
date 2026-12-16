@@ -102,11 +102,19 @@ export function scenes(a, posts) {
   const groups = new Map();
   for (const x of cs) { const s = x.s; if (s.kind !== 'result' || !s.tb || !s.h) continue; const k = `${s.tb}|${s.g || 1}|${s.h}`; if (!groups.has(k)) groups.set(k, []); groups.get(k).push(x); }
   const gl = [...groups.entries()].sort((p, q) => Math.min(...p[1].map((x) => x.s._nt || x.tw)) - Math.min(...q[1].map((x) => x.s._nt || x.tw)));
+  // 流局はレスが急増しない（盛り上がりは次のアガリのもの）ので、急増を探さずに「速報の投稿−いつもの遅れ」にする
+  const isDraw = (xs) => xs.every((x) => /流局/.test(x.c.note || ''));
+  const yDelays = [];
   for (const [k, xs] of gl) {
     const tg = k.split('|').slice(0, 2).join('|'); const lo = (lastRes[tg] || 0) + 45e3;
     const fixed = xs.find((x) => x.c.scene && x.c.scene.at);
     let at;
     if (fixed) at = fixed.s.at;
+    else if (isDraw(xs)) {
+      const twMin = Math.min(...xs.map((x) => x.tw)); const nt0 = Math.min(...xs.map((x) => x.s._nt || Infinity));
+      const d = yDelays.length ? [...yDelays].sort((p, q) => p - q)[Math.floor(yDelays.length / 2)] : 75e3;
+      at = Math.max(lo, (nt0 < twMin && nt0 >= lo + 120e3 ? nt0 : twMin - d));
+    }
     else {
       const twMin = Math.min(...xs.map((x) => x.tw)); const nt = Math.min(...xs.map((x) => x.s._nt || Infinity));
       const T = nt < twMin && nt >= lo + 120e3 ? nt : twMin; // 注記の時刻（手で直した場面時刻）は前の結果から2分以上あとのときだけ信じる
@@ -118,9 +126,10 @@ export function scenes(a, posts) {
       if (at < lo) at = lo;
     }
     lastRes[tg] = at;
+    if (!isDraw(xs) && !fixed) { const y = xs.find((x) => /yaginuma/.test(x.c.url || '')); if (y && y.tw - at > 0 && y.tw - at < 300e3) yDelays.push(y.tw - at); }
     // 爆発の終わり：結果の30秒後から、レスの勢いが落ち着くまで（最長4分）
     let until = at + 60e3; for (let i = Math.floor((at + 30e3 - t0) / BIN); i < nb && t0 + i * BIN < at + 240e3; i++) { until = t0 + i * BIN; if (s30[i] < Math.max(base * 1.2, thr * 0.5)) break; }
-    for (const x of xs) x.s.until = Math.max(until, at + 100e3);
+    for (const x of xs) x.s.until = isDraw(xs) ? at + 60e3 : Math.max(until, at + 100e3);
     for (const x of xs) { if (!(x.c.scene && x.c.scene.at)) x.s.at = at; const by = x.c.by || (x.c.url || '').split('/')[3]; (delays[by] = delays[by] || []).push(x.tw - at); }
   }
   const med = (v) => { const w = [...v].sort((p, q) => p - q); return w[Math.floor(w.length / 2)]; };
@@ -166,6 +175,7 @@ export function mleagueBody(a, ordered, { clipHtml, resHtml, esc }) {
     gm.start = gm.list.length ? Math.min(...gm.list[0].imgs.map((i) => i.at), (gm.list[0].res ? gm.list[0].res.at : Infinity) - 8 * 60e3) : 0;
     if (gm.list[0]) gm.list[0].start = gm.start;
     gm.end = prev;
+    gm.list.forEach((hd, i) => { const nx = gm.list.slice(i + 1).find((h) => h.res); if (hd.res && nx && hd.res.until > nx.res.at) hd.res.until = nx.res.at; });
   }
   const focusName = Object.keys(nameTable).find((n) => (a.title + (a.tags || []).join(' ')).includes(n) || (a.title).includes(n.slice(0, 2)));
   const tcount = {}; for (const v of games.values()) tcount[v.tb] = (tcount[v.tb] || 0) + v.list.reduce((s, h) => s + h.imgs.length, 0);
@@ -212,7 +222,7 @@ export function mleagueBody(a, ordered, { clipHtml, resHtml, esc }) {
     const gm = gameAt(tb, t) || gameAt(tb === '白卓' ? '黒卓' : '白卓', t);
     if (!gm) { place.push([p, 'post']); continue; }
     // 結果の反応（結果から90秒）はその局の結果画像へ
-    let hd = gm.list.find((h) => h.res && t >= h.res.at && t < (h.res.until || h.res.at + 90e3));
+    let hd = [...gm.list].reverse().find((h) => h.res && t >= h.res.at && t < (h.res.until || h.res.at + 90e3));
     let img;
     if (hd) img = hd.res;
     else {
