@@ -309,15 +309,17 @@ export function mleagueBody(a, ordered, { clipHtml, resHtml, esc }) {
       if (nav) { const SW = { xl: 5, red: 4, orange: 3, blue: 2, green: 2, purple: 2, bold: 1 }; const rows = gm.list.filter((hd) => hd.res).map((hd) => {
           // Museの条件：結果の瞬間から60秒以内・群衆が拾った言葉（返信・同じ言い回しの連鎖）・短さと固有名。強調の強さは使わない
           const rs = hd.imgs.filter((i) => i.kind === 'result'); const y = rs.find((i) => /yaginuma/.test(i.c.url || '')) || hd.res; const ws = who(y.c.note || '');
-          const pool = rs.flatMap((i) => i.ps).filter((p) => postTime(p) - hd.res.at < 60e3 && postTime(p) >= hd.res.at);
+          const pool = rs.flatMap((i) => i.ps).filter((p) => postTime(p) - hd.res.at < 120e3 && postTime(p) >= hd.res.at);
           const ALIAS_ONLY = (t) => t.replace(/萩原|ハギー|ハギ|多井|チョニ[ーキ]?|たかはる|太|渡辺|岡田|おかぴ|尻|本田|ホギー|浅見|白鳥|🦢|鈴木|大介|ハキー?/g, '').length <= 1;
           const allText = ordered.map((p) => p.text).join('\n'); const genericSeen = (c) => (allText.split(c).length - 1) > 6; // 試合全体で何度も出る言い回しは固有でない
           const core = (t) => t.replace(/[ｗwＷW笑！!？?。、…ー〜～\s]+/g, '').slice(0, 4);
           const sc = (p) => { const c = core(p.text.replace(/萩原|ハギー|ハギ|多井|チョニ[ーキ]?|たかはる|太|渡辺|岡田|おかぴ|尻|本田|ホギー|浅見|白鳥|🦢|鈴木|大介|ハキー?/g, '')); const rep = c.length >= 2 ? pool.filter((q) => q !== p && q.text.includes(c)).length : 0; const replies = replyN.get(p.no) || 0;
             const bare = p.text.replace(/[ｗwＷW笑！!？?。、…ー〜～\s]+/g, ''); const cheer = who(bare).length && ALIAS_ONLY(bare); // 名前＋歓声だけのレスは落とす（Muse「その局固有の言葉を」）
             const uniq = (core(p.text).length >= 3 && !genericSeen(core(p.text))) ? 2 : 0;
-            return replies * 3 + rep * 2 + uniq + (who(p.text).some((n) => ws.includes(n)) ? 1 : 0) + (/[ｗw]{2,}|[!！]{2,}|ｷﾀ|きた[ぁあー]/.test(p.text) ? 1 : 0) - (cheer ? 4 : 0) - Math.max(0, bare.length < 4 ? 3 : 0) - Math.max(0, p.text.length - 20) / 5; };
-          const cand = pool.filter((p) => !/^>>|https?:|\d+(\.\d+)?%|乳|エロ|抱|美脚|スケベ|イケメン|ブス|ビジュ|顔/.test(p.text) && p.text.length <= 30 && !(who(p.text).length && !who(p.text).some((n) => fPlayers.has(n))));
+            const laugh = Math.min(8, (p.text.match(/[ｗwＷW草]/g) || []).length) / 2 + Math.min(6, (p.text.match(/[!！ーあぁおぉ━]/g) || []).length) / 2; // 長く伸びた笑い・叫び（Muse）
+            const neg = /下手|ヘタ|ウンコ|うんこ|クソ|カス|ゴミ|雑魚|ザコ|ざこ|死ね|やめろ|引退/.test(p.text) && who(p.text).some((n) => ws.slice(0, 1).includes(n)) ? 8 : 0; // 和了者への否定は選ばない
+            return replies * 3 + rep * 1.5 + uniq + laugh + (who(p.text).some((n) => ws.includes(n)) ? 1 : 0) - (cheer ? 3 : 0) - neg - (bare.length < 4 ? 2 : 0) - Math.max(0, p.text.length - 30) / 5; };
+          const cand = pool.filter((p) => !/^>>|https?:|\d+(\.\d+)?%|\d+位|乳|エロ|抱|美脚|スケベ|イケメン|ブス|ビジュ|顔/.test(p.text) && p.text.length <= 40 && !(who(p.text).length && !who(p.text).some((n) => fPlayers.has(n))));
           cand.sort((x, z) => sc(z) - sc(x)); return cand[0] ? [hd.h + '　' + (y.c.note || '').replace(/^\d\d:\d\d｜(白卓|黒卓)?\s*[東南]\d局(\d+本場)?\s*/, '').replace(/（.*$/, ''), cand[0]] : null; }).filter(Boolean);
         if (rows.length >= 4) h += `<section class="kyoku end recap"><h3 class="kyoku-h">振り返り<span>各局のいちばん沸いたレス（再掲）</span></h3>${rows.map(([hn, p]) => `<p class="recap-h">${esc(hn)}</p>` + resHtml(p).replace(/ id="r\d+"/, '')).join('')}</section>`; }
     }
