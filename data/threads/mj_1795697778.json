@@ -3,13 +3,13 @@
  "key": "1795697778",
  "bbs": "mj",
  "title": "雀魂はクソ過ぎるだろ Part106",
- "res": 213,
- "ageHours": 490.2,
+ "res": 214,
+ "ageHours": 490.6,
  "ikioi": 10,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1795697778/",
  "cat": "mahjong",
  "board": "麻雀・他",
- "growth": 2,
+ "growth": 3,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -18,7 +18,7 @@
  "images": 4,
  "reactions": 2,
  "eroHot": [],
- "fetchedAt": "2026-12-16T23:09:21.402Z",
+ "fetchedAt": "2026-12-16T23:36:31.275Z",
  "posts": [
   {
    "no": 1,
@@ -1510,6 +1510,13 @@
    "date": "2026/12/17(木) 08:05:06.80",
    "id": "U0dG1ez3",
    "text": "コインなんて勝手にどんどん増えるから要らんやろ"
+  },
+  {
+   "no": 214,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/17(木) 08:20:41.78",
+   "id": "ffa8aBJm",
+   "text": "無課金は課金者の接待のお相手をさせられてるってわかってるよね？"
   }
  ]
 }
