@@ -243,15 +243,21 @@ export function mleagueBody(a, ordered, { clipHtml, resHtml, esc }) {
   for (const [p, w] of place) (w === 'pre' ? (pre[pre.length - 1] || post[0]) : (post.filter((i) => i.at <= postTime(p)).pop() || post[0] || pre[pre.length - 1]))?.ps.push(p);
   const byT = (x, y) => x.at - y.at;
   // レスの付かない画像が3枚以上続くところは横スワイプの帯にまとめる（Muse 2026-12-16「試合前24枚は多すぎる」）
-  const imgsHtml = (imgs) => { const out = []; let run = []; const flush = () => { if (run.length >= 3) out.push(`<div class="clip-strip-w"><p class="clip-strip-h">${run.length}枚　横にスワイプ ▶</p><div class="clip-strip">${run.map((i) => clipHtml(i.c, i.kind)).join('')}</div></div>`); else out.push(...run.map((i) => clipHtml(i.c, i.kind))); run = []; };
-    for (const i of imgs.sort(byT)) { if (!i.ps.length) { run.push(i); continue; } flush(); out.push(clipHtml(i.c, i.kind) + i.ps.sort((x, y) => postTime(x) - postTime(y)).map(resHtml).join('\n')); }
+  const imgsHtml = (imgs) => { const out = []; let run = []; const flush = () => { if (run.length >= 3) out.push(`<div class="clip-strip-w"><p class="clip-strip-h">${run.length}枚　横にスワイプ ▶</p><div class="clip-strip">${run.map((i) => cH(i)).join('')}</div></div>`); else out.push(...run.map((i) => cH(i))); run = []; };
+    for (const i of imgs.sort(byT)) { if (!i.ps.length) { run.push(i); continue; } flush(); out.push(cH(i) + i.ps.sort((x, y) => postTime(x) - postTime(y)).map(resHtml).join('\n')); }
     flush(); return out.join(''); };
   const nps = (imgs) => imgs.reduce((s, i) => s + i.ps.length, 0);
   const scoreOf = (tb, g, h) => (a.handScores || {})[`${tb}${g > 1 ? ` 第${g}試合` : ''} ${h}`] || (a.handScores || {})[`${tb} ${h}`];
   let secN = 0;
   // 点数推移（Muse 2026-12-16「その局の開始時点までの推移だけを小さく。未来は描かない。全体は終局の後」）
   const COLORS = ['#D7263D', '#1B6FD8', '#0E8A3E', '#C77700'];
+  const cH = (i) => clipHtml(i.gain ? { ...i.c, note: (i.c.note || '') + `　${i.gain}` } : i.c, i.kind);
   const parseSc = (str) => (str || '').split(/\s+/).map((x) => { const m = x.match(/^(.+?)(-?[\d,]+)$/); return m ? [m[1], +m[2].replace(/,/g, '')] : null; }).filter(Boolean);
+  // 結果カードの一言に点数の動きを足す（Muse「事実ラベル」：多井→岡田 12,900）
+  { const keys = Object.keys(a.handScores || {});
+    for (const v of games.values()) for (const hd of v.list) { if (!hd.res) continue; const k = `${v.tb} ${hd.h}`; const i = keys.indexOf(k); if (i < 0 || i + 1 >= keys.length) continue;
+      const now = parseSc(a.handScores[k]), nx = parseSc(a.handScores[keys[i + 1]]); const ws = who(hd.res.c.note || ''); const win = (hd.res.c.note || '').match(/([一-龥ぁ-んァ-ヶ]{1,4}?)が/);
+      const wW = win ? who(win[1]) : []; const wn = win && now.find(([n]) => n.includes(win[1]) || win[1].includes(n) || who(n).some((x) => wW.includes(x))); if (!wn) continue; const nv = nx.find(([n]) => n === wn[0]); if (!nv) continue; const d = nv[1] - wn[1]; if (d > 0) hd.res.gain = `${wn[0]} +${d.toLocaleString('en-US')}`; } }
   const spark = (key, big) => {
     const keys = Object.keys(a.handScores || {}); const idx = keys.indexOf(key); if (idx < 1) return '';
     const hist = keys.slice(0, idx + 1).map((k) => parseSc(a.handScores[k])); const names = hist[0].map((x) => x[0]);
@@ -286,6 +292,9 @@ export function mleagueBody(a, ordered, { clipHtml, resHtml, esc }) {
       }
       const eg = gamesOf(tb).filter((v) => v.g === gm.g || (!v.list.length && v.g === gm.g + 1));
       h += sec(`${gl}終局`, ctxOf(tb, gm.g, '終局'), eg.flatMap((v) => v.between), ' end', [], scoreOf(tb, gm.g, '終局'), '', spark(`${tb} 終局`, true));
+      // 振り返り（Muse「回想編」の代わり）：各局でいちばん盛り上がったレスを1件ずつ、局名を付けて再掲
+      if (nav) { const SW = { xl: 5, red: 4, orange: 3, blue: 2, green: 2, purple: 2, bold: 1 }; const rows = gm.list.filter((hd) => hd.res && !/流局/.test(hd.res.c.note || '')).map((hd) => { const rs = hd.imgs.filter((i) => i.kind === 'result'); const y = rs.find((i) => /yaginuma/.test(i.c.url || '')) || hd.res; const ws = who(y.c.note || ''); const sc = (p) => (SW[p.style] || 0) * 2 + (who(p.text).some((n) => ws.includes(n)) ? 4 : 0) + (/[!！ｗwｷﾀ━]|きた|キタ/.test(p.text) ? 1 : 0) - p.text.length / 25; const cand = rs.flatMap((i) => i.ps).filter((p) => !/^>>/.test(p.text) && p.text.length <= 40 && postTime(p) - hd.res.at < 45e3); cand.sort((x, y) => sc(y) - sc(x)); return cand[0] ? [hd.h + '　' + (y.c.note || '').replace(/^\d\d:\d\d｜(白卓|黒卓)?\s*[東南]\d局(\d+本場)?\s*/, '').replace(/（.*$/, ''), cand[0]] : null; }).filter(Boolean);
+        if (rows.length >= 4) h += `<section class="kyoku end recap"><h3 class="kyoku-h">振り返り<span>各局のいちばん沸いたレス（再掲）</span></h3>${rows.map(([hn, p]) => `<p class="recap-h">${esc(hn)}</p>` + resHtml(p).replace(/ id="r\d+"/, '')).join('')}</section>`; }
     }
     // 局へ飛ぶ目次（オーラスへ）
     const navHtml = nav && items.length > 4 ? `<nav class="kyoku-nav">${items.map(([t, id], i) => `<a href="#${id}"${i === items.length - 1 ? ' class="last"' : ''}>${esc(i === items.length - 1 ? 'オーラスへ' : t.replace(/局(\d+)本場/, '-$1').replace('局', ''))}</a>`).join('')}</nav>` : '';

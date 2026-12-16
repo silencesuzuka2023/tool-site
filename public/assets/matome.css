@@ -229,3 +229,4 @@ main{min-width:0}
 .kyoku-sc b i{display:inline-block;width:7px;height:7px;border-radius:50%}
 .sc-spark{margin-left:4px;background:#fafafa;border:1px solid #e3e3e3;border-radius:4px}
 .sc-spark.big{display:block;margin:6px 0 0;width:100%;max-width:420px;height:auto}
+.recap .recap-h{margin:10px 0 0;font-size:.78rem;font-weight:800;color:#0E5A1E}
