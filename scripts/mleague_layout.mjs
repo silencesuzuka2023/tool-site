@@ -83,13 +83,13 @@ export function scenes(a, posts) {
   const sortedPosts = posts.map((p) => ({ t: postTime(p), p })).filter((x) => x.t).sort((x, y) => x.t - y.t);
   const resultWordAt = (from, to, tb) => { for (const x of sortedPosts) { if (x.t < from) continue; if (x.t > to) break; if (!RW.test(x.p.text) || x.p.text.length > 60 || /^>>/.test(x.p.text)) continue; const t2 = tableOfText(x.p.text); if (t2 && t2 !== tb) continue; return x.t; } return 0; };
   const claimed = [];
-  const onsetNear = (T, lo, tb) => {
+  const onsetNear = (T, lo, tb, exact) => {
     let best = null;
-    for (let i = Math.max(0, Math.floor((T - 240e3 - t0) / BIN)); i <= Math.min(nb - 1, Math.floor((T + 20e3 - t0) / BIN)); i++) {
+    for (let i = Math.max(0, Math.floor((T - (exact ? 90e3 : 240e3) - t0) / BIN)); i <= Math.min(nb - 1, Math.floor((T + (exact ? 40e3 : 20e3) - t0) / BIN)); i++) {
       const t = t0 + i * BIN; if (t < lo) continue;
       // 急増＝直前30秒より直後30秒のレスが大きく増えた瞬間（盛り上がりが続いている途中でも拾える）
       const jump = s30[i] - (i >= 3 ? s30[i - 3] : 0);
-      if (s30[i] >= thr && jump >= base) { const score = jump / base - Math.abs(T - 75e3 - t) / 45e3 + 3 * nameShare(tb, i); if (!best || score > best.score) best = { t, score }; }
+      if (s30[i] >= thr && jump >= base) { const score = jump / base - Math.abs(T - (exact ? 30e3 : 75e3) - t) / 45e3 + 3 * nameShare(tb, i); if (!best || score > best.score) best = { t, score }; }
     }
     if (best) claimed.push(best.t);
     return best && best.t;
@@ -110,13 +110,17 @@ export function scenes(a, posts) {
     else {
       const twMin = Math.min(...xs.map((x) => x.tw)); const nt = Math.min(...xs.map((x) => x.s._nt || Infinity));
       const T = nt < twMin && nt >= lo + 120e3 ? nt : twMin; // 注記の時刻（手で直した場面時刻）は前の結果から2分以上あとのときだけ信じる
-      const on = onsetNear(T, lo, k.split('|')[0]);
+      const on = onsetNear(T, lo, k.split('|')[0], T === nt);
       at = on ? on - 10e3 : T - 120e3;
       // 二段判定（Muse 2026-12-16）：急増の前後に出る結果語（ロン／ツモ／あがった／放銃…）の初出を瞬間にする。リーチの急増と重なっても外しにくい
-      if (on) { const rw = resultWordAt(on - 20e3, on + 45e3, k.split('|')[0]); if (rw) at = rw - 1e3; }
+      // ただし、急増がリーチ（リーチ／立直／きた）で始まっているときだけ。普通は「あーー」「チョニー」が先に来るので急増の立ち上がりのままにする
+      if (on) { const riichi = sortedPosts.filter((x) => x.t >= on - 5e3 && x.t < on + 15e3 && /リーチ|立直|追っかけ/.test(x.p.text)).length; const rw = riichi >= 3 && resultWordAt(on, on + 40e3, k.split('|')[0]); if (rw) at = rw - 2e3; }
       if (at < lo) at = lo;
     }
     lastRes[tg] = at;
+    // 爆発の終わり：結果の30秒後から、レスの勢いが落ち着くまで（最長4分）
+    let until = at + 60e3; for (let i = Math.floor((at + 30e3 - t0) / BIN); i < nb && t0 + i * BIN < at + 240e3; i++) { until = t0 + i * BIN; if (s30[i] < Math.max(base * 1.2, thr * 0.5)) break; }
+    for (const x of xs) x.s.until = Math.max(until, at + 100e3);
     for (const x of xs) { if (!(x.c.scene && x.c.scene.at)) x.s.at = at; const by = x.c.by || (x.c.url || '').split('/')[3]; (delays[by] = delays[by] || []).push(x.tw - at); }
   }
   const med = (v) => { const w = [...v].sort((p, q) => p - q); return w[Math.floor(w.length / 2)]; };
@@ -128,7 +132,7 @@ export function scenes(a, posts) {
   }
   // 結果のツイートより後に出た「途中」の切り抜きは、結果の場面の振り返り（リプレイ）。結果の画像より後ろに置く
   const resTw = new Map(); for (const [k, xs] of groups) resTw.set(k, { tw: Math.min(...xs.map((x) => x.tw)), at: xs[0].s.at });
-  for (const x of cs) { const s = x.s; if (s.kind !== 'play' || !s.tb || !s.h || (x.c.scene && x.c.scene.at)) continue; const r = resTw.get(`${s.tb}|${s.g || 1}|${s.h}`); if (r && x.tw >= r.at + 30e3 && s.at <= r.at) { s.at = r.at + 5e3; s.replay = true; } }
+  for (const x of cs) { const s = x.s; if (s.kind !== 'play' || !s.tb || !s.h || (x.c.scene && x.c.scene.at)) continue; const r = resTw.get(`${s.tb}|${s.g || 1}|${s.h}`); if (r && x.tw >= r.at && s.at <= r.at) { s.at = r.at + 5e3; s.replay = true; } }
   return { cs, nameTable, tableOfText };
 }
 
@@ -142,7 +146,7 @@ export function mleagueBody(a, ordered, { clipHtml, resHtml, esc }) {
   const pre = [], post = [], loose = [], pend = [], side = [];
   const firstHandAt = Math.min(...cs.filter((x) => x.s.h && x.s.tb && (x.s.kind === 'play' || x.s.kind === 'result')).map((x) => x.s.at));
   for (const x of cs) {
-    const s = x.s; const img = { c: x.c, at: s.at, kind: s.kind, ps: [], w: who((x.c.note || '') + ' ' + (x.c.cap || '')) };
+    const s = x.s; const img = { c: x.c, at: s.at, until: s.until, kind: s.kind, ps: [], w: who((x.c.note || '') + ' ' + (x.c.cap || '')) };
     if ((s.kind === 'pre' || s.kind === 'post') && s.at < firstHandAt - 60e3) { pre.push(img); continue; }
     if (s.kind === 'pre' && !(s.tb ? [...games.values()].some((v) => v.tb === s.tb && v.hands.size) : games.size && [...games.values()].some((v) => v.hands.size) && s.g >= 2)) { pre.push(img); continue; }
     if (s.kind === 'pre' || s.kind === 'post') {
@@ -151,7 +155,7 @@ export function mleagueBody(a, ordered, { clipHtml, resHtml, esc }) {
     }
     if (s.kind === 'side' || !s.tb || !s.h) { loose.push(img); continue; }
     const gm = G(s.tb, s.g || 1); if (!gm.hands.has(s.h)) gm.hands.set(s.h, { h: s.h, imgs: [], res: null, lead: [] });
-    const hd = gm.hands.get(s.h); hd.imgs.push(img); if (s.kind === 'result') hd.res = img;
+    const hd = gm.hands.get(s.h); hd.imgs.push(img); img.hd = hd; if (s.kind === 'result') hd.res = img;
   }
   for (const [img, g] of pend) { const v = [...games.values()].find((w) => w.g === g && w.hands.size); if (v) G(v.tb, g - 1).between.push(img); else post.push(img); }
   // 局番号順に並べ、局の始まり・終わりの時刻を決める（始まり＝前の局の結果、終わり＝この局の結果）
@@ -175,15 +179,15 @@ export function mleagueBody(a, ordered, { clipHtml, resHtml, esc }) {
     let tb = img.c.scene?.tb || tableOfText((img.c.note || '') + ' ' + (img.c.cap || '')) || '';
     // 卓の書いていない結果（「1G 南1-1 3人聴牌で流局」など）は、同じ局名の結果が近い時刻にある卓へ
     const hn = img.c.scene?.h || (() => { const m = (img.c.note || '').match(/(\d)G\s*([東南])(\d)(?:-(\d+))?/); return m ? handName(m[2], m[3], m[4]) : ''; })();
-    if (!tb && hn) { const v = [...games.values()].find((w) => w.hands.has(hn) && w.hands.get(hn).res && Math.abs(w.hands.get(hn).res.at - img.at) < 300e3); if (v) { v.hands.get(hn).imgs.push(img); continue; } }
+    if (!tb && hn) { const v = [...games.values()].find((w) => w.hands.has(hn) && w.hands.get(hn).res && Math.abs(w.hands.get(hn).res.at - img.at) < 300e3); if (v) { v.hands.get(hn).imgs.push(img); img.hd = v.hands.get(hn); continue; } }
     const tbs = tb ? [tb] : [...new Set([...games.values()].map((v) => v.tb))].sort((x, y) => (y === focus) - (x === focus)).slice(0, 1).concat([...new Set([...games.values()].map((v) => v.tb))]);
     let bestH = null;
     for (const t2 of tbs) { const gm = gameAt(t2, img.at); const hd = gm && handAt(gm, img.at); if (hd) { bestH = hd; break; } }
-    const put = !!bestH; if (bestH) { if (bestH.res && tweetTime(img.c) >= bestH.res.at + 30e3 && img.at <= bestH.res.at) img.at = bestH.res.at + 5e3; bestH.imgs.push(img); }
+    const put = !!bestH; if (bestH) { if (bestH.res && tweetTime(img.c) >= bestH.res.at && img.at <= bestH.res.at) img.at = bestH.res.at + 5e3; bestH.imgs.push(img); img.hd = bestH; }
     if (!put) post.push(img);
   }
   // 結果の直後（急増の波）：卓ごとの結果時刻
-  const results = []; for (const v of games.values()) for (const hd of v.list) if (hd.res) results.push({ tb: v.tb, t: hd.res.at });
+  const results = []; for (const v of games.values()) for (const hd of v.list) if (hd.res) results.push({ tb: v.tb, t: hd.res.at, u: hd.res.until || hd.res.at + 90e3 });
   const firstStart = Math.min(...[...games.values()].map((v) => v.start).filter(Boolean));
   const byNo = new Map();
   // 4. レス → 卓
@@ -191,7 +195,7 @@ export function mleagueBody(a, ordered, { clipHtml, resHtml, esc }) {
     const ex = tableOfText(p.text); if (ex) return ex;
     const anc = (p.text.match(/^>>(\d+)/) || [])[1]; if (anc) { const q = byNo.get(+anc + (p.part || 0) * 10000); if (q && Math.abs(t - q.t) < 300e3) return q.tb; }
     // 直前90秒に結果が出た卓（結果への反応）
-    const r = results.filter((r2) => t >= r2.t && t - r2.t < 90e3).sort((x, y) => y.t - x.t)[0]; if (r) return r.tb;
+    const r = results.filter((r2) => t >= r2.t && t < r2.u).sort((x, y) => y.t - x.t)[0]; if (r) return r.tb;
     return focus;
   };
   const place = [];
@@ -200,12 +204,15 @@ export function mleagueBody(a, ordered, { clipHtml, resHtml, esc }) {
     if (/^【[２2]卓同時開催】|^次スレ|^>>?1\s*乙/.test(p.text)) { side.push(p); continue; }
     if (t < firstStart) { place.push([p, 'pre']); continue; }
     const anc = (p.text.match(/^>>(\d+)/) || [])[1]; const parent = anc && byNo.get(+anc + (p.part || 0) * 10000);
-    if (parent && parent.img && t - parent.t < 300e3) { parent.img.ps.push(p); byNo.get(p.no).img = parent.img; continue; }
+    if (parent && parent.img && t - parent.t < 300e3) {
+      const ph = parent.img.hd; const spoil = ph && ph.res && parent.img !== ph.res && t >= ph.res.at; // 結果の後の返信は、結果の前の画像に戻さない
+      if (!spoil) { parent.img.ps.push(p); byNo.get(p.no).img = parent.img; continue; }
+    }
     if (parent && parent.hd && t - parent.t < 120e3 && !(parent.hd.res && t >= parent.hd.res.at)) { parent.hd.lead.push(p); byNo.get(p.no).hd = parent.hd; continue; }
     const gm = gameAt(tb, t) || gameAt(tb === '白卓' ? '黒卓' : '白卓', t);
     if (!gm) { place.push([p, 'post']); continue; }
     // 結果の反応（結果から90秒）はその局の結果画像へ
-    let hd = gm.list.find((h) => h.res && t >= h.res.at && t - h.res.at < 90e3);
+    let hd = gm.list.find((h) => h.res && t >= h.res.at && t < (h.res.until || h.res.at + 90e3));
     let img;
     if (hd) img = hd.res;
     else {
@@ -249,7 +256,11 @@ export function mleagueBody(a, ordered, { clipHtml, resHtml, esc }) {
   const tables = [...new Set([...games.values()].filter((v) => v.list.length).map((v) => v.tb))].sort((x, y) => (y === focus) - (x === focus));
   // 試合前：主役の卓の最初の局の10分前より古いレスは「その前のスレ」として資料編へ（運営者・Muse 2026-12-16「冒頭が別試合」）
   const fStart = Math.min(...realGames(focus).map((v) => v.start).filter(Boolean));
-  const old = []; for (const i of pre) { const keep = []; for (const p of i.ps) { const tb2 = tableOfText(p.text); (postTime(p) < fStart - 5 * 60e3 || (tb2 && tb2 !== focus) ? old : keep).push(p); } i.ps = keep; }
+  // 主役の試合の4人（結果画像の注記から）。それ以外の選手の話は前の試合・別卓のレス
+  const fPlayers = new Set(realGames(focus).flatMap((v) => v.list.flatMap((h) => h.imgs.filter((i) => i.kind === 'result').flatMap((i) => who(i.c.note || '')))));
+  const otherTalk = (p) => { const ws = who(p.text); return ws.length && ws.every((n) => !fPlayers.has(n)); };
+  const old = []; for (const i of pre) { const keep = []; for (const p of i.ps) (postTime(p) < fStart - 5 * 60e3 || otherTalk(p) ? old : keep).push(p); i.ps = keep; }
+  { const h0 = realGames(focus).sort((x, y) => x.g - y.g)[0]?.list[0]; if (h0) { const firstImg = Math.min(...h0.imgs.map((i) => i.at)); const keep = []; for (const p of h0.lead) (postTime(p) < firstImg && otherTalk(p) ? old : keep).push(p); h0.lead = keep; } }
   const tableHtml = (tb, nav) => {
     let h = '';
     const rg = realGames(tb); const multi = rg.length > 1;
