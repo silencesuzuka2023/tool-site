@@ -1,0 +1,245 @@
+// Mリーグ実況記事の組み方（2026-12-16 作り直し。ops/mleague/PAIRING.md）
+// 1. 画像ごとに「場面」を決める：卓・試合・局・種類（play 途中 / result 結果 / pre 試合前 / post 試合後 / side 局と関係ない）・場面の時刻
+//    clip.scene に手で（または定期実行の AI が画像を見て）書いた値があればそれを最優先。無いところだけ注記から推定する
+// 2. 結果の場面時刻は「実況スレのレスが急に増えた瞬間」から決める（X の切り抜きの遅れは 0〜10 分ばらつく）
+// 3. レスは卓 → 局 → 画像 の順に決める。画像が先、レスが後。局と関係ない画像（対局者・データ・結果表など）にはレスを付けない（試合前・試合後を除く）
+// 4. 局の見出しには a.handCtx[局キー] の状況の一言を出す（運営者 2026-12-16「見出しはいれていい」）。レスは畳まずに全部出す（運営者「畳まない」）
+
+const TEAM = { '風林火山': ['内川', '勝又', '二階堂', '松ヶ瀬', '亜樹'], 'BEAST': ['鈴木大', '大介', '中田', '東城', '下石', '猿川'], 'フェニックス': ['茅森', '醍醐', '竹内', '浅井', '魚谷', '近藤'], 'JETS': ['HIRO', '柴田', '三浦', '石井', '逢川'], 'ABEMAS': ['多井', '白鳥', '松本', '日向'], 'ドリブンズ': ['園田', '渡辺', '浅見', 'たろう'], '雷電': ['萩原', '瀬戸熊', '黒沢', '本田'], 'サクラナイツ': ['岡田', '堀', '渋川', '阿久津'], 'Pirates': ['小林', '瑞原', '仲林'], 'KONAMI': ['佐々木', '高宮', '伊達', '滝沢'] };
+// 選手の呼び名。1文字の愛称は前後を絞る（「太い」「尻尾」などを拾わない）
+const ALIAS = {
+  '多井': ['多井', 'たかはる', 'タカハル', 'チャカハル', 'たいたか'], '渡辺': ['渡辺', /太(?![いくかけさっ鼓陽平郎])/, 'ふとし', 'フトシ'], '萩原': ['萩原', 'ハギ', 'はぎ', 'ハギー', 'ホギー', /萩(?!原)/], '岡田': ['岡田', 'さやか', 'おかだ', 'オカダ', 'おかぴ', 'サヤカ'],
+  '内川': ['内川', 'うっちー', 'ウッチー'], '鈴木大': ['大介', 'ダイスケ', 'だいすけ', '鈴木'], '醍醐': ['醍醐', 'だいご', 'ダイゴ'], '柴田': ['HIRO', 'ＨＩＲＯ', '柴田', 'ヒロ', 'バター', '🧈'], '三浦': ['三浦', 'みうみう', 'ミウミウ', '智博'],
+  '勝又': ['勝又', 'かつまた', 'カツマタ'], '茅森': ['茅森', 'かやもり', 'カヤモリ', 'かやも'], '下石': ['下石', 'げき', 'ゲキ', '戟'], '本田': ['本田', 'ほんだ', 'ホンダ', 'ともくん'], '尻無濱': ['尻無濱', 'しりなし', 'シリナシ', '航', /尻(?!尾|目|込|拭|軽)/, 'ヴァース'],
+  '浅見': ['浅見', 'あさみ', 'アサミ', 'あさげ'], '白鳥': ['白鳥', 'しらとり', 'ショー', '🦢'], '瀬戸熊': ['瀬戸熊', 'クマ', 'くま'], '黒沢': ['黒沢', 'セレブ'], '堀': ['堀'], '渋川': ['渋川'], '仲林': ['仲林'], '小林': ['小林'], '瑞原': ['瑞原'], '佐々木': ['寿人', '佐々木'], '高宮': ['高宮'], '伊達': ['伊達'], '滝沢': ['滝沢'], '日向': ['日向'], '松本': ['松本'], '園田': ['園田'], '竹内': ['竹内', '元太'], '浅井': ['浅井'], '魚谷': ['魚谷'], '二階堂': ['二階堂', '亜樹'], '松ヶ瀬': ['松ヶ瀬'], '中田': ['中田', 'かなりん'], '東城': ['東城'], '猿川': ['猿川'], '石井': ['石井'], '逢川': ['逢川'], '阿久津': ['阿久津'], '近藤': ['近藤']
+};
+export const who = (txt) => Object.keys(ALIAS).filter((n) => ALIAS[n].some((w) => (typeof w === 'string' ? txt.includes(w) : w.test(txt))));
+
+export const tweetTime = (c) => { const m = (c.url || '').match(/status\/(\d+)/); return m ? Number(BigInt(m[1]) >> 22n) + 1288834974657 : 0; };
+export const postTime = (p) => { const m = (p.date || '').match(/(\d{4})\/(\d\d)\/(\d\d)\D+(\d\d):(\d\d):(\d\d)/); return m ? Date.UTC(+m[1], m[2] - 1, +m[3], m[4] - 9, +m[5], +m[6]) : 0; };
+const hhmm = (t) => new Date(t + 9 * 3600e3).toISOString().slice(11, 19);
+const KI = (h) => { const m = (h || '').match(/([東南])(\d)局(?:(\d+)本場)?/); return m ? (m[1] === '南' ? 4 : 0) * 100 + (+m[2]) * 10 + (+(m[3] || 0)) : -1; };
+const handName = (w, n, hb) => `${w}${n}局${+hb ? hb + '本場' : ''}`;
+
+const PRE = /対局者|入場|開始前|試合前|本日登場|登板|出場|相性|メトリクス|お知らせ|いってらっしゃい|時から|お供|キャンペーン|実況は|開始\s*[AB]卓|配牌/;
+const POST = /結果|1着|終了|順位表|インタビュー|NAGA|おかえり|ふり返り|振り返り|局に.*(決め|和了|アガ)|トップ\s|のトップ|差し入れ|\+\d+\.\d|pt$/;
+const RESULT = /ロン|ツモ|流局|アガリ|アガり|和了|満貫|連チャン/;
+
+// 1. 場面を決める
+export function scenes(a, posts) {
+  const cs = a.clips.map((c) => ({ c, tw: tweetTime(c) })).sort((x, y) => x.tw - y.tw);
+  // 注記の選手名→卓
+  const nameTable = {};
+  for (const x of cs) { const m = (x.c.note || '').match(/(白卓|黒卓)/); if (!m) continue; for (const n of who(x.c.note)) nameTable[n] = m[1]; }
+  const teamTable = {}; for (const [tm, ps] of Object.entries(TEAM)) { const n = Object.keys(nameTable).find((x) => ps.some((y) => x.includes(y) || y.includes(x))); if (n) teamTable[tm] = nameTable[n]; }
+  const tableOfText = (txt) => {
+    const m = txt.match(/(白卓|黒卓|[AB]卓)/); if (m) return m[1] === 'A卓' ? '白卓' : m[1] === 'B卓' ? '黒卓' : m[1];
+    const ws = who(txt).map((n) => nameTable[n]).filter(Boolean); if (ws.length && ws.every((t) => t === ws[0])) return ws[0];
+    const tm = Object.keys(teamTable).find((t) => txt.includes(t)); return tm ? teamTable[tm] : '';
+  };
+  // 注記の時刻（手で直した場面時刻。ツイートより2分以上前なら採用）
+  const noteT = (x) => { const m = (x.c.note || '').match(/^(\d\d):(\d\d)｜/); if (!m) return 0; const d = new Date(x.tw + 9 * 3600e3); d.setUTCHours(+m[1], +m[2], 30, 0); const t = d.getTime() - 9 * 3600e3; return t < x.tw - 120e3 ? t : 0; };
+
+  for (const x of cs) {
+    const s = { ...(x.c.scene || {}) }; x.s = s;
+    const body = (x.c.note || '').replace(/^\d\d:\d\d｜/, '');
+    const all = body + ' ' + (x.c.cap || '');
+    let m = body.match(/([東南])(\d)局(?:(\d+)本場)?/), g = 0;
+    const jk = body.match(/(\d)G\s*([東南])(\d)(?:-(\d+))?/);
+    if (!m && jk) { m = [null, jk[2], jk[3], jk[4]]; g = +jk[1]; }
+    const gm = body.match(/第(\d)(?:戦|試合|回戦)|(\d)G/); if (gm) g = +(gm[1] || gm[2]);
+    if (!s.tb) s.tb = tableOfText(body) || (x.c.cap ? tableOfText(x.c.cap) : '');
+    if (!s.h && m) s.h = handName(m[1], m[2], m[3]);
+    if (!s.g && g) s.g = g;
+    if (!s.kind) {
+      if (/yaginuma/.test(x.c.url || '') && RESULT.test(body)) s.kind = 'result';
+      else if (m && RESULT.test(body) && /[ロツ]ン|ツモ|流局|アガ|和了|満貫|連チャン/.test(body)) s.kind = 'result';
+      else if (PRE.test(body) && !m) s.kind = 'pre';
+      else if (POST.test(body) && !(m && !/局に/.test(body))) s.kind = 'post';
+      else if (/^視聴者|^ファン|^Mリーグ観賞/.test(body)) s.kind = 'side';
+      else s.kind = 'play';
+    }
+    s._nt = noteT(x);
+  }
+  // 試合番号：卓ごとに局が戻ったら次の試合
+  const lastKI = {}, curG = {};
+  for (const x of cs) {
+    const s = x.s; if (!s.tb) continue;
+    curG[s.tb] = curG[s.tb] || 1;
+    if (s.h) { const ki = KI(s.h); if (s.g) curG[s.tb] = s.g; else if (lastKI[s.tb] !== undefined && ki < lastKI[s.tb] - 15) curG[s.tb]++; lastKI[s.tb] = ki; s.g = s.g || curG[s.tb]; }
+    else if (s.g) { if (s.kind === 'pre' && lastKI[s.tb] === undefined) curG[s.tb] = s.g; else if (s.kind === 'play') curG[s.tb] = s.g; }
+    else s.g = curG[s.tb];
+  }
+  // 2. レスの急増から結果の場面時刻を決める
+  const pts = posts.map(postTime).filter(Boolean).sort((p, q) => p - q);
+  const t0 = pts[0] || 0; const BIN = 10e3; const nb = pts.length ? Math.ceil((pts[pts.length - 1] - t0) / BIN) + 4 : 0;
+  const cnt = new Array(nb).fill(0); for (const t of pts) cnt[Math.floor((t - t0) / BIN)]++;
+  // レスに出る選手名から、どちらの卓の盛り上がりかを数える
+  const tcnt = {}; for (const p of posts) { const t = postTime(p); if (!t) continue; const tb = tableOfText(p.text); if (!tb) continue; (tcnt[tb] = tcnt[tb] || new Array(nb).fill(0))[Math.floor((t - t0) / BIN)]++; }
+  const nameShare = (tb, i) => { let a2 = 0, b2 = 0; for (const [k, arr] of Object.entries(tcnt)) for (let j = i; j < i + 6 && j < nb; j++) { if (k === tb) a2 += arr[j]; else b2 += arr[j]; } return (a2 - b2) / (a2 + b2 + 2); };
+  const s30 = cnt.map((_, i) => cnt[i] + (cnt[i + 1] || 0) + (cnt[i + 2] || 0));
+  const base = [...s30].sort((p, q) => p - q)[Math.floor(s30.length / 2)] || 3; const thr = Math.max(base * 2.2, base + 8);
+  const claimed = [];
+  const onsetNear = (T, lo, tb) => {
+    let best = null;
+    for (let i = Math.max(0, Math.floor((T - 240e3 - t0) / BIN)); i <= Math.min(nb - 1, Math.floor((T + 20e3 - t0) / BIN)); i++) {
+      const t = t0 + i * BIN; if (t < lo) continue;
+      // 急増＝直前30秒より直後30秒のレスが大きく増えた瞬間（盛り上がりが続いている途中でも拾える）
+      const jump = s30[i] - (i >= 3 ? s30[i - 3] : 0);
+      if (s30[i] >= thr && jump >= base) { const score = jump / base - Math.abs(T - 75e3 - t) / 45e3 + 3 * nameShare(tb, i); if (!best || score > best.score) best = { t, score }; }
+    }
+    if (best) claimed.push(best.t);
+    return best && best.t;
+  };
+  const lastRes = {};
+  const delays = {};
+  const toT = (x, v) => { if (typeof v !== 'string') return v; const d = new Date(x.tw + 9 * 3600e3); const [h, mi, se] = v.split(':'); d.setUTCHours(+h, +mi, +(se || 0), 0); return d.getTime() - 9 * 3600e3; };
+  for (const x of cs) if (x.s.at) x.s.at = toT(x, x.s.at);
+  // 同じ局の結果画像（柳沼さん・実況・公式・ファン）はまとめて1つの場面時刻
+  const groups = new Map();
+  for (const x of cs) { const s = x.s; if (s.kind !== 'result' || !s.tb || !s.h) continue; const k = `${s.tb}|${s.g || 1}|${s.h}`; if (!groups.has(k)) groups.set(k, []); groups.get(k).push(x); }
+  const gl = [...groups.entries()].sort((p, q) => Math.min(...p[1].map((x) => x.s._nt || x.tw)) - Math.min(...q[1].map((x) => x.s._nt || x.tw)));
+  for (const [k, xs] of gl) {
+    const tg = k.split('|').slice(0, 2).join('|'); const lo = (lastRes[tg] || 0) + 45e3;
+    const fixed = xs.find((x) => x.c.scene && x.c.scene.at);
+    let at;
+    if (fixed) at = fixed.s.at;
+    else {
+      const T = Math.min(...xs.map((x) => x.s._nt || x.tw));
+      const on = onsetNear(T, lo, k.split('|')[0]);
+      at = on ? on - 10e3 : T - 120e3;
+      if (at < lo) at = lo;
+    }
+    lastRes[tg] = at;
+    for (const x of xs) { if (!(x.c.scene && x.c.scene.at)) x.s.at = at; const by = x.c.by || (x.c.url || '').split('/')[3]; (delays[by] = delays[by] || []).push(x.tw - at); }
+  }
+  const med = (v) => { const w = [...v].sort((p, q) => p - q); return w[Math.floor(w.length / 2)]; };
+  for (const x of cs) {
+    const s = x.s; if (s.at) continue;
+    const by = x.c.by || (x.c.url || '').split('/')[3];
+    const d = delays[by] ? Math.min(600e3, Math.max(30e3, med(delays[by]))) : (x.c.video ? 120e3 : 60e3);
+    s.at = s._nt || (s.kind === 'play' ? x.tw - d : x.tw);
+  }
+  // 結果のツイートより後に出た「途中」の切り抜きは、結果の場面の振り返り（リプレイ）。結果の画像より後ろに置く
+  const resTw = new Map(); for (const [k, xs] of groups) resTw.set(k, { tw: Math.min(...xs.map((x) => x.tw)), at: xs[0].s.at });
+  for (const x of cs) { const s = x.s; if (s.kind !== 'play' || !s.tb || !s.h || (x.c.scene && x.c.scene.at)) continue; const r = resTw.get(`${s.tb}|${s.g || 1}|${s.h}`); if (r && x.tw >= r.at + 30e3 && s.at <= r.at) { s.at = r.at + 5e3; s.replay = true; } }
+  return { cs, nameTable, tableOfText };
+}
+
+// 3. レスを振り分けて HTML を組む
+export function mleagueBody(a, ordered, { clipHtml, resHtml, esc }) {
+  const { cs, nameTable, tableOfText } = scenes(a, ordered);
+  // 局の一覧（卓・試合ごと）
+  const games = new Map(); // key 卓+試合 → { tb, g, hands: Map(h → {h, imgs:[], res}) , pre:[], post:[] }
+  const gkey = (tb, g) => `${tb}|${g}`;
+  const G = (tb, g) => { const k = gkey(tb, g); if (!games.has(k)) games.set(k, { tb, g, hands: new Map(), between: [] }); return games.get(k); };
+  const pre = [], post = [], loose = [], pend = [];
+  const firstHandAt = Math.min(...cs.filter((x) => x.s.h && x.s.tb && (x.s.kind === 'play' || x.s.kind === 'result')).map((x) => x.s.at));
+  for (const x of cs) {
+    const s = x.s; const img = { c: x.c, at: s.at, kind: s.kind, ps: [], w: who((x.c.note || '') + ' ' + (x.c.cap || '')) };
+    if ((s.kind === 'pre' || s.kind === 'post') && s.at < firstHandAt - 60e3) { pre.push(img); continue; }
+    if (s.kind === 'pre' && !(s.tb ? [...games.values()].some((v) => v.tb === s.tb && v.hands.size) : games.size && [...games.values()].some((v) => v.hands.size) && s.g >= 2)) { pre.push(img); continue; }
+    if (s.kind === 'pre' || s.kind === 'post') {
+      if (s.tb) { const gg = s.kind === 'pre' ? Math.max(1, (s.g || 2) - 1) : (s.g || 1); G(s.tb, gg).between.push(img); } else if (s.g >= 2) pend.push([img, s.g]); else post.push(img);
+      continue;
+    }
+    if (s.kind === 'side' || !s.tb || !s.h) { loose.push(img); continue; }
+    const gm = G(s.tb, s.g || 1); if (!gm.hands.has(s.h)) gm.hands.set(s.h, { h: s.h, imgs: [], res: null, lead: [] });
+    const hd = gm.hands.get(s.h); hd.imgs.push(img); if (s.kind === 'result') hd.res = img;
+  }
+  for (const [img, g] of pend) { const v = [...games.values()].find((w) => w.g === g && w.hands.size); if (v) G(v.tb, g - 1).between.push(img); else post.push(img); }
+  // 局番号順に並べ、局の始まり・終わりの時刻を決める（始まり＝前の局の結果、終わり＝この局の結果）
+  for (const gm of games.values()) {
+    gm.list = [...gm.hands.values()].sort((x, y) => KI(x.h) - KI(y.h));
+    let prev = 0;
+    for (const hd of gm.list) { hd.start = prev; hd.end = hd.res ? hd.res.at : Math.max(...hd.imgs.map((i) => i.at)); prev = hd.end; }
+    gm.start = gm.list.length ? Math.min(...gm.list[0].imgs.map((i) => i.at), (gm.list[0].res ? gm.list[0].res.at : Infinity) - 8 * 60e3) : 0;
+    if (gm.list[0]) gm.list[0].start = gm.start;
+    gm.end = prev;
+  }
+  const focusName = Object.keys(nameTable).find((n) => (a.title + (a.tags || []).join(' ')).includes(n) || (a.title).includes(n.slice(0, 2)));
+  const tcount = {}; for (const v of games.values()) tcount[v.tb] = (tcount[v.tb] || 0) + v.list.reduce((s, h) => s + h.imgs.length, 0);
+  const focus = (focusName && nameTable[focusName]) || Object.keys(tcount).sort((x, y) => tcount[y] - tcount[x])[0] || '';
+  // 局の印がない「対局中」の画像：卓が分かればその卓の進行中の局へ、分からなければレスの急増が近い卓へ
+  const handAt = (gm, t) => gm.list.find((hd) => t > hd.start && t <= hd.end + 5e3);
+  const gamesOf = (tb) => [...games.values()].filter((v) => v.tb === tb);
+  const gameAt = (tb, t) => gamesOf(tb).find((v) => t >= v.start && t <= v.end + 20 * 60e3 && (!v.list.length || t <= v.end + 90e3 || !gamesOf(tb).some((w) => w.g === v.g + 1 && t >= w.start)));
+  for (const img of loose) {
+    if (img.kind === 'side') { post.push(img); continue; }
+    let tb = img.c.scene?.tb || tableOfText((img.c.note || '') + ' ' + (img.c.cap || '')) || '';
+    // 卓の書いていない結果（「1G 南1-1 3人聴牌で流局」など）は、同じ局名の結果が近い時刻にある卓へ
+    const hn = img.c.scene?.h || (() => { const m = (img.c.note || '').match(/(\d)G\s*([東南])(\d)(?:-(\d+))?/); return m ? handName(m[2], m[3], m[4]) : ''; })();
+    if (!tb && hn) { const v = [...games.values()].find((w) => w.hands.has(hn) && w.hands.get(hn).res && Math.abs(w.hands.get(hn).res.at - img.at) < 300e3); if (v) { v.hands.get(hn).imgs.push(img); continue; } }
+    const tbs = tb ? [tb] : [...new Set([...games.values()].map((v) => v.tb))].sort((x, y) => (y === focus) - (x === focus)).slice(0, 1).concat([...new Set([...games.values()].map((v) => v.tb))]);
+    let bestH = null;
+    for (const t2 of tbs) { const gm = gameAt(t2, img.at); const hd = gm && handAt(gm, img.at); if (hd) { bestH = hd; break; } }
+    const put = !!bestH; if (bestH) { if (bestH.res && tweetTime(img.c) >= bestH.res.at + 30e3 && img.at <= bestH.res.at) img.at = bestH.res.at + 5e3; bestH.imgs.push(img); }
+    if (!put) post.push(img);
+  }
+  // 結果の直後（急増の波）：卓ごとの結果時刻
+  const results = []; for (const v of games.values()) for (const hd of v.list) if (hd.res) results.push({ tb: v.tb, t: hd.res.at });
+  const firstStart = Math.min(...[...games.values()].map((v) => v.start).filter(Boolean));
+  const byNo = new Map();
+  // 4. レス → 卓
+  const tableOf = (p, t) => {
+    const ex = tableOfText(p.text); if (ex) return ex;
+    const anc = (p.text.match(/^>>(\d+)/) || [])[1]; if (anc) { const q = byNo.get(+anc + (p.part || 0) * 10000); if (q && Math.abs(t - q.t) < 300e3) return q.tb; }
+    // 直前90秒に結果が出た卓（結果への反応）
+    const r = results.filter((r2) => t >= r2.t && t - r2.t < 90e3).sort((x, y) => y.t - x.t)[0]; if (r) return r.tb;
+    return focus;
+  };
+  const place = [];
+  for (const p of ordered) {
+    const t = postTime(p); const tb = tableOf(p, t); byNo.set(p.no, { t, tb });
+    if (/^【[２2]卓同時開催】|^次スレ|^>>?1\s*乙/.test(p.text) || t < firstStart) { place.push([p, 'pre']); continue; }
+    const anc = (p.text.match(/^>>(\d+)/) || [])[1]; const parent = anc && byNo.get(+anc + (p.part || 0) * 10000);
+    if (parent && parent.img && t - parent.t < 300e3) { parent.img.ps.push(p); byNo.get(p.no).img = parent.img; continue; }
+    if (parent && parent.hd && t - parent.t < 120e3 && !(parent.hd.res && t >= parent.hd.res.at)) { parent.hd.lead.push(p); byNo.get(p.no).hd = parent.hd; continue; }
+    const gm = gameAt(tb, t) || gameAt(tb === '白卓' ? '黒卓' : '白卓', t);
+    if (!gm) { place.push([p, 'post']); continue; }
+    // 結果の反応（結果から90秒）はその局の結果画像へ
+    let hd = gm.list.find((h) => h.res && t >= h.res.at && t - h.res.at < 90e3);
+    let img;
+    if (hd) img = hd.res;
+    else {
+      hd = handAt(gm, t);
+      if (!hd) { // 試合の終わり〜次の試合の間
+        const imgs = gm.between.filter((i) => i.at <= t); img = imgs[imgs.length - 1] || gm.between[0];
+        if (!img) { place.push([p, 'post']); continue; }
+      } else {
+        const cand = hd.imgs.filter((i) => i.kind !== 'result' && i.at <= t).sort((x, y) => x.at - y.at);
+        const pw = who(p.text); const nm = pw.length && cand.filter((i) => i.w.some((n) => pw.includes(n)) && t - i.at < 180e3);
+        img = (nm && nm.length ? nm[nm.length - 1] : cand[cand.length - 1]);
+        if (!img && hd.res && t >= hd.res.at) img = hd.res;
+        if (!img) { hd.lead.push(p); byNo.get(p.no).hd = hd; continue; } // この局の最初の画像より前＝結果を待つ実況（見出しのすぐ下、画像の前）
+      }
+    }
+    img.ps.push(p); byNo.get(p.no).img = img;
+  }
+  for (const [p, w] of place) (w === 'pre' ? (pre[pre.length - 1] || post[0]) : (post.filter((i) => i.at <= postTime(p)).pop() || post[0] || pre[pre.length - 1]))?.ps.push(p);
+  const byT = (x, y) => x.at - y.at;
+  const imgsHtml = (imgs) => imgs.sort(byT).map((i) => clipHtml(i.c, i.kind) + i.ps.sort((x, y) => postTime(x) - postTime(y)).map(resHtml).join('\n')).join('');
+  const nps = (imgs) => imgs.reduce((s, i) => s + i.ps.length, 0);
+  const sec = (title, ctx, imgs, cls = '', lead = []) => imgs.length || lead.length ? `<section class="kyoku${cls}"><h3 class="kyoku-h">${esc(title)}${ctx ? `<em class="ctx">${esc(ctx)}</em>` : `<span>${imgs.length}枚・${nps(imgs) + lead.length}レス</span>`}</h3>${lead.sort((x, y) => postTime(x) - postTime(y)).map(resHtml).join('\n')}${imgsHtml(imgs)}</section>` : '';
+  const ctxOf = (tb, g, h) => (a.handCtx || {})[`${tb}${g > 1 ? ` 第${g}試合` : ''} ${h}`] || (a.handCtx || {})[`${tb} ${h}`];
+  const multiG = (tb) => gamesOf(tb).length > 1;
+  const tables = [...new Set([...games.values()].map((v) => v.tb))].sort((x, y) => (y === focus) - (x === focus));
+  let html = sec('試合前', (a.handCtx || {})['試合前'], pre);
+  for (const tb of tables) {
+    html += `<h2 class="taku-h">${esc(tb)}</h2>`;
+    for (const gm of gamesOf(tb).sort((x, y) => x.g - y.g)) {
+      const gl = multiG(tb) ? `第${gm.g}試合 ` : '';
+      // レスが1件もない局は次の局とまとめる（運営者「ゼロレスなんてありえない」）
+      let carry = [], from = '';
+      for (const hd of gm.list) {
+        const n = nps(hd.imgs) + hd.lead.length;
+        if (!n && hd !== gm.list[gm.list.length - 1]) { carry.push(...hd.imgs); from = from || hd.h; continue; }
+        html += sec(gl + (from ? `${from}〜${hd.h}` : hd.h), ctxOf(tb, gm.g, hd.h), carry.concat(hd.imgs), '', hd.lead); carry = []; from = '';
+      }
+      html += sec(`${gl}終局`, ctxOf(tb, gm.g, '終局'), gm.between, ' end');
+    }
+  }
+  html += sec('試合後', (a.handCtx || {})['試合後'], post, ' end');
+  if (process.env.DEBUG_KY) for (const v of games.values()) console.error(v.tb, v.g, v.list.map((h) => `${h.h}[${hhmm(h.start)}-${hhmm(h.end)}] ${h.imgs.length}枚 前${h.lead.length} ` + h.imgs.sort(byT).map((i) => `${i.kind[0]}${i.ps.length}`).join(',')).join('\n  '), '\n  終局', nps(v.between));
+  return html;
+}

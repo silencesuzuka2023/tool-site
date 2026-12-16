@@ -213,3 +213,8 @@ main{min-width:0}
 .kyoku-h span{font-size:.75rem;font-weight:700;color:#7A867A}
 .taku-h{margin:26px 0 4px;padding:8px 12px;background:#111;color:#fff;font-size:1.15rem;font-weight:900;border-radius:6px}
 .rh .pt{background:#EEF1EE;color:#4A5A4A;font-size:.7rem;border-radius:3px;padding:0 4px;margin-right:4px}
+/* Mリーグ：局の状況の一言・結果画像（2026-12-16） */
+.kyoku-h{flex-wrap:wrap;row-gap:2px}
+.kyoku-h .ctx{font-style:normal;font-size:.78rem;font-weight:700;color:#3a463a;background:#EEF6EF;border-radius:999px;padding:2px 10px}
+.clip.k-result{border-left:4px solid #D7263D;padding-left:8px}
+.kyoku.end .kyoku-h{color:#444}
