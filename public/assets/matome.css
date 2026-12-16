@@ -194,3 +194,6 @@ main{min-width:0}
 .gnav .wrap{display:flex;flex-wrap:wrap;gap:6px;padding:10px 12px 14px;overflow:visible}
 .gnav a{padding:6px 12px;border-radius:999px;background:#EEF3EE;color:#2E3A2E;font-size:.82rem;font-weight:700;border-bottom:0;line-height:1.4}
 .gnav a.on{background:#111;color:#fff;border-bottom:0}
+/* アクセスランキング：5位まで見せて、6〜10位は枠の中でスクロール */
+.top10 a{height:32px;box-sizing:border-box;padding-top:0;padding-bottom:0}
+.top10 ol{max-height:164px;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
