@@ -311,7 +311,7 @@ export function mleagueBody(a, ordered, { clipHtml, resHtml, esc }) {
         if (!draw && hd.res.ps.filter((p) => postTime(p) - hd.res.at < 60e3).length < medN / 3) flags.push('爆発が小さい（中央値の1/3未満）');
         const before = [...hd.lead, ...hd.imgs.filter((i) => i !== hd.res && i.at < hd.res.at).flatMap((i) => i.ps)].filter((p) => hd.res.at - postTime(p) < 20e3 && RWX.test(p.text));
         if (!draw && before.length >= 2) flags.push(`カード直前20秒に結果語${before.length}件（カードが遅い疑い）`);
-        const all = [...hd.lead, ...hd.imgs.flatMap((i) => i.ps)].map(postTime); if (all.some((t) => t > (hd.res.until || hd.res.at + 90e3) + 60e3)) flags.push('局の区間外のレスあり');
+        const all = [...hd.lead, ...hd.imgs.flatMap((i) => i.ps)].filter((p) => !/^>>/.test(p.text)).map(postTime); if (all.some((t) => t > (hd.res.until || hd.res.at + 90e3) + 60e3)) flags.push('局の区間外のレスあり');
         if (flags.length) console.error(`要確認 ${a.slug} ${gm.tb} ${hd.h}：${flags.join('／')}`);
       }
     }
