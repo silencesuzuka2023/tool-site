@@ -128,7 +128,7 @@ if (process.env.THREADS) {
     for (let i = 0; i < 2 && !html; i++) { try { html = await get(`${host}/test/read.cgi/${bbs}/${key}/`); } catch (e) { console.log('skip?', e.message); if (i === 0) await sleep(8000); } }
     if (!html) { console.log('取れなかったので飛ばす', url); continue; }
     const th = parseThread(html);
-    const IMG = /h?ttps?:\/\/[^\s"<>]+\.(?:jpe?g|png|gif|webp)/gi;
+    const IMG = /(?:h?ttps?|(?<![\w.:/])):\/\/[^\s"<>]+\.(?:jpe?g|png|gif|webp)/gi;
     const board = (BOARDS.find((b) => b.url.includes(`/${bbs}/`)) || {}).label || bbs;
     const t = { id: `${bbs}_${key}`, key, bbs, title: th.title, res: th.posts.length, url: `${host}/test/read.cgi/${bbs}/${key}/`, cat: process.env.CAT || 'other', board,
       images: new Set(th.posts.flatMap((p) => p.text.match(IMG) || [])).size, fetchedAt: new Date().toISOString() };
@@ -268,7 +268,7 @@ for (const t of fetchList) {
   try {
     const th = parseThread(await get(t.url));
     if (!th.posts.length) continue;
-    const IMG = /h?ttps?:\/\/[^\s"<>]+\.(?:jpe?g|png|gif|webp)/gi;
+    const IMG = /(?:h?ttps?|(?<![\w.:/])):\/\/[^\s"<>]+\.(?:jpe?g|png|gif|webp)/gi;
     t.images = new Set(th.posts.flatMap((p) => p.text.match(IMG) || [])).size;
     // エロ系の反応（ドエッ・デッッ・シコ・たまらん等）の数。ラビット速報型の記事は >>1 の画像＋この反応で成り立つ
     t.reactions = th.posts.filter((p) => /ｴｯ|エッ|ドエ|デッ|でっか|デカ|シコ|たまらん|たまんね|最高|ええやん|ええな|すこ|抜け|エロ|えっろ|えち|乳|ちち|ケツ|ムホ|けしからん|ええべ|いいべ|ｲｲﾍﾞ|イイベ/.test(p.text.replace(/>>\d+/g, ''))).length;
