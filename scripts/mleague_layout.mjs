@@ -16,7 +16,7 @@ const ALIAS = {
 export const who = (txt) => Object.keys(ALIAS).filter((n) => ALIAS[n].some((w) => (typeof w === 'string' ? txt.includes(w) : w.test(txt))));
 
 export const tweetTime = (c) => { const m = (c.url || '').match(/status\/(\d+)/); return m ? Number(BigInt(m[1]) >> 22n) + 1288834974657 : 0; };
-export const postTime = (p) => { const m = (p.date || '').match(/(\d{4})\/(\d\d)\/(\d\d)\D+(\d\d):(\d\d):(\d\d)/); return m ? Date.UTC(+m[1], m[2] - 1, +m[3], m[4] - 9, +m[5], +m[6]) : 0; };
+export const postTime = (p) => { const m = (p.date || '').match(/(\d{4})\/(\d\d)\/(\d\d)\D+(\d\d):(\d\d):(\d\d)(?:\.(\d+))?/); return m ? Date.UTC(+m[1], m[2] - 1, +m[3], m[4] - 9, +m[5], +m[6]) + (m[7] ? Math.round(+('0.' + m[7]) * 1000) : 0) : 0; };
 const hhmm = (t) => new Date(t + 9 * 3600e3).toISOString().slice(11, 19);
 const KI = (h) => { const m = (h || '').match(/([東南])(\d)局(?:(\d+)本場)?/); return m ? (m[1] === '南' ? 4 : 0) * 100 + (+m[2]) * 10 + (+(m[3] || 0)) : -1; };
 const handName = (w, n, hb) => `${w}${n}局${+hb ? hb + '本場' : ''}`;
@@ -103,7 +103,7 @@ export function scenes(a, posts) {
   };
   const lastRes = {};
   const delays = {};
-  const toT = (x, v) => { if (typeof v !== 'string') return v; const d = new Date(x.tw + 9 * 3600e3); const [h, mi, se] = v.split(':'); d.setUTCHours(+h, +mi, +(se || 0), 0); return d.getTime() - 9 * 3600e3; };
+  const toT = (x, v) => { if (typeof v !== 'string') return v; const d = new Date(x.tw + 9 * 3600e3); const [h, mi, se] = v.split(':'); d.setUTCHours(+h, +mi, Math.floor(+(se || 0)), Math.round((+(se || 0) % 1) * 1000)); return d.getTime() - 9 * 3600e3; };
   for (const x of cs) if (x.s.at) x.s.at = toT(x, x.s.at);
   // 同じ局の結果画像（柳沼さん・実況・公式・ファン）はまとめて1つの場面時刻
   const groups = new Map();
@@ -163,7 +163,9 @@ export function mleagueBody(a, ordered, { clipHtml, resHtml, esc }) {
   const seenImg = new Set();
   const firstHandAt = Math.min(...cs.filter((x) => x.s.h && x.s.tb && (x.s.kind === 'play' || x.s.kind === 'result')).map((x) => x.s.at));
   for (const x of cs) {
-    { const u = (x.c.img || [])[0] || x.c.url; if (seenImg.has(u)) continue; seenImg.add(u); }
+    { const u = (x.c.img || [])[0] || x.c.url; if (seenImg.has(u)) continue; seenImg.add(u);
+      // 同じ局の同じ結果を伝えるファンの静止画（注記が同じ）は1枚だけ（Muse「同一画像5回」）。動画は残す
+      const nb2 = (x.c.note || '').replace(/^\d\d:\d\d｜/, ''); if (x.s.kind === 'result' && !x.c.video && !/yaginuma/.test(x.c.url || '') && seenImg.has('N' + nb2)) continue; seenImg.add('N' + nb2); }
     const s = x.s; const img = { c: x.c, at: s.at, until: s.until, kind: s.kind, ps: [], w: who((x.c.note || '') + ' ' + (x.c.cap || '')) };
     if ((s.kind === 'pre' || s.kind === 'post') && s.at < firstHandAt - 60e3) { pre.push(img); continue; }
     if (s.kind === 'pre' && !(s.tb ? [...games.values()].some((v) => v.tb === s.tb && v.hands.size) : games.size && [...games.values()].some((v) => v.hands.size) && s.g >= 2)) { pre.push(img); continue; }
