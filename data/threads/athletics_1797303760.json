@@ -3,13 +3,13 @@
  "key": "1797303760",
  "bbs": "athletics",
  "title": "高校駅伝・長距離男子総合スレ「第425区」",
- "res": 100,
- "ageHours": 31.5,
+ "res": 102,
+ "ageHours": 32.1,
  "ikioi": 76,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1797303760/",
  "cat": "athlete",
  "board": "陸上競技",
- "growth": 11,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 0,
  "reactions": 1,
  "eroHot": [],
- "fetchedAt": "2026-12-16T10:37:09.561Z",
+ "fetchedAt": "2026-12-16T11:09:45.419Z",
  "posts": [
   {
    "no": 1,
@@ -718,6 +718,20 @@
    "date": "2026/12/16(水) 19:32:46.71",
    "id": "wBfo1rFc0",
    "text": "日曜は今年一番冷え込むので、九州勢は苦戦しそう。"
+  },
+  {
+   "no": 101,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/16(水) 19:46:45.66",
+   "id": "rf9d18O40",
+   "text": "暑いよりいいで"
+  },
+  {
+   "no": 102,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/16(水) 19:59:39.62",
+   "id": "+23sMMih0",
+   "text": ">>97\n城北は56人くらいってニュース言ってた\n佐久は39人くらいか\n学石は長距離でどれくらいいるん？"
   }
  ]
 }
