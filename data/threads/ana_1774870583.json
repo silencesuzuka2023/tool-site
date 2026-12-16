@@ -3,8 +3,8 @@
  "key": "1774870583",
  "bbs": "ana",
  "title": "読売テレビスレッド6",
- "res": 561,
- "ageHours": 6272,
+ "res": 562,
+ "ageHours": 6275,
  "ikioi": 2,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1774870583/",
  "cat": "ana",
@@ -17,7 +17,7 @@
  "images": 2,
  "reactions": 6,
  "eroHot": [],
- "fetchedAt": "2026-12-16T19:39:56.943Z",
+ "fetchedAt": "2026-12-16T22:39:50.099Z",
  "posts": [
   {
    "no": 1,
@@ -3945,6 +3945,13 @@
    "date": "2026/12/17(木) 04:38:56.75",
    "id": "cJqiateb",
    "text": "西尾辞めそう"
+  },
+  {
+   "no": 562,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/17(木) 07:36:21.74",
+   "id": "YMDhub1B",
+   "text": ">>561\nお前の希望的観測で辞めさすなや"
   }
  ]
 }
