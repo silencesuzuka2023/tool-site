@@ -149,12 +149,12 @@ export function scenes(a, posts) {
   // 結果のツイートより後に出た「途中」の切り抜きは、結果の場面の振り返り（リプレイ）。結果の画像より後ろに置く
   const resTw = new Map(); for (const [k, xs] of groups) resTw.set(k, { tw: Math.min(...xs.map((x) => x.tw)), at: xs[0].s.at });
   for (const x of cs) { const s = x.s; if (s.kind !== 'play' || !s.tb || !s.h || (x.c.scene && x.c.scene.at)) continue; const r = resTw.get(`${s.tb}|${s.g || 1}|${s.h}`); if (r && x.tw >= r.at && s.at <= r.at) { s.at = r.at + 5e3; s.replay = true; } }
-  return { cs, nameTable, tableOfText };
+  return { cs, nameTable, tableOfText, yDelays };
 }
 
 // 3. レスを振り分けて HTML を組む
 export function mleagueBody(a, ordered, { clipHtml, resHtml, esc }) {
-  const { cs, nameTable, tableOfText } = scenes(a, ordered);
+  const { cs, nameTable, tableOfText, yDelays: yDelaysOut } = scenes(a, ordered);
   // 局の一覧（卓・試合ごと）
   const games = new Map(); // key 卓+試合 → { tb, g, hands: Map(h → {h, imgs:[], res}) , pre:[], post:[] }
   const gkey = (tb, g) => `${tb}|${g}`;
@@ -337,11 +337,12 @@ export function mleagueBody(a, ordered, { clipHtml, resHtml, esc }) {
   if (old.length || side.length) html += `<section class="kyoku end"><h3 class="kyoku-h">資料編：試合が始まる前のスレ<span>${old.length + side.length}レス</span></h3>${old.concat(side).sort((x, y) => postTime(x) - postTime(y)).map(resHtml).join('\n')}</section>`;
   // 自信度の低い局（Museとの壁打ち 2026-12-16）。MLCHECK=1 node scripts/build.mjs で一覧を出し、当たった局だけ目で確かめる
   if (process.env.MLCHECK) {
+    if (yDelaysOut.length) { const d = [...yDelaysOut].sort((x, y) => x - y); console.error(`速報の遅れ ${a.slug}：中央値${Math.round(d[Math.floor(d.length / 2)] / 1000)}秒（${d.length}局）${d[Math.floor(d.length / 2)] > 90e3 ? ' ※いつもより遅い。瞬間の推定がずれている可能性' : ''}`); }
     const RWX = /ロン(?!しろ|して|せ|牌|待)|ツモ(?![れっ切ら])|あがっ|アガっ|上がっ|放銃|振り込/;
     for (const gm of realGames(focus)) {
       const per = gm.list.filter((h) => h.res && !/流局/.test(h.res.c.note || '')).map((h) => h.res.ps.filter((p) => postTime(p) - h.res.at < 60e3).length).sort((x, y) => x - y); const medN = per[Math.floor(per.length / 2)] || 0;
       for (const hd of gm.list) {
-        if (!hd.res) continue; const flags = []; const draw = /流局/.test(hd.res.c.note || '');
+        if (!hd.res) { console.error(`要確認 ${a.slug} ${gm.tb} ${hd.h}：結果カードがない（速報が取れていない）`); continue; } const flags = []; const draw = /流局/.test(hd.res.c.note || '');
         const names = who(hd.res.c.note || ''); const after = hd.res.ps.filter((p) => postTime(p) - hd.res.at < 30e3);
         if (!draw && names.length && !after.some((p) => who(p.text).some((n) => names.includes(n)))) flags.push('カード直後30秒に和了者・放銃者の名前なし');
         if (!draw && hd.res.ps.filter((p) => postTime(p) - hd.res.at < 60e3).length < medN / 3) flags.push('爆発が小さい（中央値の1/3未満）');
