@@ -3,13 +3,13 @@
  "key": "1795697778",
  "bbs": "mj",
  "title": "雀魂はクソ過ぎるだろ Part106",
- "res": 211,
- "ageHours": 483.2,
- "ikioi": 10,
+ "res": 212,
+ "ageHours": 484.2,
+ "ikioi": 11,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1795697778/",
  "cat": "mahjong",
  "board": "麻雀・他",
- "growth": 4,
+ "growth": 2,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -18,7 +18,7 @@
  "images": 4,
  "reactions": 2,
  "eroHot": [],
- "fetchedAt": "2026-12-16T16:09:32.614Z",
+ "fetchedAt": "2026-12-16T17:09:22.269Z",
  "posts": [
   {
    "no": 1,
@@ -1496,6 +1496,13 @@
    "date": "2026/12/17(木) 00:59:35.73",
    "id": "nvNCI4i4",
    "text": "巻物なんていらん\nむしろ巻物をコインに変えられるようにしろ"
+  },
+  {
+   "no": 212,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/17(木) 01:40:49.08",
+   "id": "80+8/YaK",
+   "text": "コインが一番要らんだろ"
   }
  ]
 }
