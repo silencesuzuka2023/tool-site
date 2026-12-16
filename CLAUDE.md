@@ -34,6 +34,7 @@
 - `.github/workflows/*.yml` の `cron:` の行を Claude が書き換えると、GitHub の定期実行が止まる（最後に cron を変えた人の権限で動くため）。cron を変えたいときは運営者の GitHub アカウントでブラウザから保存する
 
 ## 収益化
+- 成人向け広告は 2026-12-16 運営者の決定で解禁（ops/MONETIZE.md「成人向け広告」）
 - 広告枠・カテゴリ別の案件・登録の順番は ops/MONETIZE.md（2026-12-14 Museと壁打ち）。広告タグとアフィリエイトIDは config/ads.json
 
 ## 運営者の決定（2026-12-14、Museとの相談のあと）
