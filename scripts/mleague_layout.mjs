@@ -233,7 +233,7 @@ export function mleagueBody(a, ordered, { clipHtml, resHtml, esc }) {
   const tables = [...new Set([...games.values()].filter((v) => v.list.length).map((v) => v.tb))].sort((x, y) => (y === focus) - (x === focus));
   // 試合前：主役の卓の最初の局の10分前より古いレスは「その前のスレ」として資料編へ（運営者・Muse 2026-12-16「冒頭が別試合」）
   const fStart = Math.min(...realGames(focus).map((v) => v.start).filter(Boolean));
-  const old = []; for (const i of pre) { const keep = []; for (const p of i.ps) (postTime(p) < fStart - 10 * 60e3 ? old : keep).push(p); i.ps = keep; }
+  const old = []; for (const i of pre) { const keep = []; for (const p of i.ps) { const tb2 = tableOfText(p.text); (postTime(p) < fStart - 5 * 60e3 || (tb2 && tb2 !== focus) ? old : keep).push(p); } i.ps = keep; }
   const tableHtml = (tb, nav) => {
     let h = '';
     const rg = realGames(tb); const multi = rg.length > 1;
@@ -251,15 +251,16 @@ export function mleagueBody(a, ordered, { clipHtml, resHtml, esc }) {
       h += sec(`${gl}終局`, ctxOf(tb, gm.g, '終局'), eg.flatMap((v) => v.between), ' end');
     }
     // 局へ飛ぶ目次（オーラスへ）
-    const navHtml = nav && items.length > 4 ? `<nav class="kyoku-nav">${items.map(([t, id], i) => `<a href="#${id}"${i === items.length - 1 ? ' class="last"' : ''}>${esc(i === items.length - 1 ? 'オーラスへ' : t.replace(/局/, '').replace('本場', ''))}</a>`).join('')}</nav>` : '';
-    return navHtml + h;
+    const navHtml = nav && items.length > 4 ? `<nav class="kyoku-nav">${items.map(([t, id], i) => `<a href="#${id}"${i === items.length - 1 ? ' class="last"' : ''}>${esc(i === items.length - 1 ? 'オーラスへ' : t.replace(/局(\d+)本場/, '-$1').replace('局', ''))}</a>`).join('')}</nav>` : '';
+    return nav ? [navHtml, h] : h;
   };
-  let html = sec('試合前', (a.handCtx || {})['試合前'], pre);
-  html += `<h2 class="taku-h">${esc(focus)}</h2>` + tableHtml(focus, true);
+  const [navTop, focusHtml] = tableHtml(focus, true);
+  let html = navTop + sec('試合前', (a.handCtx || {})['試合前'], pre);
+  html += `<h2 class="taku-h">${esc(focus)}</h2>` + focusHtml;
+  for (const v of [...games.values()].filter((v) => !v.list.length && !tables.includes(v.tb))) post.push(...v.between);
   html += sec('試合後', (a.handCtx || {})['試合後'], post, ' end');
   for (const tb of tables.filter((t) => t !== focus)) html += `<h2 class="taku-h side">資料編：その頃の${esc(tb)}</h2>` + tableHtml(tb, false);
   // 卓がつかめない無関係の画像（他の卓だけの試合）
-  for (const v of [...games.values()].filter((v) => !v.list.length && v.tb !== focus && !tables.includes(v.tb) && v.between.length)) html += sec(`資料編：${v.tb}`, '', v.between, ' end');
   if (old.length || side.length) html += `<section class="kyoku end"><h3 class="kyoku-h">資料編：試合が始まる前のスレ<span>${old.length + side.length}レス</span></h3>${old.concat(side).sort((x, y) => postTime(x) - postTime(y)).map(resHtml).join('\n')}</section>`;
   if (process.env.DEBUG_KY) for (const v of games.values()) console.error(v.tb, v.g, v.list.map((h) => `${h.h}[${hhmm(h.start)}-${hhmm(h.end)}] ${h.imgs.length}枚 前${h.lead.length} ` + h.imgs.sort(byT).map((i) => `${i.kind[0]}${i.ps.length}`).join(',')).join('\n  '), '\n  終局', nps(v.between));
   return html;
