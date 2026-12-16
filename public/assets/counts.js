@@ -9,7 +9,7 @@
   var rx = document.querySelectorAll('.bd-ero[data-rx]');
   var ids = []; rx.forEach(function (e) { var k = e.getAttribute('data-rx'); if (ids.indexOf(k) < 0) ids.push(k); });
   for (var i = 0; i < ids.length; i += 80) fetch('/api/react?sums=' + ids.slice(i, i + 80).join(',')).then(function (r) { return r.json(); }).then(function (c) {
-    rx.forEach(function (e) { var n = c[e.getAttribute('data-rx')]; if (n) { e.querySelector('i').textContent = n; e.hidden = false; } });
+    rx.forEach(function (e) { var n = c[e.getAttribute('data-rx')]; if (n >= 10) { e.querySelector('i').textContent = n; e.hidden = false; } });
   }).catch(function () {});
   document.addEventListener('click', function (ev) {
     var e = ev.target.closest && ev.target.closest('.cm-l'); if (!e) return;
