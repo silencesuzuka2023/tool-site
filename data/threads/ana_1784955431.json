@@ -3,12 +3,23 @@
  "key": "1784955431",
  "bbs": "ana",
  "title": "CBC 中村彩賀 part2【サンドラ】",
- "res": 482,
+ "res": 485,
+ "ageHours": 3464.2,
+ "ikioi": 3,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1784955431/",
  "cat": "ana",
  "board": "アナウンサー",
+ "growth": 4,
+ "trend": null,
+ "periodic": true,
+ "must": null,
+ "score": 0,
  "images": 15,
- "fetchedAt": "2026-12-14T00:40:48.292Z",
+ "reactions": 11,
+ "eroHot": [
+  303
+ ],
+ "fetchedAt": "2026-12-16T13:09:49.808Z",
  "posts": [
   {
    "no": 1,
@@ -1370,45 +1381,45 @@
   },
   {
    "no": 195,
-   "name": "名無しがお伝えします",
+   "name": "あぼーん",
    "date": "2026/08/25(火) 11:29:40.63",
-   "id": "zYnZYE/G",
-   "text": "https://medaka.5ch.io/test/read.cgi/ana/1758445814/992-1000"
+   "id": "あぼーん",
+   "text": "あぼーん"
   },
   {
    "no": 196,
-   "name": "名無しがお伝えします",
+   "name": "あぼーん",
    "date": "2026/08/25(火) 11:29:44.80",
-   "id": "zYnZYE/G",
-   "text": "https://medaka.5ch.io/test/read.cgi/ana/1758445814/992-1000"
+   "id": "あぼーん",
+   "text": "あぼーん"
   },
   {
    "no": 197,
-   "name": "名無しがお伝えします",
+   "name": "あぼーん",
    "date": "2026/08/25(火) 11:29:46.85",
-   "id": "zYnZYE/G",
-   "text": "https://medaka.5ch.io/test/read.cgi/ana/1758445814/992-1000"
+   "id": "あぼーん",
+   "text": "あぼーん"
   },
   {
    "no": 198,
-   "name": "名無しがお伝えします",
+   "name": "あぼーん",
    "date": "2026/08/25(火) 11:30:02.33",
-   "id": "zYnZYE/G",
-   "text": "死ね https://medaka.5ch.io/test/read.cgi/ana/1758445814/992-1000"
+   "id": "あぼーん",
+   "text": "あぼーん"
   },
   {
    "no": 199,
-   "name": "名無しがお伝えします",
+   "name": "あぼーん",
    "date": "2026/08/25(火) 11:30:04.77",
-   "id": "zYnZYE/G",
-   "text": "死ね https://medaka.5ch.io/test/read.cgi/ana/1758445814/992-1000"
+   "id": "あぼーん",
+   "text": "あぼーん"
   },
   {
    "no": 200,
-   "name": "名無しがお伝えします",
+   "name": "あぼーん",
    "date": "2026/08/25(火) 11:30:07.42",
-   "id": "zYnZYE/G",
-   "text": "死ね https://medaka.5ch.io/test/read.cgi/ana/1758445814/992-1000"
+   "id": "あぼーん",
+   "text": "あぼーん"
   },
   {
    "no": 201,
@@ -3383,6 +3394,27 @@
    "date": "2026/12/14(月) 01:18:45.00",
    "id": "olfghMFg",
    "text": "地元事務所と契約あるんだろ\n東と友近に東京関西からレギュラー2～3名\n安い地元タレントで埋めたら豪華に見える"
+  },
+  {
+   "no": 483,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/16(水) 21:28:23.07",
+   "id": "2kljjEB3",
+   "text": "マンポは名古屋北区"
+  },
+  {
+   "no": 484,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/16(水) 21:39:41.82",
+   "id": "2fMzj1IY",
+   "text": "10000歩お宝さがし元旦午後４時から新春スペシャル"
+  },
+  {
+   "no": 485,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/16(水) 21:47:02.55",
+   "id": "zKRheIof",
+   "text": "友廣のもだが編集だろうなあ"
   }
  ]
 }
