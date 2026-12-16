@@ -153,8 +153,10 @@ export function mleagueBody(a, ordered, { clipHtml, resHtml, esc }) {
   const gkey = (tb, g) => `${tb}|${g}`;
   const G = (tb, g) => { const k = gkey(tb, g); if (!games.has(k)) games.set(k, { tb, g, hands: new Map(), between: [] }); return games.get(k); };
   const pre = [], post = [], loose = [], pend = [], side = [];
+  const seenImg = new Set();
   const firstHandAt = Math.min(...cs.filter((x) => x.s.h && x.s.tb && (x.s.kind === 'play' || x.s.kind === 'result')).map((x) => x.s.at));
   for (const x of cs) {
+    { const u = (x.c.img || [])[0] || x.c.url; if (seenImg.has(u)) continue; seenImg.add(u); }
     const s = x.s; const img = { c: x.c, at: s.at, until: s.until, kind: s.kind, ps: [], w: who((x.c.note || '') + ' ' + (x.c.cap || '')) };
     if ((s.kind === 'pre' || s.kind === 'post') && s.at < firstHandAt - 60e3) { pre.push(img); continue; }
     if (s.kind === 'pre' && !(s.tb ? [...games.values()].some((v) => v.tb === s.tb && v.hands.size) : games.size && [...games.values()].some((v) => v.hands.size) && s.g >= 2)) { pre.push(img); continue; }
@@ -301,11 +303,16 @@ export function mleagueBody(a, ordered, { clipHtml, resHtml, esc }) {
     return nav ? [navHtml, h] : h;
   };
   const [navTop, focusHtml] = tableHtml(focus, true);
-  let html = navTop + sec('試合前', (a.handCtx || {})['試合前'], pre);
+  // 試合前は主役の卓の対局者紹介を中心に4枚まで（Muse「冒頭が画像だけ」）。他は資料編へ
+  const preKeep = [], preMore = [];
+  for (const i of pre.sort(byT)) { const tb2 = i.c.scene?.tb || tableOfText((i.c.note || '') + ' ' + (i.c.cap || '')); const want = (tb2 === focus || (!tb2 && /対局者|開始/.test(i.c.note || ''))) && preKeep.length < 4; (want || i.ps.length ? preKeep : preMore).push(i); }
+  let html = navTop + sec('試合前', (a.handCtx || {})['試合前'], preKeep);
   html += `<h2 class="taku-h">${esc(focus)}</h2>` + focusHtml;
   for (const v of [...games.values()].filter((v) => !v.list.length && !tables.includes(v.tb))) post.push(...v.between);
   html += sec('試合後', (a.handCtx || {})['試合後'], post, ' end');
+  html += `<p class="honpen-end">本編はここまで。ここから下は資料編（同じ時間の別の卓・試合前の画像・前の試合のスレ）</p>`;
   for (const tb of tables.filter((t) => t !== focus)) html += `<h2 class="taku-h side">資料編：その頃の${esc(tb)}</h2>` + tableHtml(tb, false);
+  html += sec('資料編：試合前の画像', '', preMore, ' end');
   // 卓がつかめない無関係の画像（他の卓だけの試合）
   if (old.length || side.length) html += `<section class="kyoku end"><h3 class="kyoku-h">資料編：試合が始まる前のスレ<span>${old.length + side.length}レス</span></h3>${old.concat(side).sort((x, y) => postTime(x) - postTime(y)).map(resHtml).join('\n')}</section>`;
   // 自信度の低い局（Museとの壁打ち 2026-12-16）。MLCHECK=1 node scripts/build.mjs で一覧を出し、当たった局だけ目で確かめる
