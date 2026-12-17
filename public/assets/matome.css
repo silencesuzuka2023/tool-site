@@ -324,3 +324,10 @@ html.sw-lock,html.sw-lock body{overflow:hidden}
 .shop-cards .sc span{color:#E03131;font-weight:800;font-size:.9rem}.shop-cards .sc small{color:#868E96;font-size:.65rem}
 .shop-a8{display:block;text-align:center;margin:0 0 10px;padding:10px;border-radius:8px;font-weight:700}
 .shop .shop-pr{text-align:left}
+.adfb-box{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:8px 0}
+.adfb{display:flex;align-items:center;gap:8px;max-width:340px;flex:1 1 300px;background:#fff;border:1px solid #ddd;border-radius:8px;padding:6px;text-decoration:none;color:#222}
+.adfb img{width:96px;height:96px;object-fit:contain;flex:none}
+.adfb span{display:flex;flex-direction:column;font-size:13px;line-height:1.35;text-align:left}
+.adfb b{font-weight:700;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.adfb em{font-style:normal;color:#c00;font-weight:700}
+.adfb small{color:#888;font-size:11px}
