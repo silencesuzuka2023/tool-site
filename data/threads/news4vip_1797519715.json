@@ -3,14 +3,14 @@
  "key": "1797519715",
  "bbs": "news4vip",
  "title": "VIPで原神 -GENSHIN INPACTO-",
- "res": 36,
- "ageHours": 3.1,
- "ikioi": 278,
+ "res": 39,
+ "ageHours": 4.6,
+ "ikioi": 205,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797519715/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 6,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -19,7 +19,7 @@
  "images": 22,
  "reactions": 1,
  "eroHot": [],
- "fetchedAt": "2026-12-17T18:09:29.453Z",
+ "fetchedAt": "2026-12-17T19:36:47.314Z",
  "posts": [
   {
    "no": 1,
@@ -272,6 +272,27 @@
    "date": "2026/12/18(金) 03:00:45.570",
    "id": "sl2DBsVvH",
    "text": "二個かぶるな"
+  },
+  {
+   "no": 37,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/18(金) 03:09:39.408",
+   "id": "YsfZpPTH0",
+   "text": "ニコだけに"
+  },
+  {
+   "no": 38,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/18(金) 03:22:29.498",
+   "id": "g2G154RC0",
+   "text": "はは"
+  },
+  {
+   "no": 39,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/18(金) 04:32:25.726",
+   "id": "wZOeZMPTH",
+   "text": "ニコニコしてきた"
   }
  ]
 }
