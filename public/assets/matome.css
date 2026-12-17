@@ -331,3 +331,5 @@ html.sw-lock,html.sw-lock body{overflow:hidden}
 .adfb b{font-weight:700;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .adfb em{font-style:normal;color:#c00;font-weight:700}
 .adfb small{color:#888;font-size:11px}
+.shop-a8b{display:block;text-align:center;margin:8px auto}
+.shop-a8b img{max-width:100%;height:auto}
