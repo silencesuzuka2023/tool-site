@@ -3,7 +3,8 @@
  "slots": {
   "5ch-required": {
    "label": "【予約枠】5ちゃんねる指定広告（記事の題名の下）。他社広告は入れない",
-   "html": ""
+   "html": "<script>if(window.matchMedia('(max-width: 767px)').matches){document.write('<script type=\"text/javascript\">var adstir_vars = {ver: \"4.0\", app_id: \"MEDIA-9b38d3a6\", ad_spot: 1, center: false};<\\/script><script type=\"text/javascript\" src=\"https://js.ad-stir.com/js/adstir.js\"><\\/script>')}else{document.write('<script type=\"text/javascript\">var adstir_vars = {ver: \"4.0\", app_id: \"MEDIA-e12ff85b\", ad_spot: 1, center: false};<\\/script><script type=\"text/javascript\" src=\"https://js.ad-stir.com/js/adstir.js\"><\\/script>')}</script>",
+   "network": "5ちゃんねる指定（adstir、2026-12-17 Loki の案内。スマホ MEDIA-9b38d3a6／PC MEDIA-e12ff85b。全ページ・配信比率100%）"
   },
   "article-early": {
    "label": "記事の最初の3レスの後",
