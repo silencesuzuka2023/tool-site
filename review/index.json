@@ -844,32 +844,32 @@
  },
  {
   "n": 165,
-  "url": "https://i.imgur.com/ABtyUkO.jpeg",
+  "url": "https://i.imgur.com/LShZHZ9.jpeg",
   "file": "review/img/0165"
  },
  {
   "n": 166,
-  "url": "https://i.imgur.com/0qdLjcX.jpeg",
+  "url": "https://i.imgur.com/UBflW7Y.jpeg",
   "file": "review/img/0166"
  },
  {
   "n": 167,
-  "url": "https://i.imgur.com/gLLuFat.jpeg",
+  "url": "https://i.imgur.com/qTp4MiH.jpeg",
   "file": "review/img/0167"
  },
  {
   "n": 168,
-  "url": "https://i.imgur.com/7BhdU0z.jpeg",
+  "url": "https://i.imgur.com/mu3HG4j.jpeg",
   "file": "review/img/0168"
  },
  {
   "n": 169,
-  "url": "https://i.imgur.com/GAXDbmW.jpeg",
+  "url": "https://i.imgur.com/8oUASkY.jpeg",
   "file": "review/img/0169"
  },
  {
   "n": 170,
-  "url": "https://i.imgur.com/Y8lT4tf.jpeg",
+  "url": "https://media.news-postseven.com/uploads/2026/12/04/dfba96247fdab12d868f9d40eda63b77-750x500.jpg",
   "file": "review/img/0170"
  },
  {
@@ -924,17 +924,37 @@
  },
  {
   "n": 181,
-  "url": "https://www.sanspo.com/resizer/v2/JWVYLQ3ORREADBPUWAAHGYLWRQ.jpg?auth=1b1ca3d067971e6078df389878d075254e5e7ea07d3f069a643e7643da877efd&quality=50&focal=690%2C517&width=1200&height=675",
+  "url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de92900/20261217de92900_E0000284582_1_l.jpg",
   "file": "review/img/0181"
  },
  {
   "n": 182,
-  "url": "https://www.jiji.com/news2/kiji_photos/202612/20261217at77S_ogp.jpg",
+  "url": "https://www.yomiuri.co.jp/media/2026/12/20261217-GYT1I00037-1.jpg?type=ogp",
   "file": "review/img/0182"
  },
  {
   "n": 183,
-  "url": "https://www.jiji.com/news2/kiji_photos/202612/20261217ds94_o.jpg",
+  "url": "https://www.sanspo.com/resizer/v2/JWVYLQ3ORREADBPUWAAHGYLWRQ.jpg?auth=1b1ca3d067971e6078df389878d075254e5e7ea07d3f069a643e7643da877efd&quality=50&focal=690%2C517&width=1200&height=675",
   "file": "review/img/0183"
+ },
+ {
+  "n": 184,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-10176692-lasisa-000-36-view.jpg?exp=10800",
+  "file": "review/img/0184"
+ },
+ {
+  "n": 185,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000112-spnannex-000-6-view.jpg?exp=10800",
+  "file": "review/img/0185"
+ },
+ {
+  "n": 186,
+  "url": "https://www.jiji.com/news2/kiji_photos/202612/20261217at77S_ogp.jpg",
+  "file": "review/img/0186"
+ },
+ {
+  "n": 187,
+  "url": "https://www.jiji.com/news2/kiji_photos/202612/20261217ds94_o.jpg",
+  "file": "review/img/0187"
  }
 ]
