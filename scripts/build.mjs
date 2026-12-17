@@ -430,5 +430,5 @@ console.log(`built ${arts.length} articles (${threads.length} threads)`);
 }
 
 // ads.txt（広告ネットワークの指定行）
-// 忍者AdMax の管理画面「ads.txtを取得」の内容そのまま（2026-12-14 設置。AdMax 側で更新されたら貼り直す）
+// 忍者AdMax の管理画面「ads.txtを取得」の内容（2026-12-14）＋末尾に5ちゃんねる指定広告の行（2026-12-17 Loki 配布）。更新されたら貼り直す
 await fs.copyFile('config/ads.txt', path.join(OUT, 'ads.txt'));
