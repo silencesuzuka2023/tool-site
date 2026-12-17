@@ -169,6 +169,20 @@ const shopBox = (a) => {
   if (a.shop?.items?.length) { title = a.shop.title; items = a.shop.items; }
   else if (GAL_WORD[a.cat] && (a.tags || [])[0]) { const n = a.tags[0]; title = `${n}の${GAL_WORD[a.cat][0]}`; items = [{ t: `${n}の${GAL_WORD[a.cat][1]}`, q: `${n} ${GAL_WORD[a.cat][1]}`, k: 'deep' }]; }
   else { const L = STAPLE[a.cat] || STAPLE.other; const h = hashN(a.slug); items = [L[h % L.length], L[(h + 1) % L.length]].filter((x, i, arr) => arr.indexOf(x) === i).map(([t, q]) => ({ t, q, k: 'staple' })); title = `${cat(a.cat).label}好きの定番`; }
+  // 見出しは記事ごとに少しふざけて（2026-12-17 運営者「最適でユーモアの効いた」）。記事を作る Claude が a.shop.title を付けていればそれを使う
+  if (!a.shop?.title) { const n = (a.tags || [])[0] || ''; const W = {
+      ana: [`${n}にやられた人の次の一手`, `この流れで${n}の写真集を見ないのは無理`, `${n}をもっと見たい人へ`],
+      idol: [`${n}にやられた人の次の一手`, `${n}をもっと見たい人へ`, `ここまで見たら${n}の写真集も`],
+      athlete: [`${n}を応援したくなった人へ`, `${n}をもっと見たい人へ`],
+      seiyu: [`${n}の声とビジュにやられた人へ`, `${n}をもっと見たい人へ`],
+      anime: [`${n}を一気見・一気読みしたい人へ`, `${n}にハマった人の沼の入り口`],
+      game: [`${n}を今すぐ遊びたくなった人へ`, `${n}民の必需品`],
+      baseball: [`${n}を応援したくなった人へ`, `今年こそ${n}を球場で`],
+      mahjong: [`今日の${n}を見て卓を囲みたくなった人へ`, `${n}ロスの人へ`],
+      slot: [`${n}の余韻で家打ちしたい人へ`],
+      invest: [`含み損で泣いた人の次の一手`, `このスレ読んで投資したくなった人へ`],
+      news: [`スレを読み終わったら気分転換に`, `ニュースに疲れた人の癒やし`], other: [`スレを読み終わったら気分転換に`] };
+    const L = W[a.cat] || W.other; if (n || !/\$\{n\}/.test(L[0])) title = L[hashN(a.slug + 't') % L.length].replace(/^を|^の/, ''); }
   // 画像・商品名・値段つきのカード（Yahoo!ショッピング、もしもアフィリエイト経由。scripts/shop_yahoo.mjs が貯めたもの）
   const yq = items.map((x) => x.q).filter(Boolean); SHOPQ.push(...yq);
   let cards = yq.flatMap((q) => (SHOPI[q]?.items || []).slice(0, yq.length > 1 ? 3 : 6)).slice(0, 6);
