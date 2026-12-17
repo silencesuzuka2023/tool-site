@@ -191,10 +191,12 @@ const WOMAN = /女の子|女さん|女子|女性|美女|美人|お姉さん|ギ�
 const ERO_STRONG = /おっぱい|巨乳|爆乳|乳袋|乳|お胸|谷間|エロ|エ□|エッチ|えっち|えち|ドスケベ|スケベ|シコ|ケツ|お尻|美尻|太もも|ふともも|太腿|むちむち|ムチムチ|むっちり|生足|美脚|ビキニ|水着|グラビア|セクシー|色気|ボディ|体型|スタイル|性的|ｴｯ|エッッ|ドエ|デッ/;
 // 体・エロの言葉だけで十分な題名（キニ速型の「このおっぱいいいよな」「パンツ最高だよな」「この胸すき」等。【画像】や女性の言葉がなくても拾う）
 const ERO_CORE = /おっぱい|巨乳|爆乳|貧乳|ちっぱい|美乳|乳袋|乳揺れ|(?<![牛豆母粉授])乳(?!がん|癌|製品|業|酸|児|幼)|お胸|胸元|谷間|下乳|横乳|エロ|エッチ|えっち|えちえち|ドスケベ|スケベ|シコ|ケツ|お尻|美尻|デカ尻|太もも|ふともも|太腿|絶対領域|むちむち|ムチムチ|むっちり|パンツ|ぱんつ|パンチラ|下着|ランジェリー|黒タイツ|ニーソ|網タイツ|ガーター|イメージビデオ|イメージDVD|グラビアDVD|ドエ|ﾄﾞｴ|ｴｯ|エッッ|デッッ|たまらん|フェチ|性癖|ムラムラ|ドスケベ衣装/;
+// 体験・雑談型のエロスレ（2026-12-18 運営者「キニ速が拾えるエロ系がなぜ拾えない」：「旦那とのHに飽きた」「デート中のセ●クス確定演出」「AI製のエロ同人ゲーム」「懐かしいAV女優」等。画像がなくても中身がエロなら作る）
+const ERO_TALK = /セックス|セッ[●○]?クス|セ[●○]クス|ｾｯｸｽ|SEX|(?<![A-Za-z])H(?=に|が|を|する|した|の|な|で|だ)|夜の営み|性欲|性癖|童貞|処女|風俗|ソープ|デリヘル|ピンサロ|AV女優|ＡＶ女優|AV(?=で|に|の|女|男|見|観)|セクシー女優|抜ける|抜いた|抜け|オナ|フェラ|フ[●○]ラ|手コキ|パイズリ|ワンナイト|ヤリモク|ヤリ[たマチ]|ヤった|ヤれ|エロ同人|同人誌|エロゲ|エロ漫画|エロ動画|エロ本|エチエチ|ｴﾁｴﾁ|えちち|すけべ|ドスケベ|ちんぽ|おちんちん|射精|ムラムラ|いちゃいちゃ|イチャイチャ|キス(?=が|を|し|魔|顔)/;
 const REAL_UNDER = /パンツ|ぱんつ|パンチラ|下着|ランジェリー/;
 const PICWORD = /【画像】|【動画】|画像|動画|ｶﾞｿﾞｳ|貼|うｐ/;
 const MINOR = /幼|園児|赤ちゃん|ベビー|キッズ|春高|高校|インハイ|高専|(?<!大)学生|部活|JK|JC|JS|女子高生|女子中学|中学生|小学生|高校生|幼女|ロリ|メスガキ|子供|子ども|児童|[（(]1[0-7][）)]|1[0-7]歳/;
-const isEro = (t) => !MINOR.test(t.title) && !BODY_NG_2D.test(t.title) && !(REAL_UNDER.test(t.title) && !TWO_D.test(t.title) && (PICWORD.test(t.title) || WOMAN.test(t.title) || REAL.test(t.title))) && (ERO_CORE.test(t.title) || (TWO_D.test(t.title) && ERO_STRONG.test(t.title)) || ERO_STRONG.test(t.title) && (PICWORD.test(t.title) || WOMAN.test(t.title)) || (PICWORD.test(t.title) && WOMAN.test(t.title)));
+const isEro = (t) => !MINOR.test(t.title) && !BODY_NG_2D.test(t.title) && !(REAL_UNDER.test(t.title) && !TWO_D.test(t.title) && (PICWORD.test(t.title) || WOMAN.test(t.title) || REAL.test(t.title))) && (ERO_CORE.test(t.title) || ERO_TALK.test(t.title) || (TWO_D.test(t.title) && ERO_STRONG.test(t.title)) || ERO_STRONG.test(t.title) && (PICWORD.test(t.title) || WOMAN.test(t.title)) || (PICWORD.test(t.title) && WOMAN.test(t.title)));
 const score = (t) => {
   let s = 0;
   if (isEro(t)) { s += 4; t.ero = true; }
@@ -227,7 +229,7 @@ const candidates0 = all
   // 投資・マネー（2026-12-14 運営者の指示）：投資系の板は200レス以上を目安に、短くない限りまとめる
   .filter((t) => !INVEST_B.includes(t.bbs) || t.res >= 200)
   // なんJ・なんG・VIP・ニュー速の【画像】エロスレは1時間ほどで落ちて80レスに届かないことが多い（キニ速の元スレの大半）。10レス以上あれば候補にして、落ちる前に本文を取る（2026-12-17 運営者「このへんのエロ取ってこれてる？」）
-  .filter((t) => (QUICK_B.includes(t.bbs) && PICWORD.test(t.title) && t.res >= 10 && isEro(t)) || (t.src === 'open2ch' && t.res >= 10) || (FAN_RX.test(t.title) && t.res >= 30 && (t.growth ?? 0) >= 1) || FAN_ONLY.includes(t.bbs) || INVEST_B.includes(t.bbs) || (t.bbs === 'mj' || ['ana', 'idol', 'nogizaka', 'keyakizaka46', 'morningcoffee', 'idolplus', 'volley', 'skate', 'athletics', 'gymnastics', 'pingpong', 'voiceactor', 'voice'].includes(t.bbs) ? (t.res >= 50 && (t.growth ?? 0) >= 3) : (t.res >= MIN_RES && t.ikioi >= MIN_IKIOI && (!t.periodic || (t.growth ?? 0) >= 150))))
+  .filter((t) => (QUICK_B.includes(t.bbs) && isEro(t) && (PICWORD.test(t.title) ? t.res >= 10 : t.res >= 20)) || (t.src === 'open2ch' && t.res >= 10) || (FAN_RX.test(t.title) && t.res >= 30 && (t.growth ?? 0) >= 1) || FAN_ONLY.includes(t.bbs) || INVEST_B.includes(t.bbs) || (t.bbs === 'mj' || ['ana', 'idol', 'nogizaka', 'keyakizaka46', 'morningcoffee', 'idolplus', 'volley', 'skate', 'athletics', 'gymnastics', 'pingpong', 'voiceactor', 'voice'].includes(t.bbs) ? (t.res >= 50 && (t.growth ?? 0) >= 3) : (t.res >= MIN_RES && t.ikioi >= MIN_IKIOI && (!t.periodic || (t.growth ?? 0) >= 150))))
   .map((t) => { const sc = score(t); return { ...t, score: sc }; })
   .sort((a, b) => b.score - a.score || b.ikioi - a.ikioi);
 // 必ず追う人のスレは基準に関係なく先頭に（同じスレが両方にあれば must の方を残す）
