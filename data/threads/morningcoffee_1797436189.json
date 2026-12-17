@@ -3,13 +3,13 @@
  "key": "1797436189",
  "bbs": "morningcoffee",
  "title": "巨人ゴジラ27",
- "res": 697,
- "ageHours": 26.3,
- "ikioi": 636,
+ "res": 700,
+ "ageHours": 29.3,
+ "ikioi": 574,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1797436189/",
  "cat": "idol",
  "board": "モ娘（狼）",
- "growth": 6,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -19,7 +19,7 @@
  "eroHot": [
   189
  ],
- "fetchedAt": "2026-12-17T18:09:41.817Z",
+ "fetchedAt": "2026-12-17T21:07:48.021Z",
  "posts": [
   {
    "no": 1,
@@ -4899,6 +4899,27 @@
    "date": "2026/12/18(金) 03:01:47.21",
    "id": "",
    "text": "セカンドは浦田と尚輝どっち使うのか"
+  },
+  {
+   "no": 698,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/18(金) 05:07:08.53",
+   "id": "",
+   "text": "野球が見たい"
+  },
+  {
+   "no": 699,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/18(金) 05:52:25.09",
+   "id": "",
+   "text": "【巨人】織田翔希にいきなり一軍キャンプの可能性　球団一丸で受け入れ態勢万全\nhttps://news.yahoo.co.jp/articles/315dd2efc4a27f3f866bb86d1fe755a650628894"
+  },
+  {
+   "no": 700,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/18(金) 06:02:39.94",
+   "id": "",
+   "text": "織田無道"
   }
  ]
 }
