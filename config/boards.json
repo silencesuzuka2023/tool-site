@@ -173,5 +173,15 @@
   "cat": "auto",
   "label": "ニュー速",
   "url": "https://hayabusa9.5ch.io/news/"
+ },
+ {
+  "cat": "auto",
+  "label": "おーぷんなんJ",
+  "url": "https://hayabusa.open2ch.net/livejupiter/"
+ },
+ {
+  "cat": "auto",
+  "label": "おーぷんVIP",
+  "url": "https://hayabusa.open2ch.net/news4vip/"
  }
 ]
