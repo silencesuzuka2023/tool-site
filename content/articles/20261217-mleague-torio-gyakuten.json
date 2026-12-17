@@ -1898,7 +1898,9 @@
    ],
    "note": "19:31｜東1局１本場でデカい放銃掴んじゃったけど、東2局は東を鳴いての早いテンパイから即の7ｐ出和了り #東城りお #ミスパーフェクト #BEAST",
    "scene": {
-    "g": 1
+    "kind": "post",
+    "g": 1,
+    "tb": "白卓"
    }
   },
   {
@@ -2104,10 +2106,7 @@
    "url": "https://x.com/m_league_jikkyo/status/2133511643468562859",
    "by": "m_league_jikkyo",
    "img": [
-    "https://pbs.twimg.com/media/HZvBdLLbgAAQ_SZ.png",
-    "https://pbs.twimg.com/media/HZvBfKRa0AA6atu.png",
-    "https://pbs.twimg.com/media/HZvBgdRboAA0AwO.png",
-    "https://pbs.twimg.com/media/HZvBhH8bwAAqiu_.png"
+    "https://pbs.twimg.com/media/HZvBdLLbgAAQ_SZ.png"
    ],
    "note": "19:36｜Mリーグ実況：【#Mリーグ 麻雀2ch 実況】 的確な加点を重ねた #伊達朱里紗 がトップ目で南入 1位 伊達(麻雀格闘倶楽部)39300 2位 元太(フ",
    "scene": {
@@ -2341,6 +2340,8 @@
    ],
    "note": "19:40｜黒卓 南1局 竹内元太がツモ（リーチ・一発・ツモ・赤1）",
    "scene": {
+    "tb": "黒卓",
+    "g": 1,
     "at": "19:39:50"
    }
   },
@@ -2987,6 +2988,8 @@
    ],
    "note": "19:53｜黒卓 南1局2本場 竹内元太が勝又健志からロン（タンヤオ・清一色）",
    "scene": {
+    "tb": "黒卓",
+    "g": 1,
     "at": "19:52:12"
    }
   },
@@ -3701,6 +3704,8 @@
    ],
    "note": "20:11｜白卓 南1局2本場 東城りおがツモ（リーチ・ツモ・七対子・赤1・ドラ2・裏2）",
    "scene": {
+    "tb": "白卓",
+    "g": 1,
     "at": "20:10:48"
    }
   },
@@ -4699,7 +4704,9 @@
    ],
    "note": "20:21｜萩原さん、東1局放銃から東3局親番ダブ東重ねたリーチも純カラで放銃。 東4局先制リーチ5200出和了。 南場1局七対子和了れず、親番も横移動",
    "scene": {
-    "g": 1
+    "kind": "post",
+    "g": 1,
+    "tb": "黒卓"
    }
   },
   {
@@ -4797,7 +4804,9 @@
    ],
    "note": "20:23｜伊達ちゃんナイス2着連対 東1局タンヤオドラ2 5200点 東2局リーチドラ 3200供託1 東3局リーチピンフタンヤオ3900供託1 南3",
    "scene": {
-    "g": 1
+    "kind": "post",
+    "g": 1,
+    "tb": "黒卓"
    }
   },
   {
@@ -4924,7 +4933,9 @@
    ],
    "note": "20:26｜Mリーグ画報：【12/17 Mリーグ B卓 第1試合】 1着 竹内元太（フェニックス）+65.8 2着 伊達朱里紗（麻雀格闘倶楽部）+16.3 3着 萩原",
    "scene": {
-    "g": 1
+    "kind": "post",
+    "g": 1,
+    "tb": "黒卓"
    }
   },
   {
@@ -5164,10 +5175,7 @@
    "url": "https://x.com/m_league_jikkyo/status/2133525168328974414",
    "by": "m_league_jikkyo",
    "img": [
-    "https://pbs.twimg.com/media/HZvNzABaMAA0OdB.jpg",
-    "https://pbs.twimg.com/media/HZvNzhiakAAZjsB.jpg",
-    "https://pbs.twimg.com/media/HZvN0N8agAALLyK.jpg",
-    "https://pbs.twimg.com/media/HZvN0w6aMAAZjee.jpg"
+    "https://pbs.twimg.com/media/HZvNzABaMAA0OdB.jpg"
    ],
    "note": "20:30｜Mリーグ実況：【#Mリーグ 麻雀2ch実況】 第1試合が終了しました、鮮やかなチンイツ親跳満を決めた #竹内元太 がトップ獲得！ 1位 元太(フェニックス",
    "scene": {
@@ -5951,151 +5959,9 @@
    ],
    "note": "20:45｜白卓 南4局 東城りおがツモ（ツモ・タンヤオ・ピンフ・一盃口）",
    "scene": {
+    "tb": "白卓",
+    "g": 1,
     "at": "20:41:58"
-   }
-  },
-  {
-   "after": 20968,
-   "url": "https://x.com/KAMPFER0810/status/2133529143107272780",
-   "by": "KAMPFER0810",
-   "img": [
-    "https://pbs.twimg.com/media/HZvRIqyaoAA_AKx.jpg",
-    "https://pbs.twimg.com/media/HZvRNlgasAEEMrG.jpg",
-    "https://pbs.twimg.com/media/HZvRS2BaoAAJF3L.jpg",
-    "https://pbs.twimg.com/media/HZvRXnQaUAAF49X.jpg"
-   ],
-   "note": "20:46｜いよっしゃぁあーーー りおキャプテン、自ら和了りきってトップで終了ー やっぱやってくれるぜー #東城りお #ミスパーフェクト #BEASTX",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "白卓"
-   }
-  },
-  {
-   "after": 20974,
-   "url": "https://x.com/HisayoshiHorii/status/2133529276842717245",
-   "by": "HisayoshiHorii",
-   "img": [
-    "https://pbs.twimg.com/media/HZvRcakasAAjaOg.jpg",
-    "https://pbs.twimg.com/amplify_video_thumb/2133529160429834240/img/u-fQILLZ_O3sgsaj.jpg",
-    "https://pbs.twimg.com/amplify_video_thumb/2133529205799604225/img/PQLQlGACyViPf8Bd.jpg"
-   ],
-   "video": true,
-   "note": "20:46｜#Mリーグ 2026-27 12/17 第55節第1試合A卓B卓終了時点 A卓 1着 #BEAST 71.7pt 2着 #パイレーツ 3.5",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "白卓"
-   }
-  },
-  {
-   "after": 20977,
-   "url": "https://x.com/miracle_thumb/status/2133529298296582506",
-   "by": "miracle_thumb",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133529284023336961/pu/img/Z9L-8S4af6RLoy4v.jpg"
-   ],
-   "video": true,
-   "note": "20:46｜対局中",
-   "cap": "おめでとぉおおおおお！！！！！",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "白卓"
-   }
-  },
-  {
-   "after": 20980,
-   "url": "https://x.com/szo2vCwsO2iyY1i/status/2133529314050310229",
-   "by": "szo2vCwsO2iyY1i",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133529299605147648/pu/img/Sbo7V-RyCrJYS8DI.jpg"
-   ],
-   "video": true,
-   "note": "20:46｜対局中",
-   "cap": "何が起きるかわからん",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "白卓"
-   }
-  },
-  {
-   "after": 20982,
-   "url": "https://x.com/yutapon2118/status/2133529330475229569",
-   "by": "yutapon2118",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133529316197818368/pu/img/L59lqfz5QIcVy6_L.jpg"
-   ],
-   "video": true,
-   "note": "20:46｜対局中",
-   "cap": "ナイストップ",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "白卓"
-   }
-  },
-  {
-   "after": 20983,
-   "url": "https://x.com/avi_haw_auto/status/2133529347072082221",
-   "by": "avi_haw_auto",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133529332358451200/pu/img/y2ODMITV9bA7eS5N.jpg"
-   ],
-   "video": true,
-   "note": "20:46｜対局中",
-   "cap": "箱下からナイストップ！",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "白卓"
-   }
-  },
-  {
-   "after": 30008,
-   "url": "https://x.com/0Tanko87735/status/2133529355448115459",
-   "by": "0Tanko87735",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133529341426585601/pu/img/RBY0is6kR2nwJ0-q.jpg"
-   ],
-   "video": true,
-   "note": "20:46｜対局中",
-   "cap": "りおぱら！",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "白卓"
-   }
-  },
-  {
-   "after": 20984,
-   "url": "https://x.com/bcnc24z/status/2133529370002436391",
-   "by": "bcnc24z",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133529361605369856/pu/img/VMaHDQFxYYHMz0YC.jpg"
-   ],
-   "video": true,
-   "note": "20:46｜対局中",
-   "cap": "東城さんトップおめでとう",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "白卓"
-   }
-  },
-  {
-   "after": 20994,
-   "url": "https://x.com/Syouda_Boy/status/2133529545869525048",
-   "by": "Syouda_Boy",
-   "img": [
-    "https://pbs.twimg.com/media/HZvRzlNa0AA9l8n.jpg"
-   ],
-   "note": "20:47｜Mリーグプレミアムナイトに来ました 東城さん凄すぎやろ #Mリーグプレミアムナイト",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "白卓"
    }
   },
   {
@@ -6106,38 +5972,6 @@
     "https://pbs.twimg.com/media/HZvR2f7bIAAmT1H.jpg"
    ],
    "note": "20:47｜Mリーグ成績：大和証券 #Mリーグ 2026-27【チーム成績順位表】 第55節第1試合終了時点 崖っぷちで踏み止まった！#BEASTX が大逆転18勝目",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "白卓"
-   }
-  },
-  {
-   "after": 20995,
-   "url": "https://x.com/klF92fsLLtuiw2C/status/2133529597362991131",
-   "by": "klF92fsLLtuiw2C",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133529583165292544/pu/img/pp1fD_20K6DU5ASR.jpg"
-   ],
-   "video": true,
-   "note": "20:47｜対局中",
-   "cap": "東城さん、ホントにありがとうございます！大介リオのコンビでレギュラーシーズン突破しましょう！",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "白卓"
-   }
-  },
-  {
-   "after": 30015,
-   "url": "https://x.com/met12snc45/status/2133529744499245331",
-   "by": "met12snc45",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133529729886248960/pu/img/YMXU_6nFut9gTIeg.jpg"
-   ],
-   "video": true,
-   "note": "20:48｜対局中",
-   "cap": "サタン！デイリーダブル頼むよ！",
    "scene": {
     "kind": "post",
     "g": 1,
@@ -29436,5 +29270,5 @@
   "https://i.imgur.com/OiyyrHe.jpg"
  ],
  "rejectedImages": [],
- "updatedAt": "2026-12-17T14:47:56.974729+00:00"
+ "updatedAt": "2026-12-17T14:59:28.296184+00:00"
 }

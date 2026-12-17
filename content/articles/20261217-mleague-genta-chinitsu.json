@@ -1898,7 +1898,9 @@
    ],
    "note": "19:31｜東1局１本場でデカい放銃掴んじゃったけど、東2局は東を鳴いての早いテンパイから即の7ｐ出和了り #東城りお #ミスパーフェクト #BEAST",
    "scene": {
-    "g": 1
+    "kind": "post",
+    "g": 1,
+    "tb": "白卓"
    }
   },
   {
@@ -2104,10 +2106,7 @@
    "url": "https://x.com/m_league_jikkyo/status/2133511643468562859",
    "by": "m_league_jikkyo",
    "img": [
-    "https://pbs.twimg.com/media/HZvBdLLbgAAQ_SZ.png",
-    "https://pbs.twimg.com/media/HZvBfKRa0AA6atu.png",
-    "https://pbs.twimg.com/media/HZvBgdRboAA0AwO.png",
-    "https://pbs.twimg.com/media/HZvBhH8bwAAqiu_.png"
+    "https://pbs.twimg.com/media/HZvBdLLbgAAQ_SZ.png"
    ],
    "note": "19:36｜Mリーグ実況：【#Mリーグ 麻雀2ch 実況】 的確な加点を重ねた #伊達朱里紗 がトップ目で南入 1位 伊達(麻雀格闘倶楽部)39300 2位 元太(フ",
    "scene": {
@@ -2341,6 +2340,8 @@
    ],
    "note": "19:40｜黒卓 南1局 竹内元太がツモ（リーチ・一発・ツモ・赤1）",
    "scene": {
+    "tb": "黒卓",
+    "g": 1,
     "at": "19:39:50"
    }
   },
@@ -2987,6 +2988,8 @@
    ],
    "note": "19:53｜黒卓 南1局2本場 竹内元太が勝又健志からロン（タンヤオ・清一色）",
    "scene": {
+    "tb": "黒卓",
+    "g": 1,
     "at": "19:52:12"
    }
   },
@@ -3701,6 +3704,8 @@
    ],
    "note": "20:11｜白卓 南1局2本場 東城りおがツモ（リーチ・ツモ・七対子・赤1・ドラ2・裏2）",
    "scene": {
+    "tb": "白卓",
+    "g": 1,
     "at": "20:10:48"
    }
   },
@@ -4699,7 +4704,9 @@
    ],
    "note": "20:21｜萩原さん、東1局放銃から東3局親番ダブ東重ねたリーチも純カラで放銃。 東4局先制リーチ5200出和了。 南場1局七対子和了れず、親番も横移動",
    "scene": {
-    "g": 1
+    "kind": "post",
+    "g": 1,
+    "tb": "黒卓"
    }
   },
   {
@@ -4797,7 +4804,9 @@
    ],
    "note": "20:23｜伊達ちゃんナイス2着連対 東1局タンヤオドラ2 5200点 東2局リーチドラ 3200供託1 東3局リーチピンフタンヤオ3900供託1 南3",
    "scene": {
-    "g": 1
+    "kind": "post",
+    "g": 1,
+    "tb": "黒卓"
    }
   },
   {
@@ -4982,21 +4991,6 @@
    }
   },
   {
-   "after": 20434,
-   "url": "https://x.com/RaidenTeam/status/2133524509349347625",
-   "by": "RaidenTeam",
-   "img": [
-    "https://pbs.twimg.com/amplify_video_thumb/2133522835708776449/img/fFu73t_awbQ36Rvx.jpg"
-   ],
-   "video": true,
-   "note": "20:27｜#TEAM雷電 出場選手発表 大和証券 #Mリーグ 2026-27 レギュラーシーズン 84試合目 今日の第試合に出場するのは... この選",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "黒卓"
-   }
-  },
-  {
    "after": 20435,
    "url": "https://x.com/SoraSouV/status/2133524533806281202",
    "by": "SoraSouV",
@@ -5172,43 +5166,9 @@
    "url": "https://x.com/m_league_jikkyo/status/2133525168328974414",
    "by": "m_league_jikkyo",
    "img": [
-    "https://pbs.twimg.com/media/HZvNzABaMAA0OdB.jpg",
-    "https://pbs.twimg.com/media/HZvNzhiakAAZjsB.jpg",
-    "https://pbs.twimg.com/media/HZvN0N8agAALLyK.jpg",
-    "https://pbs.twimg.com/media/HZvN0w6aMAAZjee.jpg"
+    "https://pbs.twimg.com/media/HZvNzABaMAA0OdB.jpg"
    ],
    "note": "20:30｜Mリーグ実況：【#Mリーグ 麻雀2ch実況】 第1試合が終了しました、鮮やかなチンイツ親跳満を決めた #竹内元太 がトップ獲得！ 1位 元太(フェニックス",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "黒卓"
-   }
-  },
-  {
-   "after": 20543,
-   "url": "https://x.com/FururufururuT/status/2133525359220183540",
-   "by": "FururufururuT",
-   "img": [
-    "https://pbs.twimg.com/media/HZvNjlCaEAA2tEL.jpg"
-   ],
-   "note": "20:30｜元太さん、ナイストップ、お疲れさまでした♪ 苦しい対局が続く中で２着多め、からのトップ！ 私好みです （２着多め、私が似ているなんて言えたレ",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "黒卓"
-   }
-  },
-  {
-   "after": 20558,
-   "url": "https://x.com/teamRAS_7thLIVE/status/2133525597284659395",
-   "by": "teamRAS_7thLIVE",
-   "img": [
-    "https://pbs.twimg.com/media/HZvOGFoa4AA98-e.jpg",
-    "https://pbs.twimg.com/media/HZvOHBja8AA7tHz.jpg",
-    "https://pbs.twimg.com/media/HZvOIjIbwAAq_8G.jpg",
-    "https://pbs.twimg.com/media/HZvOLoCaIAA0pp3.jpg"
-   ],
-   "note": "20:31｜待ってました！ トップおめでとうございますー #Mリーグ #セガサミーフェニックス #竹内元太",
    "scene": {
     "kind": "post",
     "g": 1,
@@ -5266,20 +5226,6 @@
    "note": "20:32｜ルールスターズ新宿CUBE FRIENDSリーグMルール＆ ひよこリーグ 元気に開催中 そして役満の流れ四暗刻 ツモあがり これぞからくり麻",
    "scene": {
     "g": 1
-   }
-  },
-  {
-   "after": 20577,
-   "url": "https://x.com/L_LT0415/status/2133525916072673576",
-   "by": "L_LT0415",
-   "img": [
-    "https://pbs.twimg.com/media/HZvOgtca0AAZdQG.jpg"
-   ],
-   "note": "20:33｜元太さん久しぶりのトップ 二戦目はさのさんかな？？ デイリーダブルとっていこぅ！！！ #セガサミーフェニックス #wingth #Mリーグ",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "黒卓"
    }
   },
   {
@@ -5485,38 +5431,6 @@
    }
   },
   {
-   "after": 20685,
-   "url": "https://x.com/KAMPFER0810/status/2133526551354651105",
-   "by": "KAMPFER0810",
-   "img": [
-    "https://pbs.twimg.com/media/HZvO9MIa0AESBX5.jpg",
-    "https://pbs.twimg.com/media/HZvPCMMbgAEDw3W.jpg"
-   ],
-   "note": "20:35｜またもや加点しての局を進める和了りー トップ目でオーラスへ #東城りお #ミスパーフェクト #BEASTX #Mリーグ #りおーる",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "黒卓"
-   }
-  },
-  {
-   "after": 20685,
-   "url": "https://x.com/hiro0057x/status/2133526559395110919",
-   "by": "hiro0057x",
-   "img": [
-    "https://pbs.twimg.com/media/HZvPEKLakAAqb_0.jpg",
-    "https://pbs.twimg.com/media/HZvPEuzakAEFhtc.jpg",
-    "https://pbs.twimg.com/media/HZvPFaebEAAGeiv.jpg",
-    "https://pbs.twimg.com/media/HZvPGAja0AAqqsr.jpg"
-   ],
-   "note": "20:35｜#Mリーグ 2627Day55B 1st #セガサミーフェニックス #竹内元太 が親番でのデカい和了でのリード保ったままトップでやっと個人2",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "黒卓"
-   }
-  },
-  {
    "after": 20697,
    "url": "https://x.com/Gen_M_League_/status/2133526624759108026",
    "by": "Gen_M_League_",
@@ -5580,34 +5494,6 @@
     "https://pbs.twimg.com/media/HZvPbcgbMAAeIev.jpg"
    ],
    "note": "20:37｜Mリーグ実況：【#Mリーグ 麻雀2ch 実況】 第1試合詳細結果です。 フェニックス・元太が南1局2本場の親跳満でリードを広げてトップ獲得！ 麻雀格闘倶楽",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "黒卓"
-   }
-  },
-  {
-   "after": 20736,
-   "url": "https://x.com/EX_Furinkazan/status/2133527124502008232",
-   "by": "EX_Furinkazan",
-   "img": [
-    "https://pbs.twimg.com/media/HZuz_qJb0AA8wnX.jpg"
-   ],
-   "note": "20:38｜◯第二試合出陣選手◯ 勝又さん4着 続いての出陣は… 『真紅の烈風』内川幸太郎選手 #Mリーグ #EX風林火山 #二階堂亜樹 #勝又健志 #",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "黒卓"
-   }
-  },
-  {
-   "after": 20774,
-   "url": "https://x.com/mariha1127/status/2133527671426666980",
-   "by": "mariha1127",
-   "img": [
-    "https://pbs.twimg.com/media/HZvQDRfa4AA1H_f.jpg"
-   ],
-   "note": "20:40｜明日朝早く息子の病院がある為プレミアムナイトは試合が始まる前に退場しました 物販グリーティング間に合って写真は撮れたので悔いはなし #Mリー",
    "scene": {
     "kind": "post",
     "g": 1,
@@ -5896,20 +5782,6 @@
    }
   },
   {
-   "after": 20913,
-   "url": "https://x.com/0ruFCBB8GX71452/status/2133528625119138025",
-   "by": "0ruFCBB8GX71452",
-   "img": [
-    "https://pbs.twimg.com/media/HZvQ-hFbYAAuaMi.jpg"
-   ],
-   "note": "20:43｜メチャクチャ凄っ！！ 奇跡の大逆転勝利ー！！！ #Mリーグ #BEASTX",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "黒卓"
-   }
-  },
-  {
    "after": 20929,
    "url": "https://x.com/m9mSxRPcU2GRDMQ/status/2133528757814370383",
    "by": "m9mSxRPcU2GRDMQ",
@@ -5920,54 +5792,11 @@
    "scene": {
     "kind": "post",
     "g": 1,
-    "tb": "黒卓"
+    "tb": "白卓"
    }
   },
   {
-   "after": 20938,
-   "url": "https://x.com/amrita_YP_UM_MS/status/2133528857332593137",
-   "by": "amrita_YP_UM_MS",
-   "img": [
-    "https://pbs.twimg.com/media/HZvRLsZaUAAXo6K.jpg"
-   ],
-   "note": "20:44｜うおおおお箱下から５万点突破のトップはめっちゃ嬉しいわ りおぱらのこのトップはビーストが勢いづくぞ りおぱらナイストップ #Mリーグ #BE",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "黒卓"
-   }
-  },
-  {
-   "after": 20968,
-   "url": "https://x.com/TAMORIESE/status/2133529105278681323",
-   "by": "TAMORIESE",
-   "img": [
-    "https://pbs.twimg.com/media/HZvRZmZagAEfoID.jpg"
-   ],
-   "note": "20:45｜南場からの追い上げ まるで大介さんの如しw ナイス逆転！ #Mリーグ #東城りお #ミスパーフェクト",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "黒卓"
-   }
-  },
-  {
-   "after": 20968,
-   "url": "https://x.com/onucchi/status/2133529115395301875",
-   "by": "onucchi",
-   "img": [
-    "https://pbs.twimg.com/media/HZvRaxga8AAmbyr.jpg",
-    "https://pbs.twimg.com/media/HZvRbCXbYAA_uLs.jpg"
-   ],
-   "note": "20:45｜古橋最強位様をイジる村上さん。 何処となく微笑ましいですな #麻雀最強位 #古橋崇志 #村上淳 #Mリーグ",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "黒卓"
-   }
-  },
-  {
-   "after": 20968,
+   "after": 20956,
    "url": "https://x.com/yaginumatakao/status/2133529120982310975",
    "by": "yaginumatakao",
    "img": [
@@ -5975,197 +5804,9 @@
    ],
    "note": "20:45｜白卓 南4局 東城りおがツモ（ツモ・タンヤオ・ピンフ・一盃口）",
    "scene": {
+    "tb": "白卓",
+    "g": 1,
     "at": "20:41:58"
-   }
-  },
-  {
-   "after": 20968,
-   "url": "https://x.com/KAMPFER0810/status/2133529143107272780",
-   "by": "KAMPFER0810",
-   "img": [
-    "https://pbs.twimg.com/media/HZvRIqyaoAA_AKx.jpg",
-    "https://pbs.twimg.com/media/HZvRNlgasAEEMrG.jpg",
-    "https://pbs.twimg.com/media/HZvRS2BaoAAJF3L.jpg",
-    "https://pbs.twimg.com/media/HZvRXnQaUAAF49X.jpg"
-   ],
-   "note": "20:46｜いよっしゃぁあーーー りおキャプテン、自ら和了りきってトップで終了ー やっぱやってくれるぜー #東城りお #ミスパーフェクト #BEASTX",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "黒卓"
-   }
-  },
-  {
-   "after": 20974,
-   "url": "https://x.com/HisayoshiHorii/status/2133529276842717245",
-   "by": "HisayoshiHorii",
-   "img": [
-    "https://pbs.twimg.com/media/HZvRcakasAAjaOg.jpg",
-    "https://pbs.twimg.com/amplify_video_thumb/2133529160429834240/img/u-fQILLZ_O3sgsaj.jpg",
-    "https://pbs.twimg.com/amplify_video_thumb/2133529205799604225/img/PQLQlGACyViPf8Bd.jpg"
-   ],
-   "video": true,
-   "note": "20:46｜#Mリーグ 2026-27 12/17 第55節第1試合A卓B卓終了時点 A卓 1着 #BEAST 71.7pt 2着 #パイレーツ 3.5",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "黒卓"
-   }
-  },
-  {
-   "after": 20977,
-   "url": "https://x.com/miracle_thumb/status/2133529298296582506",
-   "by": "miracle_thumb",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133529284023336961/pu/img/Z9L-8S4af6RLoy4v.jpg"
-   ],
-   "video": true,
-   "note": "20:46｜対局中",
-   "cap": "おめでとぉおおおおお！！！！！",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "黒卓"
-   }
-  },
-  {
-   "after": 20980,
-   "url": "https://x.com/szo2vCwsO2iyY1i/status/2133529314050310229",
-   "by": "szo2vCwsO2iyY1i",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133529299605147648/pu/img/Sbo7V-RyCrJYS8DI.jpg"
-   ],
-   "video": true,
-   "note": "20:46｜対局中",
-   "cap": "何が起きるかわからん",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "黒卓"
-   }
-  },
-  {
-   "after": 20982,
-   "url": "https://x.com/yutapon2118/status/2133529330475229569",
-   "by": "yutapon2118",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133529316197818368/pu/img/L59lqfz5QIcVy6_L.jpg"
-   ],
-   "video": true,
-   "note": "20:46｜対局中",
-   "cap": "ナイストップ",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "黒卓"
-   }
-  },
-  {
-   "after": 20983,
-   "url": "https://x.com/avi_haw_auto/status/2133529347072082221",
-   "by": "avi_haw_auto",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133529332358451200/pu/img/y2ODMITV9bA7eS5N.jpg"
-   ],
-   "video": true,
-   "note": "20:46｜対局中",
-   "cap": "箱下からナイストップ！",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "黒卓"
-   }
-  },
-  {
-   "after": 30008,
-   "url": "https://x.com/0Tanko87735/status/2133529355448115459",
-   "by": "0Tanko87735",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133529341426585601/pu/img/RBY0is6kR2nwJ0-q.jpg"
-   ],
-   "video": true,
-   "note": "20:46｜対局中",
-   "cap": "りおぱら！",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "黒卓"
-   }
-  },
-  {
-   "after": 20984,
-   "url": "https://x.com/bcnc24z/status/2133529370002436391",
-   "by": "bcnc24z",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133529361605369856/pu/img/VMaHDQFxYYHMz0YC.jpg"
-   ],
-   "video": true,
-   "note": "20:46｜対局中",
-   "cap": "東城さんトップおめでとう",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "黒卓"
-   }
-  },
-  {
-   "after": 20994,
-   "url": "https://x.com/Syouda_Boy/status/2133529545869525048",
-   "by": "Syouda_Boy",
-   "img": [
-    "https://pbs.twimg.com/media/HZvRzlNa0AA9l8n.jpg"
-   ],
-   "note": "20:47｜Mリーグプレミアムナイトに来ました 東城さん凄すぎやろ #Mリーグプレミアムナイト",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "黒卓"
-   }
-  },
-  {
-   "after": 20995,
-   "url": "https://x.com/mleague_results/status/2133529587389014026",
-   "by": "mleague_results",
-   "img": [
-    "https://pbs.twimg.com/media/HZvR2f7bIAAmT1H.jpg"
-   ],
-   "note": "20:47｜Mリーグ成績：大和証券 #Mリーグ 2026-27【チーム成績順位表】 第55節第1試合終了時点 崖っぷちで踏み止まった！#BEASTX が大逆転18勝目",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "黒卓"
-   }
-  },
-  {
-   "after": 20995,
-   "url": "https://x.com/klF92fsLLtuiw2C/status/2133529597362991131",
-   "by": "klF92fsLLtuiw2C",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133529583165292544/pu/img/pp1fD_20K6DU5ASR.jpg"
-   ],
-   "video": true,
-   "note": "20:47｜対局中",
-   "cap": "東城さん、ホントにありがとうございます！大介リオのコンビでレギュラーシーズン突破しましょう！",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "黒卓"
-   }
-  },
-  {
-   "after": 30015,
-   "url": "https://x.com/met12snc45/status/2133529744499245331",
-   "by": "met12snc45",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133529729886248960/pu/img/YMXU_6nFut9gTIeg.jpg"
-   ],
-   "video": true,
-   "note": "20:48｜対局中",
-   "cap": "サタン！デイリーダブル頼むよ！",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "黒卓"
    }
   }
  ],
@@ -6280,8 +5921,7 @@
    "name": "焼き鳥名無しさん",
    "date": "2026/12/17(木) 19:28:05.04",
    "id": "yC/40go1H",
-   "text": "ビーストサヨナラ",
-   "style": "bold"
+   "text": "ビーストサヨナラ"
   },
   {
    "no": 10,
@@ -6318,8 +5958,7 @@
    "name": "焼き鳥名無しさん",
    "date": "2026/12/17(木) 19:29:01.86",
    "id": "aViZyyrA0",
-   "text": "それ掴むかな",
-   "style": "red"
+   "text": "それ掴むかな"
   },
   {
    "no": 15,
@@ -6439,8 +6078,7 @@
    "name": "焼き鳥名無しさん",
    "date": "2026/12/17(木) 19:29:17.09",
    "id": "vGCwrRtM0",
-   "text": "This is キャッチマン！",
-   "style": "bold"
+   "text": "This is キャッチマン！"
   },
   {
    "no": 31,
@@ -6471,7 +6109,7 @@
    "date": "2026/12/17(木) 19:29:25.05",
    "id": "ElAKVa970",
    "text": "よっしゃあwwwwww財布泥棒天誅wwwwww",
-   "style": "red"
+   "style": "orange"
   },
   {
    "no": 35,
@@ -6479,7 +6117,7 @@
    "date": "2026/12/17(木) 19:29:28.74",
    "id": "Rxl51qFWH",
    "text": "誰も敵わねぇよこの掴み芸w",
-   "style": "red"
+   "style": "orange"
   },
   {
    "no": 36,
@@ -6501,8 +6139,7 @@
    "name": "焼き鳥名無しさん",
    "date": "2026/12/17(木) 19:29:34.46",
    "id": "S0GvLwR60",
-   "text": "まじ凄いなぁ",
-   "style": "bold"
+   "text": "まじ凄いなぁ"
   },
   {
    "no": 39,
@@ -6524,8 +6161,7 @@
    "name": "焼き鳥名無しさん",
    "date": "2026/12/17(木) 19:29:35.96",
    "id": "zB0NglP60",
-   "text": "あまりにも早い掴み\n俺じゃなきゃ見逃しちゃうね",
-   "style": "bold"
+   "text": "あまりにも早い掴み\n俺じゃなきゃ見逃しちゃうね"
   },
   {
    "no": 42,
@@ -6554,8 +6190,7 @@
    "name": "焼き鳥名無しさん",
    "date": "2026/12/17(木) 19:29:42.25",
    "id": "/+5faevnH",
-   "text": "なんやアサピンレス多いから見たけどダントツトップやんけ",
-   "style": "bold"
+   "text": "なんやアサピンレス多いから見たけどダントツトップやんけ"
   },
   {
    "no": 46,
@@ -6563,15 +6198,14 @@
    "date": "2026/12/17(木) 19:29:42.39",
    "id": "ElAKVa970",
    "text": "東城ナイス！！松本ざまあ！wwwwww",
-   "style": "xl"
+   "style": "orange"
   },
   {
    "no": 47,
    "name": "焼き鳥名無しさん",
    "date": "2026/12/17(木) 19:29:43.00",
    "id": "HdnqXK870",
-   "text": "もうこれ半分ホラーだろ",
-   "style": "bold"
+   "text": "もうこれ半分ホラーだろ"
   },
   {
    "no": 48,
@@ -6714,8 +6348,7 @@
    "name": "焼き鳥名無しさん",
    "date": "2026/12/17(木) 19:30:03.84",
    "id": "mI3YRQp8H",
-   "text": "ハギー和了れ",
-   "style": "bold"
+   "text": "ハギー和了れ"
   },
   {
    "no": 67,
@@ -6723,7 +6356,7 @@
    "date": "2026/12/17(木) 19:30:05.80",
    "id": "cq7ZWynlH",
    "text": "まぁ今期の伊達もどっちかというとハギーボーナス恩恵者なので・・・(ハギー同卓時2半荘で+90.8)",
-   "style": "red"
+   "style": "bold"
   },
   {
    "no": 68,
@@ -6782,8 +6415,7 @@
    "name": "焼き鳥名無しさん",
    "date": "2026/12/17(木) 19:30:24.79",
    "id": "ySav7Ay40",
-   "text": "勝又これは追っかけるだろ",
-   "style": "bold"
+   "text": "勝又これは追っかけるだろ"
   },
   {
    "no": 76,
@@ -6909,7 +6541,7 @@
    "date": "2026/12/17(木) 19:31:50.88",
    "id": "5/GUuffeH",
    "text": "くっそ、キャッチマン見逃しちまったぜ",
-   "style": "bold"
+   "style": "red"
   },
   {
    "no": 93,
@@ -7305,7 +6937,7 @@
    "date": "2026/12/17(木) 19:33:42.43",
    "id": "cq7ZWynl0",
    "text": "そして勝又は何故か今期はハギーとはあまり相性がよろしくない不思議(2半荘で▲58.4)\n発掴むのはやっぱり勝又だった",
-   "style": "red"
+   "style": "bold"
   },
   {
    "no": 148,
@@ -7343,7 +6975,7 @@
    "date": "2026/12/17(木) 19:34:07.98",
    "id": "yGs7hsRka",
    "text": "マツまた即掴む\nまあこれは必要牌だけど",
-   "style": "red"
+   "style": "bold"
   },
   {
    "no": 153,
@@ -7614,7 +7246,7 @@
    "date": "2026/12/17(木) 19:35:22.94",
    "id": "twwLIdS5H",
    "text": "アンチが一番沸く結果が面白いから今日は伊達\n今年はコナミにできるだけ勝ってほしい",
-   "style": "bold"
+   "style": "red"
   },
   {
    "no": 190,
@@ -7873,7 +7505,7 @@
    "date": "2026/12/17(木) 19:39:24.82",
    "id": "ah5EV3wiH",
    "text": "レイチェルの実況いいね\nなんか癖になるな",
-   "style": "red"
+   "style": "bold"
   },
   {
    "no": 225,
@@ -9493,7 +9125,7 @@
    "date": "2026/12/17(木) 19:47:51.20",
    "id": "WF+k2N5SH",
    "text": "beast は中田がイキってからおかしくなった",
-   "style": "red"
+   "style": "bold"
   },
   {
    "no": 448,
@@ -9536,7 +9168,8 @@
    "name": "焼き鳥名無しさん",
    "date": "2026/12/17(木) 19:48:16.07",
    "id": "77d+NK6y0",
-   "text": "ビーストはいい加減アベレージ采配やめたほうがいいよな\nヤバい時は調子いい奴出しとけよ"
+   "text": "ビーストはいい加減アベレージ采配やめたほうがいいよな\nヤバい時は調子いい奴出しとけよ",
+   "style": "bold"
   },
   {
    "no": 454,
@@ -9618,7 +9251,7 @@
    "date": "2026/12/17(木) 19:49:39.14",
    "id": "",
    "text": "次スレ\n【プロ麻雀リーグ】Mリーグ Part6782\nhttps://egg.5ch.io/test/read.cgi/mj/1797504510/",
-   "style": "red"
+   "style": "bold"
   },
   {
    "no": 465,
@@ -9757,7 +9390,7 @@
    "date": "2026/12/17(木) 19:51:25.73",
    "id": "KCyeKA3M0",
    "text": "ハギー頑張るのか\nそれきっついぜえ",
-   "style": "red"
+   "style": "bold"
   },
   {
    "no": 484,
@@ -10720,7 +10353,7 @@
    "date": "2026/12/17(木) 19:55:27.65",
    "id": "5/GUuffeH",
    "text": "回ってるだけで手が高くなる\nもう無い鳴ける牌が伊達から出てくる\n勝又が気狂って止めてた牌で即放銃\n\n運太すぎる",
-   "style": "bold"
+   "style": "red"
   },
   {
    "no": 614,
@@ -10766,7 +10399,7 @@
    "date": "2026/12/17(木) 19:56:02.23",
    "id": "l2Rc/aPLH",
    "text": "ここから捲られる竹内元太見たことない",
-   "style": "red"
+   "style": "bold"
   },
   {
    "no": 620,
@@ -11011,7 +10644,7 @@
    "date": "2026/12/17(木) 19:57:22.74",
    "id": "oaLl0jD0H",
    "text": "白卓きたが実況に初々しさあるなー",
-   "style": "bold"
+   "style": "red"
   },
   {
    "no": 654,
@@ -11711,7 +11344,7 @@
    "date": "2026/12/17(木) 20:02:19.70",
    "id": "9unpMtvc0",
    "text": "これは多井にクソ雑魚って言われても仕方ないわ。\nクビ確定の一局だな。",
-   "style": "bold"
+   "style": "red"
   },
   {
    "no": 751,
@@ -11925,7 +11558,7 @@
    "date": "2026/12/17(木) 20:03:29.76",
    "id": "9aiqVduo0",
    "text": "土田の言ってる事結果論でもないよね\nドラの所２度受けって外しありだよね",
-   "style": "red"
+   "style": "bold"
   },
   {
    "no": 780,
@@ -12096,7 +11729,7 @@
    "date": "2026/12/17(木) 20:04:57.96",
    "id": "fmGm/cMT0",
    "text": "お、伊達ちゃん得意のオート三色か",
-   "style": "red"
+   "style": "bold"
   },
   {
    "no": 803,
@@ -12104,7 +11737,7 @@
    "date": "2026/12/17(木) 20:05:13.06",
    "id": "JyIlkAdZ0",
    "text": "マツは叩かれてる割には点数減らしてないな",
-   "style": "bold"
+   "style": "red"
   },
   {
    "no": 804,
@@ -12209,7 +11842,7 @@
    "date": "2026/12/17(木) 20:06:02.52",
    "id": "nIDs59Fx0",
    "text": "勝又の教え！\n対子手とメンツ手の両天秤はしない\nhttps://i.imgur.com/RrN58bM.jpeg",
-   "style": "red"
+   "style": "bold"
   },
   {
    "no": 818,
@@ -12608,7 +12241,7 @@
    "date": "2026/12/17(木) 20:08:36.88",
    "id": "6HUSCdll0",
    "text": "元太のクソチー\n熱くなってるな\n俺には分かる",
-   "style": "bold"
+   "style": "red"
   },
   {
    "no": 873,
@@ -12712,7 +12345,7 @@
    "date": "2026/12/17(木) 20:10:00.21",
    "id": "riHCDzaV0",
    "text": ">>879\nああ、見たことない人ね",
-   "style": "red"
+   "style": "blue"
   },
   {
    "no": 887,
@@ -12727,7 +12360,7 @@
    "date": "2026/12/17(木) 20:10:06.55",
    "id": "lX+9kLlS0",
    "text": "てむてむお！！",
-   "style": "red"
+   "style": "bold"
   },
   {
    "no": 889,
@@ -12888,8 +12521,7 @@
    "name": "焼き鳥名無しさん",
    "date": "2026/12/17(木) 20:11:06.56",
    "id": "FWf1khQN0",
-   "text": "松終わる",
-   "style": "bold"
+   "text": "松終わる"
   },
   {
    "no": 914,
@@ -13081,8 +12713,7 @@
    "name": "焼き鳥名無しさん",
    "date": "2026/12/17(木) 20:11:32.05",
    "id": "oQKwZRvW0",
-   "text": "こんな初心者麻雀にすら負けるのが松",
-   "style": "bold"
+   "text": "こんな初心者麻雀にすら負けるのが松"
   },
   {
    "no": 941,
@@ -13120,8 +12751,7 @@
    "name": "焼き鳥名無しさん",
    "date": "2026/12/17(木) 20:11:34.60",
    "id": "FWf1khQN0",
-   "text": "3s捉えてれば12000オールか？",
-   "style": "purple"
+   "text": "3s捉えてれば12000オールか？"
   },
   {
    "no": 946,
@@ -13209,8 +12839,7 @@
    "name": "焼き鳥名無しさん",
    "date": "2026/12/17(木) 20:11:40.84",
    "id": "zDSePcx5H",
-   "text": "マツに感謝しかねえ",
-   "style": "bold"
+   "text": "マツに感謝しかねえ"
   },
   {
    "no": 959,
@@ -13320,8 +12949,7 @@
    "name": "焼き鳥名無しさん",
    "date": "2026/12/17(木) 20:12:00.59",
    "id": "rFsjmjZd0",
-   "text": "やめて！アベマズは今日も入れてラス4回しか許されないのよ！",
-   "style": "red"
+   "text": "やめて！アベマズは今日も入れてラス4回しか許されないのよ！"
   },
   {
    "no": 974,
@@ -13383,7 +13011,7 @@
    "date": "2026/12/17(木) 20:12:10.71",
    "id": "77d+NK6y0",
    "text": "東城さすが人気ナンバーワンだけあるな",
-   "style": "bold"
+   "style": "red"
   },
   {
    "no": 982,
@@ -13443,7 +13071,7 @@
    "date": "2026/12/17(木) 20:12:37.64",
    "id": "VnM2VnHt0",
    "text": "東発の三色見える手で親の仕掛けに降りてるんだから周りにあがってくださいってことだろ松本\nそんなことしてたら自分だけ上がれませんになるの当たり前じゃん",
-   "style": "bold"
+   "style": "red"
   },
   {
    "no": 990,
@@ -13479,7 +13107,7 @@
    "date": "2026/12/17(木) 20:12:50.26",
    "id": "sqXZux1PH",
    "text": "アザラシ即掴んでて草",
-   "style": "red"
+   "style": "orange"
   },
   {
    "no": 995,
@@ -13574,7 +13202,7 @@
    "part": 1,
    "partTitle": "【プロ麻雀リーグ】Mリーグ Part6780",
    "dno": 505,
-   "style": "bold"
+   "style": "red"
   },
   {
    "no": 10506,
@@ -13801,7 +13429,7 @@
    "part": 1,
    "partTitle": "【プロ麻雀リーグ】Mリーグ Part6780",
    "dno": 527,
-   "style": "bold"
+   "style": "red"
   },
   {
    "no": 10528,
@@ -14468,7 +14096,7 @@
    "part": 1,
    "partTitle": "【プロ麻雀リーグ】Mリーグ Part6780",
    "dno": 593,
-   "style": "red"
+   "style": "bold"
   },
   {
    "no": 10594,
@@ -15385,7 +15013,7 @@
    "part": 1,
    "partTitle": "【プロ麻雀リーグ】Mリーグ Part6780",
    "dno": 684,
-   "style": "red"
+   "style": "bold"
   },
   {
    "no": 10685,
@@ -16655,7 +16283,7 @@
    "part": 1,
    "partTitle": "【プロ麻雀リーグ】Mリーグ Part6780",
    "dno": 808,
-   "style": "bold"
+   "style": "red"
   },
   {
    "no": 10809,
@@ -18793,7 +18421,7 @@
    "part": 2,
    "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
    "dno": 23,
-   "style": "bold"
+   "style": "red"
   },
   {
    "no": 20024,
@@ -20934,7 +20562,7 @@
    "part": 2,
    "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
    "dno": 239,
-   "style": "bold"
+   "style": "red"
   },
   {
    "no": 20240,
@@ -20966,7 +20594,7 @@
    "part": 2,
    "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
    "dno": 242,
-   "style": "bold"
+   "style": "red"
   },
   {
    "no": 20243,
@@ -22647,7 +22275,7 @@
    "part": 2,
    "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
    "dno": 410,
-   "style": "bold"
+   "style": "red"
   },
   {
    "no": 20412,
@@ -22833,7 +22461,7 @@
    "part": 2,
    "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
    "dno": 429,
-   "style": "red"
+   "style": "bold"
   },
   {
    "no": 20430,
@@ -24042,7 +23670,7 @@
    "part": 2,
    "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
    "dno": 546,
-   "style": "red"
+   "style": "bold"
   },
   {
    "no": 20547,
@@ -24858,7 +24486,7 @@
    "part": 2,
    "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
    "dno": 626,
-   "style": "red"
+   "style": "bold"
   },
   {
    "no": 20627,
@@ -27208,7 +26836,7 @@
    "part": 2,
    "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
    "dno": 860,
-   "style": "bold"
+   "style": "red"
   },
   {
    "no": 20861,
@@ -27361,7 +26989,7 @@
    "part": 2,
    "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
    "dno": 875,
-   "style": "bold"
+   "style": "red"
   },
   {
    "no": 20876,
@@ -27493,7 +27121,7 @@
    "part": 2,
    "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
    "dno": 888,
-   "style": "red"
+   "style": "bold"
   },
   {
    "no": 20889,
@@ -27844,7 +27472,7 @@
    "part": 2,
    "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
    "dno": 922,
-   "style": "red"
+   "style": "bold"
   },
   {
    "no": 20923,
@@ -27855,7 +27483,7 @@
    "part": 2,
    "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
    "dno": 923,
-   "style": "red"
+   "style": "bold"
   },
   {
    "no": 20924,
@@ -27947,7 +27575,7 @@
    "part": 2,
    "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
    "dno": 932,
-   "style": "red"
+   "style": "bold"
   },
   {
    "no": 20933,
@@ -27988,7 +27616,8 @@
    "text": "アサピンMでは初の裏3以上上がりも終わってみれば薄氷の2着\n3着じゃなかっただけマシか",
    "part": 2,
    "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 936
+   "dno": 936,
+   "style": "red"
   },
   {
    "no": 20937,
@@ -28194,456 +27823,6 @@
    "dno": 956
   },
   {
-   "no": 20957,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:45:37.82",
-   "id": "Gyattby40",
-   "text": ">>900\n早速予約したわ",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 957
-  },
-  {
-   "no": 20958,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:45:38.29",
-   "id": "cq7ZWynl0",
-   "text": "風林間違えた\n*1位　＋514.0(残36)　ドリブンズ(本日試合なし)\n*2位　＋379.3(残35)　サクラ(▲18.3)\n*3位　＋291.2(残35)　フェニックス(＋65.8)\n*4位　＋138.8(残37)　雷電(▲25.9)\n*5位　▲**3.9(残36)　ジェッツ(本日試合なし)\n*6位　▲**8.3(残37)　コナミ(＋16.3)\n---------------(ボーダーの壁)---------------\n*7位　▲137.0(残37)　パイレーツ(＋3.5)\n*8位　▲175.9(残37)　風林(▲56.2)\n*9位　▲277.5(残35)　ビースト(＋71.7)\n10位　▲720.7(残35)　アベマズ(▲56.9)",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 958,
-   "style": "green"
-  },
-  {
-   "no": 20959,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:45:38.54",
-   "id": "exJNFkOf0",
-   "text": ">>935\n自団体もあるし世界麻雀もやってたような",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 959
-  },
-  {
-   "no": 20960,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:45:40.98",
-   "id": "CPSBEK4o0",
-   "text": "今日で松98％から100になったわ",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 960
-  },
-  {
-   "no": 20961,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:45:44.67",
-   "id": "77d+NK6y0",
-   "text": "川上は世界麻雀大会で英語の実況してたぞ",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 961
-  },
-  {
-   "no": 20962,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:45:45.52",
-   "id": "5/GUuffe0",
-   "text": "あの9m上げたいためにずんだもん動画出すかもな",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 962
-  },
-  {
-   "no": 20963,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:45:45.91",
-   "id": "C60BaWSh0",
-   "text": "アベマズは終わってるからもはやどうでもいい",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 963
-  },
-  {
-   "no": 20964,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:45:46.24",
-   "id": "vJA/MRUU0",
-   "text": "もうアベマズは諦めて個人成績重視にしたほうが良くないか",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 964
-  },
-  {
-   "no": 20965,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:45:48.06",
-   "id": "FcUIjcBs0",
-   "text": ">>945\nいやそうでもない\n先切りにやられた",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 965
-  },
-  {
-   "no": 20966,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:45:49.27",
-   "id": "XXhCVET0H",
-   "text": ">>886\nなんか多ない？",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 966
-  },
-  {
-   "no": 20967,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:45:50.66",
-   "id": "YUwhur930",
-   "text": "しかし アベマズ弱すぎて 一枠確定しちゃってるじゃんよ\n\nまじで散々雷電のことアホみたいにいってたけど 変わらんからな",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 967,
-   "style": "bold"
-  },
-  {
-   "no": 20968,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:45:51.84",
-   "id": "G2P7IRXe0",
-   "text": "IndeedのCMの奴💩に似てない？",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 968
-  },
-  {
-   "no": 20969,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:46:02.20",
-   "id": "P0iGwed30",
-   "text": "白鳥の移籍はマジである松本と日向を助けようとして",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 969
-  },
-  {
-   "no": 20970,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:46:09.25",
-   "id": "SxjAPYsw0",
-   "text": ">>965\nでも親に降り打ちでしょ？",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 970
-  },
-  {
-   "no": 20971,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:46:12.63",
-   "id": "+twdcTiu0",
-   "text": ">>888\n16戦8トップ作戦もそうだがチョニーが何か言い出すとフラグとしか思えない",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 971
-  },
-  {
-   "no": 20972,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:46:15.92",
-   "id": "+Q06bDoW0",
-   "text": "ϵ( 'Θ' )϶…",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 972
-  },
-  {
-   "no": 20973,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:46:20.34",
-   "id": "i0DdJRbp0",
-   "text": "アベマズ、多井か白鳥だったら東城の蹂躙を許すことはなかったかもしれないな",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 973
-  },
-  {
-   "no": 20974,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:46:31.62",
-   "id": "7/a7Z9wrH",
-   "text": "誰このブス",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 974
-  },
-  {
-   "no": 20975,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:46:34.30",
-   "id": "i7KFOMwa0",
-   "text": "森川さん初めて見る\nかわいい",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 975
-  },
-  {
-   "no": 20976,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:46:35.94",
-   "id": "mXH0uBcw0",
-   "text": "リオぱんぱんやんけｗ",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 976,
-   "style": "orange"
-  },
-  {
-   "no": 20977,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:46:38.65",
-   "id": "+qkrTxQ/0",
-   "text": "東城の写真集デジタルじゃないと買わないわ",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 977
-  },
-  {
-   "no": 20978,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:46:41.50",
-   "id": "u4iug5Wr0",
-   "text": "どこむいとんねんw",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 978,
-   "style": "orange"
-  },
-  {
-   "no": 20979,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:46:41.70",
-   "id": "QC7ISxpIH",
-   "text": "堀は解説多井大介にボロカス言われてたよ",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 979
-  },
-  {
-   "no": 20980,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:46:42.39",
-   "id": "G2P7IRXe0",
-   "text": "森川って結構デカいんだな",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 980
-  },
-  {
-   "no": 20981,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:46:43.72",
-   "id": "dhThXttU0",
-   "text": ">>940\n堀白鳥が多井ほど睨みを効かせてるとは思わんけどマツは今の状況は意見聞いてるからダメになってる気がするけどな\n連対取ってた時の荒削りな感じでいいんだよ",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 981,
-   "style": "red"
-  },
-  {
-   "no": 20982,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:46:44.84",
-   "id": "9TkgAe3s0",
-   "text": ">>765\nセオリーはダマ\nただボーダー下のチームはリーチ打つでいいと思う",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 982
-  },
-  {
-   "no": 20983,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:46:49.52",
-   "id": "ySav7Ay40",
-   "text": "人手足りないのか",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 983
-  },
-  {
-   "no": 20984,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:46:54.72",
-   "id": "3HBVKFLEH",
-   "text": "アベマズ残り試合1試合平均+20でもプラスにならないのは草",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 984,
-   "style": "orange"
-  },
-  {
-   "no": 20985,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:47:02.51",
-   "id": "VnM2VnHt0",
-   "text": "東発の東城の仕掛けに降りた時点で松本のラスは確定してたよ\nトップとらなきゃいけないんだろ？\nだったらまずあがって加点しないとどうにもならないだろ\n放銃したってそれ以上にあがればいいってそんな幼稚園児でもわかることがなぜできない？\nこの期に及んで逃げ回っててどうすんだよ",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 985,
-   "style": "green"
-  },
-  {
-   "no": 20986,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:47:02.61",
-   "id": "JdD71XZWM",
-   "text": ">>913\n特に東城は普段変な切りしないからな\nその前の倍満ツモから東城が縦重なり強く見て打ってたから嵌ったね",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 986,
-   "style": "blue"
-  },
-  {
-   "no": 20987,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:47:09.71",
-   "id": "rE6tTomY0",
-   "text": ">>973\nてかMのたいていのやつ9m切らない？",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 987
-  },
-  {
-   "no": 20988,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:47:12.42",
-   "id": "u4iug5Wr0",
-   "text": "実は東条の声がめちゃくちゃ好き",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 988
-  },
-  {
-   "no": 20989,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:47:13.11",
-   "id": "2sJAW0lG0",
-   "text": ">>958\nアベマズもう無理やな",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 989
-  },
-  {
-   "no": 20990,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:47:18.57",
-   "id": "vyLONhnRH",
-   "text": "まあマツがめくり勝つはずもなくwww",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 990,
-   "style": "orange"
-  },
-  {
-   "no": 20991,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:47:19.66",
-   "id": "w1wDDdc10",
-   "text": "街の灯りがとても綺麗ねさのひな😊\nすぎ～なみ、さのひなぁ～😊",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 991
-  },
-  {
-   "no": 20992,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:47:21.77",
-   "id": "BsWPZ0Q70",
-   "text": "トーマスそっくり",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 992
-  },
-  {
-   "no": 20993,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:47:26.36",
-   "id": "znZHSjP30",
-   "text": "2卓でプレミアムナイトは無理があるな",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 993
-  },
-  {
-   "no": 20994,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:47:29.17",
-   "id": "CmzI/Fay0",
-   "text": "箱下からトップとかあるんやなw",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 994,
-   "style": "orange"
-  },
-  {
-   "no": 20995,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:47:47.69",
-   "id": "G2P7IRXe0",
-   "text": ">>994\n🦍がやった",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 995
-  },
-  {
-   "no": 20996,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:47:50.46",
-   "id": "mXH0uBcw0",
-   "text": ">>994\n日向もやってたな",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 996
-  },
-  {
-   "no": 20997,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:47:51.76",
-   "id": "zicncaBVH",
-   "text": "アベマズ500近く差があるんか！？",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 997
-  },
-  {
-   "no": 20998,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:48:02.12",
-   "id": "qYuDkE860",
-   "text": "もう一人の爆運女流きたか",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 998
-  },
-  {
-   "no": 20999,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:48:02.77",
-   "id": "TVhcv2+bH",
-   "text": "偽物の写真集宣伝するの？",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 999
-  },
-  {
-   "no": 21000,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:48:07.47",
-   "id": "JyIlkAdZ0",
-   "text": "ひなこ連盟有名所相手か～",
-   "part": 2,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6782",
-   "dno": 1000
-  },
-  {
    "no": 30004,
    "name": "焼き鳥名無しさん",
    "date": "2026/12/17(木) 20:19:56.25",
@@ -28663,783 +27842,9 @@
    "part": 3,
    "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
    "dno": 7
-  },
-  {
-   "no": 30008,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:46:51.25",
-   "id": "lyCVNrCDH",
-   "text": "麻雀・Mリーグ（オフィシャルメディアパートナー）－朝日新聞取材班－ @asahi_mahjong1 1分\n\n第１試合が終わりました。\n鈴木大介選手は「東城さんの天才的な一打が見られてよかった」とうれしそうです\n\nhttps://pbs.twimg.com/media/HZvREZbbgAA3yYs.jpg",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 8,
-   "style": "green"
-  },
-  {
-   "no": 30009,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:47:09.50",
-   "id": "5/GUuffe0",
-   "text": "https://i.imgur.com/Hhv3yDt.jpeg",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 9
-  },
-  {
-   "no": 30010,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:47:13.49",
-   "id": "5l2PYLE/H",
-   "text": "東城つぎはすっぴんで連投して",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 10
-  },
-  {
-   "no": 30011,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:47:42.57",
-   "id": "rues5Vma0",
-   "text": "多井大介が解説で堀をボロカスやらかし判定",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 11
-  },
-  {
-   "no": 30012,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:47:53.93",
-   "id": "FcUIjcBs0",
-   "text": "東城「ウィントゥナイト」",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 12
-  },
-  {
-   "no": 30013,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:48:02.77",
-   "id": "Igr986Nr0",
-   "text": "長身美人が二人並ぶとええな",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 13
-  },
-  {
-   "no": 30014,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:48:15.50",
-   "id": "UUkjD+TFH",
-   "text": "*1位　＋514.0(残36)　ドリブンズ(本日試合なし)\n*2位　＋379.3(残35)　サクラ(▲18.3)\n*3位　＋291.2(残35)　フェニックス(＋65.8)\n*4位　＋138.8(残37)　雷電(▲25.9)\n*5位　▲**3.9(残36)　ジェッツ(本日試合なし)\n*6位　▲**8.3(残37)　コナミ(＋16.3)\n---------------(ボーダーの壁)---------------\n*7位　▲133.1(残37)　風林(▲56.2)\n*8位　▲137.0(残37)　パイレーツ(＋3.5)\n*9位　▲277.5(残35)　ビースト(＋71.7)\n全チームセミ進出のチャンス出てきたな",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 14,
-   "style": "green"
-  },
-  {
-   "no": 30015,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:48:19.89",
-   "id": "9zDBpmJU0",
-   "text": "下石が復活したらワンチャンセミいけるんじゃね",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 15
-  },
-  {
-   "no": 30016,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:48:31.74",
-   "id": "G1tSKcoP0",
-   "text": "もうMの実況は日吉と川上日向浅見でよかろう",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 16
-  },
-  {
-   "no": 30017,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:48:34.61",
-   "id": "Fr6tgtdQH",
-   "text": "堀これトップ取れないのやばいな\nトップ目から降りて親にインパチ放銃はひどくね",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 17
-  },
-  {
-   "no": 30018,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:48:35.16",
-   "id": "VnM2VnHt0",
-   "text": "https://egg.5ch.io/test/read.cgi/mj/1797504510/994 \n日向がこの間やったじゃん\n放銃してもそれ以上あがればいいんだよ",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 18,
-   "style": "bold"
-  },
-  {
-   "no": 30019,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:48:39.46",
-   "id": "fmfw6SlGr",
-   "text": ">>14\nここちょっと消えてますね",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 19
-  },
-  {
-   "no": 30020,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:48:40.55",
-   "id": "vb/x1IrdH",
-   "text": "松本の席、鳥か多井なら全然違ってそう",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 20
-  },
-  {
-   "no": 30021,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:48:43.48",
-   "id": "exJNFkOf0",
-   "text": "https://pbs.twimg.com/media/HZvPRoNboAAO4gs.jpg",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 21
-  },
-  {
-   "no": 30022,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:48:48.69",
-   "id": "G2P7IRXe0",
-   "text": "東城の写真集発売は来年2月",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 22
-  },
-  {
-   "no": 30023,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:48:50.56",
-   "id": "YUwhur93H",
-   "text": "雷電神風⚡\n\nインタビュアーはこんな感じでちょいちょいフレッシュにしていってくれ Мはババばかりなんだし",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 23,
-   "style": "bold"
-  },
-  {
-   "no": 30024,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:48:53.30",
-   "id": "7/a7Z9wrM",
-   "text": "酒焼けボイスｗ",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 24,
-   "style": "orange"
-  },
-  {
-   "no": 30025,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:48:54.91",
-   "id": "xHCue++/0",
-   "text": "トーマスまじで乳ないね",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 25
-  },
-  {
-   "no": 30026,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:49:05.71",
-   "id": "mXH0uBcwH",
-   "text": ">>10\n見ている子供が泣いちゃう",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 26
-  },
-  {
-   "no": 30027,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:49:09.58",
-   "id": "hr0VAR3l0",
-   "text": "連盟卓と芸能人か",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 27
-  },
-  {
-   "no": 30028,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:49:11.77",
-   "id": "i7KFOMwa0",
-   "text": "ここで麻雀本以外も宣伝していいの？",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 28
-  },
-  {
-   "no": 30029,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:49:13.10",
-   "id": "FcUIjcBs0",
-   "text": "東城裏筋を知ってた",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 29
-  },
-  {
-   "no": 30030,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:49:20.26",
-   "id": "oBD+Wt3j0",
-   "text": "おっぱいが無いんですけど",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 30
-  },
-  {
-   "no": 30031,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:49:28.60",
-   "id": "JdD71XZWM",
-   "text": ">>11\nやらかしたのはむしろ松本だけど\n堀は確かにトップ逃したけどチーム状況的にラス引かなきゃ問題なし",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 31,
-   "style": "blue"
-  },
-  {
-   "no": 30032,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:49:29.51",
-   "id": "WN5TdQeRH",
-   "text": "松本は5s切りが全てだったな\n前回の多井が4pきって形を決めてしまったのに似てるわ\n巡目が早くても浮き牌での放銃が怖くて残せない\n松本は見事に裏目って後悔したから次は5mを残し過ぎて放銃してヘロヘロになった",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 32,
-   "style": "green"
-  },
-  {
-   "no": 30033,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:49:30.25",
-   "id": "9zDBpmJU0",
-   "text": "アベマズのレギュラー敗退可能性出てきたよな",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 33
-  },
-  {
-   "no": 30034,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:49:32.49",
-   "id": "lyCVNrCD0",
-   "text": "A卓第2試合\n\n東　ひなた\n南　（BEAST）\n西　（サクラ）\n北　（パイレ）",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 34
-  },
-  {
-   "no": 30035,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:49:33.08",
-   "id": "+qkrTxQ/0",
-   "text": "クビは多井に決まってるだろ\nというか多井以外ありえないわ\n多井じゃなかったらさすがに多井ダサすぎる",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 35,
-   "style": "bold"
-  },
-  {
-   "no": 30036,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:49:33.32",
-   "id": "IZ+HNY2tH",
-   "text": "りおぱら今日に合わせて美容外科で注入してきてるな\nあんまやり過ぎてほしくないわ",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 36
-  },
-  {
-   "no": 30037,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:49:42.51",
-   "id": "i0DdJRbp0",
-   "text": "アベマズ一人負け状態だなこりゃ。\nもしかしたら雷電の記録超える可能性もあるか？",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 37
-  },
-  {
-   "no": 30038,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:49:42.84",
-   "id": "0GtpMsju0",
-   "text": "東城・・・ついてるだけ\n堀・・・初心者\n松本・・・映す価値なし\n\n最高位戦日本プロ麻雀協会A2リーグに所属、ネット麻雀天鳳にて初代・11代天鳳位獲得、雀魂の最高段位「魂天」に到達。\n押し引きはバランス型でデジタルとアナログを融合させた今の時代の最先端に到達している。\n麻雀二刀流の始祖、通称『ASAPIN』こと朝倉康心。\n\n目まぐるしい展開も自分のフォームを崩さず価値ある2着。確実にポイントを持ち帰った。\n「朝倉は希望を持たせる理由を示した」",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 38,
-   "style": "green"
-  },
-  {
-   "no": 30039,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:49:43.71",
-   "id": "TVhcv2+b0",
-   "text": ">>15\nたまたま勝ったけど洗濯板は怪しいし良い選択がタコ負けするから無理",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 39
-  },
-  {
-   "no": 30040,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:49:43.91",
-   "id": "rE6tTomY0",
-   "text": "これでビーストが残れたらほぼマツのおかげだろ-60が+70になったんだから",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 40
-  },
-  {
-   "no": 30041,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:49:46.23",
-   "id": "G1tSKcoP0",
-   "text": "世界麻雀で思い出したが川上って英語もペラペラだっけ？",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 41
-  },
-  {
-   "no": 30042,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:49:46.82",
-   "id": "i7KFOMwa0",
-   "text": "半袖寒くないのかな",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 42
-  },
-  {
-   "no": 30043,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:49:48.34",
-   "id": "2sJAW0lG0",
-   "text": ">>9\nお花の假屋崎先生来てんね",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 43
-  },
-  {
-   "no": 30044,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:49:51.91",
-   "id": "w1wDDdc1H",
-   "text": "偽乳はルール違反\nスレ民が許さない",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 44
-  },
-  {
-   "no": 30045,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:49:56.24",
-   "id": "qYuDkE860",
-   "text": ">>17\n降りずに反撃しようとして撃ち抜かれたやん",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 45
-  },
-  {
-   "no": 30046,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:49:57.82",
-   "id": "+Q06bDoW0",
-   "text": "なんか言っとりますｗｗｗｗ\n\n多井隆晴🦅（おおいたかはる）\n@takaharu_ooi\n1分\n難しすぎますね\n\n2戦目は\n日向藍子！\n\n最後まで諦めない！\nϵ( 'Θ' )϶",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 46,
-   "style": "bold"
-  },
-  {
-   "no": 30047,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:50:00.48",
-   "id": "CmzI/Fay0",
-   "text": ">>30\n麻雀には関係ないね",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 47
-  },
-  {
-   "no": 30048,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:50:02.12",
-   "id": "3HBVKFLE0",
-   "text": "日向の35連闘やる時が来たな",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 48
-  },
-  {
-   "no": 30049,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:50:04.02",
-   "id": "QAkXzB2fH",
-   "text": "おさわりしながら飲んでたら凄い請求が来た状態",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 49
-  },
-  {
-   "no": 30050,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:50:09.33",
-   "id": "xHCue++/0",
-   "text": ">>35\nどした？話きくよ？",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 50
-  },
-  {
-   "no": 30051,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:50:09.88",
-   "id": "fmfw6SlGr",
-   "text": ">>34\n1戦目のマツといいプレミアムナイトで思い出登板で決めてるねこれは",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 51
-  },
-  {
-   "no": 30052,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:50:10.44",
-   "id": "Gyattby40",
-   "text": "それはビーストのイベントや",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 52
-  },
-  {
-   "no": 30053,
-   "name": "出川☆自演乙☆哲朗",
-   "date": "2026/12/17(木) 20:50:11.83",
-   "id": "lIsEKVp80",
-   "text": "一休さんのポーズやめてw",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 53,
-   "style": "orange"
-  },
-  {
-   "no": 30054,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:50:12.51",
-   "id": "rzeCO2Tk0",
-   "text": "一休さん",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 54
-  },
-  {
-   "no": 30055,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:50:13.52",
-   "id": "G2P7IRXe0",
-   "text": ">>34\nABEMAは誰出しても一緒だしな",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 55
-  },
-  {
-   "no": 30056,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:50:18.20",
-   "id": "oBD+Wt3j0",
-   "text": "貰ったパワーはスロットに生かす",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 56
-  },
-  {
-   "no": 30057,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:50:19.84",
-   "id": "u4iug5Wr0",
-   "text": ">>46\nお前それしか言えんのかw",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 57,
-   "style": "orange"
-  },
-  {
-   "no": 30058,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:50:25.09",
-   "id": "oHhrzz6IH",
-   "text": "渋谷アベマズ お笑いプレミアムナイト2026　大盛況！",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 58
-  },
-  {
-   "no": 30059,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:50:25.72",
-   "id": "npnzX8Fx0",
-   "text": "裏スジは高宮さんが得意なんで",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 59
-  },
-  {
-   "no": 30060,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:50:29.53",
-   "id": "qG07FRFq0",
-   "text": ">>14\n映す価値なし",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 60
-  },
-  {
-   "no": 30061,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:50:31.43",
-   "id": "w1wDDdc10",
-   "text": ">>47\nそいつはどうかな",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 61
-  },
-  {
-   "no": 30062,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:50:36.35",
-   "id": "i0DdJRbp0",
-   "text": ">>38\nこれほんと好き",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 62
-  },
-  {
-   "no": 30063,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:50:40.86",
-   "id": "lyCVNrCD0",
-   "text": "A卓第2試合\n\n東　ひなた\n南　かなりん？\n西　あくつ\n北　（パイレ）",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 63
-  },
-  {
-   "no": 30064,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:50:41.13",
-   "id": "5aJ6/u1v0",
-   "text": "えくぼ出る女子は反則やな",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 64
-  },
-  {
-   "no": 30065,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:50:45.31",
-   "id": "BsWPZ0Q70",
-   "text": ">>46\nもう諦めないと言っちゃった",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 65
-  },
-  {
-   "no": 30066,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:50:49.23",
-   "id": "UCHaCBGOH",
-   "text": ">>46\nもう松本日向連打でいいよな\nレギュ落ちしてもクビがない多井白鳥が打っても熱入らないだろうし",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 66,
-   "style": "blue"
-  },
-  {
-   "no": 30067,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:50:52.65",
-   "id": "9zDBpmJU0",
-   "text": "東城は若い時より綺麗になってる\n不思議やな",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 67
-  },
-  {
-   "no": 30068,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:50:55.46",
-   "id": "dhThXttU0",
-   "text": ">>35\nマジな話多井がクビにならなければ今後優勝は無理だろ",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 68
-  },
-  {
-   "no": 30069,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:50:55.69",
-   "id": "+rGc3m1EH",
-   "text": "ひなだお大爆発卓",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 69
-  },
-  {
-   "no": 30070,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:50:58.24",
-   "id": "TVhcv2+b0",
-   "text": "色々あって忘れられてる東パツ朝倉のやらかし",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 70
-  },
-  {
-   "no": 30071,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:51:00.12",
-   "id": "Fr6tgtdQM",
-   "text": ">>45\nえ？トップ目から2軒にリーチに降りなかったの？\nそれで放銃は尚更ひどいな、、",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 71
-  },
-  {
-   "no": 30072,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:51:02.36",
-   "id": "JdD71XZWM",
-   "text": ">>41\n川上は有能すぎてなぜ麻雀界にいるか分からんなあ",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 72
-  },
-  {
-   "no": 30073,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:51:03.27",
-   "id": "mXH0uBcw0",
-   "text": ">>46\n思い出登板キター",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 73
-  },
-  {
-   "no": 30074,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:51:12.43",
-   "id": "XdQpYRuAH",
-   "text": "アベマズはもう思いで作り采配に切り替えてきたね\n露骨だよなぁ",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 74
-  },
-  {
-   "no": 30075,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:51:13.93",
-   "id": "+YkYskcl0",
-   "text": "でも東城のスッピン怖いよね",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 75
-  },
-  {
-   "no": 30076,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:51:18.17",
-   "id": "KCr8nuZv0",
-   "text": ">>46\n自分は助かると思ってるから必死さが見えないな",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 76
-  },
-  {
-   "no": 30077,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:51:19.62",
-   "id": "lyCVNrCD0",
-   "text": "A卓第2試合\n\n東　ひなた\n南　かなりん？\n西　あくつ\n北　ビジホ",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 77
-  },
-  {
-   "no": 30078,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:51:20.39",
-   "id": "zB0NglP60",
-   "text": "松本吉弘 0-1-0-2 -151.4pt\n多井隆晴 0-1-3-1 -110.7pt\n白鳥翔 1-0-1-2 -74.9pt\n日向藍子 1-0-0-2 -37.7pt",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 78,
-   "style": "bold"
-  },
-  {
-   "no": 30079,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:51:39.19",
-   "id": "CmzI/Fay0",
-   "text": ">>64\n恋の落とし穴だからね",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 79
-  },
-  {
-   "no": 30080,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:51:49.03",
-   "id": "FcUIjcBs0",
-   "text": ">>46\nアベマズはこれからずっとマツ日向連投させそう",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 80
-  },
-  {
-   "no": 30081,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:51:51.12",
-   "id": "kRK7IZAMH",
-   "text": ">>66\n露骨にそれやられると引くけどな",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 81
-  },
-  {
-   "no": 30082,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:51:53.71",
-   "id": "YSxR1tJ+0",
-   "text": ">>75\n普通だろ",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 82
-  },
-  {
-   "no": 30083,
-   "name": "焼き鳥名無しさん",
-   "date": "2026/12/17(木) 20:51:53.97",
-   "id": "rE6tTomY0",
-   "text": "日向は最後ぐらい全ツしろよ\n降りててもしょうがないよもう",
-   "part": 3,
-   "partTitle": "【プロ麻雀リーグ】Mリーグ Part6783",
-   "dno": 83
   }
  ],
- "res": 2534,
+ "res": 2414,
  "approvedImages": [
   "https://i.imgur.com/AoXIWcm.png",
   "https://pbs.twimg.com/media/HU9PgYVbkAAdeBi.jpg",
@@ -29458,5 +27863,5 @@
   "https://i.imgur.com/OiyyrHe.jpg"
  ],
  "rejectedImages": [],
- "updatedAt": "2026-12-17T14:47:58.267759+00:00"
+ "updatedAt": "2026-12-17T14:59:29.477309+00:00"
 }
