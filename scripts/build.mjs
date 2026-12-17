@@ -279,7 +279,7 @@ const sceneOf = (no) => {
   const related = same.length ? `<section class="list-sec"><h2 class="sec">${esc(person)}の関連記事</h2><ul class="list">${same.slice(0, 12).map(row).join('')}</ul>${same.length > 12 ? `<p class="more-link"><a href="${tagUrl(person)}">${esc(person)}の記事をすべて見る（${same.length}本）</a></p>` : ''}</section>` : '';
   const more = arts.filter((x) => x.slug !== a.slug && !same.includes(x) && x.cat === a.cat).slice(0, 8);
   await write(`a/${a.slug}`, layout({ title: `${a.title}｜${SITE.name}`, desc: a.lead || a.title, canonical: `/a/${a.slug}/`, active: a.cat,
-    body: `<article class="art${['ana', 'idol', 'athlete', 'seiyu'].includes(a.cat) ? ' gal' : ''}">${main}</article>${isEroArt(a) ? rankStrip(todayRankA, '今週のエッッ記事ランキング', ' <a class="sec-more" href="/ero/">もっと見る</a>') : ''}${related}${more.length ? `<section class="list-sec"><h2 class="sec">次に読む</h2><ul class="list">${more.map(row).join('')}</ul></section>` : ''}<section class="list-sec others" data-g="${GAL.includes(a.cat) ? 'gallery' : (['anime', 'game'].includes(a.cat) ? 'anime' : 'general')}" hidden><h2 class="sec">他のまとめサイトの新着</h2><ul class="list ext"></ul></section><script src="/assets/others.js?v=${CSSV}" defer></script>` }));
+    body: `<article class="art${['ana', 'idol', 'athlete', 'seiyu'].includes(a.cat) ? ' gal' : ''}">${main}</article>${isEroArt(a) ? rankStrip(todayRankA, '今週のエッッ記事', ' <a class="sec-more" href="/ero/">もっと見る</a>') : ''}${related}${more.length ? `<section class="list-sec"><h2 class="sec">次に読む</h2><ul class="list">${more.map(row).join('')}</ul></section>` : ''}<section class="list-sec others" data-g="${GAL.includes(a.cat) ? 'gallery' : (['anime', 'game'].includes(a.cat) ? 'anime' : 'general')}" hidden><h2 class="sec">他のまとめサイトの新着</h2><ul class="list ext"></ul></section><script src="/assets/others.js?v=${CSSV}" defer></script>` }));
 }
 
 // 一覧のページ分け：30本ずつ。1ページ目は base、2ページ目以降は base/page/N/
@@ -307,7 +307,7 @@ const tiles = `<nav class="tiles">${[
   tileOf('/c/athlete/', 'スポーツ選手', arts.filter((a) => a.cat === 'athlete' && thumbCands(a)[0])),
 ].join('')}</nav>`;
 const todayRank = eroArtRank(7, 20);
-if (arts.length) await writeList('', '/', arts, `${rankStrip(todayRank, '今週のエッッ記事ランキング', ' <a class="sec-more" href="/ero/">もっと見る</a>')}${top10}<h2 class="sec">新着</h2>`, { title: SITE.name, desc: SITE.tagline, active: 'top' });
+if (arts.length) await writeList('', '/', arts, `${rankStrip(todayRank, '今週のエッッ記事', ' <a class="sec-more" href="/ero/">もっと見る</a>')}${top10}<h2 class="sec">新着</h2>`, { title: SITE.name, desc: SITE.tagline, active: 'top' });
 else await write('', layout({ title: SITE.name, desc: SITE.tagline, canonical: '/', active: 'top', body: `<div class="soon"><p class="big">近日オープン</p><p>5ちゃんねるで盛り上がっているスレッドを、いちばん読みやすくまとめるサイトです。</p></div>` }));
 // エッッ画像ランキングのページ（直近3日・7日）
 { const d3 = eroArtRank(3, 60), d7 = eroArtRank(7, 60);
