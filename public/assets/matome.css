@@ -333,3 +333,27 @@ html.sw-lock,html.sw-lock body{overflow:hidden}
 .adfb small{color:#888;font-size:11px}
 .shop-a8b{display:block;text-align:center;margin:8px auto}
 .shop-a8b img{max-width:100%;height:auto}
+/* 続きから・称号・片手ナビ（2026-12-18） */
+.rk-toast{position:fixed;left:50%;bottom:84px;transform:translate(-50%,20px);opacity:0;transition:.35s;background:#222;color:#fff;padding:10px 14px;border-radius:12px;font-size:14px;z-index:60;max-width:92vw;box-shadow:0 4px 16px rgba(0,0,0,.3)}
+.rk-toast.on{opacity:1;transform:translate(-50%,0)}
+.rk-toast b{color:#ffd400}
+.rk-resume{background:#ffd400;color:#111;border:0;border-radius:8px;padding:8px 12px;font-weight:700;font-size:15px}
+.rk-badge{margin-left:auto;font-size:11px;background:#ffd400;color:#111;border-radius:999px;padding:3px 8px;white-space:nowrap;font-weight:700}
+.rk-cont{display:block;background:#fff8d6;border:2px solid #ffd400;border-radius:10px;padding:8px 12px;margin:8px 0;color:#222;text-decoration:none}
+.rk-cont small{display:block;color:#a07800;font-weight:700}
+.rk-cont span{font-weight:700}
+.rk-nav{position:fixed;left:0;right:0;bottom:0;z-index:55;display:flex;background:rgba(20,20,20,.92);padding:4px 0 calc(4px + env(safe-area-inset-bottom))}
+.rk-nav a,.rk-nav button{flex:1;background:none;border:0;color:#fff;font-size:18px;text-align:center;text-decoration:none;padding:4px 0;line-height:1.1}
+.rk-nav i{display:block;font-style:normal;font-size:10px;opacity:.8}
+body.has-rknav{padding-bottom:120px}
+body.has-rknav .sticky-sp{bottom:56px}
+/* みんなの1枚目・人物ページ */
+.rk-top1{position:absolute;left:8px;top:8px;background:#e03131;color:#fff;font-weight:700;font-size:12px;padding:3px 8px;border-radius:999px;z-index:2}
+.art-hero{position:relative}
+.ppl-gos{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.ppl-go{flex:1 1 240px;display:block;text-align:center;background:#e64980;color:#fff;font-weight:700;border-radius:10px;padding:10px;text-decoration:none}
+.ppl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+.ppl-card{display:block;background:#fff;border-radius:10px;overflow:hidden;text-decoration:none;color:#222}
+.ppl-card img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.ppl-card b{display:block;padding:6px 8px 0;font-size:14px}
+.ppl-card span{display:block;padding:0 8px 8px;font-size:11px;color:#777}

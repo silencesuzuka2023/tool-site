@@ -23,9 +23,10 @@ const IS_IMG = /\.(jpe?g|png|gif|webp)(:(orig|large|medium|small))?(\?.*)?$/i;
 const imgUrl = (u) => { if (!SITE.imgBase || u.startsWith('/')) return u; const ext = (u.match(/\.(jpe?g|png|gif|webp)/i) || ['.jpg'])[0].toLowerCase(); return `${SITE.imgBase}/${createHash('sha1').update(u).digest('hex')}${ext}`; };
 const GONE_ERR = `onerror="if(this.dataset.o&&this.src!==this.dataset.o){this.src=this.dataset.o}else{var a=this.closest('a');if(a)a.remove()}"`; // 読めない画像は枠ごと消す（ランキング・タイル）
 const IMG_ERR = `onerror="if(this.dataset.o&&this.src!==this.dataset.o){this.src=this.dataset.o}else{this.parentNode.classList.add('broken')}"`;
+const ALT_CTX = { v: '' };
 const linkify = (s) => esc(s)
   .replace(/(?:h?ttps?|(?<![\w.:/])):\/\/(?:(?!h?ttps?:\/\/)[^\s<])+/g, (raw) => { const u = fixUrl(raw); return IS_IMG.test(u) && (APPROVED.has(u) || APPROVED.has(raw))
-    ? `<a class="img" href="${imgUrl(u)}" target="_blank" rel="noopener ugc"><img src="${imgUrl(u)}" data-o="${u}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" ${IMG_ERR}></a>`
+    ? `<a class="img" href="${imgUrl(u)}" target="_blank" rel="noopener ugc"><img src="${imgUrl(u)}" data-o="${u}" alt="${esc(ALT_CTX.v)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" ${IMG_ERR}></a>`
     : IS_VID.test(u) && (APPROVED.has(u) || APPROVED.has(raw)) ? `<span class="vid"><video src="${u}" controls playsinline preload="metadata" referrerpolicy="no-referrer"></video><a class="vid-src" href="${u}" target="_blank" rel="noopener ugc">${raw}</a></span>`
     : YT(u) ? `<span class="yt"><iframe src="https://www.youtube-nocookie.com/embed/${YT(u)}" title="YouTube" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></span>`
     : IS_IMG.test(u) ? `` : /^https:\/\/(x|twitter)\.com\/[A-Za-z0-9_]+\/status\/\d+/.test(u) ? `<blockquote class="twitter-tweet" data-lang="ja" data-dnt="true"><a href="${u.replace(/\?.*$/, '').replace('://x.com', '://twitter.com')}">${raw}</a></blockquote>` : `<a href="${u}" target="_blank" rel="noopener ugc">${raw}</a>`; })
@@ -235,8 +236,8 @@ const sidebar = () => `<aside class="side">
 ${PARTNERS.length ? `<section class="box"><h2>相互リンク</h2><ul class="cats">${PARTNERS.map((p) => `<li><a href="${p.url}" target="_blank" rel="noopener">${esc(p.name)}</a></li>`).join('')}</ul></section>` : ''}<section class="box"><h2>更新情報</h2><p class="muted">新着記事は RSS で受け取れます：<a href="/rss.xml">すべて</a>／<a href="/rss-general.xml">話題</a>／<a href="/rss-gallery.xml">女子アナ・アイドル・スポーツ</a></p></section>
 ${ad('side-sticky') ? `<div class="side-sticky">${ad('side-sticky')}</div>` : ''}</aside>`;
 
-const layout = ({ title, desc, canonical, body, active, wide, noindex }) => `<!DOCTYPE html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">${noindex ? '<meta name="robots" content="noindex,follow">' : ''}
+const layout = ({ title, desc, canonical, body, active, wide, noindex, image }) => `<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">${noindex ? '<meta name="robots" content="noindex,follow">' : '<meta name="robots" content="max-image-preview:large">'}${image ? `<meta property="og:image" content="${esc(image.startsWith('/') ? SITE.url + image : image)}"><meta name="twitter:card" content="summary_large_image">` : ''}
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${SITE.url}${canonical}">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="website"><meta name="theme-color" content="#23308C">
 <link rel="alternate" type="application/rss+xml" title="${esc(SITE.name)}" href="${SITE.url}/rss.xml">
@@ -244,16 +245,17 @@ const layout = ({ title, desc, canonical, body, active, wide, noindex }) => `<!D
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap&text=${encodeURIComponent('レコ速')}">
 <link rel="stylesheet" href="/assets/matome.css?v=${CSSV}"></head><body${/<article class="art/.test(body) ? ' class="is-art"' : ''}>
 <header class="hd"><div class="wrap hd-in"><a class="logo" href="/">レコ速</a><form class="sbox" action="/search/" method="get" role="search"><input type="search" name="q" placeholder="記事・レスを検索" aria-label="サイト内検索" autocomplete="off"><button type="submit" aria-label="検索"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg></button></form></div>
-<nav class="gnav"><div class="wrap"><a href="/" class="${active === 'top' ? 'on' : ''}">新着</a>${CATS.map((c) => `<a href="/c/${c.id}/" style="--c:${c.color}" class="${active === c.id ? 'on' : ''}">${esc(c.label)}</a>`).join('')}</div></nav></header>
+<nav class="gnav"><div class="wrap"><a href="/" class="${active === 'top' ? 'on' : ''}">新着</a>${CATS.map((c) => `<a href="/c/${c.id}/" style="--c:${c.color}" class="${active === c.id ? 'on' : ''}">${esc(c.label)}</a>`).join('')}<a href="/people/" style="--c:#E64980">人物・キャラ</a></div></nav></header>
 <div class="wrap grid${wide ? ' wide' : ''}"><main>${/data-slot="5ch-required"/.test(body) ? '' : ad('5ch-required')}${body}</main>${sidebar()}</div>
 <footer class="ft"><div class="wrap"><a class="logo small" href="/">レコ速</a><nav><a href="/about/">運営者情報・削除依頼</a><a href="/privacy/">プライバシーポリシー</a><a href="/rss.xml">RSS</a></nav>
-<p>まとめ記事は5ちゃんねるのスレッドを、書き込みを改変せずに引用元を明記して掲載しています。削除のご依頼は運営者情報のページからお送りください。当サイトはアフィリエイト広告（Amazonアソシエイト含む）を利用しています。Amazonのアソシエイトとして、レコ速は適格販売により収入を得ています。</p></div></footer>${ad('sticky-sp') ? `<div class="sticky-sp" id="stsp"><button class="stsp-x" aria-label="広告を閉じる" onclick="this.parentNode.remove()">×</button>${ad('sticky-sp')}</div>` : ''}${/class="cm-l"/.test(body) ? `<script src="/assets/counts.js?v=${CSSV}" defer></script>` : ''}${/class="img"|class="(vid|yt)/.test(body) ? `<script src="/assets/nextimg.js?v=${CSSV}" defer></script>` : ''}${/class="res"/.test(body) ? `<script src="/assets/seek.js?v=${CSSV}" defer></script>` : ''}${/data-wk=|id="wk-ero"/.test(body) ? `<script src="/assets/weekly.js?v=${CSSV}" defer></script>` : ''}<script src="/assets/adfill.js?v=${CSSV}" defer></script></body></html>`;
+<p>まとめ記事は5ちゃんねるのスレッドを、書き込みを改変せずに引用元を明記して掲載しています。削除のご依頼は運営者情報のページからお送りください。当サイトはアフィリエイト広告（Amazonアソシエイト含む）を利用しています。Amazonのアソシエイトとして、レコ速は適格販売により収入を得ています。</p></div></footer>${ad('sticky-sp') ? `<div class="sticky-sp" id="stsp"><button class="stsp-x" aria-label="広告を閉じる" onclick="this.parentNode.remove()">×</button>${ad('sticky-sp')}</div>` : ''}${/class="cm-l"/.test(body) ? `<script src="/assets/counts.js?v=${CSSV}" defer></script>` : ''}${/class="img"|class="(vid|yt)/.test(body) ? `<script src="/assets/nextimg.js?v=${CSSV}" defer></script>` : ''}${/class="res"/.test(body) ? `<script src="/assets/seek.js?v=${CSSV}" defer></script>` : ''}${/data-wk=|id="wk-ero"/.test(body) ? `<script src="/assets/weekly.js?v=${CSSV}" defer></script>` : ''}<script src="/assets/adfill.js?v=${CSSV}" defer></script><script src="/assets/nav.js?v=${CSSV}" defer></script></body></html>`;
 
 async function write(p, html) { const f = path.join(OUT, p, 'index.html'); await fs.mkdir(path.dirname(f), { recursive: true }); await fs.writeFile(f, html); }
 
 // 記事ページ
 const todayRankA = eroArtRank(7, 20);
 for (const a of arts) {
+  ALT_CTX.v = ((a.tags || [])[0] ? a.tags[0] + ' ' : '') + a.title.replace(/【[^】]*】/g, '').replace(/[ｗw]{3,}/g, '').slice(0, 40);
   APPROVED = new Set(a.approvedImages || []);
   const c = cat(a.cat);
   // 代表サムネ（2026-12-16 運営者「記事を選んだら最初に題名の上に代表サムネ」）：エロの反応がいちばん多く付いた画像、なければサムネ
@@ -327,8 +329,11 @@ const sceneOf = (no) => {
   const same = person ? arts.filter((x) => x.slug !== a.slug && (x.tags || []).includes(person)) : [];
   const related = same.length ? `<section class="list-sec"><h2 class="sec">${esc(person)}の関連記事</h2><ul class="list">${same.slice(0, 12).map(row).join('')}</ul>${same.length > 12 ? `<p class="more-link"><a href="${tagUrl(person)}">${esc(person)}の記事をすべて見る（${same.length}本）</a></p>` : ''}</section>` : '';
   const more = arts.filter((x) => x.slug !== a.slug && !same.includes(x) && x.cat === a.cat).slice(0, 8);
-  await write(`a/${a.slug}`, layout({ title: `${a.title}｜${SITE.name}`, desc: a.lead || a.title, canonical: `/a/${a.slug}/`, active: a.cat,
-    body: `<article class="art${['ana', 'idol', 'athlete', 'seiyu'].includes(a.cat) ? ' gal' : ''}">${main}</article>${isEroArt(a) ? rankStrip(todayRankA, '今週のエッッ記事', ' <a class="sec-more" href="/ero/">もっと見る</a>') : ''}${related}${more.length ? `<section class="list-sec"><h2 class="sec">次に読む</h2><ul class="list">${more.map(row).join('')}</ul></section>` : ''}<section class="list-sec others" data-g="${GAL.includes(a.cat) ? 'gallery' : (['anime', 'game'].includes(a.cat) ? 'anime' : 'general')}" hidden><h2 class="sec">他のまとめサイトの新着</h2><ul class="list ext"></ul></section><script src="/assets/others.js?v=${CSSV}" defer></script>` }));
+  const ogi = thumbCands(a)[0]; const og = ogi ? imgUrl(ogi) : '';
+  const tcnt = (t) => arts.filter((x) => (x.tags || []).includes(t)).length;
+  const personLink = (a.tags || []).filter((t) => tcnt(t) >= 5).slice(0, 2).map((t) => `<a class="ppl-go" href="${tagUrl(t)}">${esc(t)}の画像まとめを見る（${tcnt(t)}本）</a>`).join('');
+  await write(`a/${a.slug}`, layout({ title: `${a.title}｜${SITE.name}`, desc: a.lead || a.title, canonical: `/a/${a.slug}/`, active: a.cat, image: og,
+    body: `<article class="art${['ana', 'idol', 'athlete', 'seiyu'].includes(a.cat) ? ' gal' : ''}" data-slug="${a.slug}" data-title="${esc(a.title)}">${main}</article>${personLink ? `<p class="ppl-gos">${personLink}</p>` : ''}${isEroArt(a) ? rankStrip(todayRankA, '今週のエッッ記事', ' <a class="sec-more" href="/ero/">もっと見る</a>') : ''}${related}${more.length ? `<section class="list-sec"><h2 class="sec">次に読む</h2><ul class="list">${more.map(row).join('')}</ul></section>` : ''}<section class="list-sec others" data-g="${GAL.includes(a.cat) ? 'gallery' : (['anime', 'game'].includes(a.cat) ? 'anime' : 'general')}" hidden><h2 class="sec">他のまとめサイトの新着</h2><ul class="list ext"></ul></section><script src="/assets/others.js?v=${CSSV}" defer></script>` }));
 }
 
 // 一覧のページ分け：30本ずつ。1ページ目は base、2ページ目以降は base/page/N/
@@ -459,7 +464,17 @@ const rssOf = (list0, title, lim = [4, 2, 60]) => { const list = capFeed(list0, 
 await fs.writeFile(path.join(OUT, 'rss.xml'), rssOf(arts, SITE.name));
 await fs.writeFile(path.join(OUT, 'rss-general.xml'), rssOf(arts.filter((a) => !GAL.includes(a.cat)), `${SITE.name}（話題）`, [2, 1, 30]));
 await fs.writeFile(path.join(OUT, 'rss-gallery.xml'), rssOf(arts.filter((a) => GAL.includes(a.cat)), `${SITE.name}（女子アナ・アイドル・スポーツ選手・声優）`, [1, 1, 12]));
-await fs.writeFile(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['/', ...CATS.map((c) => `/c/${c.id}/`), ...TAGS.filter((t) => tagCount(t) >= TAG_MIN).map(tagUrl), ...arts.map((a) => `/a/${a.slug}/`)].map((u) => `<url><loc>${SITE.url}${u}</loc></url>`).join('')}</urlset>`);
+// 画像検索から人が来るように：画像サイトマップ（運営者 2026-12-18 #36）
+{ const xe = (t) => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const rows = arts.filter((a) => a.cat !== 'mahjong').map((a) => { const us = [...new Set([...(a.approvedImages || []).filter((u) => IS_IMG.test(fixUrl(u))).map(fixUrl)])].slice(0, 30); if (!us.length) return ''; const cap = ((a.tags || [])[0] ? a.tags[0] + ' ' : '') + a.title.replace(/【[^】]*】/g, '').slice(0, 60);
+    return `<url><loc>${SITE.url}/a/${a.slug}/</loc>${us.map((u) => `<image:image><image:loc>${xe(imgUrl(u))}</image:loc><image:caption>${xe(cap)}</image:caption></image:image>`).join('')}</url>`; }).join('');
+  await fs.writeFile(path.join(OUT, 'sitemap-images.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">${rows}</urlset>`); }
+// 人物・キャラの一覧ページ（運営者 2026-12-18 #35）
+{ const ppl = TAGS.map((t) => ({ t, list: arts.filter((a) => (a.tags || []).includes(t)) })).filter((x) => x.list.length >= 5 && !CATS.some((c) => c.label === x.t) && !/Mリーグ|ニュース|まとめ/.test(x.t))
+    .map((x) => ({ ...x, img: x.list.map((a) => thumbCands(a)[0]).find((u) => u && !u.startsWith('/tc/')) })).sort((p1, p2) => p2.list.length - p1.list.length);
+  const cards = ppl.map((x) => `<a class="ppl-card" href="${tagUrl(x.t)}">${x.img ? `<img src="${imgUrl(x.img)}" data-o="${esc(x.img)}" alt="${esc(x.t)}の画像" loading="lazy" referrerpolicy="no-referrer" ${GONE_ERR.replace("var a=this.closest('a');if(a)a.remove()", "this.remove()")}>` : ''}<b>${esc(x.t)}</b><span>${x.list.length}本・更新 ${jst(x.list[0].publishedAt).slice(0, 5)}</span></a>`).join('');
+  await write('people', layout({ title: `人物・キャラの画像まとめ一覧｜${SITE.name}`, desc: `グラドル・女子アナ・声優・アニメやゲームのキャラなど、レコ速で5本以上まとめた${ppl.length}人の画像と記事の一覧`, canonical: '/people/', active: '', body: `<h1 class="cat-h" style="--c:#E64980">人物・キャラの画像まとめ<span class="cnt">${ppl.length}</span></h1><p class="lead-s">記事が5本以上ある人物・キャラです。記事の多い順。</p><div class="ppl-grid">${cards}</div>` })); }
+await fs.writeFile(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['/', ...CATS.map((c) => `/c/${c.id}/`), '/people/', ...TAGS.filter((t) => tagCount(t) >= TAG_MIN).map(tagUrl), ...arts.map((a) => `/a/${a.slug}/`)].map((u) => `<url><loc>${SITE.url}${u}</loc></url>`).join('')}</urlset>`);
 await fs.writeFile('config/shop_queries.json', JSON.stringify([...new Set(SHOPQ)])); // 物販カードの検索語（scripts/shop_yahoo.mjs が商品を取りに行く）
 // 広告枠が空のときに出す商品カード（記事以外のページ用）。Yahoo!ショッピングの定番から（2026-12-18 運営者「広告の画像がない」）
 { const mo = (u) => `https://af.moshimo.com/af/c/click?a_id=${AFF.moshimoYahoo}&p_id=1225&pc_id=1925&pl_id=18502&url=${encodeURIComponent(u)}`;
