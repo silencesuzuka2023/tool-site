@@ -25,11 +25,12 @@ jobs:
           CF_ACCOUNT_ID: 9e955459b037aefa1e968881d4fa3f2f
       - run: node scripts/stats.mjs
       - run: node scripts/shop_yahoo.mjs
+        if: matrix.branch == 'main'
         env:
           YAHOO_APPID: ${{ secrets.YAHOO_APPID }}
       - name: 変わっていれば保存
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add config/popular.json ops/STATS.md config/shop_items.json
+          git add config/popular.json ops/STATS.md; [ -f config/shop_items.json ] && git add config/shop_items.json || true
           git diff --cached --quiet || (git commit -m "人気のスレ（閲覧数）を更新" && git pull --rebase -q && git push)

@@ -6,7 +6,7 @@ const APPID = process.env.YAHOO_APPID;
 if (!APPID) { console.log('YAHOO_APPID なし'); process.exit(0); }
 const queries = JSON.parse(await fs.readFile('config/shop_queries.json', 'utf8').catch(() => '[]'));
 const cache = JSON.parse(await fs.readFile('config/shop_items.json', 'utf8').catch(() => '{}'));
-const now = Date.now(), MAX = Number(process.env.SHOP_MAX || 150);
+const now = Date.now(), MAX = Number(process.env.SHOP_MAX || 100);
 let n = 0;
 for (const q of queries) {
   if (n >= MAX) break;
@@ -14,13 +14,14 @@ for (const q of queries) {
   const u = `https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch?appid=${APPID}&query=${encodeURIComponent(q)}&results=6&sort=-score&image_size=300&in_stock=true`;
   try {
     const r = await fetch(u); n++;
-    if (!r.ok) { console.log('NG', r.status, q); await new Promise((z) => setTimeout(z, 1500)); continue; }
+    if (r.status === 429) { console.log('429 待つ', q); await new Promise((z) => setTimeout(z, 15000)); continue; }
+    if (!r.ok) { console.log('NG', r.status, q); await new Promise((z) => setTimeout(z, 2500)); continue; }
     const j = await r.json();
     const items = (j.hits || []).filter((h) => h.url && (h.exImage?.url || h.image?.medium)).slice(0, 6)
       .map((h) => ({ n: h.name, u: h.url, i: h.exImage?.url || h.image.medium, p: h.price, s: h.seller?.name || '' }));
     cache[q] = { at: now, items };
   } catch (e) { console.log('ERR', q, String(e).slice(0, 80)); }
-  await new Promise((z) => setTimeout(z, 1100));
+  await new Promise((z) => setTimeout(z, 2500));
 }
 // 使われなくなった検索語は30日で捨てる
 for (const k of Object.keys(cache)) if (!queries.includes(k) && now - cache[k].at > 30 * 864e5) delete cache[k];
