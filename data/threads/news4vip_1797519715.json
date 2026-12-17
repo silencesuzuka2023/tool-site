@@ -3,23 +3,23 @@
  "key": "1797519715",
  "bbs": "news4vip",
  "title": "VIPで原神 -GENSHIN INPACTO-",
- "res": 46,
- "ageHours": 7.1,
- "ikioi": 155,
+ "res": 50,
+ "ageHours": 8.1,
+ "ikioi": 148,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797519715/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 4,
+ "growth": 8,
  "trend": null,
  "periodic": false,
  "must": null,
  "fanservice": true,
  "score": 3,
- "images": 22,
+ "images": 23,
  "reactions": 1,
  "eroHot": [],
- "fetchedAt": "2026-12-17T22:09:26.719Z",
+ "fetchedAt": "2026-12-17T23:09:32.540Z",
  "posts": [
   {
    "no": 1,
@@ -342,6 +342,34 @@
    "date": "2026/12/18(金) 07:06:41.394",
    "id": "ikBoUwW00",
    "text": "双子絶対に許さないマンのダインスレイヴはこれからどうするんだろ\n結局クライマックスに出てこなかったし"
+  },
+  {
+   "no": 47,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/18(金) 07:42:58.742",
+   "id": "tzBkeQU10",
+   "text": "おらたちはいずれ再会するの時、おにぃちゃんがダインのことを信用するなって言ってたのがずっと気になってる\nまさか裏切り者はダインなのか？！？"
+  },
+  {
+   "no": 48,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/18(金) 07:46:27.594",
+   "id": "ikBoUwW00",
+   "text": "双子はアビス教団を利用してただけでもう無関係なのか、まだアビス教団の王様やってるのかどっちなんだ"
+  },
+  {
+   "no": 49,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/18(金) 07:49:55.446",
+   "id": "2ljyWJPqH",
+   "text": "https://i.imgur.com/VJt2odM.jpeg"
+  },
+  {
+   "no": 50,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/18(金) 07:56:08.218",
+   "id": "7pGMzHNj0",
+   "text": "カチーナちゃんおは"
   }
  ]
 }
