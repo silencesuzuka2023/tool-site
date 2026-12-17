@@ -3,13 +3,13 @@
  "key": "1785922437",
  "bbs": "athletics",
  "title": "日本女子短距離・フィールド総合part65",
- "res": 669,
- "ageHours": 3199,
+ "res": 673,
+ "ageHours": 3223,
  "ikioi": 5,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1785922437/",
  "cat": "athlete",
  "board": "陸上競技",
- "growth": 7,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 7,
  "reactions": 20,
  "eroHot": [],
- "fetchedAt": "2026-12-16T16:36:46.738Z",
+ "fetchedAt": "2026-12-17T16:37:17.324Z",
  "posts": [
   {
    "no": 1,
@@ -4701,6 +4701,34 @@
    "date": "2026/12/17(木) 01:25:22.28",
    "id": "QCIrjyfZ",
    "text": "https://video.twimg.com/amplify_video/2132924402052513792/vid/avc1/1278x648/hDiDRLmHmQcVIdRl.mp4?tag=14"
+  },
+  {
+   "no": 670,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/17(木) 03:20:04.04",
+   "id": "QCIrjyfZ",
+   "text": "https://video.twimg.com/amplify_video/2130842823310405632/vid/avc1/720x1172/ZURK_JWJ5X9q9Hf8.mp4"
+  },
+  {
+   "no": 671,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/17(木) 23:39:23.50",
+   "id": "QCIrjyfZ",
+   "text": "https://video.twimg.com/amplify_video/2132817873420926976/vid/avc1/720x1280/DU9uw_w-qx4NvW55.mp4"
+  },
+  {
+   "no": 672,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/18(金) 01:21:11.75",
+   "id": "nzpa2na8",
+   "text": "https://video.twimg.com/amplify_video/2132094740464320513/vid/avc1/480x854/2xWlNp9n0bYy087Q.mp4"
+  },
+  {
+   "no": 673,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/18(金) 01:22:32.69",
+   "id": "nzpa2na8",
+   "text": "https://video.twimg.com/amplify_video/2129164213696573440/vid/avc1/720x1280/kAr3wG4ZkD2NCnvQ.mp4?tag=29"
   }
  ]
 }
