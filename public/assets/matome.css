@@ -314,3 +314,4 @@ html.sw-lock,html.sw-lock body{overflow:hidden}
 .al-tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}.al-tabs button{border:1px solid #E64980;background:#fff;color:#E64980;border-radius:16px;padding:4px 12px;font-weight:700;cursor:pointer}.al-tabs button.on{background:#E64980;color:#fff}.al-tabs i{font-style:normal;margin-left:4px;font-size:.75rem;opacity:.8}
 .al-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}.al-grid img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px;display:block}
 @media (min-width:700px){.al-grid{grid-template-columns:repeat(5,1fr)}}
+.ad-5ch-required{min-height:0}
