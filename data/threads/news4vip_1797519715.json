@@ -3,23 +3,23 @@
  "key": "1797519715",
  "bbs": "news4vip",
  "title": "VIPで原神 -GENSHIN INPACTO-",
- "res": 33,
- "ageHours": 2.1,
- "ikioi": 376,
+ "res": 36,
+ "ageHours": 3.1,
+ "ikioi": 278,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797519715/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 4,
+ "growth": 6,
  "trend": null,
  "periodic": false,
  "must": null,
  "fanservice": true,
- "score": 6,
- "images": 18,
+ "score": 4,
+ "images": 22,
  "reactions": 1,
  "eroHot": [],
- "fetchedAt": "2026-12-17T17:09:21.012Z",
+ "fetchedAt": "2026-12-17T18:09:29.453Z",
  "posts": [
   {
    "no": 1,
@@ -251,6 +251,27 @@
    "date": "2026/12/18(金) 01:58:53.950",
    "id": "D8RBbmK00",
    "text": ">>28\nどうみても終わってないだろうに\nスネージナヤ編は終わったけど"
+  },
+  {
+   "no": 34,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/18(金) 02:53:43.353",
+   "id": "wZOeZMPTH",
+   "text": "https://i.imgur.com/lFaSGKp.jpeg\nhttps://i.imgur.com/b60wSLJ.jpeg\nhttps://i.imgur.com/Rw0bHQZ.jpeg"
+  },
+  {
+   "no": 35,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/18(金) 02:57:18.683",
+   "id": "YwUktBfmH",
+   "text": "https://i.imgur.com/aVfpkE0.jpeg"
+  },
+  {
+   "no": 36,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/18(金) 03:00:45.570",
+   "id": "sl2DBsVvH",
+   "text": "二個かぶるな"
   }
  ]
 }
