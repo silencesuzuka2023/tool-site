@@ -174,7 +174,9 @@ const shopBox = (a) => {
   const cards = yq.flatMap((q) => (SHOPI[q]?.items || []).slice(0, yq.length > 1 ? 3 : 6)).slice(0, 6);
   if (cards.length) {
     const mo = (u) => `https://af.moshimo.com/af/c/click?a_id=${AFF.moshimoYahoo}&p_id=1225&pc_id=1925&pl_id=18502&url=${encodeURIComponent(u)}`;
-    return `<section class="shop" data-slug="${a.slug}"><p class="shop-pr">${esc(title || '')}<span class="pr">PR</span></p><div class="shop-cards">${cards.map((c) => `<a class="sc" href="${mo(c.u)}" target="_blank" rel="sponsored noopener"><img src="${esc(c.i)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('a').remove()"><b>${esc(c.n)}</b><span>${c.p ? '¥' + Number(c.p).toLocaleString('ja-JP') : ''}</span><small>Yahoo!ショッピング</small></a>`).join('')}</div><img src="https://i.moshimo.com/af/i/impression?a_id=${AFF.moshimoYahoo}&p_id=1225&pc_id=1925&pl_id=18502" width="1" height="1" style="border:none" alt="" loading="lazy"></section>`;
+    const a8c = (AFF.a8 || []).find((x) => x.cats.includes(a.cat));
+    const a8h = a8c ? `<a class="sb sb-a8 shop-a8" href="https://px.a8.net/svt/ejp?a8mat=${a8c.mat}" target="_blank" rel="sponsored noopener">${esc(a8c.text)}<small>PR</small></a><img border="0" width="1" height="1" src="https://${a8c.img}.a8.net/0.gif?a8mat=${a8c.mat}" alt="">` : '';
+    return `<section class="shop" data-slug="${a.slug}"><p class="shop-pr">${esc(title || '')}<span class="pr">PR</span></p>${a8h}<div class="shop-cards">${cards.map((c) => `<a class="sc" href="${mo(c.u)}" target="_blank" rel="sponsored noopener"><img src="${esc(c.i)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('a').remove()"><b>${esc(c.n)}</b><span>${c.p ? '¥' + Number(c.p).toLocaleString('ja-JP') : ''}</span><small>Yahoo!ショッピング</small></a>`).join('')}</div><img src="https://i.moshimo.com/af/i/impression?a_id=${AFF.moshimoYahoo}&p_id=1225&pc_id=1925&pl_id=18502" width="1" height="1" style="border:none" alt="" loading="lazy"></section>`;
   }
   const links = items.slice(0, 3).map((x) => [x.t, rkUrl(x.q), 'rk', '', x.k, x.q]);
   // A8 の提携案件（作品を観る・読むなど）は、枠が空いていれば1件だけ足す
