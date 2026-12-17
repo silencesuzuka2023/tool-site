@@ -17,8 +17,8 @@ for (const q of queries) {
     if (r.status === 429) { console.log('429 待つ', q); await new Promise((z) => setTimeout(z, 15000)); continue; }
     if (!r.ok) { console.log('NG', r.status, q); await new Promise((z) => setTimeout(z, 2500)); continue; }
     const j = await r.json();
-    const items = (j.hits || []).filter((h) => h.url && (h.exImage?.url || h.image?.medium)).slice(0, 6)
-      .map((h) => ({ n: h.name, u: h.url, i: h.exImage?.url || h.image.medium, p: h.price, s: h.seller?.name || '' }));
+    const items = (j.hits || []).filter((h) => h.url && (h.exImage?.url || h.image?.medium)).map((h) => ({ n: h.name, u: h.url, i: h.exImage?.url || h.image.medium, p: h.price, s: h.seller?.name || '' }))
+      .sort((x, y) => ((y.p >= 1000 && y.p <= 10000) - (x.p >= 1000 && x.p <= 10000))).slice(0, 6); // 衝動買いしやすい1,000〜10,000円を先に（Muse）
     let its = items;
     if (!its.length && q.split(/\s+/).length > 1) {
       const q2 = [q.split(/\s+/)[0], q.split(/\s+/).slice(-1)[0]].join(' ');

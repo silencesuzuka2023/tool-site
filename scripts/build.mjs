@@ -163,8 +163,9 @@ const STAPLE = {
 const GAL_WORD = { ana: ['写真集', '写真集'], idol: ['写真集・CD', '写真集'], athlete: ['写真集', '写真集'], seiyu: ['写真集・CD', '写真集'] };
 const hashN = (s) => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
 const rkUrl = (q) => `https://hb.afl.rakuten.co.jp/hgc/${AFF.rakutenId}/?pc=${encodeURIComponent('https://search.rakuten.co.jp/search/mall/' + encodeURIComponent(q) + '/')}`;
-const shopBox = (a) => {
-  if (!AFF.rakutenId || a.shop?.none) return '';
+const SHOP_NG = /死亡|死去|訃報|殺|逮捕|事故|災害|地震|被害|事件|容疑|遺体|自殺/; // 事件・災害・訃報には物販を出さない（2026-12-17 Muse）
+const shopBox = (a, mid = false) => {
+  if (!AFF.rakutenId || a.shop?.none || (!a.shop?.items && SHOP_NG.test(a.title))) return '';
   let title, items;
   if (a.shop?.items?.length) { title = a.shop.title; items = a.shop.items; }
   else if (GAL_WORD[a.cat] && (a.tags || [])[0]) { const n = a.tags[0]; title = `${n}の${GAL_WORD[a.cat][0]}`; items = [{ t: `${n}の${GAL_WORD[a.cat][1]}`, q: `${n} ${GAL_WORD[a.cat][1]}`, k: 'deep' }]; }
@@ -193,8 +194,10 @@ const shopBox = (a) => {
     const mo = (u) => `https://af.moshimo.com/af/c/click?a_id=${AFF.moshimoYahoo}&p_id=1225&pc_id=1925&pl_id=18502&url=${encodeURIComponent(u)}`;
     const a8l = (AFF.a8 || []).filter((x) => x.cats.includes(a.cat)); const a8c = a8l.length ? a8l[hashN(a.slug) % a8l.length] : null;
     const a8h = a8c ? `<a class="sb sb-a8 shop-a8" href="https://px.a8.net/svt/ejp?a8mat=${a8c.mat}" target="_blank" rel="sponsored noopener">${esc(a8c.text)}<small>PR</small></a><img border="0" width="1" height="1" src="https://${a8c.img}.a8.net/0.gif?a8mat=${a8c.mat}" alt="">` : '';
-    return `<section class="shop" data-slug="${a.slug}"><p class="shop-pr">${esc(title || '')}<span class="pr">PR</span></p>${a8h}<div class="shop-cards">${cards.map((c) => `<a class="sc" href="${mo(c.u)}" target="_blank" rel="sponsored noopener"><img src="${esc(c.i)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('a').remove()"><b>${esc(c.n)}</b><span>${c.p ? '¥' + Number(c.p).toLocaleString('ja-JP') : ''}</span><small>Yahoo!ショッピング</small></a>`).join('')}</div><img src="https://i.moshimo.com/af/i/impression?a_id=${AFF.moshimoYahoo}&p_id=1225&pc_id=1925&pl_id=18502" width="1" height="1" style="border:none" alt="" loading="lazy"></section>`;
+    if (mid) return `<section class="shop shop-mid" data-slug="${a.slug}"><p class="shop-pr">${esc(title || '')}<span class="pr">PR</span></p><div class="shop-cards">${cards.slice(0, 4).map((c) => `<a class="sc" href="${mo(c.u)}" target="_blank" rel="sponsored noopener" data-k="mid"><img src="${esc(c.i)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('a').remove()"><b>${esc(c.n)}</b><span>${c.p ? '¥' + Number(c.p).toLocaleString('ja-JP') : ''}</span><small>Yahoo!ショッピング</small></a>`).join('')}</div></section>`;
+    return `<section class="shop" data-slug="${a.slug}"><p class="shop-pr">${esc(title || '')}<span class="pr">PR</span></p>${a8h}<div class="shop-cards">${cards.map((c) => `<a class="sc" href="${mo(c.u)}" target="_blank" rel="sponsored noopener" data-k="card"><img src="${esc(c.i)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('a').remove()"><b>${esc(c.n)}</b><span>${c.p ? '¥' + Number(c.p).toLocaleString('ja-JP') : ''}</span><small>Yahoo!ショッピング</small></a>`).join('')}</div><img src="https://i.moshimo.com/af/i/impression?a_id=${AFF.moshimoYahoo}&p_id=1225&pc_id=1925&pl_id=18502" width="1" height="1" style="border:none" alt="" loading="lazy"></section><script>document.querySelectorAll('.shop[data-slug]').forEach(function(s){s.addEventListener('click',function(e){var b=e.target.closest('a.sc,a.sb');if(!b)return;try{navigator.sendBeacon('/api/shopclick',JSON.stringify({s:s.dataset.slug,k:b.dataset.k||(s.classList.contains('shop-mid')?'mid':'card'),t:(b.querySelector('b')||b).textContent.slice(0,40)}))}catch(_){}})})</script>`;
   }
+  if (mid) return '';
   const links = items.slice(0, 3).map((x) => [x.t, rkUrl(x.q), 'rk', '', x.k, x.q]);
   // A8 の提携案件（作品を観る・読むなど）は、枠が空いていれば1件だけ足す
   const a8L = (AFF.a8 || []).filter((x) => x.cats.includes(a.cat)); const a8 = a8L.length ? a8L[hashN(a.slug) % a8L.length] : null;
@@ -278,7 +281,7 @@ const sceneOf = (no) => {
     const imgNos = new Set(imgPosts(a).map((x) => x.no)); let imgSeen = 0, relK = 0, lastPart = ordered[0]?.part || 0;
     const inlineRel = () => { if (!sameE.length || !isEroArt(a)) return ''; const pick = sameE.slice(relK * 3, relK * 3 + 3); relK++; if (!pick.length) return ''; return `<aside class="inline-rel"><h3>${esc(tag0)}の他の記事</h3><div class="ir">${pick.map((x) => `<a href="/a/${x.slug}/">${thumb(x)}${esc(x.title.replace(/【[^】]*】/g, '').slice(0, 34))}</a>`).join('')}</div></aside>`; };
     const posts = ordered.map((p, i) => {
-      let pre = (i === 3 && !ad('5ch-required') ? ad('article-early') : '') + (cut.has(i) ? ad(i === Math.min(...cut) ? 'article-mid' : 'article-mid2') : '');
+      let pre = (i === 3 && !ad('5ch-required') ? ad('article-early') : '') + (cut.has(i) ? ad(i === Math.min(...cut) ? 'article-mid' : 'article-mid2') + (i === Math.min(...cut) ? shopBox(a, true) : '') : '');
       if ((p.part || 0) !== lastPart && !p.parent) { pre += `<p class="next-part">ここから次のスレ${p.partTitle ? `：${esc(p.partTitle)}` : ''}</p>`; lastPart = p.part || 0; }
       let post = '';
       if (imgNos.has(p.no)) { const k = imgPosts(a).find((x) => x.no === p.no).us.length; const before = Math.floor(imgSeen / 10); imgSeen += k; post += `<div class="rx" data-s="${a.slug}" data-n="${p.no}"><button type="button" data-k="e">エッッ <b></b></button><button type="button" data-k="w">草 <b></b></button></div>`; if (Math.floor(imgSeen / 10) > before) post += inlineRel(); }
