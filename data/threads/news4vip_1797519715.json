@@ -3,14 +3,14 @@
  "key": "1797519715",
  "bbs": "news4vip",
  "title": "VIPで原神 -GENSHIN INPACTO-",
- "res": 44,
- "ageHours": 6.6,
- "ikioi": 160,
+ "res": 46,
+ "ageHours": 7.1,
+ "ikioi": 155,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797519715/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 3,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -19,7 +19,7 @@
  "images": 22,
  "reactions": 1,
  "eroHot": [],
- "fetchedAt": "2026-12-17T21:38:21.512Z",
+ "fetchedAt": "2026-12-17T22:09:26.719Z",
  "posts": [
   {
    "no": 1,
@@ -328,6 +328,20 @@
    "date": "2026/12/18(金) 06:25:52.754",
    "id": "IU2PMXld0",
    "text": "ぼくのおふとんにもぐってるよ"
+  },
+  {
+   "no": 45,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/18(金) 06:49:51.411",
+   "id": "WSFZbryg0",
+   "text": "～現世に無力転生した死神が俺との命を育みまくっている件～"
+  },
+  {
+   "no": 46,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/18(金) 07:06:41.394",
+   "id": "ikBoUwW00",
+   "text": "双子絶対に許さないマンのダインスレイヴはこれからどうするんだろ\n結局クライマックスに出てこなかったし"
   }
  ]
 }
