@@ -357,3 +357,4 @@ body.has-rknav .sticky-sp{bottom:56px}
 .ppl-card img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
 .ppl-card b{display:block;padding:6px 8px 0;font-size:14px}
 .ppl-card span{display:block;padding:0 8px 8px;font-size:11px;color:#777}
+body.has-rknav .nx-img{display:none}
