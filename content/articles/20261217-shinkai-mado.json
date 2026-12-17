@@ -904,7 +904,6 @@
    }
   ]
  },
- "thumb": "https://ogre.natalie.mu/media/news/comic/2026/1217/windowbetweenus.jpg",
  "source": {
   "p1": {
    "name": "muffin ★",
@@ -923,6 +922,9 @@
   "bold": [
    "新海誠監督（53）が17日、都内で会見を開き",
    "少女が世界を変えていく物語"
+  ],
+  "images": [
+   "https://ogre.natalie.mu/media/news/comic/2026/1217/windowbetweenus.jpg"
   ]
  },
  "newsUrl": "https://natalie.mu/comic/news/703300"
