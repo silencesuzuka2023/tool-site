@@ -143,19 +143,6 @@
    }
   },
   {
-   "after": 20243,
-   "url": "https://x.com/SEGASAMMY_PNX/status/2133532825941053589",
-   "by": "SEGASAMMY_PNX",
-   "img": [
-    "https://pbs.twimg.com/amplify_video_thumb/2133532777136193537/img/Kmttv1ndgKyA_eki.jpg"
-   ],
-   "video": true,
-   "note": "21:00｜セガサミーフェニックス：【12月17日(木) 第2試合 東2局】 #佐野ひなこ 選手が鳴いて見事なアガり #セガサミーフェニックス #wingth #麻雀小悪魔 #",
-   "scene": {
-    "g": 2
-   }
-  },
-  {
    "after": 20244,
    "url": "https://x.com/SanjouTohru/status/2133532886020309067",
    "by": "SanjouTohru",
@@ -221,19 +208,6 @@
    "cap": "BEASTチャンスあるよ、頑張れ！",
    "scene": {
     "at": "21:01:58",
-    "g": 2
-   }
-  },
-  {
-   "after": 20286,
-   "url": "https://x.com/BEAST_X_TEN/status/2133533560942547385",
-   "by": "BEAST_X_TEN",
-   "img": [
-    "https://pbs.twimg.com/amplify_video_thumb/2133533519926448128/img/dR9Z1iTPexES0XFm.jpg"
-   ],
-   "video": true,
-   "note": "21:03｜BEAST X：BEAST X 出場選手発表 大和証券 Mリーグ 2026-27 レギュラーシーズン 12/17(木) 第2試合 #中田花奈 選手 キャプテ",
-   "scene": {
     "g": 2
    }
   },
@@ -314,18 +288,6 @@
     "tb": "黒卓",
     "h": "東3局",
     "kind": "result",
-    "g": 2
-   }
-  },
-  {
-   "after": 20360,
-   "url": "https://x.com/nakada_official/status/2133534369679827058",
-   "by": "nakada_official",
-   "img": [
-    "https://pbs.twimg.com/media/HZvWCwpb0AAPUkN.jpg"
-   ],
-   "note": "21:06｜中田花奈：このあと #Mリーグ 第二試合 #BEASTX #中田花奈 が登板いたします 本日も応援よろしくお願いいたします！ #Mリーグプレミアムナイ",
-   "scene": {
     "g": 2
    }
   },
@@ -428,19 +390,6 @@
    "cap": "進んでいる",
    "scene": {
     "at": "21:07:36",
-    "g": 2
-   }
-  },
-  {
-   "after": 20389,
-   "url": "https://x.com/BEAST_X_TEN/status/2133534719015096746",
-   "by": "BEAST_X_TEN",
-   "img": [
-    "https://pbs.twimg.com/amplify_video_thumb/2133534658151477248/img/wnWBBGjAPSHYWBSi.jpg"
-   ],
-   "video": true,
-   "note": "21:08｜BEAST X：第2試合は #中田花奈 選手が出陣 #インフィニティモード で中田選手も大連荘 同日連勝で最高の1日にしよう 引き続き狼援よろしくお願いいた",
-   "scene": {
     "g": 2
    }
   },
@@ -3174,9 +3123,9 @@
    "note": "22:12｜対局中",
    "cap": "トルネード！！！",
    "scene": {
-    "at": "22:12:19",
     "tb": "黒卓",
     "h": "南3局2本場",
+    "kind": "result",
     "g": 2
    }
   },
@@ -3208,9 +3157,9 @@
    "note": "22:12｜対局中",
    "cap": "トルネード",
    "scene": {
-    "at": "22:12:22",
     "tb": "黒卓",
     "h": "南3局2本場",
+    "kind": "result",
     "g": 2
    }
   },
@@ -3259,9 +3208,9 @@
    "note": "22:12｜対局中",
    "cap": "くまーーー！！！",
    "scene": {
-    "at": "22:12:23",
     "tb": "黒卓",
     "h": "南3局2本場",
+    "kind": "result",
     "g": 2
    }
   },
@@ -3293,9 +3242,9 @@
    "note": "22:12｜対局中",
    "cap": "トルネード！！！",
    "scene": {
-    "at": "22:12:26",
     "tb": "黒卓",
     "h": "南3局2本場",
+    "kind": "result",
     "g": 2
    }
   },
@@ -3344,9 +3293,9 @@
    "note": "22:12｜対局中",
    "cap": "トルネード出たァ！",
    "scene": {
-    "at": "22:12:29",
     "tb": "黒卓",
     "h": "南3局2本場",
+    "kind": "result",
     "g": 2
    }
   },
@@ -3361,9 +3310,9 @@
    "note": "22:12｜対局中",
    "cap": "トルネードｗ",
    "scene": {
-    "at": "22:12:31",
     "tb": "黒卓",
     "h": "南3局2本場",
+    "kind": "result",
     "g": 2
    }
   },
@@ -3565,9 +3514,9 @@
    "note": "22:13｜対局中",
    "cap": "トルネード",
    "scene": {
-    "at": "22:13:08",
     "tb": "黒卓",
     "h": "南3局2本場",
+    "kind": "result",
     "g": 2
    }
   },
@@ -4752,7 +4701,8 @@
    "cap": "ABEMASダブラス……",
    "scene": {
     "at": "22:33:15",
-    "g": 2
+    "g": 2,
+    "tb": "白卓"
    }
   },
   {
@@ -4764,7 +4714,8 @@
    ],
    "note": "22:33｜弱卓で順調にトップの仲林さんさすがすね #Mリーグ",
    "scene": {
-    "g": 2
+    "g": 2,
+    "tb": "白卓"
    }
   },
   {
@@ -4776,31 +4727,8 @@
    ],
    "note": "22:33｜うおおおお兄貴のRMOが決まったああ あのラス牌トルネードドラツモは魅せたわ これで個人スコアやんちゃプリンス＆兄貴のワンツー並んだぞ 本日",
    "scene": {
-    "g": 2
-   }
-  },
-  {
-   "after": 30344,
-   "url": "https://x.com/3900_all/status/2133556304023286063",
-   "by": "3900_all",
-   "img": [
-    "https://pbs.twimg.com/media/HZvqJfMaUAAPxDN.jpg"
-   ],
-   "note": "22:33｜このショットで＋16000点つきました。 優勝です #Mリーグ #佐野ひなこ",
-   "scene": {
-    "g": 2
-   }
-  },
-  {
-   "after": 30350,
-   "url": "https://x.com/shiru_rmo/status/2133556351322517619",
-   "by": "shiru_rmo",
-   "img": [
-    "https://pbs.twimg.com/media/HZvqMZ4agAA-gQM.jpg"
-   ],
-   "note": "22:34｜瀬戸熊さん10勝目ｷﾀ━(ﾟ∀ﾟ)━! MVP行くぞー！ #Mリーグ",
-   "scene": {
-    "g": 2
+    "g": 2,
+    "tb": "白卓"
    }
   },
   {
@@ -4812,7 +4740,8 @@
    ],
    "note": "22:34｜プレミアムナイトの日に超ナイスなトップやりきったーって顔ですね、おめでとうございます。 #Mリーグ #UNEXTパイレーツ #仲林圭",
    "scene": {
-    "g": 2
+    "g": 2,
+    "tb": "白卓"
    }
   },
   {
@@ -4876,48 +4805,6 @@
    }
   },
   {
-   "after": 30434,
-   "url": "https://x.com/yujiito4649/status/2133556833533276338",
-   "by": "yujiito4649",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133556824192487424/pu/img/UtF_ocbiioujrtx_.jpg"
-   ],
-   "video": true,
-   "note": "22:36｜対局中",
-   "cap": "レイチェル可愛いよ",
-   "scene": {
-    "at": "22:35:48",
-    "g": 2
-   }
-  },
-  {
-   "after": 30440,
-   "url": "https://x.com/himu_jirou/status/2133556860833939484",
-   "by": "himu_jirou",
-   "img": [
-    "https://pbs.twimg.com/media/HZvqbVvaQAAp1FY.jpg",
-    "https://pbs.twimg.com/media/HZvqnlDbIAA5wAQ.jpg"
-   ],
-   "note": "22:36｜くそ…阿久津め… #中田花奈 #BEASTX #Mリーグプレミアムナイト",
-   "scene": {
-    "g": 2
-   }
-  },
-  {
-   "after": 30465,
-   "url": "https://x.com/mmm_League/status/2133557143035093038",
-   "by": "mmm_League",
-   "img": [
-    "https://pbs.twimg.com/media/HZvqs8abgAAveGM.png"
-   ],
-   "note": "22:37｜Mリーグ2026-27 レギュラーシーズ｜12月17日（木） 第2試合 TEAM RAIDEN／雷電 瀬戸熊直樹 +63.4 セガサミーフェ",
-   "scene": {
-    "kind": "post",
-    "g": 2,
-    "tb": "黒卓"
-   }
-  },
-  {
    "after": 30470,
    "url": "https://x.com/yaginumatakao/status/2133557190384603484",
    "by": "yaginumatakao",
@@ -4974,49 +4861,6 @@
    }
   },
   {
-   "after": 30560,
-   "url": "https://x.com/mfcmleague1/status/2133557840514294094",
-   "by": "mfcmleague1",
-   "img": [
-    "https://pbs.twimg.com/amplify_video_thumb/2133557796574801920/img/FDzGTa6Pj9rr6Y8h.jpg"
-   ],
-   "video": true,
-   "note": "22:40｜KONAMI麻雀格闘倶楽部：#滝沢和典 選手 兼 監督 おかえりなさい！！ #KONAMI麻雀格闘倶楽部 #Mリーグ",
-   "scene": {
-    "kind": "post",
-    "g": 2,
-    "tb": "黒卓"
-   }
-  },
-  {
-   "after": 30572,
-   "url": "https://x.com/Erin_yuuu/status/2133557937281130773",
-   "by": "Erin_yuuu",
-   "img": [
-    "https://pbs.twimg.com/media/HZvronCbwAAc_Gn.jpg"
-   ],
-   "note": "22:40｜前髪切ったのみんな気付きますってアニキ！ｗｗ #Mリーグ #TEAM雷電 #瀬戸熊直樹",
-   "scene": {
-    "kind": "post",
-    "g": 2,
-    "tb": "黒卓"
-   }
-  },
-  {
-   "after": 30600,
-   "url": "https://x.com/m_league_jikkyo/status/2133558208413511966",
-   "by": "m_league_jikkyo",
-   "img": [
-    "https://pbs.twimg.com/media/HZvrzQBakAAbiQr.jpg"
-   ],
-   "note": "22:41｜Mリーグ実況：【#Mリーグ 麻雀2ch実況】 第2試合が終了しました、要所の高打点を決めた #瀬戸熊直樹 がトップ獲得！ 1位 瀬戸熊(雷電)+63.4 ",
-   "scene": {
-    "kind": "post",
-    "g": 2,
-    "tb": "黒卓"
-   }
-  },
-  {
    "after": 30602,
    "url": "https://x.com/MLEAGUE_GAHO/status/2133558225366913502",
    "by": "MLEAGUE_GAHO",
@@ -5028,21 +4872,6 @@
     "kind": "post",
     "g": 2,
     "tb": "白卓"
-   }
-  },
-  {
-   "after": 30614,
-   "url": "https://x.com/MLEAGUE_GAHO/status/2133558294388285531",
-   "by": "MLEAGUE_GAHO",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133558251937820672/pu/img/OIVATYe9Vwqa3iQD.jpg"
-   ],
-   "video": true,
-   "note": "22:41｜Mリーグ画報：【12/17 Mリーグ B卓 第2試合】 1着 瀬戸熊直樹（雷電）+63.4 2着 佐野ひなこ（フェニックス）+8.4 3着 滝沢和典（麻雀",
-   "scene": {
-    "kind": "post",
-    "g": 2,
-    "tb": "黒卓"
    }
   },
   {
@@ -5058,20 +4887,6 @@
     "kind": "post",
     "g": 2,
     "tb": "白卓"
-   }
-  },
-  {
-   "after": 30707,
-   "url": "https://x.com/m_league_jikkyo/status/2133559569830027366",
-   "by": "m_league_jikkyo",
-   "img": [
-    "https://pbs.twimg.com/media/HZvtFFAaEAAXqah.jpg"
-   ],
-   "note": "22:46｜Mリーグ実況：【#Mリーグ 麻雀2ch 実況】 第2試合詳細結果です。 雷電・瀬戸熊が鋭く高打点を捉えてトップ獲得！ フェニックス・佐野は要所のアガリを決",
-   "scene": {
-    "kind": "post",
-    "g": 2,
-    "tb": "黒卓"
    }
   },
   {
@@ -5100,35 +4915,6 @@
     "kind": "post",
     "g": 2,
     "tb": "白卓"
-   }
-  },
-  {
-   "after": 30707,
-   "url": "https://x.com/shibuya_Abemas/status/2133561117012271412",
-   "by": "shibuya_Abemas",
-   "img": [
-    "https://pbs.twimg.com/amplify_video_thumb/2133561073609625601/img/bU7lOMOuz04L_Qv7.jpg"
-   ],
-   "video": true,
-   "note": "22:53｜渋谷ABEMAS：12/17(木) #Mリーグ 2026-27 渋谷ABEMAS 【本日の試合結果】 1試合目 #松本吉弘 選手 4位 -56.9pt 2試合",
-   "scene": {
-    "kind": "post",
-    "g": 2,
-    "tb": "黒卓"
-   }
-  },
-  {
-   "after": 30707,
-   "url": "https://x.com/mjnewsnet/status/2133561136876511270",
-   "by": "mjnewsnet",
-   "img": [
-    "https://pbs.twimg.com/media/HZvuixvbwAA7pKG.jpg"
-   ],
-   "note": "22:53｜麻雀ウォッチ：大和証券 #Mリーグ 26-27 #212 12/17 麻雀2ch 第2試合 結果 1位 瀬戸熊(雷電)+63.4 2位 佐野(フェニックス",
-   "scene": {
-    "kind": "post",
-    "g": 2,
-    "tb": "黒卓"
    }
   }
  ],
@@ -29681,5 +29467,5 @@
  "rejectedImages": [
   "https://pbs.twimg.com/media/HZvRzlNa0AA9l8n.jpg"
  ],
- "updatedAt": "2026-12-17T14:59:31.925880+00:00"
+ "updatedAt": "2026-12-17T15:12:21.421762+00:00"
 }

@@ -3174,9 +3174,9 @@
    "note": "22:12｜対局中",
    "cap": "トルネード！！！",
    "scene": {
-    "at": "22:12:19",
     "tb": "黒卓",
     "h": "南3局2本場",
+    "kind": "result",
     "g": 2
    }
   },
@@ -3208,9 +3208,9 @@
    "note": "22:12｜対局中",
    "cap": "トルネード",
    "scene": {
-    "at": "22:12:22",
     "tb": "黒卓",
     "h": "南3局2本場",
+    "kind": "result",
     "g": 2
    }
   },
@@ -3259,9 +3259,9 @@
    "note": "22:12｜対局中",
    "cap": "くまーーー！！！",
    "scene": {
-    "at": "22:12:23",
     "tb": "黒卓",
     "h": "南3局2本場",
+    "kind": "result",
     "g": 2
    }
   },
@@ -3293,9 +3293,9 @@
    "note": "22:12｜対局中",
    "cap": "トルネード！！！",
    "scene": {
-    "at": "22:12:26",
     "tb": "黒卓",
     "h": "南3局2本場",
+    "kind": "result",
     "g": 2
    }
   },
@@ -3344,9 +3344,9 @@
    "note": "22:12｜対局中",
    "cap": "トルネード出たァ！",
    "scene": {
-    "at": "22:12:29",
     "tb": "黒卓",
     "h": "南3局2本場",
+    "kind": "result",
     "g": 2
    }
   },
@@ -3361,9 +3361,9 @@
    "note": "22:12｜対局中",
    "cap": "トルネードｗ",
    "scene": {
-    "at": "22:12:31",
     "tb": "黒卓",
     "h": "南3局2本場",
+    "kind": "result",
     "g": 2
    }
   },
@@ -3565,9 +3565,9 @@
    "note": "22:13｜対局中",
    "cap": "トルネード",
    "scene": {
-    "at": "22:13:08",
     "tb": "黒卓",
     "h": "南3局2本場",
+    "kind": "result",
     "g": 2
    }
   },
@@ -4496,166 +4496,6 @@
    }
   },
   {
-   "after": 30216,
-   "url": "https://x.com/C5Qkcs9Z/status/2133555767685058941",
-   "by": "C5Qkcs9Z",
-   "img": [
-    "https://pbs.twimg.com/media/HZvpqP0aYAArx3A.jpg"
-   ],
-   "note": "22:31｜佐野さんナイスファイト #Mリーグ #セガサミーフェニックス #wingth",
-   "scene": {
-    "g": 2
-   }
-  },
-  {
-   "after": 30230,
-   "url": "https://x.com/ookami___/status/2133555817807020334",
-   "by": "ookami___",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133555803567304704/pu/img/hVXlDdM13AfOv9dt.jpg"
-   ],
-   "video": true,
-   "note": "22:32｜対局中",
-   "cap": "佐野ひなナイス2着！",
-   "scene": {
-    "at": "22:31:46",
-    "g": 2
-   }
-  },
-  {
-   "after": 30241,
-   "url": "https://x.com/QtW3QwhRUb6XCIC/status/2133555879165469154",
-   "by": "QtW3QwhRUb6XCIC",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133555865127194624/pu/img/lB_HtlZyZodyTVA_.jpg"
-   ],
-   "video": true,
-   "note": "22:32｜対局中",
-   "cap": "おーつよ",
-   "scene": {
-    "at": "22:32:00",
-    "g": 2
-   }
-  },
-  {
-   "after": 30247,
-   "url": "https://x.com/wa3/status/2133555898861887852",
-   "by": "wa3",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133555890662031360/pu/img/LbuBDsoSBBn_u2OO.jpg"
-   ],
-   "video": true,
-   "note": "22:32｜対局中",
-   "cap": "ナイスファイト！ナイス2着！！",
-   "scene": {
-    "at": "22:32:05",
-    "g": 2
-   }
-  },
-  {
-   "after": 30249,
-   "url": "https://x.com/met12snc45/status/2133555921859264713",
-   "by": "met12snc45",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133555908982808576/pu/img/fvQaHg0LoVr6GfEk.jpg"
-   ],
-   "video": true,
-   "note": "22:32｜対局中",
-   "cap": "今のはしゃーない！まぁチームはプラスだからOK！",
-   "scene": {
-    "at": "22:32:10",
-    "g": 2
-   }
-  },
-  {
-   "after": 30256,
-   "url": "https://x.com/m_league_jikkyo/status/2133555934375063576",
-   "by": "m_league_jikkyo",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133555919720194048/pu/img/vtcXrVZ_Jpsss1fy.jpg"
-   ],
-   "video": true,
-   "note": "22:32｜Mリーグ実況：2G 南4 #阿久津翔太 が2着浮上 #仲林圭 がトップ獲得",
-   "scene": {
-    "kind": "post",
-    "g": 2,
-    "tb": "白卓"
-   }
-  },
-  {
-   "after": 30260,
-   "url": "https://x.com/Genjack1Hi/status/2133555946953793577",
-   "by": "Genjack1Hi",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133555936983973889/pu/img/GE7yRWKrX_iE1tCK.jpg"
-   ],
-   "video": true,
-   "note": "22:32｜対局中",
-   "cap": "ナイス",
-   "scene": {
-    "at": "22:32:16",
-    "g": 2
-   }
-  },
-  {
-   "after": 30260,
-   "url": "https://x.com/klF92fsLLtuiw2C/status/2133555951244624016",
-   "by": "klF92fsLLtuiw2C",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133555937554415616/pu/img/xmXb7hsEgqr4JCIN.jpg"
-   ],
-   "video": true,
-   "note": "22:32｜対局中",
-   "cap": "中田さん、残念です。でも、よく押さえました。",
-   "scene": {
-    "at": "22:32:17",
-    "g": 2
-   }
-  },
-  {
-   "after": 30266,
-   "url": "https://x.com/KarkunRR/status/2133555961201819712",
-   "by": "KarkunRR",
-   "img": [
-    "https://pbs.twimg.com/media/HZvpxGGaMAADTCH.jpg",
-    "https://pbs.twimg.com/media/HZvpxGKbsAAGoEr.jpg"
-   ],
-   "note": "22:32｜瀬戸熊さん、個人10勝目のナイストップ #TEAM雷電 #瀬戸熊直樹 #Mリーグ",
-   "scene": {
-    "g": 2
-   }
-  },
-  {
-   "after": 30271,
-   "url": "https://x.com/QtW3QwhRUb6XCIC/status/2133555974623662586",
-   "by": "QtW3QwhRUb6XCIC",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133555961571004416/pu/img/EjwfWrTjz5WP0J1h.jpg"
-   ],
-   "video": true,
-   "note": "22:32｜対局中",
-   "cap": "まぁ中田しょうがない",
-   "scene": {
-    "at": "22:32:23",
-    "g": 2
-   }
-  },
-  {
-   "after": 30273,
-   "url": "https://x.com/oMc3NOoSrI73964/status/2133555977148612722",
-   "by": "oMc3NOoSrI73964",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133555962934149120/pu/img/pB_srHZRf3z14TGu.jpg"
-   ],
-   "video": true,
-   "note": "22:32｜対局中",
-   "cap": "800",
-   "scene": {
-    "at": "22:32:24",
-    "g": 2
-   }
-  },
-  {
    "after": 30282,
    "url": "https://x.com/yaginumatakao/status/2133556012519166391",
    "by": "yaginumatakao",
@@ -4665,78 +4505,6 @@
    "note": "22:32｜黒卓 第2戦 最終結果",
    "scene": {
     "tb": "黒卓",
-    "g": 2
-   }
-  },
-  {
-   "after": 30286,
-   "url": "https://x.com/Pe_tan_com/status/2133556024741392656",
-   "by": "Pe_tan_com",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133556010602442752/pu/img/gAmjMMKtu-8WnIHK.jpg"
-   ],
-   "video": true,
-   "note": "22:32｜対局中",
-   "cap": "ナイストップー！！！",
-   "scene": {
-    "at": "22:32:35",
-    "g": 2
-   }
-  },
-  {
-   "after": 30287,
-   "url": "https://x.com/satori_ss48/status/2133556029267071407",
-   "by": "satori_ss48",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133556015149051905/pu/img/bWHRnJyv_wBCjUfx.jpg"
-   ],
-   "video": true,
-   "note": "22:32｜対局中",
-   "cap": "じゃがさんナイストップ！",
-   "scene": {
-    "at": "22:32:36",
-    "g": 2
-   }
-  },
-  {
-   "after": 30287,
-   "url": "https://x.com/Lina_LittleSnow/status/2133556030466650308",
-   "by": "Lina_LittleSnow",
-   "img": [
-    "https://pbs.twimg.com/media/HZvp5doa8AAo9Ax.jpg"
-   ],
-   "note": "22:32｜瀬戸熊～ #Mリーグプレミアムナイト",
-   "scene": {
-    "g": 2
-   }
-  },
-  {
-   "after": 30292,
-   "url": "https://x.com/oMc3NOoSrI73964/status/2133556050943185049",
-   "by": "oMc3NOoSrI73964",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133556037429182464/pu/img/lbVQiqsiJ2fP05h8.jpg"
-   ],
-   "video": true,
-   "note": "22:32｜対局中",
-   "cap": "800",
-   "scene": {
-    "at": "22:32:41",
-    "g": 2
-   }
-  },
-  {
-   "after": 30299,
-   "url": "https://x.com/kuranchi_kuon/status/2133556093666381936",
-   "by": "kuranchi_kuon",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133556078986317824/pu/img/0LE73jc3WGFW1W5e.jpg"
-   ],
-   "video": true,
-   "note": "22:33｜対局中",
-   "cap": "枚数差勝てない 相手の牌つかむ あがり牌つもれない やってられん",
-   "scene": {
-    "at": "22:32:51",
     "g": 2
    }
   },
@@ -4752,7 +4520,8 @@
    "cap": "ABEMASダブラス……",
    "scene": {
     "at": "22:33:15",
-    "g": 2
+    "g": 2,
+    "tb": "白卓"
    }
   },
   {
@@ -4764,7 +4533,8 @@
    ],
    "note": "22:33｜うおおおお兄貴のRMOが決まったああ あのラス牌トルネードドラツモは魅せたわ これで個人スコアやんちゃプリンス＆兄貴のワンツー並んだぞ 本日",
    "scene": {
-    "g": 2
+    "g": 2,
+    "tb": "白卓"
    }
   },
   {
@@ -4776,7 +4546,8 @@
    ],
    "note": "22:33｜このショットで＋16000点つきました。 優勝です #Mリーグ #佐野ひなこ",
    "scene": {
-    "g": 2
+    "g": 2,
+    "tb": "白卓"
    }
   },
   {
@@ -4788,41 +4559,8 @@
    ],
    "note": "22:34｜瀬戸熊さん10勝目ｷﾀ━(ﾟ∀ﾟ)━! MVP行くぞー！ #Mリーグ",
    "scene": {
-    "g": 2
-   }
-  },
-  {
-   "after": 30379,
-   "url": "https://x.com/th9eww53fm/status/2133556468830048471",
-   "by": "th9eww53fm",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133556455035084800/pu/img/CQk-5woZl39C8xAN.jpg"
-   ],
-   "video": true,
-   "note": "22:34｜対局中",
-   "cap": "17回トップ",
-   "scene": {
-    "tb": "黒卓",
-    "h": "南4局1本場",
-    "kind": "result",
-    "g": 2
-   }
-  },
-  {
-   "after": 30393,
-   "url": "https://x.com/tago1926/status/2133556570172932135",
-   "by": "tago1926",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133556556059099137/pu/img/CdsKOXxHcQ0gNZ0n.jpg"
-   ],
-   "video": true,
-   "note": "22:35｜対局中",
-   "cap": "アベマズ底なし沼。チーム解散不可避",
-   "scene": {
-    "at": "22:34:45",
-    "tb": "黒卓",
-    "h": "南4局1本場",
-    "g": 2
+    "g": 2,
+    "tb": "白卓"
    }
   },
   {
@@ -4863,7 +4601,8 @@
    "cap": "レイチェル可愛いよ",
    "scene": {
     "at": "22:35:48",
-    "g": 2
+    "g": 2,
+    "tb": "白卓"
    }
   },
   {
@@ -4876,7 +4615,8 @@
    ],
    "note": "22:36｜くそ…阿久津め… #中田花奈 #BEASTX #Mリーグプレミアムナイト",
    "scene": {
-    "g": 2
+    "g": 2,
+    "tb": "白卓"
    }
   },
   {
@@ -4965,20 +4705,6 @@
    }
   },
   {
-   "after": 30602,
-   "url": "https://x.com/MLEAGUE_GAHO/status/2133558225366913502",
-   "by": "MLEAGUE_GAHO",
-   "img": [
-    "https://pbs.twimg.com/media/HZvr5ZZaQAEgLm5.jpg"
-   ],
-   "note": "22:41｜Mリーグ画報：【12/17 Mリーグ 結果】 A卓 第1試合 東城りお（BEAST）+71.7 A卓 第2試合 仲林圭（Pirates）+62.3 B卓 ",
-   "scene": {
-    "kind": "post",
-    "g": 2,
-    "tb": "白卓"
-   }
-  },
-  {
    "after": 30614,
    "url": "https://x.com/MLEAGUE_GAHO/status/2133558294388285531",
    "by": "MLEAGUE_GAHO",
@@ -5010,35 +4736,6 @@
   },
   {
    "after": 30640,
-   "url": "https://x.com/MLEAGUE_GAHO/status/2133559097912070531",
-   "by": "MLEAGUE_GAHO",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133559066740076545/pu/img/ygCZp1hrlRKU7fPU.jpg"
-   ],
-   "video": true,
-   "note": "22:45｜Mリーグ画報：【12/17 Mリーグ A卓 第2試合】 1着 仲林圭（Pirates）+62.3 2着 阿久津翔太（サクラナイツ）+10.4 3着 中田花",
-   "scene": {
-    "kind": "post",
-    "g": 2,
-    "tb": "白卓"
-   }
-  },
-  {
-   "after": 30640,
-   "url": "https://x.com/mleague_results/status/2133559484840886277",
-   "by": "mleague_results",
-   "img": [
-    "https://pbs.twimg.com/media/HZvssaYakAAQvwy.jpg"
-   ],
-   "note": "22:46｜Mリーグ成績：大和証券 #Mリーグ 2026-27【個人成績順位表】 第55節終了時点 白卓勝者、#仲林圭 選手はラス親は跳満ツモられも余裕の貯金！8勝目",
-   "scene": {
-    "kind": "post",
-    "g": 2,
-    "tb": "白卓"
-   }
-  },
-  {
-   "after": 30640,
    "url": "https://x.com/m_league_jikkyo/status/2133559569830027366",
    "by": "m_league_jikkyo",
    "img": [
@@ -5049,64 +4746,6 @@
     "kind": "post",
     "g": 2,
     "tb": "黒卓"
-   }
-  },
-  {
-   "after": 30640,
-   "url": "https://x.com/m_league_jikkyo/status/2133560037050286239",
-   "by": "m_league_jikkyo",
-   "img": [
-    "https://pbs.twimg.com/media/HZvtf7kbsAEvkhH.jpg"
-   ],
-   "note": "22:48｜Mリーグ実況：【#Mリーグ 麻雀ch 実況】 第2試合が終了しました、着実に高打点を決めた #仲林圭 がトップ獲得！ 1位 仲林(Pirates)+62.",
-   "scene": {
-    "kind": "post",
-    "g": 2,
-    "tb": "白卓"
-   }
-  },
-  {
-   "after": 30640,
-   "url": "https://x.com/BEAST_X_TEN/status/2133560668754456617",
-   "by": "BEAST_X_TEN",
-   "img": [
-    "https://pbs.twimg.com/amplify_video_thumb/2133560105681772544/img/DgtHk8Q78AZdTfpy.jpg"
-   ],
-   "video": true,
-   "note": "22:51｜BEAST X：#中田花奈 選手おかえりなさい 結果は3着 控室に戻ってきたらすぐに反省会 今週はトータルプラス 着実にポイントを取り返していきます 次戦は",
-   "scene": {
-    "kind": "post",
-    "g": 2,
-    "tb": "白卓"
-   }
-  },
-  {
-   "after": 30640,
-   "url": "https://x.com/shibuya_Abemas/status/2133560943049367666",
-   "by": "shibuya_Abemas",
-   "img": [
-    "https://pbs.twimg.com/amplify_video_thumb/2133560898740703232/img/BwHPHcXEJxfO6JwI.jpg"
-   ],
-   "video": true,
-   "note": "22:52｜渋谷ABEMAS：【2戦目後の控室】 ひなたんお疲れ様でした！ リーチの空振りが痛かった、、、！ 最後までナイスファイト！！ #松本吉弘→#日向藍子 #Mリー",
-   "scene": {
-    "kind": "post",
-    "g": 2,
-    "tb": "白卓"
-   }
-  },
-  {
-   "after": 30640,
-   "url": "https://x.com/m_league_jikkyo/status/2133561078575681648",
-   "by": "m_league_jikkyo",
-   "img": [
-    "https://pbs.twimg.com/media/HZvueADa8AAvIzP.jpg"
-   ],
-   "note": "22:52｜Mリーグ実況：【#Mリーグ 麻雀ch 実況】 第2試合詳細結果です。 Pirates・仲林が的確なアガリを捉えてトップ獲得！ サクラナイツ・阿久津はオーラ",
-   "scene": {
-    "kind": "post",
-    "g": 2,
-    "tb": "白卓"
    }
   }
  ],
@@ -28970,5 +28609,5 @@
  "rejectedImages": [
   "https://pbs.twimg.com/media/HZvRzlNa0AA9l8n.jpg"
  ],
- "updatedAt": "2026-12-17T14:59:30.730199+00:00"
+ "updatedAt": "2026-12-17T15:12:20.315242+00:00"
 }
