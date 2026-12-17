@@ -17,6 +17,7 @@ const FAN_ONLY = FAN.boards.map((b) => b.url.split('/').slice(-2)[0]);
 const BOARDS = [...BOARDS0, ...[...MUST.boards, ...FAN.boards].filter((b, i, a) => !BOARDS0.some((x) => x.url === b.url) && a.findIndex((y) => y.url === b.url) === i)];
 const FETCH_TOP = Number(process.env.FETCH_TOP || 30);
 const MIN_RES = 80;
+const QUICK_B = ['livejupiter', 'livegalileo', 'news4vip', 'news'];
 const INVEST_B = ['market', 'stock', 'stockb', 'money', 'livemarket2', 'cryptocoin', 'livecoin']; // 投資・マネーの板
 const MIN_IKIOI = 20;
 // 転載禁止・実況・性的な話題・嫌儲・晒しは取得しない
@@ -225,7 +226,8 @@ const candidates0 = all
   .filter((t) => (FAN_RX.test(t.title) && !BODY_NG_2D.test(t.title) && t.res >= 30 && (t.growth ?? 0) >= 1) || (t.bbs === 'mj' ? (MLEAGUER.test(t.title) ? (t.res >= 30 && (t.growth ?? 0) >= 1) : (t.res >= 80 && (t.growth ?? 0) >= 10)) : true))
   // 投資・マネー（2026-12-14 運営者の指示）：投資系の板は200レス以上を目安に、短くない限りまとめる
   .filter((t) => !INVEST_B.includes(t.bbs) || t.res >= 200)
-  .filter((t) => (t.src === 'open2ch' && t.res >= 10) || (FAN_RX.test(t.title) && t.res >= 30 && (t.growth ?? 0) >= 1) || FAN_ONLY.includes(t.bbs) || INVEST_B.includes(t.bbs) || (t.bbs === 'mj' || ['ana', 'idol', 'nogizaka', 'keyakizaka46', 'morningcoffee', 'idolplus', 'volley', 'skate', 'athletics', 'gymnastics', 'pingpong', 'voiceactor', 'voice'].includes(t.bbs) ? (t.res >= 50 && (t.growth ?? 0) >= 3) : (t.res >= MIN_RES && t.ikioi >= MIN_IKIOI && (!t.periodic || (t.growth ?? 0) >= 150))))
+  // なんJ・なんG・VIP・ニュー速の【画像】エロスレは1時間ほどで落ちて80レスに届かないことが多い（キニ速の元スレの大半）。10レス以上あれば候補にして、落ちる前に本文を取る（2026-12-17 運営者「このへんのエロ取ってこれてる？」）
+  .filter((t) => (QUICK_B.includes(t.bbs) && PICWORD.test(t.title) && t.res >= 10 && isEro(t)) || (t.src === 'open2ch' && t.res >= 10) || (FAN_RX.test(t.title) && t.res >= 30 && (t.growth ?? 0) >= 1) || FAN_ONLY.includes(t.bbs) || INVEST_B.includes(t.bbs) || (t.bbs === 'mj' || ['ana', 'idol', 'nogizaka', 'keyakizaka46', 'morningcoffee', 'idolplus', 'volley', 'skate', 'athletics', 'gymnastics', 'pingpong', 'voiceactor', 'voice'].includes(t.bbs) ? (t.res >= 50 && (t.growth ?? 0) >= 3) : (t.res >= MIN_RES && t.ikioi >= MIN_IKIOI && (!t.periodic || (t.growth ?? 0) >= 150))))
   .map((t) => { const sc = score(t); return { ...t, score: sc }; })
   .sort((a, b) => b.score - a.score || b.ikioi - a.ikioi);
 // 必ず追う人のスレは基準に関係なく先頭に（同じスレが両方にあれば must の方を残す）
