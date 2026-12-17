@@ -342,7 +342,7 @@ html.sw-lock,html.sw-lock body{overflow:hidden}
 .rk-cont{display:block;background:#fff8d6;border:2px solid #ffd400;border-radius:10px;padding:8px 12px;margin:8px 0;color:#222;text-decoration:none}
 .rk-cont small{display:block;color:#a07800;font-weight:700}
 .rk-cont span{font-weight:700}
-.rk-nav{position:fixed;left:0;right:0;bottom:0;z-index:55;display:flex;background:rgba(20,20,20,.92);padding:4px 0 calc(4px + env(safe-area-inset-bottom))}
+.rk-nav{position:fixed;left:0;right:0;bottom:0;z-index:55;display:flex;background:#141414;padding:3px 0 calc(3px + env(safe-area-inset-bottom));box-shadow:0 -2px 8px rgba(0,0,0,.25)}
 .rk-nav a,.rk-nav button{flex:1;background:none;border:0;color:#fff;font-size:18px;text-align:center;text-decoration:none;padding:4px 0;line-height:1.1}
 .rk-nav i{display:block;font-style:normal;font-size:10px;opacity:.8}
 body.has-rknav{padding-bottom:120px}
