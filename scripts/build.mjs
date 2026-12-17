@@ -2,6 +2,7 @@
 // type: "thread"（5chまとめ） / "original"（オリジナル記事）
 import fs from 'node:fs/promises';
 import { createHash } from 'node:crypto';
+import fsSync from 'node:fs';
 const CSSV = createHash('md5').update(await fs.readFile('public/assets/matome.css')).digest('hex').slice(0, 8);
 import path from 'node:path';
 import { mleagueBody } from './mleague_layout.mjs';
@@ -19,7 +20,7 @@ const IS_VID = /\.mp4(\?.*)?$/i;
 const YT = (u) => (u.match(/^https:\/\/(?:www\.|m\.)?(?:youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|live\/)|youtu\.be\/)([\w-]{11})/) || [])[1];
 const IS_IMG = /\.(jpe?g|png|gif|webp)(:(orig|large|medium|small))?(\?.*)?$/i;
 // 画像は自前の保存先（R2、config/site.json の imgBase）から出す。まだ保存されていない・読めないときは元のURL、それもだめなら隠す
-const imgUrl = (u) => { if (!SITE.imgBase) return u; const ext = (u.match(/\.(jpe?g|png|gif|webp)/i) || ['.jpg'])[0].toLowerCase(); return `${SITE.imgBase}/${createHash('sha1').update(u).digest('hex')}${ext}`; };
+const imgUrl = (u) => { if (!SITE.imgBase || u.startsWith('/')) return u; const ext = (u.match(/\.(jpe?g|png|gif|webp)/i) || ['.jpg'])[0].toLowerCase(); return `${SITE.imgBase}/${createHash('sha1').update(u).digest('hex')}${ext}`; };
 const GONE_ERR = `onerror="if(this.dataset.o&&this.src!==this.dataset.o){this.src=this.dataset.o}else{var a=this.closest('a');if(a)a.remove()}"`; // 読めない画像は枠ごと消す（ランキング・タイル）
 const IMG_ERR = `onerror="if(this.dataset.o&&this.src!==this.dataset.o){this.src=this.dataset.o}else{this.parentNode.classList.add('broken')}"`;
 const linkify = (s) => esc(s)
@@ -94,7 +95,24 @@ const heroOf = (a) => {
 };
 const thumbWord = (a) => a.thumbText || (a.tags || [])[0] || a.title.replace(/【[^】]*】/g, '').split(/[、。「」！？!?→←\s　…]/).filter(Boolean)[0]?.slice(0, 10) || '';
 // サムネ：代表画像が読めないとき（元画像の期限切れ・保存失敗）は、記事のほかの画像を順に試す（2026-12-17 運営者「サムネないよ」）
-const thumbCands = (a) => { const h = heroOf(a); const list = [h, a.thumb, ...(a.approvedImages || []).filter((u) => IS_IMG.test(fixUrl(u))).map(fixUrl), ...(a.clips || []).flatMap((c) => c.img || [])].filter(Boolean); return [...new Set(list)].slice(0, 10); };
+// 画像のないスレの記事は、題名から作ったサムネ（SVG）を出す（運営者 2026-12-18「サムネ画像ないぞ！！」。ネットの写真は使わない）
+const svgEsc = (t) => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const cardSvg = (a) => {
+  const c = cat(a.cat) || { color: '#e0245e', name: '' }; const word = thumbWord(a) || 'レコ速';
+  const quote = ((a.title.match(/「([^」]{2,16})」/) || [])[1]) || '';
+  const tag = ((a.title.match(/【([^】]+)】/) || [])[1]) || c.name;
+  const fs1 = Math.min(118, Math.floor(560 / Math.max(2, [...word].length)));
+  const rays = Array.from({ length: 18 }, (_, i) => { const t1 = (i * 20) * Math.PI / 180, t2 = (i * 20 + 9) * Math.PI / 180; return `<path d="M300 250 L${300 + 700 * Math.cos(t1)} ${250 + 700 * Math.sin(t1)} L${300 + 700 * Math.cos(t2)} ${250 + 700 * Math.sin(t2)}Z" fill="#fff" opacity=".13"/>`; }).join('');
+  const qfs = Math.min(44, Math.floor(480 / Math.max(4, [...quote].length + 2)));
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450"><defs><radialGradient id="g" cx=".5" cy=".55" r=".75"><stop offset="0" stop-color="${c.color}" stop-opacity=".75"/><stop offset="1" stop-color="${c.color}"/></radialGradient></defs><rect width="600" height="450" fill="url(#g)"/>${rays}`
+    + `<rect x="18" y="18" rx="10" width="${Math.min(560, 30 + ([...tag].length + 2) * 31)}" height="52" fill="#111"/><text x="38" y="55" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-weight="900" font-size="30" fill="#ffd400">【${svgEsc(tag)}】</text>`
+    + `<text x="300" y="${quote ? 235 : 265}" text-anchor="middle" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-weight="900" font-size="${fs1}" fill="#fff" stroke="#111" stroke-width="10" paint-order="stroke" stroke-linejoin="round">${svgEsc(word)}</text>`
+    + (quote ? `<rect x="40" y="300" rx="34" width="520" height="92" fill="#fff" stroke="#111" stroke-width="5"/><path d="M120 300 L100 270 L160 300Z" fill="#fff" stroke="#111" stroke-width="5"/><rect x="104" y="296" width="60" height="10" fill="#fff"/><text x="300" y="${346 + qfs / 3}" text-anchor="middle" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-weight="900" font-size="${qfs}" fill="#111">「${svgEsc(quote)}」</text>` : '')
+    + `<text x="582" y="436" text-anchor="end" font-family="sans-serif" font-weight="700" font-size="18" fill="#fff" opacity=".8">レコ速</text></svg>`;
+};
+const CARD_DONE = new Set();
+const cardOf = (a) => { const f = `/tc/${a.slug}.svg`; if (!CARD_DONE.has(a.slug)) { fsSync.mkdirSync('public/tc', { recursive: true }); fsSync.writeFileSync('public' + f, cardSvg(a)); CARD_DONE.add(a.slug); } return f; };
+const thumbCands = (a) => { const h = heroOf(a); const list = [h, a.thumb, ...(a.approvedImages || []).filter((u) => IS_IMG.test(fixUrl(u))).map(fixUrl), ...(a.clips || []).flatMap((c) => c.img || [])].filter(Boolean); if (!list.length) list.push(cardOf(a)); return [...new Set(list)].slice(0, 10); };
 const THUMB_ERR = `onerror="var a=(this.dataset.alt||'').split('|').filter(Boolean);if(this.dataset.o&&this.src!==this.dataset.o){this.src=this.dataset.o}else if(a.length){var n=a.shift();this.dataset.alt=a.join('|');this.dataset.o=n.split('^')[1];this.src=n.split('^')[0]}else{this.parentNode.classList.add('th-word');this.remove()}"`;
 const thumb = (a) => { const cs = thumbCands(a); const img = cs[0]; const c = cat(a.cat); const w = esc(thumbWord(a));
   const alt = cs.slice(1).map((u) => `${imgUrl(u)}^${u}`).join('|');
