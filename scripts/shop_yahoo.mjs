@@ -29,6 +29,7 @@ for (const q of queries) {
     cache[q] = { at: now, items: its };
   } catch (e) { console.log('ERR', q, String(e).slice(0, 80)); }
   await new Promise((z) => setTimeout(z, 2500));
+  if (n % 50 === 0) await fs.writeFile('config/shop_items.json', JSON.stringify(cache)); // 途中で止まっても失わないように
 }
 // 使われなくなった検索語は30日で捨てる
 for (const k of Object.keys(cache)) if (!queries.includes(k) && now - cache[k].at > 30 * 864e5) delete cache[k];
