@@ -7,6 +7,6 @@ for s,g in [('torio-gyakuten','1'),('genta-chinitsu','1'),('setokuma-kkt','2'),(
     for c in a['clips']:
         if 'yaginuma' not in c['url']: continue
         m=re.match(r'\d\d:\d\d｜(白卓|黒卓) ([東南]\d局(?:\d+本場)?) ',c['note'])
-        if m and (m[1],m[2]) in AT[g]: c['scene']={'at':AT[g][(m[1],m[2])]}
+        if m and (m[1],m[2]) in AT[g]: c.setdefault('scene',{})['at']=AT[g][(m[1],m[2])]
     json.dump(a,open(R%s,'w'),ensure_ascii=False,indent=1)
 print('ok')

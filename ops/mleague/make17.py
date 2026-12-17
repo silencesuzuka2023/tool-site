@@ -141,6 +141,9 @@ for slug in only:
     a = json.load(open(f)) if os.path.exists(f) else {}
     def g1chat(p): return g == '2' and ptime(p) < 21 * 3600 + 15 * 60 and G1P.search(p['text']) and not G2P.search(p['text'])
     def g2chat(p): return g == '1' and ptime(p) > 20 * 3600 + 25 * 60 and key == '黒1' and False
+    _ys = [y for y in Y if y['key'][1] == g]; _ends = {y['key']: y['t'] for y in _ys if y['body'] == '終了'}
+    _oth = ('黒' if key[0] == '白' else '白') + g
+    w1 = min(w1, max(_ends[key] + 600, _ends[_oth] + 120))
     posts = [p for p in posts_of(A['main']) if (p['no'] == 1 or w0 <= ptime(p) <= w1) and not g1chat(p)]
     for i, pt in enumerate(A['parts'], 1):
         for p in posts_of(pt):
@@ -156,7 +159,7 @@ for slug in only:
         if g == '2' and G1P.search(x[5]) and not G2P.search(x[5]): continue
         if g == '1' and G2P.search(x[5]) and not G1P.search(x[5]): continue
         if CAPNG.search(x[5]): continue
-        if re.search(r'サッカー|JFA|U-18|百年構想|ラグビー|リーグワン|Bリーグ|バスケ|競馬|ボートレース|プリンスリーグ', x[5]): continue
+        if re.search(r'J1リーグ|J2|明治安田|CUBE|FRIENDS|サッカー|JFA|U-18|百年構想|ラグビー|リーグワン|Bリーグ|バスケ|競馬|ボートレース|プリンスリーグ', x[5]): continue
         if x[3] == 'P' and x[1] not in TEAM and not re.search(r'Mリーグ|麻雀|M\.League|卓|局|ツモ|ロン|リーチ|' + '|'.join(FULL) , x[5]): continue
         clips.append(xclip(x))
     # 柳沼さん以外の結果動画は、対応するカードの3秒後に
@@ -169,7 +172,7 @@ for slug in only:
             ft = tsec(re.sub(r'\D', '', c['scene']['at'])) + 15
             best = min(cards, key=lambda k: abs(ft - 15 - k[0]))
             if abs(ft - 15 - best[0]) <= 50: c['scene'].update({'tb': best[1], 'h': best[2]})
-    RESW = re.compile(r'クマ|KKT|ｋｋｔ|ｗｗ|ww|草|すげ|つえ|強|オール|倍満|跳満|ハネ|満貫|一発|裏|ツモ|ロン|和了|アガ|トップ|逆転|8000|12000|18000|24000|高い|高え|たけえ|でけ|でか|ｷﾀ|きた|キタ|ナイス|ないす')
+    RESW = re.compile(r'くま|トルネード|ﾄﾙﾈｰﾄﾞ|クマ|KKT|ｋｋｔ|ｗｗ|ww|草|すげ|つえ|強|オール|倍満|跳満|ハネ|満貫|一発|裏|ツモ|ロン|和了|アガ|トップ|逆転|8000|12000|18000|24000|高い|高え|たけえ|でけ|でか|ｷﾀ|きた|キタ|ナイス|ないす')
     for c in clips:
         sc = c.get('scene')
         if sc is not None and sc.get('tb') and c.get('note', '').endswith('｜対局中') and RESW.search(c.get('cap', '')):
@@ -184,20 +187,67 @@ for slug in only:
         if 'yaginuma' in c['url']: c.setdefault('scene', {}); c['scene'].update({'tb': TBN[[y for y in ys if y['id'] in c['url']][0]['key'][0]], 'g': int(g)}); continue
         t = ctime(c); sc = c.setdefault('scene', {}); sc['g'] = int(g)
         nt = c.get('note', '')
+        if len(re.findall(r'[東南]\d局', nt)) >= 2 or re.search(r'2着|連対|最終', nt):
+            names = [n for n in FULL if n in nt]; tt = tbn
+            if names and all(n not in SEATS[key] for n in names): tt = TBN[_oth[0]]
+            sc.clear(); sc.update({'kind': 'post', 'g': int(g), 'tb': tt}); continue
+        if c['by'] in TEAM and len(c.get('img', [])) > 1 and re.search(r'実況|成績|結果|経過|まとめ|詳細', nt): c['img'] = c['img'][:1]
         ht = '黒卓' if '麻雀2ch' in nt else ('白卓' if re.search(r'麻雀ch(?!2)', nt) else None)
         if ht and re.search(r'結果|終了|トップ|1位', nt) and t > ends.get(ht + g if False else ('黒' if ht == '黒卓' else '白') + g, 10**9):
             sc.clear(); sc.update({'kind': 'post', 'g': int(g), 'tb': ht}); 
             if t > allend + 60: post_clips.append(c)
             continue
         if ht and not sc.get('tb'): sc['tb'] = ht
-        if t > allend + 20 or (t > foc_end + 30 and re.search(r'試合|トップ|終了', nt) and not re.search(r'\dG [東南]|[東南]\d局', nt)):
+        if t > allend + 20:
+            names = [n for n in FULL if n in nt]; tt = tbn
+            if names and all(n not in SEATS[key] for n in names): tt = TBN[_oth[0]]
+            sc.clear(); sc.update({'kind': 'post', 'g': int(g), 'tb': tt})
+            if t > allend + 60: post_clips.append(c)
+            continue
+        if (t > foc_end + 30 and re.search(r'試合|トップ|終了', nt) and not re.search(r'\dG [東南]|[東南]\d局', nt)):
             sc.clear(); sc.update({'kind': 'post', 'g': int(g), 'tb': tbn})
         if t > allend + 60: post_clips.append(c)
         if t < min(starts.values()) - 30: sc.update({'kind': 'pre', 'g': int(g)})
-    # 試合後の画像は公式・チーム・いいねの多いものから最大15枚
-    if len(post_clips) > 15:
-        keepp = sorted(post_clips, key=lambda c: (c['by'] not in TEAM, c['by'] != 'm_league_jikkyo'))[:15]
-        clips = [c for c in clips if c not in post_clips or c in keepp]
+    # 主役の卓が終わった後のファンの切り抜きは、まだ続いている別卓のもの（卓が分かるもの）だけ残す
+    FOCTEAM = {'東城': 'BEAST_X_TEN', '竹内': 'SEGASAMMY_PNX', '瀬戸熊': 'raiden_mleague', '日向': 'shibuya_Abemas'}[A['focus']]
+    def keepc(c):
+        if 'yaginuma' in c['url']: return True
+        t = ctime(c); sc = c.get('scene') or {}
+        if t > foc_end + 90 and c['by'] not in TEAM:
+            return sc.get('tb') == TBN[_oth[0]] and t < ends[_oth] + 60
+        if sc.get('kind') == 'pre' or t < starts[key] - 30:
+            nt = c.get('note', '') + c.get('cap', '')
+            if c['by'] in TEAM and c['by'] not in (FOCTEAM, 'm_league_jikkyo', 'mleague_results', 'm_league_') and A['focus'] not in nt and FULL[A['focus']] not in nt: return False
+        return True
+    NICK = {'竹内': '元太|運太', '勝又': 'アザラシ|🦭', '萩原': 'ハギ|萩', '伊達': 'だてこ|朱里紗', '東城': 'りお|カーニバル', '朝倉': 'ポコ|ぽこ|アサピン', '堀': 'ぽよ|ポヨ', '松本': 'マツ',
+            '佐野': 'ひなこ', '瀬戸熊': 'クマ|くま|KKT', '滝沢': 'タッキー|たきぴ', '内川': 'うっちー', '日向': 'ひなたん', '中田': 'かなりん', '阿久津': 'あくつ', '仲林': 'じゃが'}
+    def ntab(c):
+        txt = c.get('note', '') + ' ' + c.get('cap', '')
+        hit = {k for k, ns in SEATS.items() if k[1] == g for n in ns if n in txt or FULL[n] in txt or re.search(NICK[n], txt)}
+        return TBN[list(hit)[0][0]] if len(hit) == 1 else None
+    def otherpost(c):
+        if 'yaginuma' in c['url'] or (c.get('scene') or {}).get('h'): return False
+        return ntab(c) == TBN[_oth[0]] and ctime(c) > ends[_oth] + 20
+    clips = [c for c in clips if not otherpost(c)]
+    for c in clips:
+        sc = c.get('scene')
+        if 'yaginuma' in c['url'] or sc is None or sc.get('h') or sc.get('kind') in ('post', 'pre'): continue
+        t = ctime(c)
+        if ends[_oth] + 20 < t <= ends[key] + 20: sc['tb'] = tbn
+        elif ends[key] + 20 < t <= ends[_oth] + 20: sc['tb'] = TBN[_oth[0]]
+    clips = [c for c in clips if keepc(c) and not ((c.get('scene') or {}).get('kind') == 'post' and (c.get('scene') or {}).get('tb') == TBN[_oth[0]] and 'yaginuma' not in c['url'])]
+    tail = [c for c in clips if 'yaginuma' not in c['url'] and ctime(c) > foc_end - 60 and not (c.get('scene') or {}).get('h') and (c.get('scene') or {}).get('tb', tbn) == tbn]
+    if len(tail) > 8:
+        kp = sorted(tail, key=lambda c: (c['by'] not in TEAM, c['by'] != 'm_league_jikkyo'))[:8]
+        clips = [c for c in clips if c not in tail or c in kp]
+    for c in tail: c['img'] = c.get('img', [])[:1]
+    # 試合後の画像（主役の卓）は公式・チームから最大8枚（Muse「試合後0レス区間が長い」）
+    post_clips = [c for c in clips if (c.get('scene') or {}).get('kind') == 'post']
+    for tt in (tbn, TBN[_oth[0]]):
+        pc = [c for c in post_clips if c['scene'].get('tb') == tt]
+        if len(pc) > 8:
+            keepp = sorted(pc, key=lambda c: (c['by'] not in TEAM, c['by'] != 'm_league_jikkyo'))[:8]
+            clips = [c for c in clips if c not in pc or c in keepp]
     # 同じ画像は1回だけ
     seenimg = set(); cl2 = []
     for c in clips:
