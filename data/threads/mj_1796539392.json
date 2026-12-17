@@ -3,8 +3,8 @@
  "key": "1796539392",
  "bbs": "mj",
  "title": "【孤高の探究者】醍醐大 39発目",
- "res": 835,
- "ageHours": 260.9,
+ "res": 837,
+ "ageHours": 261.9,
  "ikioi": 77,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1796539392/",
  "cat": "mahjong",
@@ -14,7 +14,7 @@
  "periodic": false,
  "must": null,
  "score": 0,
- "images": 172,
+ "images": 173,
  "reactions": 56,
  "eroHot": [
   110,
@@ -43,7 +43,7 @@
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2026-12-17T03:36:38.083Z",
+ "fetchedAt": "2026-12-17T04:39:20.335Z",
  "posts": [
   {
    "no": 1,
@@ -5889,6 +5889,20 @@
    "date": "2026/12/17(木) 12:30:38.83",
    "id": "G2P7IRXe",
    "text": ">>829\nおっぴろげやん、ある意味ご褒美w"
+  },
+  {
+   "no": 836,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/17(木) 12:54:20.75",
+   "id": "+rp4FjFX",
+   "text": "今日は出てきそうにないな"
+  },
+  {
+   "no": 837,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/17(木) 13:36:18.37",
+   "id": "g+QRObLA",
+   "text": "https://pbs.twimg.com/media/HZsmtNIaUAApNvE.jpg:orig#.jqg"
   }
  ]
 }
