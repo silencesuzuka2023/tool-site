@@ -146,6 +146,7 @@ const ADS = JSON.parse(await fs.readFile('config/ads.json', 'utf8').catch(() => 
 const ad = (k) => { const h = ADS.slots?.[k]?.html; return h ? `<div class="ad ad-${k}" data-slot="${k}">${h}</div>` : ''; };
 // 記事下の関連商品（PR）：主人物・作品名で楽天／Amazon／DMMの検索結果へ。ID が無いものは出さない
 const AFF = ADS.affiliate || {};
+const SHOPI = JSON.parse(await fs.readFile('config/shop_items.json', 'utf8').catch(() => '{}')); const SHOPQ = [];
 // 物販ボックス（2026-12-14 運営者の指示＋Museと相談）：人名ではなく「スレを読んだ直後の読者の欲求」に合わせる
 //  記事を作る Claude がスレを読んで a.shop = { title: 'スレの言葉の見出し', items: [{ t: 'ボタン', q: '楽天の検索語', k: 'thread|solve|deep|staple' }] } を決める（ops/SELECTION.md 5.5）
 //  a.shop.none = true なら出さない（事件・訃報・政治など物販が不謹慎なもの）。a.shop がない記事だけ下の自動選択
@@ -168,6 +169,13 @@ const shopBox = (a) => {
   if (a.shop?.items?.length) { title = a.shop.title; items = a.shop.items; }
   else if (GAL_WORD[a.cat] && (a.tags || [])[0]) { const n = a.tags[0]; title = `${n}の${GAL_WORD[a.cat][0]}`; items = [{ t: `${n}の${GAL_WORD[a.cat][1]}`, q: `${n} ${GAL_WORD[a.cat][1]}`, k: 'deep' }]; }
   else { const L = STAPLE[a.cat] || STAPLE.other; const h = hashN(a.slug); items = [L[h % L.length], L[(h + 1) % L.length]].filter((x, i, arr) => arr.indexOf(x) === i).map(([t, q]) => ({ t, q, k: 'staple' })); title = `${cat(a.cat).label}好きの定番`; }
+  // 画像・商品名・値段つきのカード（Yahoo!ショッピング、もしもアフィリエイト経由。scripts/shop_yahoo.mjs が貯めたもの）
+  const yq = items.map((x) => x.q).filter(Boolean); SHOPQ.push(...yq);
+  const cards = yq.flatMap((q) => (SHOPI[q]?.items || []).slice(0, yq.length > 1 ? 3 : 6)).slice(0, 6);
+  if (cards.length) {
+    const mo = (u) => `https://af.moshimo.com/af/c/click?a_id=${AFF.moshimoYahoo}&p_id=1225&pc_id=1925&pl_id=18502&url=${encodeURIComponent(u)}`;
+    return `<section class="shop" data-slug="${a.slug}"><p class="shop-pr">${esc(title || '')}<span class="pr">PR</span></p><div class="shop-cards">${cards.map((c) => `<a class="sc" href="${mo(c.u)}" target="_blank" rel="sponsored noopener"><img src="${esc(c.i)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('a').remove()"><b>${esc(c.n)}</b><span>${c.p ? '¥' + Number(c.p).toLocaleString('ja-JP') : ''}</span><small>Yahoo!ショッピング</small></a>`).join('')}</div><img src="https://i.moshimo.com/af/i/impression?a_id=${AFF.moshimoYahoo}&p_id=1225&pc_id=1925&pl_id=18502" width="1" height="1" style="border:none" alt="" loading="lazy"></section>`;
+  }
   const links = items.slice(0, 3).map((x) => [x.t, rkUrl(x.q), 'rk', '', x.k, x.q]);
   // A8 の提携案件（作品を観る・読むなど）は、枠が空いていれば1件だけ足す
   const a8 = (AFF.a8 || []).find((x) => x.cats.includes(a.cat));
@@ -411,6 +419,7 @@ await fs.writeFile(path.join(OUT, 'rss.xml'), rssOf(arts, SITE.name));
 await fs.writeFile(path.join(OUT, 'rss-general.xml'), rssOf(arts.filter((a) => !GAL.includes(a.cat)), `${SITE.name}（話題）`, [2, 1, 30]));
 await fs.writeFile(path.join(OUT, 'rss-gallery.xml'), rssOf(arts.filter((a) => GAL.includes(a.cat)), `${SITE.name}（女子アナ・アイドル・スポーツ選手・声優）`, [1, 1, 12]));
 await fs.writeFile(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['/', ...CATS.map((c) => `/c/${c.id}/`), ...TAGS.filter((t) => tagCount(t) >= TAG_MIN).map(tagUrl), ...arts.map((a) => `/a/${a.slug}/`)].map((u) => `<url><loc>${SITE.url}${u}</loc></url>`).join('')}</urlset>`);
+await fs.writeFile('config/shop_queries.json', JSON.stringify([...new Set(SHOPQ)])); // 物販カードの検索語（scripts/shop_yahoo.mjs が商品を取りに行く）
 console.log(`built ${arts.length} articles (${threads.length} threads)`);
 
 
