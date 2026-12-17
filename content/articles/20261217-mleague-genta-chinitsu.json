@@ -1,19 +1,6 @@
 {
  "clips": [
   {
-   "after": 10516,
-   "url": "https://x.com/LeagueOne_JP/status/2133502475260801521",
-   "by": "LeagueOne_JP",
-   "img": [
-    "https://pbs.twimg.com/media/HZurJEWbAAElGlx.jpg"
-   ],
-   "note": "19:00｜#番記者ポスト/チームの裏側 『千鳥の鬼レンチャン』出演で開幕前に注目度増！ 今季よりリーグワンに参入し、20日に開幕戦を迎える #丸和MO",
-   "scene": {
-    "g": 1,
-    "kind": "pre"
-   }
-  },
-  {
    "after": 10520,
    "url": "https://x.com/316Pma/status/2133502770720522621",
    "by": "316Pma",
@@ -309,33 +296,6 @@
    }
   },
   {
-   "after": 10544,
-   "url": "https://x.com/bcnc24z/status/2133503558628827388",
-   "by": "bcnc24z",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133503544292700160/pu/img/1mMwgmPl5dFeD9oW.jpg"
-   ],
-   "note": "19:04｜川上レイさんいずれMリーガになってるかもしれないよ",
-   "scene": {
-    "g": 1,
-    "kind": "pre"
-   }
-  },
-  {
-   "after": 10547,
-   "url": "https://x.com/drecap_chikusa/status/2133503625645474260",
-   "by": "drecap_chikusa",
-   "img": [
-    "https://pbs.twimg.com/media/HZu6O_LboAAY-nI.jpg",
-    "https://pbs.twimg.com/media/HZu6O_OacAAKwl9.jpg"
-   ],
-   "note": "19:04｜12月17日(木) 完売情報 ぐ～チョコランタン ぬいぐるみスマホチャーム ジャパンラグビー リーグワン アクリルキーホルダー 全12種 こ",
-   "scene": {
-    "g": 1,
-    "kind": "pre"
-   }
-  },
-  {
    "after": 10549,
    "url": "https://x.com/BEAST_X_TEN/status/2133503785121259807",
    "by": "BEAST_X_TEN",
@@ -450,19 +410,6 @@
    }
   },
   {
-   "after": 10567,
-   "url": "https://x.com/IwaseKohsuke/status/2133504383879110866",
-   "by": "IwaseKohsuke",
-   "img": [
-    "https://pbs.twimg.com/media/HZu67VLbwAA0q35.jpg"
-   ],
-   "note": "19:07｜百年構想リーグのホーム最終戦で、ご来場頂いた皆さんにクラブを代表して挨拶した際、後で並んでいた選手の中で「何か力になりたい」と心を動かしてく",
-   "scene": {
-    "g": 1,
-    "kind": "pre"
-   }
-  },
-  {
    "after": 10568,
    "url": "https://x.com/bz543683/status/2133504420176671078",
    "by": "bz543683",
@@ -541,43 +488,6 @@
    "scene": {
     "g": 1,
     "kind": "pre"
-   }
-  },
-  {
-   "after": 10590,
-   "url": "https://x.com/met12snc45/status/2133505087184285884",
-   "by": "met12snc45",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133505072936181760/pu/img/-TXhmAeLBVQwEf_w.jpg"
-   ],
-   "note": "19:10｜タイタン！タイタン！",
-   "scene": {
-    "g": 1,
-    "kind": "pre"
-   }
-  },
-  {
-   "after": 10591,
-   "url": "https://x.com/kumashino/status/2133505172815106321",
-   "by": "kumashino",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133505158642614273/pu/img/b-vyX4oOC8vgTyLK.jpg"
-   ],
-   "note": "19:10｜助かる",
-   "scene": {
-    "g": 1
-   }
-  },
-  {
-   "after": 10592,
-   "url": "https://x.com/maruko08083/status/2133505231036272995",
-   "by": "maruko08083",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133505215584415744/pu/img/ktbXcIb09T1e47F2.jpg"
-   ],
-   "note": "19:11｜りおちゃんファイト！",
-   "scene": {
-    "g": 1
    }
   },
   {
@@ -736,7 +646,8 @@
    ],
    "note": "19:12｜麻雀ウォッチ：【12/17 #Mリーグ 第1試合】 ▼麻雀ch （BEAST）東城りお／（Pirates）朝倉康心／（サクラナイツ）堀慎吾／（ABEMAS",
    "scene": {
-    "g": 1
+    "g": 1,
+    "tb": "白卓"
    }
   },
   {
@@ -855,18 +766,6 @@
    }
   },
   {
-   "after": 10658,
-   "url": "https://x.com/newdih_official/status/2133506658051735898",
-   "by": "newdih_official",
-   "img": [
-    "https://pbs.twimg.com/media/HZu8_8ibMAAx0nO.jpg"
-   ],
-   "note": "19:16｜【マッチプレビュー公開 No.1228】U-18 プリンス プレーオフ2回戦 明桜 vs 山形明正 12/19(土) 11:00 キックオフ",
-   "scene": {
-    "g": 1
-   }
-  },
-  {
    "after": 10665,
    "url": "https://x.com/4inryu/status/2133506721918410905",
    "by": "4inryu",
@@ -961,19 +860,6 @@
    "note": "19:17｜黒卓 東1局 伊達朱里紗が萩原聖人からロン（タンヤオ・ドラ2）",
    "scene": {
     "tb": "黒卓",
-    "g": 1
-   }
-  },
-  {
-   "after": 10691,
-   "url": "https://x.com/G0514_/status/2133507092107694543",
-   "by": "G0514_",
-   "img": [
-    "https://pbs.twimg.com/media/HZu9XtcboAAmn8Q.jpg",
-    "https://pbs.twimg.com/media/HZu9Yj0aUAENqTJ.jpg"
-   ],
-   "note": "19:18｜Ｍリーグと香ばしい鶏のタタキをつまみにビジホ呑み",
-   "scene": {
     "g": 1
    }
   },
@@ -1393,54 +1279,6 @@
     "at": "19:26:29",
     "tb": "白卓",
     "h": "東1局1本場",
-    "g": 1
-   }
-  },
-  {
-   "after": 10913,
-   "url": "https://x.com/szo2vCwsO2iyY1i/status/2133509250194571535",
-   "by": "szo2vCwsO2iyY1i",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133509235770294272/pu/img/7-0GFMVvg_jetzJx.jpg"
-   ],
-   "note": "19:26｜ないっすー！",
-   "scene": {
-    "g": 1
-   }
-  },
-  {
-   "after": 10917,
-   "url": "https://x.com/SanjouTohru/status/2133509273640693942",
-   "by": "SanjouTohru",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133509259703029760/pu/img/zLngu1o9i0RFwgx-.jpg"
-   ],
-   "note": "19:27｜ぷく～",
-   "scene": {
-    "g": 1
-   }
-  },
-  {
-   "after": 10918,
-   "url": "https://x.com/szo2vCwsO2iyY1i/status/2133509297980195021",
-   "by": "szo2vCwsO2iyY1i",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133509283971248128/pu/img/V4FsAFdZ97dOLK6V.jpg"
-   ],
-   "note": "19:27｜うらよん！",
-   "scene": {
-    "g": 1
-   }
-  },
-  {
-   "after": 10924,
-   "url": "https://x.com/TABAKO343/status/2133509322521170291",
-   "by": "TABAKO343",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133509308772130816/pu/img/OgptWK5xavNF-TBu.jpg"
-   ],
-   "note": "19:27｜ナイスアサピン裏4",
-   "scene": {
     "g": 1
    }
   },
@@ -2154,9 +1992,9 @@
    "note": "19:33｜対局中",
    "cap": "元太さんここまで存在感なくて草ww",
    "scene": {
-    "at": "19:32:55",
     "tb": "黒卓",
     "h": "東4局",
+    "kind": "result",
     "g": 1
    }
   },
@@ -2273,7 +2111,8 @@
    ],
    "note": "19:36｜Mリーグ実況：【#Mリーグ 麻雀2ch 実況】 的確な加点を重ねた #伊達朱里紗 がトップ目で南入 1位 伊達(麻雀格闘倶楽部)39300 2位 元太(フ",
    "scene": {
-    "g": 1
+    "g": 1,
+    "tb": "黒卓"
    }
   },
   {
@@ -2697,18 +2536,6 @@
   },
   {
    "after": 373,
-   "url": "https://x.com/Masahi_Rot_0306/status/2133513838209454342",
-   "by": "Masahi_Rot_0306",
-   "img": [
-    "https://pbs.twimg.com/media/HZvDhSfagAAUyK2.jpg"
-   ],
-   "note": "19:45｜堀ぽよ…スゴすぎて言葉が出ないわ。 この不動の姿勢よ。こんな切れ味鋭くて正確な麻雀するのに何故競馬はいつも穴ばかり狙うんだろうか…？ #Mリ",
-   "scene": {
-    "g": 1
-   }
-  },
-  {
-   "after": 373,
    "url": "https://x.com/C5Qkcs9Z/status/2133513858652483657",
    "by": "C5Qkcs9Z",
    "img": [
@@ -2735,9 +2562,9 @@
    "note": "19:45｜対局中",
    "cap": "最強位が実況か",
    "scene": {
-    "at": "19:45:18",
     "tb": "黒卓",
     "h": "南1局1本場",
+    "kind": "result",
     "g": 1
    }
   },
@@ -2914,19 +2741,6 @@
    }
   },
   {
-   "after": 495,
-   "url": "https://x.com/van_academy/status/2133515519357747251",
-   "by": "van_academy",
-   "img": [
-    "https://pbs.twimg.com/media/HZvFDF7aoAAsjJ5.jpg",
-    "https://pbs.twimg.com/media/HZvFDGIaAAAxUPD.jpg"
-   ],
-   "note": "19:51｜U-18試合結果 高円宮杯 JFA U-18サッカープリンスリーグ東北プレーオフ 12月17日(木) 松島フットボールセンター 盛岡中央高校",
-   "scene": {
-    "g": 1
-   }
-  },
-  {
    "after": 496,
    "url": "https://x.com/M41_Sirius_Pder/status/2133515526815310195",
    "by": "M41_Sirius_Pder",
@@ -3022,9 +2836,9 @@
    "note": "19:52｜対局中",
    "cap": "草ww",
    "scene": {
-    "at": "19:52:09",
     "tb": "黒卓",
     "h": "南1局2本場",
+    "kind": "result",
     "g": 1
    }
   },
@@ -3441,18 +3255,6 @@
    "cap": "つっちーの言うとおりの打牌ならマツ和了ってたな…",
    "scene": {
     "at": "20:00:06",
-    "g": 1
-   }
-  },
-  {
-   "after": 726,
-   "url": "https://x.com/nokoColorSing/status/2133517945628426367",
-   "by": "nokoColorSing",
-   "img": [
-    "https://pbs.twimg.com/media/HZvHQzSaEAAVNqD.jpg"
-   ],
-   "note": "20:01｜今日の配信もありがとう(* ˊ꒳ˋ*) 歌推しさん13人！ みんなのおかげで頑張れてます 今月リーグ30いけたらいいな 全っ力で歌うよ #C",
-   "scene": {
     "g": 1
    }
   },
@@ -3932,18 +3734,6 @@
    }
   },
   {
-   "after": 982,
-   "url": "https://x.com/inunuco/status/2133520640712093932",
-   "by": "inunuco",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133520626262646784/pu/img/c__3Pmsb9vYzDVk6.jpg"
-   ],
-   "note": "20:12｜8000オールはつよい",
-   "scene": {
-    "g": 1
-   }
-  },
-  {
    "after": 992,
    "url": "https://x.com/ookami___/status/2133520767401038295",
    "by": "ookami___",
@@ -4376,9 +4166,9 @@
    "note": "20:16｜対局中",
    "cap": "インパチ！？！？えwww",
    "scene": {
-    "at": "20:15:47",
     "tb": "白卓",
     "h": "南1局3本場",
+    "kind": "result",
     "g": 1
    }
   },
@@ -4996,18 +4786,6 @@
    }
   },
   {
-   "after": 20363,
-   "url": "https://x.com/amrita_YP_UM_MS/status/2133523371136807349",
-   "by": "amrita_YP_UM_MS",
-   "img": [
-    "https://pbs.twimg.com/media/HZvMMXkbYAAGOJV.jpg"
-   ],
-   "note": "20:23｜うおおおおやっとタイタンの個人２勝目決まったああ これで目指すチーム+300ptに近づいたぞ これはデイリーダブル決めて+300pt突破を決",
-   "scene": {
-    "g": 1
-   }
-  },
-  {
    "after": 20365,
    "url": "https://x.com/m_league_mj/status/2133523433694826686",
    "by": "m_league_mj",
@@ -5133,18 +4911,6 @@
     "https://pbs.twimg.com/media/HZvMn6ia8AAqOjJ.jpg"
    ],
    "note": "20:24｜レイチェルのM初鳴き（実況） 南場に入ってとんでもないことに…！！ 8,000オールからの18,000、まさにリオのカーニバル #Mリーグ ",
-   "scene": {
-    "g": 1
-   }
-  },
-  {
-   "after": 20404,
-   "url": "https://x.com/ookami___/status/2133523977704526240",
-   "by": "ookami___",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133523963536080896/pu/img/G_dY1ZonAyyX-VC2.jpg"
-   ],
-   "note": "20:25｜ドラ切り趣味は草",
    "scene": {
     "g": 1
    }
@@ -5463,21 +5229,6 @@
   },
   {
    "after": 20560,
-   "url": "https://x.com/Revechan1/status/2133525655220621819",
-   "by": "Revechan1",
-   "img": [
-    "https://pbs.twimg.com/media/HZvORpAaUAAjuQM.jpg",
-    "https://pbs.twimg.com/media/HZvORoxacAELJiT.jpg"
-   ],
-   "note": "20:32｜元太さぁぁぁあん！！トップおめでとうございます フェニックスポーズとが観れて嬉しいー！！ 2勝目が長かった…！けど足を引っ張っているなんてこ",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "黒卓"
-   }
-  },
-  {
-   "after": 20560,
    "url": "https://x.com/KAMPFER0810/status/2133525659406451195",
    "by": "KAMPFER0810",
    "img": [
@@ -5734,19 +5485,6 @@
    }
   },
   {
-   "after": 20669,
-   "url": "https://x.com/kenii9/status/2133526461403590909",
-   "by": "kenii9",
-   "img": [
-    "https://pbs.twimg.com/media/HZvOrdFa8AAIKSa.jpg",
-    "https://pbs.twimg.com/media/HZvOrclboAA1Ti8.jpg"
-   ],
-   "note": "20:35｜今朝は2h25mほどz2。hr135を基準にワットロックで上げ下げ。 今週のブラックリーグの為にMTBを5に。ventopきっつい、、、！ ",
-   "scene": {
-    "g": 1
-   }
-  },
-  {
    "after": 20685,
    "url": "https://x.com/KAMPFER0810/status/2133526551354651105",
    "by": "KAMPFER0810",
@@ -5843,7 +5581,9 @@
    ],
    "note": "20:37｜Mリーグ実況：【#Mリーグ 麻雀2ch 実況】 第1試合詳細結果です。 フェニックス・元太が南1局2本場の親跳満でリードを広げてトップ獲得！ 麻雀格闘倶楽",
    "scene": {
-    "g": 1
+    "kind": "post",
+    "g": 1,
+    "tb": "黒卓"
    }
   },
   {
@@ -5872,54 +5612,6 @@
     "kind": "post",
     "g": 1,
     "tb": "黒卓"
-   }
-  },
-  {
-   "after": 20782,
-   "url": "https://x.com/majasco_jp/status/2133527849684643992",
-   "by": "majasco_jp",
-   "img": [
-    "https://pbs.twimg.com/media/HZvQRWHbcAAAuhT.jpg"
-   ],
-   "note": "20:40｜あなたの地元のMリーガーは？ 2026-27シーズンの現Mリーガー40人を、出身地ごとに分けました 生まれた所と出身がちがう人も ・岡田紗佳",
-   "scene": {
-    "g": 1
-   }
-  },
-  {
-   "after": 20791,
-   "url": "https://x.com/klF92fsLLtuiw2C/status/2133528091121299572",
-   "by": "klF92fsLLtuiw2C",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133528077179518977/pu/img/zUPFyN4sdjcC32j2.jpg"
-   ],
-   "note": "20:41｜ナイスです。",
-   "scene": {
-    "g": 1
-   }
-  },
-  {
-   "after": 20799,
-   "url": "https://x.com/10lecn17/status/2133528119051248114",
-   "by": "10lecn17",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133528104819949568/pu/img/4Oyt31Bj4vKqa1kD.jpg"
-   ],
-   "note": "20:41｜あんまりや、、",
-   "scene": {
-    "g": 1
-   }
-  },
-  {
-   "after": 20804,
-   "url": "https://x.com/mako_TON80/status/2133528136738635791",
-   "by": "mako_TON80",
-   "img": [
-    "https://pbs.twimg.com/ext_tw_video_thumb/2133528122582761472/pu/img/5a0cnOpN_ajCZq8y.jpg"
-   ],
-   "note": "20:42｜りおのカーニバル #ミスパーフェクト #BEASTX",
-   "scene": {
-    "g": 1
    }
   },
   {
@@ -6283,8 +5975,7 @@
    ],
    "note": "20:45｜白卓 南4局 東城りおがツモ（ツモ・タンヤオ・ピンフ・一盃口）",
    "scene": {
-    "tb": "白卓",
-    "g": 1
+    "at": "20:41:58"
    }
   },
   {
@@ -29767,5 +29458,5 @@
   "https://i.imgur.com/OiyyrHe.jpg"
  ],
  "rejectedImages": [],
- "updatedAt": "2026-12-17T14:40:17.248076+00:00"
+ "updatedAt": "2026-12-17T14:47:58.267759+00:00"
 }

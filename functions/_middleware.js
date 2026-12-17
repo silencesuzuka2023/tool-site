@@ -12,6 +12,8 @@ export async function onRequest({ request, next, env }) {
   if (url.pathname.startsWith('/api/') || url.pathname.startsWith('/admin')) return res;
   const ct = res.headers.get('content-type') || '';
   if (!/text\/html|xml|application\/json/.test(ct)) return res;
+  // 大きいページ（Mリーグの実況まとめは1MB超）を丸ごと読むとWorkerの上限（Error 1102）に当たるので、差し替えはしない（2026-12-18 Muse「日向記事が開けない」）
+  if (+(res.headers.get('content-length') || 0) > 300000 || /^\/a\/[^/]*mleague/.test(url.pathname)) return res;
   let list = [];
   try { list = await overrides(env); } catch { return res; }
   if (!list.length) return res;
