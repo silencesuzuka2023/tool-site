@@ -112,7 +112,7 @@ const imgPosts = (a) => { if (a._ip) return a._ip; const ok = new Set(a.approved
 const statsOf = (a) => { if (a._st) return a._st; const ip = imgPosts(a); const img = ip.reduce((s, x) => s + x.us.length, 0) + (a.clips || []).length; const ero = (a.posts || []).filter((p) => p.react || (ERX.test(p.text) && p.text.length <= 40)).length; return (a._st = { img, ero }); };
 const isEroArt = (a) => a.cat !== 'mahjong' && statsOf(a).img >= 3 && (statsOf(a).ero >= 3 || (GAL.includes(a.cat) && statsOf(a).img >= 10)); // 画像のない記事を大きくしない
 const NOWB = Date.now();
-const badges = (a) => { const s = statsOf(a); return `${NOWB - new Date(a.publishedAt).getTime() < 6 * 3600e3 ? '<b class="bd bd-new">新着</b>' : ''}<b class="bd bd-ero" data-rx="${a.slug}" hidden>エッッ<i></i></b>`; };
+const badges = (a) => { const s = statsOf(a); return `<b class="bd bd-ero" data-rx="${a.slug}" hidden>エッッ<i></i></b>`; };
 const is2D = (a) => ['anime', 'game'].includes(a.cat);
 // 今日のエッッ画像（機能10）：直近3日の記事の画像を、ぶら下がった反応レス（エッッ・たまらん等）の数で並べる。1記事2枚まで
 const eroRank = (days = 3, lim = 20) => { const since = NOWB - days * 86400e3; const all = [];
