@@ -3,19 +3,21 @@
  "key": "1793240361",
  "bbs": "voiceactor",
  "title": "【バンドリ･一家Dumb Rock】橘めい",
- "res": 80,
- "ageHours": 1122.2,
+ "res": 84,
+ "ageHours": 1180.3,
  "ikioi": 2,
  "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1793240361/",
  "cat": "seiyu",
  "board": "声優個人",
- "growth": 5,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 1,
- "fetchedAt": "2026-12-14T20:36:56.527Z",
+ "reactions": 1,
+ "eroHot": [],
+ "fetchedAt": "2026-12-17T06:39:42.104Z",
  "posts": [
   {
    "no": 1,
@@ -576,6 +578,34 @@
    "date": "2026/12/15(火) 05:34:07.56",
    "id": "9CWSSHe0",
    "text": "せやかて工藤"
+  },
+  {
+   "no": 81,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2026/12/15(火) 22:41:38.91",
+   "id": "Knl3CIfQ",
+   "text": "そやね"
+  },
+  {
+   "no": 82,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2026/12/16(水) 07:26:01.31",
+   "id": "YqO6XpLR",
+   "text": "そやのん"
+  },
+  {
+   "no": 83,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2026/12/17(木) 01:14:21.62",
+   "id": "KPuUc6DC",
+   "text": "そやろそやろ"
+  },
+  {
+   "no": 84,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2026/12/17(木) 15:38:24.23",
+   "id": "cJDy1jKe",
+   "text": "最近どうだい？"
   }
  ]
 }
