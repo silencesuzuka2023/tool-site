@@ -3,12 +3,28 @@
  "key": "1795087604",
  "bbs": "ana",
  "title": "【ABC】福戸あや Part6",
- "res": 125,
+ "res": 128,
+ "ageHours": 674.2,
+ "ikioi": 5,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1795087604/",
  "cat": "ana",
  "board": "アナウンサー",
- "images": 37,
- "fetchedAt": "2026-12-13T15:19:36.895Z",
+ "growth": 4,
+ "trend": null,
+ "periodic": true,
+ "must": null,
+ "score": 0,
+ "images": 38,
+ "reactions": 10,
+ "eroHot": [
+  50,
+  54,
+  55
+ ],
+ "ero": true,
+ "eroByContent": true,
+ "eroOK": true,
+ "fetchedAt": "2026-12-17T13:38:42.691Z",
  "posts": [
   {
    "no": 1,
@@ -684,31 +700,31 @@
   },
   {
    "no": 97,
-   "name": "名無しがお伝えします",
+   "name": "あぼーん",
    "date": "2026/12/04(金) 23:34:35.18",
-   "id": "TwwWcKX0",
-   "text": "伊吹那智 ◆xkberHzFgE"
+   "id": "あぼーん",
+   "text": "あぼーん"
   },
   {
    "no": 98,
-   "name": "名無しがお伝えします",
+   "name": "あぼーん",
    "date": "2026/12/04(金) 23:34:49.57",
-   "id": "TwwWcKX0",
-   "text": "http://x.com/ibuki_air"
+   "id": "あぼーん",
+   "text": "あぼーん"
   },
   {
    "no": 99,
-   "name": "名無しがお伝えします",
+   "name": "あぼーん",
    "date": "2026/12/04(金) 23:34:51.62",
-   "id": "TwwWcKX0",
-   "text": "http://x.com/ibuki_air"
+   "id": "あぼーん",
+   "text": "あぼーん"
   },
   {
    "no": 100,
-   "name": "名無しがお伝えします",
+   "name": "あぼーん",
    "date": "2026/12/04(金) 23:34:53.62",
-   "id": "TwwWcKX0",
-   "text": "http://x.com/ibuki_air"
+   "id": "あぼーん",
+   "text": "あぼーん"
   },
   {
    "no": 101,
@@ -884,6 +900,27 @@
    "date": "2026/12/13(日) 23:26:11.65",
    "id": "/3zVNB/+",
    "text": ">>122\n心眼で見抜けよ"
+  },
+  {
+   "no": 126,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/14(月) 07:50:21.75",
+   "id": "aal9xyRv",
+   "text": "しよーもな"
+  },
+  {
+   "no": 127,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/17(木) 22:15:13.23",
+   "id": "xqHE6TjM",
+   "text": "エエ女やな\nhttps://pbs.twimg.com/media/HZpASxZaAAAmShf.jpg"
+  },
+  {
+   "no": 128,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/17(木) 22:17:49.96",
+   "id": "wAsHr6Kc",
+   "text": "もみたい"
   }
  ]
 }
