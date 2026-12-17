@@ -19,7 +19,14 @@ for (const q of queries) {
     const j = await r.json();
     const items = (j.hits || []).filter((h) => h.url && (h.exImage?.url || h.image?.medium)).slice(0, 6)
       .map((h) => ({ n: h.name, u: h.url, i: h.exImage?.url || h.image.medium, p: h.price, s: h.seller?.name || '' }));
-    cache[q] = { at: now, items };
+    let its = items;
+    if (!its.length && q.split(/\s+/).length > 1) {
+      const q2 = [q.split(/\s+/)[0], q.split(/\s+/).slice(-1)[0]].join(' ');
+      await new Promise((z) => setTimeout(z, 2500));
+      const r2 = await fetch(`https://shopping.yahooapis.jp/ShoppingWebService/V3/itemSearch?appid=${APPID}&query=${encodeURIComponent(q2)}&results=6&sort=-score&image_size=300&in_stock=true`); n++;
+      if (r2.ok) its = ((await r2.json()).hits || []).filter((h) => h.url && (h.exImage?.url || h.image?.medium)).slice(0, 6).map((h) => ({ n: h.name, u: h.url, i: h.exImage?.url || h.image.medium, p: h.price, s: h.seller?.name || '' }));
+    }
+    cache[q] = { at: now, items: its };
   } catch (e) { console.log('ERR', q, String(e).slice(0, 80)); }
   await new Promise((z) => setTimeout(z, 2500));
 }

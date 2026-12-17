@@ -171,7 +171,10 @@ const shopBox = (a) => {
   else { const L = STAPLE[a.cat] || STAPLE.other; const h = hashN(a.slug); items = [L[h % L.length], L[(h + 1) % L.length]].filter((x, i, arr) => arr.indexOf(x) === i).map(([t, q]) => ({ t, q, k: 'staple' })); title = `${cat(a.cat).label}好きの定番`; }
   // 画像・商品名・値段つきのカード（Yahoo!ショッピング、もしもアフィリエイト経由。scripts/shop_yahoo.mjs が貯めたもの）
   const yq = items.map((x) => x.q).filter(Boolean); SHOPQ.push(...yq);
-  const cards = yq.flatMap((q) => (SHOPI[q]?.items || []).slice(0, yq.length > 1 ? 3 : 6)).slice(0, 6);
+  let cards = yq.flatMap((q) => (SHOPI[q]?.items || []).slice(0, yq.length > 1 ? 3 : 6)).slice(0, 6);
+  // 商品が見つからない記事は、カテゴリの定番の商品で埋める（全部の記事にカードを出す。2026-12-17 運営者）
+  const stq = (STAPLE[a.cat] || STAPLE.other).map(([, q]) => q); SHOPQ.push(...stq);
+  if (!cards.length) { cards = stq.flatMap((q) => (SHOPI[q]?.items || []).slice(0, 3)).slice(0, 6); if (cards.length && !a.shop?.title) title = `${cat(a.cat).label}好きの定番`; }
   if (cards.length) {
     const mo = (u) => `https://af.moshimo.com/af/c/click?a_id=${AFF.moshimoYahoo}&p_id=1225&pc_id=1925&pl_id=18502&url=${encodeURIComponent(u)}`;
     const a8l = (AFF.a8 || []).filter((x) => x.cats.includes(a.cat)); const a8c = a8l.length ? a8l[hashN(a.slug) % a8l.length] : null;

@@ -1,0 +1,30 @@
+name: shop
+# 記事下の物販カード（Yahoo!ショッピング）の商品をまとめて取る。手動で動かす（定期は popular.yml の中で3時間おき）
+on:
+  workflow_dispatch:
+    inputs:
+      max:
+        description: '1回に取る検索語の数'
+        default: '800'
+permissions:
+  contents: write
+concurrency:
+  group: shop
+jobs:
+  shop:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/shop_yahoo.mjs
+        env:
+          YAHOO_APPID: ${{ secrets.YAHOO_APPID }}
+          SHOP_MAX: ${{ inputs.max }}
+      - name: 保存
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add config/shop_items.json
+          git diff --cached --quiet || (git commit -m "物販カードの商品を更新" && git pull --rebase -q -X theirs && git push)
