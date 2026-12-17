@@ -3,8 +3,8 @@
  "key": "1796539392",
  "bbs": "mj",
  "title": "【孤高の探究者】醍醐大 39発目",
- "res": 885,
- "ageHours": 279.4,
+ "res": 887,
+ "ageHours": 279.9,
  "ikioi": 76,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1796539392/",
  "cat": "mahjong",
@@ -15,7 +15,7 @@
  "must": null,
  "score": 0,
  "images": 181,
- "reactions": 60,
+ "reactions": 61,
  "eroHot": [
   110,
   246,
@@ -44,7 +44,7 @@
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2026-12-17T22:09:31.215Z",
+ "fetchedAt": "2026-12-17T22:39:20.624Z",
  "posts": [
   {
    "no": 1,
@@ -6240,6 +6240,20 @@
    "date": "2026/12/18(金) 06:45:01.98",
    "id": "1NdNjkBP",
    "text": "醍醐プレミアムナイツ"
+  },
+  {
+   "no": 886,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/18(金) 07:32:00.87",
+   "id": "V8ss5RSv",
+   "text": "Premium KITO Coming Soon"
+  },
+  {
+   "no": 887,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/18(金) 07:35:46.73",
+   "id": "6ZnXjYuk",
+   "text": "最高顧問はイジるのは兄者だけにしておけ"
   }
  ]
 }
