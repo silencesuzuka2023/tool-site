@@ -3,23 +3,23 @@
  "key": "1797519715",
  "bbs": "news4vip",
  "title": "VIPで原神 -GENSHIN INPACTO-",
- "res": 31,
- "ageHours": 1.6,
- "ikioi": 476,
+ "res": 33,
+ "ageHours": 2.1,
+ "ikioi": 376,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797519715/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 9,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "fanservice": true,
  "score": 6,
- "images": 17,
+ "images": 18,
  "reactions": 1,
  "eroHot": [],
- "fetchedAt": "2026-12-17T16:36:58.368Z",
+ "fetchedAt": "2026-12-17T17:09:21.012Z",
  "posts": [
   {
    "no": 1,
@@ -237,6 +237,20 @@
    "date": "2026/12/18(金) 01:22:16.487",
    "id": "1JKAUIeEH",
    "text": "来年はココナッツヒツジ年だよよかったね"
+  },
+  {
+   "no": 32,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/18(金) 01:37:25.424",
+   "id": "m86/HGsDH",
+   "text": "https://i.imgur.com/LoKUAdH.jpeg\n\nみっともない干支だよ、はっきり言って"
+  },
+  {
+   "no": 33,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/18(金) 01:58:53.950",
+   "id": "D8RBbmK00",
+   "text": ">>28\nどうみても終わってないだろうに\nスネージナヤ編は終わったけど"
   }
  ]
 }
