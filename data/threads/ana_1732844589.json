@@ -3,18 +3,18 @@
  "key": "1732844589",
  "bbs": "ana",
  "title": "【ウェザーニュース】駒木結衣 vol.33【ゆいちゃん】",
- "res": 510,
- "ageHours": 17960.9,
+ "res": 514,
+ "ageHours": 17997.7,
  "ikioi": 1,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1732844589/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 8,
+ "growth": 3,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
- "images": 36,
+ "images": 37,
  "reactions": 24,
  "eroHot": [
   171,
@@ -27,7 +27,7 @@
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2026-12-17T10:37:08.740Z",
+ "fetchedAt": "2026-12-18T23:28:44.890Z",
  "posts": [
   {
    "no": 1,
@@ -3598,6 +3598,34 @@
    "date": "2026/12/17(木) 19:31:18.47",
    "id": "cNQRxvjz0",
    "text": "岡本とクロスしてる時に私ももうすぐだからって顔してた"
+  },
+  {
+   "no": 511,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/17(木) 21:03:50.85",
+   "id": "vV8KCsk10",
+   "text": "残り少ないゆいちゃんの出番を見逃さないようにしよう"
+  },
+  {
+   "no": 512,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/18(金) 23:22:30.42",
+   "id": "FGvB7Dgm0",
+   "text": "ゆいちゃんも3月で見納めか"
+  },
+  {
+   "no": 513,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/19(土) 02:13:04.57",
+   "id": "11U6TIho0",
+   "text": "愛才りあに似てる\nhttps://m.media-amazon.com/images/I/81LhOweQRHL._AC_UF894,1000_QL80_FMwebp_.jpg"
+  },
+  {
+   "no": 514,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/19(土) 08:14:24.70",
+   "id": "lUL9UzT70",
+   "text": "似てない🐨"
   }
  ]
 }
