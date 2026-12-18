@@ -971,6 +971,54 @@
    "text": "すみませんが誰が2着なんですか？"
   }
  ],
- "approvedImages": [],
- "rejectedImages": []
+ "approvedImages": [
+  "https://i.imgur.com/ZUfslPp.jpeg",
+  "https://i.imgur.com/XPpKnC8.jpeg",
+  "https://i.imgur.com/YhOKqYt.jpeg",
+  "https://imgur.com/WFs3ic8.jpg",
+  "https://i.imgur.com/86vL6Hz.jpeg",
+  "https://i.imgur.com/bJGosT7.jpeg",
+  "https://i.imgur.com/eoPPKaL.jpeg",
+  "https://i.imgur.com/tQ2jIcb.jpeg",
+  "https://i.imgur.com/yJLfHGZ.jpeg",
+  "https://i.imgur.com/bfnf7IM.jpeg",
+  "https://i.imgur.com/ixst7Gl.jpeg",
+  "https://i.imgur.com/E0bpIAZ.jpeg",
+  "https://i.imgur.com/JQf6mLi.jpeg",
+  "https://i.imgur.com/56tZbmM.jpeg",
+  "https://i.imgur.com/VERnaix.jpeg",
+  "https://i.imgur.com/DKRvrNW.jpeg",
+  "https://i.imgur.com/cowgZQN.jpeg",
+  "https://i.imgur.com/ap78lNd.jpeg",
+  "https://i.imgur.com/OLBwSCn.jpeg",
+  "https://i.imgur.com/1Jkyvdr.jpeg",
+  "https://i.imgur.com/RpRkgkq.jpeg",
+  "https://i.imgur.com/1zzmuFH.jpeg",
+  "https://pbs.twimg.com/media/HZpwMqIbsAANLAI.jpg:orig#.jpg",
+  "https://livedoor.blogimg.jp/mashlife/imgs/7/1/71356030.png",
+  "https://i.imgur.com/lppj4EE.jpeg",
+  "https://i.imgur.com/1LrxnIN.jpeg",
+  "https://i.imgur.com/NnIia9M.gif"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/gEgYtMn.gif",
+  "https://i.imgur.com/lzQ7154.gif",
+  "https://i.imgur.com/9uEoYcu.gif",
+  "https://i.imgur.com/AGTjEgj.jpeg"
+ ],
+ "thumb": "https://i.imgur.com/1LrxnIN.jpeg",
+ "shop": {
+  "items": [
+   {
+    "t": "岡田紗佳 写真集",
+    "q": "岡田紗佳 写真集",
+    "k": "deep"
+   },
+   {
+    "t": "Mリーグ公式ガイドブック",
+    "q": "Mリーグ 公式ガイドブック",
+    "k": "staple"
+   }
+  ]
+ }
 }
