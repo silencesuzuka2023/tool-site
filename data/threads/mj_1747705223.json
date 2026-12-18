@@ -3,19 +3,19 @@
  "key": "1747705223",
  "bbs": "mj",
  "title": "【連盟】岡田紗佳 Part2【サクラナイツ】",
- "res": 597,
- "ageHours": 13841.5,
+ "res": 599,
+ "ageHours": 13846.8,
  "ikioi": 1,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1747705223/",
  "cat": "mahjong",
  "board": "麻雀・他",
- "growth": 6,
+ "growth": 3,
  "trend": null,
  "periodic": true,
  "must": null,
  "score": 0,
- "images": 362,
- "reactions": 24,
+ "images": 365,
+ "reactions": 25,
  "eroHot": [
   95,
   98,
@@ -56,12 +56,15 @@
   513,
   514,
   581,
-  585
+  585,
+  593,
+  594,
+  596
  ],
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2026-12-17T19:09:22.971Z",
+ "fetchedAt": "2026-12-18T00:29:05.679Z",
  "posts": [
   {
    "no": 1,
@@ -4241,6 +4244,20 @@
    "date": "2026/12/18(金) 04:08:00.20",
    "id": "IZTtW9ut",
    "text": ">>593\nあらっいいですね"
+  },
+  {
+   "no": 598,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/18(金) 09:03:23.67",
+   "id": "UDP8IocJ",
+   "text": ">>593\nママいいべ"
+  },
+  {
+   "no": 599,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/18(金) 09:08:44.93",
+   "id": "ksP2lrv7",
+   "text": "おかぴー💖✨\nhttps://i.imgur.com/lppj4EE.jpeg\nhttps://i.imgur.com/1LrxnIN.jpeg\nhttps://i.imgur.com/NnIia9M.gif"
   }
  ]
 }
