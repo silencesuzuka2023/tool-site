@@ -3,12 +3,28 @@
  "key": "1784773783",
  "bbs": "ana",
  "title": "【フジ】川辺真美子★新人",
- "res": 62,
+ "res": 64,
+ "ageHours": 3561.2,
+ "ikioi": 0,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1784773783/",
  "cat": "ana",
  "board": "アナウンサー",
- "images": 5,
- "fetchedAt": "2026-12-15T13:19:53.269Z",
+ "growth": 4,
+ "trend": null,
+ "periodic": false,
+ "must": null,
+ "score": 0,
+ "images": 8,
+ "reactions": 3,
+ "eroHot": [
+  6,
+  9,
+  12
+ ],
+ "ero": true,
+ "eroByContent": true,
+ "eroOK": true,
+ "fetchedAt": "2026-12-18T11:40:36.263Z",
  "posts": [
   {
    "no": 1,
@@ -443,6 +459,20 @@
    "date": "2026/12/07(月) 06:55:34.26",
    "id": "NEPek5vv",
    "text": "たぶん川辺がめざまし本体になるよ"
+  },
+  {
+   "no": 63,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/18(金) 09:59:46.96",
+   "id": "4YMzM0YU",
+   "text": "https://livetest.net/load/20261218-081110-223.jpg\n\nhttps://livetest.net/load/20261218-081152-225.jpg\n\nhttps://livetest.net/load/20261218-081302-854.jpg"
+  },
+  {
+   "no": 64,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/18(金) 20:37:46.34",
+   "id": "9AvpXgBg",
+   "text": "今日のプライムニュース可愛い"
   }
  ]
 }
