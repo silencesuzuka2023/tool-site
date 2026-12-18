@@ -22,15 +22,24 @@
       var box = document.createElement('div'); box.className = 'adfb-box';
       box.appendChild(card(list[i++ % list.length]));
       if (el.dataset.slot !== 'side-sticky') box.appendChild(card(list[i++ % list.length]));
-      el.appendChild(box);
+      el.appendChild(box); el.classList.add('ad-fb');
     });
   }
-  // パソコンの右の列：広告が1個だとさみしいので、商品カードを縦にたくさん並べる（2026-12-19 運営者）。AdMax が出ていてもその下に足す
+  // パソコンの右の列：記事が続く限り商品カードを縦に並べる（2026-12-19 運営者）。AdMax が出ていてもその下に足す
+  var SIDE = [], sp = 0, sbox = null;
+  function sideFill() {
+    var main = document.querySelector('main, .main, article'); var col = document.querySelector('aside.side');
+    if (!sbox || !main || !col || !SIDE.length) return;
+    var goal = main.getBoundingClientRect().bottom, n = 0;
+    while (col.getBoundingClientRect().bottom < goal - 40 && n < 12 && sbox.children.length < 200) { sbox.appendChild(card(SIDE[sp++ % SIDE.length])); n++; }
+  }
   function side(list) {
     var el = document.querySelector('.ad[data-slot="side-sticky"]'); if (!el || !list.length || el.querySelector('.adfb-side')) return;
-    var seen = {}, box = document.createElement('div'); box.className = 'adfb-box adfb-side';
-    list.forEach(function (c) { if (seen[c.u] || box.children.length >= 10) return; seen[c.u] = 1; box.appendChild(card(c)); });
-    el.appendChild(box); var st = el.closest('.side-sticky'); if (st) st.classList.add('side-long');
+    var seen = {}; list.forEach(function (c) { if (!seen[c.u]) { seen[c.u] = 1; SIDE.push(c); } });
+    sbox = document.createElement('div'); sbox.className = 'adfb-box adfb-side'; el.appendChild(sbox); el.classList.add('ad-fb');
+    var st = el.closest('.side-sticky'); if (st) st.classList.add('side-long');
+    sideFill(); var t = 0; window.addEventListener('scroll', function () { if (!t) t = setTimeout(function () { t = 0; sideFill(); }, 300); }, { passive: true });
+    window.addEventListener('load', sideFill);
   }
   setTimeout(function () {
     var own = Array.isArray(window.__FB) ? window.__FB : null;

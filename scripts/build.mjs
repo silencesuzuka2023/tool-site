@@ -480,7 +480,7 @@ await fs.writeFile('config/shop_queries.json', JSON.stringify([...new Set(SHOPQ)
 // 広告枠が空のときに出す商品カード（記事以外のページ用）。Yahoo!ショッピングの定番から（2026-12-18 運営者「広告の画像がない」）
 { const mo = (u) => `https://af.moshimo.com/af/c/click?a_id=${AFF.moshimoYahoo}&p_id=1225&pc_id=1925&pl_id=18502&url=${encodeURIComponent(u)}`;
   const qs = Object.values(STAPLE).flat().map(([, q]) => q); const fb = [];
-  for (const q of qs) { const it = (SHOPI[q]?.items || [])[0]; if (it && fb.length < 40) fb.push({ i: it.i, n: it.n, p: it.p, u: mo(it.u) }); }
+  const seenU = new Set(); for (const q of [...new Set([...qs, ...SHOPQ])]) for (const it of (SHOPI[q]?.items || []).slice(0, 3)) { if (it && !seenU.has(it.u) && fb.length < 150) { seenU.add(it.u); fb.push({ i: it.i, n: it.n, p: it.p, u: mo(it.u) }); } } // 右の列を記事の終わりまで埋めるので多めに（2026-12-19）
   await fs.writeFile('public/fb.json', JSON.stringify(fb)); }
 console.log(`built ${arts.length} articles (${threads.length} threads)`);
 
