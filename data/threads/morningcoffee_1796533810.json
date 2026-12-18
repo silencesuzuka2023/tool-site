@@ -3,13 +3,13 @@
  "key": "1796533810",
  "bbs": "morningcoffee",
  "title": "橋迫パイセン、無事えちえちにゃんこ💕🐈‍🐈‍⬛路線に落ち着く",
- "res": 89,
- "ageHours": 280,
- "ikioi": 8,
+ "res": 90,
+ "ageHours": 289,
+ "ikioi": 7,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1796533810/",
  "cat": "idol",
  "board": "モ娘（狼）",
- "growth": 4,
+ "growth": 3,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -27,7 +27,7 @@
   13,
   36
  ],
- "fetchedAt": "2026-12-17T21:09:49.676Z",
+ "fetchedAt": "2026-12-18T06:09:26.200Z",
  "posts": [
   {
    "no": 1,
@@ -651,6 +651,13 @@
    "date": "2026/12/18(金) 06:08:36.57",
    "id": "",
    "text": "着用していた衣装"
+  },
+  {
+   "no": 90,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/18(金) 14:53:48.93",
+   "id": "",
+   "text": "全日程終了しました"
   }
  ]
 }
