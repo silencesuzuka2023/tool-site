@@ -28,10 +28,12 @@
   // パソコンの右の列：記事が続く限り商品カードを縦に並べる（2026-12-19 運営者）。AdMax が出ていてもその下に足す
   var SIDE = [], sp = 0, sbox = null;
   function sideFill() {
-    var main = document.querySelector('main, .main, article'); var col = document.querySelector('aside.side');
-    if (!sbox || !main || !col || !SIDE.length) return;
-    var goal = main.getBoundingClientRect().bottom, n = 0;
-    while (col.getBoundingClientRect().bottom < goal - 40 && n < 12 && sbox.children.length < 200) { sbox.appendChild(card(SIDE[sp++ % SIDE.length])); n++; }
+    var main = document.querySelector('main');
+    if (!sbox || !main || !SIDE.length) return;
+    // 記事の終わりまで。ただし一度に作るのは画面3つ先まで（スクロールに合わせて足す）
+    var goal = Math.min(main.getBoundingClientRect().bottom, window.innerHeight * 4), n = 0;
+    var end = function () { return sbox.lastChild ? sbox.lastChild.getBoundingClientRect().bottom : sbox.getBoundingClientRect().bottom; };
+    while (end() < goal - 140 && n < 30 && sbox.children.length < 400) { sbox.appendChild(card(SIDE[sp++ % SIDE.length])); n++; }
   }
   function side(list) {
     var el = document.querySelector('.ad[data-slot="side-sticky"]'); if (!el || !list.length || el.querySelector('.adfb-side')) return;
