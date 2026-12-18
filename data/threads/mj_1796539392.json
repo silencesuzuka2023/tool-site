@@ -3,18 +3,18 @@
  "key": "1796539392",
  "bbs": "mj",
  "title": "【孤高の探究者】醍醐大 39発目",
- "res": 889,
- "ageHours": 281.4,
- "ikioi": 76,
+ "res": 895,
+ "ageHours": 284.9,
+ "ikioi": 75,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1796539392/",
  "cat": "mahjong",
  "board": "麻雀・他",
- "growth": 4,
+ "growth": 9,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
- "images": 181,
+ "images": 184,
  "reactions": 61,
  "eroHot": [
   110,
@@ -39,12 +39,14 @@
   789,
   818,
   825,
-  871
+  871,
+  891,
+  894
  ],
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2026-12-18T00:09:34.410Z",
+ "fetchedAt": "2026-12-18T03:36:46.634Z",
  "posts": [
   {
    "no": 1,
@@ -6268,6 +6270,48 @@
    "date": "2026/12/18(金) 08:48:56.56",
    "id": "V8ss5RSv",
    "text": ">>888\n臭率と言っても誰もが信じそう"
+  },
+  {
+   "no": 890,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/18(金) 11:01:14.71",
+   "id": "Xnf9nJ4I",
+   "text": "チームもビーストも試合がないので、今日は休亀日"
+  },
+  {
+   "no": 891,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/18(金) 12:05:17.55",
+   "id": "tnb+/ESo",
+   "text": "ええんか…\nhttps://i.imgur.com/8HlJlMT.jpeg"
+  },
+  {
+   "no": 892,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/18(金) 12:17:32.78",
+   "id": "cOPTY/F/",
+   "text": "プレミアムナイトの解説を監督と代わるヒロシ"
+  },
+  {
+   "no": 893,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/18(金) 12:21:42.09",
+   "id": "PIZV3JvL",
+   "text": ">>891\nクマが勝利者インタビューで「前髪切ったのに佐野さんだけ気付いてくれた」って言ってたな\n\nりおを探求する師匠とクマを探求する弟子　(´・ω・`)"
+  },
+  {
+   "no": 894,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/18(金) 12:22:18.48",
+   "id": "iDftCFzF",
+   "text": "りおも孤高疑惑\nhttps://i.imgur.com/dxKgPku.jpeg\nhttps://i.imgur.com/YUR9L8V.jpeg"
+  },
+  {
+   "no": 895,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/18(金) 12:30:19.99",
+   "id": "RCeaNMm2",
+   "text": ">>894\n🦭とヒロシばたのりおとの距離感がスケベだな。"
   }
  ]
 }
