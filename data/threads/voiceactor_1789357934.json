@@ -3,24 +3,28 @@
  "key": "1789357934",
  "bbs": "voiceactor",
  "title": "茅野愛衣 Part136",
- "res": 266,
- "ageHours": 2282,
+ "res": 269,
+ "ageHours": 2285.7,
  "ikioi": 3,
  "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1789357934/",
  "cat": "seiyu",
  "board": "声優個人",
- "growth": 8,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
  "score": 0,
  "images": 10,
- "reactions": 8,
+ "reactions": 9,
  "eroHot": [
   101,
-  228
+  228,
+  265
  ],
- "fetchedAt": "2026-12-18T05:52:32.594Z",
+ "ero": true,
+ "eroByContent": true,
+ "eroOK": true,
+ "fetchedAt": "2026-12-18T09:37:37.216Z",
  "posts": [
   {
    "no": 1,
@@ -1883,6 +1887,27 @@
    "date": "2026/12/18(金) 14:46:19.63",
    "id": "XAs2OimfM",
    "text": "若すぎる"
+  },
+  {
+   "no": 267,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2026/12/18(金) 16:57:09.62",
+   "id": "xwA4SRgKM",
+   "text": "この頃はあの花ブーストでゴリ押しが酷くて好きではなかった\n考えが変わったのはこのすば辺りだ"
+  },
+  {
+   "no": 268,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2026/12/18(金) 18:17:25.43",
+   "id": "KkZN5iAM0",
+   "text": ">>265\nちはやふる2がもう10年以上前で最後のＴＶシリーズの3からももう6年も経つのか\n完結までやってくれないかなあ"
+  },
+  {
+   "no": 269,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2026/12/18(金) 18:21:23.79",
+   "id": "fSqzisl50",
+   "text": ">>265\nいいべ…"
   }
  ]
 }
