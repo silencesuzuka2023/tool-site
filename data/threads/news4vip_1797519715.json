@@ -3,23 +3,26 @@
  "key": "1797519715",
  "bbs": "news4vip",
  "title": "VIPで原神 -GENSHIN INPACTO-",
- "res": 61,
- "ageHours": 10.6,
- "ikioi": 138,
+ "res": 63,
+ "ageHours": 11.1,
+ "ikioi": 136,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797519715/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 2,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "fanservice": true,
  "score": 3,
- "images": 25,
- "reactions": 1,
- "eroHot": [],
- "fetchedAt": "2026-12-18T01:37:53.412Z",
+ "images": 26,
+ "reactions": 2,
+ "eroHot": [
+  60,
+  61
+ ],
+ "fetchedAt": "2026-12-18T02:09:30.331Z",
  "posts": [
   {
    "no": 1,
@@ -447,6 +450,20 @@
    "date": "2026/12/18(金) 10:17:59.659",
    "id": "f0qE2GZGH",
    "text": "https://i.imgur.com/GCkyrDT.jpeg"
+  },
+  {
+   "no": 62,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/18(金) 10:44:38.129",
+   "id": "ENh5scA70",
+   "text": "ヴォジャの尻尾丁寧に洗う係になりたい…"
+  },
+  {
+   "no": 63,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/18(金) 11:00:54.201",
+   "id": "a8/i7zgb0",
+   "text": "https://i.imgur.com/YyNGDA7.jpeg\nエロボディ好"
   }
  ]
 }
