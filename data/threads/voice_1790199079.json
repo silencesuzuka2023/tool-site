@@ -3,13 +3,13 @@
  "key": "1790199079",
  "bbs": "voice",
  "title": "【D＋】DIALOGUE＋ Log36【ダイアローグ】",
- "res": 935,
- "ageHours": 2054.1,
+ "res": 936,
+ "ageHours": 2064.6,
  "ikioi": 11,
  "url": "https://rio2016.5ch.io/test/read.cgi/voice/1790199079/",
  "cat": "seiyu",
  "board": "声優総合",
- "growth": 4,
+ "growth": 3,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 0,
  "reactions": 35,
  "eroHot": [],
- "fetchedAt": "2026-12-18T11:38:13.446Z",
+ "fetchedAt": "2026-12-18T22:10:03.984Z",
  "posts": [
   {
    "no": 1,
@@ -6563,6 +6563,13 @@
    "date": "2026/12/18(金) 20:19:07.81",
    "id": "5oMvY/VI0",
    "text": "ここで面白がってるやつらはライブも行かないしサブスクにも登録する気ないような連中だから"
+  },
+  {
+   "no": 936,
+   "name": "声の出演：名無しさん",
+   "date": "2026/12/19(土) 06:52:01.59",
+   "id": "JG1v8XoZ0",
+   "text": "それがわかっててなんでこんな所にきてるんだい？"
   }
  ]
 }
