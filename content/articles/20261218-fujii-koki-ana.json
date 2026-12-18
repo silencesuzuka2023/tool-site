@@ -9,7 +9,7 @@
   "アナウンサー"
  ],
  "title": "【悲報】フジ藤井弘輝アナ(35)、歌手デビュー→父・藤井フミヤ「意外と歌うまいじゃん」",
- "lead": "【悲報】フジ藤井弘輝アナ(35)、歌手デビュー→父・藤井フミヤ「意外と歌うまいじゃん」",
+ "lead": "フジテレビの藤井弘輝アナが歌手デビューし、父・藤井フミヤの感想が報じられたニュースへの反応スレ。",
  "threadTitle": "フジ藤井弘輝アナが歌手デビュー　父・藤井フミヤの感想は「意外と歌うまいじゃん」",
  "threadUrl": "https://hayabusa9.5ch.io/test/read.cgi/mnewsplus/1797543962/",
  "board": "芸スポ速報+",
@@ -25,8 +25,14 @@
    }
   ]
  },
- "approvedImages": [],
- "rejectedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/cHAzn5S.jpeg",
+  "https://i.imgur.com/vqWpdNV.jpeg",
+  "https://news.mynavi.jp/article/20261218-5561753/ogp_images/ogp.jpg"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/pysVC7g.mp4"
+ ],
  "posts": [
   {
    "no": 2,
@@ -34,13 +40,6 @@
    "date": "2026/12/18(金) 06:47:55.16",
    "id": "UjhZBY7I0",
    "text": "コネコネ"
-  },
-  {
-   "no": 3,
-   "name": "名無しさん＠恐縮です",
-   "date": "2026/12/18(金) 06:48:07.16",
-   "id": "Jg4oRa/70",
-   "text": "https://i.imgur.com/pysVC7g.mp4"
   },
   {
    "no": 4,
@@ -644,5 +643,6 @@
    "マイナビニュース\n\n2026/12/18 00:00\n\nフジテレビの藤井弘輝アナウンサーが歌唱する楽曲「とうめいマンのテ"
   ]
  },
- "newsUrl": "https://news.mynavi.jp/article/20261218-5561753/"
+ "newsUrl": "https://news.mynavi.jp/article/20261218-5561753/",
+ "thumb": "https://i.imgur.com/cHAzn5S.jpeg"
 }

@@ -11,7 +11,7 @@
   "ディズニー"
  ],
  "title": "【朗報】NHK「映像の世紀」、アニメ130年史を特集→ディズニー・手塚治虫・宮﨑駿の足跡",
- "lead": "【朗報】NHK「映像の世紀」、アニメ130年史を特集→ディズニー・手塚治虫・宮﨑駿の足跡",
+ "lead": "NHK「映像の世紀 バタフライエフェクト」がアニメーション130年史を特集すると知り、ディズニーや手塚治虫、出崎統まで語り合ったスレ。",
  "threadTitle": "【テレビ】NHK「映像の世紀」がアニメーション130年史を特集　ディズニー、手塚治虫、宮﨑駿らの足跡を辿る",
  "threadUrl": "https://hayabusa9.5ch.io/test/read.cgi/mnewsplus/1797234787/",
  "board": "芸スポ速報+",
@@ -32,7 +32,13 @@
    }
   ]
  },
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/G9Bmhgm.jpeg",
+  "https://i.imgur.com/OMxjmtk.jpeg",
+  "https://i.imgur.com/cdaTUJB.jpeg",
+  "https://i.imgur.com/u4Aa3bp.jpeg",
+  "https://img.kai-you.net/storage/2026/12/63374809-3871-4ba3-975b-ec9bc83969cf/jpg/animehistory.jpg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -1176,5 +1182,6 @@
    "NHKのドキュメンタリー番組「映像の世紀 バタフライエフェクト」で、「アニメーション 夢を追い続けた130年」と題した内"
   ]
  },
- "newsUrl": "https://kai-you.net/article/97430"
+ "newsUrl": "https://kai-you.net/article/97430",
+ "thumb": "https://img.kai-you.net/storage/2026/12/63374809-3871-4ba3-975b-ec9bc83969cf/jpg/animehistory.jpg"
 }
