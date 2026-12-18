@@ -3,23 +3,23 @@
  "key": "1782696287",
  "bbs": "ana",
  "title": "CBCアナウンサー総合スレッド 24",
- "res": 887,
- "ageHours": 4127,
+ "res": 889,
+ "ageHours": 4132.4,
  "ikioi": 5,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1782696287/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 3,
- "trend": "レッド",
+ "growth": 4,
+ "trend": null,
  "periodic": true,
  "must": null,
- "score": 3,
+ "score": 0,
  "images": 23,
  "reactions": 9,
  "eroHot": [
   218
  ],
- "fetchedAt": "2026-12-18T00:29:07.982Z",
+ "fetchedAt": "2026-12-18T05:51:53.510Z",
  "posts": [
   {
    "no": 1,
@@ -6229,6 +6229,20 @@
    "date": "2026/12/18(金) 09:18:34.66",
    "id": "FbDvthmR",
    "text": "島津靖雄アナ？"
+  },
+  {
+   "no": 888,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/18(金) 10:24:44.70",
+   "id": "u/XEjD+X",
+   "text": ">>885\nテレ東に比べたら被害最小で良かったな"
+  },
+  {
+   "no": 889,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/18(金) 14:48:21.81",
+   "id": "JZMdOjwm",
+   "text": ">>862\nビジネスでサンドラアシになったのをきっかけにガチファンになった加藤愛という例もあるからな"
   }
  ]
 }
