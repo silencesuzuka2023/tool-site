@@ -120,7 +120,17 @@ function parseThread(html) {
 if (process.env.THREADS) {
   const tdir = path.join(DATA, 'threads');
   await fs.mkdir(tdir, { recursive: true });
-  for (const url of process.env.THREADS.split(',').map((x) => x.trim()).filter(Boolean)) {
+  // 「find:板のURL|題名の一部|何時間以内」で、その板の一覧から題名に合うスレを全部取る（Mリーグの夜にブラウザがなくても今夜の本スレを拾えるように。2026-12-18）
+  const URLS = [];
+  for (const u of process.env.THREADS.split(',').map((x) => x.trim()).filter(Boolean)) {
+    const f = u.match(/^find:(https:\/\/[^|]+\/)\|([^|]+)\|(\d+)$/);
+    if (!f) { URLS.push(u); continue; }
+    try { const host = f[1].match(/^https:\/\/[^/]+/)[0]; const bbs = f[1].match(/\/([^/]+)\/$/)[1]; const since = Date.now() / 1000 - (+f[3]) * 3600;
+      const list = parseSubback(await get(f[1] + 'subback.html'), { url: f[1], label: bbs });
+      for (const t of list) if (t.title.includes(f[2]) && +t.key >= since - 6 * 3600) { URLS.push(`${host}/test/read.cgi/${bbs}/${t.key}/`); console.log('find', t.key, t.title, t.res); }
+    } catch (e) { console.log('find NG', e.message); }
+  }
+  for (const url of URLS) {
     const m = url.match(/^(https:\/\/[^/]+)\/test\/read\.cgi\/([^/]+)\/(\d+)/);
     if (!m) { console.log('NG url', url); continue; }
     const [, host, bbs, key] = m;
