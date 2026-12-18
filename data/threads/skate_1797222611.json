@@ -3,13 +3,13 @@
  "key": "1797222611",
  "bbs": "skate",
  "title": "フィギュアスケート★女子シングル part1391(SLIP)",
- "res": 405,
- "ageHours": 107.6,
- "ikioi": 90,
+ "res": 406,
+ "ageHours": 109.6,
+ "ikioi": 89,
  "url": "https://mevius.5ch.io/test/read.cgi/skate/1797222611/",
  "cat": "athlete",
  "board": "スケート",
- "growth": 12,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 3,
  "reactions": 13,
  "eroHot": [],
- "fetchedAt": "2026-12-18T16:09:54.578Z",
+ "fetchedAt": "2026-12-18T18:09:49.335Z",
  "posts": [
   {
    "no": 1,
@@ -2853,6 +2853,13 @@
    "date": "2026/12/19(土) 01:07:23.56",
    "id": "hwHhbZh60",
    "text": "まあPCS36って9点台並べないとでないからそこはね…ｗ"
+  },
+  {
+   "no": 406,
+   "name": "氷上の名無しさん＠実況厳禁",
+   "date": "2026/12/19(土) 02:55:43.24",
+   "id": "gjcF4MrV0",
+   "text": "ジャンプに関しては浅田真央だけなぜあんなに細かい事をぐちぐち言われて大量減点されなきゃいけなかったのかといつも思う\nしかし真央のおかげでアンダーローテが導入され現在のqシステムに繋がったから感謝しかない"
   }
  ]
 }
