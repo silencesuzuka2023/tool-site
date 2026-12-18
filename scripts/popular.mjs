@@ -13,13 +13,15 @@ async function read(days) {
   const r = await fetch('https://api.cloudflare.com/client/v4/graphql', { method: 'POST', headers: { Authorization: `Bearer ${CF_API_TOKEN}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ query, variables }) });
   const j = await r.json();
   if (j.errors?.length) { console.log(JSON.stringify(j.errors)); process.exit(1); }
-  const views = {};
+  const views = {}; let all = 0;
   for (const g of j.data.viewer.accounts[0]?.rumPageloadEventsAdaptiveGroups || []) {
     const p = decodeURIComponent(g.dimensions.requestPath || '');
+    all += g.count;
     if (!p.startsWith('/a/')) continue;
     const key = p.endsWith('/') ? p : p + '/';
     views[key] = (views[key] || 0) + g.count;
   }
+  console.log(`全ページの閲覧数（過去${days}日）`, all);
   return views;
 }
 const views = await read(7);
