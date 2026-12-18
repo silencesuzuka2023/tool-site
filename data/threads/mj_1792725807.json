@@ -3,13 +3,13 @@
  "key": "1792725807",
  "bbs": "mj",
  "title": "麻雀一番街 35丁目",
- "res": 644,
- "ageHours": 1355.7,
+ "res": 645,
+ "ageHours": 1364.2,
  "ikioi": 11,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1792725807/",
  "cat": "mahjong",
  "board": "麻雀・他",
- "growth": 2,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -18,7 +18,7 @@
  "images": 9,
  "reactions": 20,
  "eroHot": [],
- "fetchedAt": "2026-12-18T15:09:52.563Z",
+ "fetchedAt": "2026-12-18T23:36:04.980Z",
  "posts": [
   {
    "no": 1,
@@ -4527,6 +4527,13 @@
    "date": "2026/12/18(金) 23:54:56.91",
    "id": "gXwREapH",
    "text": "雀エボライブまだ続いてるのな"
+  },
+  {
+   "no": 645,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/19(土) 08:28:48.27",
+   "id": "lu4J3jFt",
+   "text": "ジャン爺　アカで新規再スタートしたぞｗ\n今度は全局ガチで行くぜ"
   }
  ]
 }
