@@ -18,15 +18,26 @@
     if (!list || !list.length) return;
     var i = Math.floor(Math.random() * list.length);
     document.querySelectorAll('.ad[data-slot]').forEach(function (el) {
-      if (SLOTS.indexOf(el.dataset.slot) < 0 || !empty(el)) return;
+      if (SLOTS.indexOf(el.dataset.slot) < 0 || el.dataset.slot === 'side-sticky' || !empty(el)) return;
       var box = document.createElement('div'); box.className = 'adfb-box';
       box.appendChild(card(list[i++ % list.length]));
       if (el.dataset.slot !== 'side-sticky') box.appendChild(card(list[i++ % list.length]));
       el.appendChild(box);
     });
   }
+  // パソコンの右の列：広告が1個だとさみしいので、商品カードを縦にたくさん並べる（2026-12-19 運営者）。AdMax が出ていてもその下に足す
+  function side(list) {
+    var el = document.querySelector('.ad[data-slot="side-sticky"]'); if (!el || !list.length || el.querySelector('.adfb-side')) return;
+    var seen = {}, box = document.createElement('div'); box.className = 'adfb-box adfb-side';
+    list.forEach(function (c) { if (seen[c.u] || box.children.length >= 10) return; seen[c.u] = 1; box.appendChild(card(c)); });
+    el.appendChild(box); var st = el.closest('.side-sticky'); if (st) st.classList.add('side-long');
+  }
   setTimeout(function () {
-    if (Array.isArray(window.__FB)) { if (window.__FB.length) run(window.__FB); return; }
-    fetch('/fb.json').then(function (r) { return r.json(); }).then(run).catch(function () {});
+    var own = Array.isArray(window.__FB) ? window.__FB : null;
+    fetch('/fb.json').then(function (r) { return r.json(); }).catch(function () { return []; }).then(function (fb) {
+      fb = fb || [];
+      var main = own ? own : fb; if (main.length) run(main);
+      if (window.innerWidth > 860) side((own || []).concat(fb.slice().sort(function () { return Math.random() - .5; })));
+    });
   }, 4500);
 })();
