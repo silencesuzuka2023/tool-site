@@ -3,21 +3,21 @@
  "key": "1797595220",
  "bbs": "morningcoffee",
  "title": "『つばきファクトリー BAND LIVE 2027 SPRING 「Blaze Up」』FC先行受付のお知らせ",
- "res": 125,
- "ageHours": 3.6,
- "ikioi": 835,
+ "res": 127,
+ "ageHours": 4.1,
+ "ikioi": 737,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1797595220/",
  "cat": "idol",
  "board": "モ娘（狼）",
- "growth": 35,
- "trend": "2027",
+ "growth": 4,
+ "trend": null,
  "periodic": false,
  "must": null,
- "score": 6,
+ "score": 3,
  "images": 1,
  "reactions": 1,
  "eroHot": [],
- "fetchedAt": "2026-12-18T15:37:32.740Z",
+ "fetchedAt": "2026-12-18T16:09:52.655Z",
  "posts": [
   {
    "no": 1,
@@ -893,6 +893,20 @@
    "date": "2026/12/19(土) 00:26:57.30",
    "id": "",
    "text": "半休でも１部の時間じゃ微妙だし遠征組は月火と休み取っとけ"
+  },
+  {
+   "no": 126,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/19(土) 00:44:45.19",
+   "id": "",
+   "text": "武道館よりこっちを電子にしろや"
+  },
+  {
+   "no": 127,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/19(土) 00:57:17.43",
+   "id": "",
+   "text": "バンドライブもう飽きたな\n普通のカラオケコンサートでいいよ"
   }
  ]
 }
