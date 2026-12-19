@@ -3,13 +3,13 @@
  "key": "1797324110",
  "bbs": "ana",
  "title": "■静岡のアナ総合スレッド166■",
- "res": 84,
- "ageHours": 89.3,
+ "res": 85,
+ "ageHours": 89.5,
  "ikioi": 23,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1797324110/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 6,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 1,
  "reactions": 1,
  "eroHot": [],
- "fetchedAt": "2026-12-19T02:03:00.503Z",
+ "fetchedAt": "2026-12-19T02:11:47.460Z",
  "posts": [
   {
    "no": 1,
@@ -606,6 +606,13 @@
    "date": "2026/12/19(土) 10:58:32.42",
    "id": "TIV8xSWL",
    "text": "隣が野久保や高田ちゃんや神谷だと有能に見えるが隣がのだみだと無能にしか見えないライブマン"
+  },
+  {
+   "no": 85,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/19(土) 11:10:07.07",
+   "id": "TIV8xSWL",
+   "text": "政治的な話題にコメントしたくてウズウズしてる松陰寺と早く終われと思ってるアパ丸"
   }
  ]
 }
