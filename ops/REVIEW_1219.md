@@ -31,3 +31,7 @@
 | 1,000 | 3万 | 1,500円 | 5,000円 | 9,000円 |
 | 10,000 | 30万 | 1.5万円 | 4.5万円 | 9万円 |
 | 100,000 | 300万 | 15万円 | 45万円 | 90万円＋純広告 |
+
+## 12/19 17:30 追加
+- IndexNow を導入：鍵ファイル public/<key>.txt（config/site.json の indexnowKey）、.github/workflows/indexnow.yml が content/articles/ への push ごとに新規・更新記事のURLを api.indexnow.org へ送る（Bing・Yahoo!・Naver など。Google は対象外）。cron は使わない。
+- 次：記事の公開時刻をずらす（勢いの高いスレは即時、他は15〜30分おき）。記事は一括で push されるため、build.mjs で publishedAt が未来の記事を隠し、fetch5ch の30分おきビルドで順に出す方式を検討。
