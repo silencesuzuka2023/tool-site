@@ -199,6 +199,64 @@
      "mid": "s00000023027001006000",
      "mat": "4BIRAM+5I9DZU+4XOE+5ZMCH"
     }
+   },
+   {
+    "name": "colleize",
+    "cats": [
+     "anime",
+     "game",
+     "seiyu"
+    ],
+    "text": "アニメ・キャラクター公式グッズ専門【colleize（コレイズ）】",
+    "mat": "4BIRAM+5IUTLM+4RNG+5YRHE",
+    "img": "www19",
+    "ban": {
+     "w": 300,
+     "h": 250,
+     "aid": "261215662334",
+     "wid": "002",
+     "eno": "01",
+     "mid": "s00000022246001017000",
+     "mat": "4BIRAM+5IUTLM+4RNG+61Z81"
+    }
+   },
+   {
+    "name": "GK Store",
+    "cats": [
+     "anime",
+     "game"
+    ],
+    "text": "アニメ・漫画・ゲームのコラボグッズ【GK Store】",
+    "mat": "4BIRAM+5HNYE2+5T6U+5YJRM",
+    "img": "www11",
+    "ban": {
+     "w": 300,
+     "h": 250,
+     "aid": "261215662332",
+     "wid": "002",
+     "eno": "01",
+     "mid": "s00000027111001003000",
+     "mat": "4BIRAM+5HNYE2+5T6U+5YZ75"
+    }
+   },
+   {
+    "name": "プリンセスカフェショップ",
+    "cats": [
+     "anime",
+     "seiyu"
+    ],
+    "text": "アニメ・キャラクターグッズ【プリンセスカフェ公式オンラインショップ】",
+    "mat": "4BIRAM+5H2ISA+4ZT2+5YJRM",
+    "img": "www13",
+    "ban": {
+     "w": 300,
+     "h": 250,
+     "aid": "261215662331",
+     "wid": "002",
+     "eno": "01",
+     "mid": "s00000023303001005000",
+     "mat": "4BIRAM+5H2ISA+4ZT2+5ZEMP"
+    }
    }
   ],
   "_a8note": "A8の広告文は広告主が用意した文言をそのまま使う（書き換えない）",
