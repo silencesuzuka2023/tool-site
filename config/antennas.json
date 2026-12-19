@@ -48,6 +48,114 @@
    ],
    "active": true,
    "status": "2026-12-14 21:30 相互RSS（2ch・VIP・ニュース feed01）とリンクを設置して自動登録申請"
+  },
+  {
+   "id": "bluea",
+   "name": "ブルーアンテナ",
+   "url": "https://blue-a.org/",
+   "g": [],
+   "active": false,
+   "link": true,
+   "status": "2026-12-19 申請（サイドバーに相互リンク）"
+  },
+  {
+   "id": "2chnavi",
+   "name": "2chnavi",
+   "url": "https://2chnavi.net/",
+   "g": [],
+   "active": false,
+   "link": true,
+   "status": "2026-12-19 申請（サイドバーに相互リンク）"
+  },
+  {
+   "id": "2chmap",
+   "name": "２ちゃんマップ",
+   "url": "https://2chmap.com/",
+   "g": [],
+   "active": false,
+   "link": true,
+   "status": "2026-12-19 申請（サイドバーに相互リンク）"
+  },
+  {
+   "id": "newser",
+   "name": "News人",
+   "url": "https://newser.cc/",
+   "g": [],
+   "active": false,
+   "link": true,
+   "status": "2026-12-19 申請（サイドバーに相互リンク）"
+  },
+  {
+   "id": "neraa",
+   "name": "ねらーアンテナ",
+   "url": "http://2channeler.com/",
+   "g": [],
+   "active": false,
+   "link": true,
+   "status": "2026-12-19 申請（サイドバーに相互リンク）"
+  },
+  {
+   "id": "anaguro",
+   "name": "アナグロあんてな",
+   "url": "http://anaguro.yanen.org/",
+   "g": [],
+   "active": false,
+   "link": true,
+   "status": "2026-12-19 申請（サイドバーに相互リンク）"
+  },
+  {
+   "id": "eroantenna",
+   "name": "エロアンテナ",
+   "url": "https://ero-antenna.net/",
+   "g": [],
+   "active": false,
+   "link": true,
+   "status": "2026-12-19 申請（サイドバーに相互リンク）"
+  },
+  {
+   "id": "newmofu",
+   "name": "にゅーもふ",
+   "url": "https://newmofu.doorblog.jp/",
+   "g": [],
+   "active": false,
+   "link": true,
+   "status": "2026-12-19 申請（サイドバーに相互リンク）"
+  },
+  {
+   "id": "newpuru",
+   "name": "にゅーぷる",
+   "url": "https://newpuru.doorblog.jp/",
+   "g": [],
+   "active": false,
+   "link": true,
+   "status": "2026-12-19 申請（サイドバーに相互リンク）"
+  },
+  {
+   "id": "sokuhoulinks",
+   "name": "速報リンクス",
+   "url": "https://sokuhoulinks.ldblog.jp/",
+   "g": [],
+   "active": false,
+   "link": true,
+   "status": "2026-12-19 申請（サイドバーに相互リンク）"
+  },
+  {
+   "id": "moudamepo",
+   "name": "だめぽアンテナ",
+   "url": "http://moudamepo.com/",
+   "g": [],
+   "active": false,
+   "link": true,
+   "status": "2026-12-19 申請（サイドバーに相互リンク）"
+  },
+  {
+   "id": "2chc",
+   "name": "しぃアンテナ",
+   "url": "https://2ch-c.net/",
+   "g": [],
+   "active": false,
+   "link": true,
+   "status": "2026-12-19 申請（サイドバーに相互リンク）"
   }
  ]
 }
