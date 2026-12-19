@@ -231,8 +231,8 @@ const bigRow = (a) => isEroArt(a) || (GAL.includes(a.cat) && !!thumbCands(a)[0])
 const row = (a) => `<li class="row${bigRow(a) ? ' big' : ''}"><a href="/a/${a.slug}/">${thumb(a)}<span class="rt"><span class="ttl">${esc(a.title)}</span><span class="meta">${badges(a)}${jst(a.publishedAt)}<i style="--c:${cat(a.cat).color}">${esc(cat(a.cat).label)}</i><span class="cm-l" data-s="${a.slug}" role="link">コメント(<b>0</b>)</span></span></span></a></li>`;
 
 const PARTNERS = JSON.parse(await fs.readFile('config/antennas.json', 'utf8')).partners.filter((p) => p.active || p.link);
-const sidebar = () => `<aside class="side">
-<section class="box"><h2>人気のスレ</h2>${hot.length ? `<ol class="rank">${hot.map((a) => `<li><a href="/a/${a.slug}/"><span>${esc(a.title)}</span></a></li>`).join('')}</ol>` : '<p class="muted">まとめ記事の公開後に表示します。</p>'}</section>
+const sidebar = (canonical) => `<aside class="side">
+${canonical === '/' ? '' : `<section class="box"><h2>人気のスレ</h2>${hot.length ? `<ol class="rank">${hot.map((a) => `<li><a href="/a/${a.slug}/"><span>${esc(a.title)}</span></a></li>`).join('')}</ol>` : '<p class="muted">まとめ記事の公開後に表示します。</p>'}</section>`}
 <section class="box"><h2>カテゴリ</h2><ul class="cats">${CATS.map((c) => `<li><a href="/c/${c.id}/" style="--c:${c.color}">${esc(c.label)}<span>${arts.filter((a) => a.cat === c.id).length}</span></a></li>`).join('')}</ul></section>
 ${PARTNERS.length ? `<section class="box"><h2>相互リンク</h2><ul class="cats">${PARTNERS.map((p) => `<li><a href="${p.url}" target="_blank" rel="noopener">${esc(p.name)}</a></li>`).join('')}</ul></section>` : ''}<section class="box"><h2>更新情報</h2><p class="muted">新着記事は RSS で受け取れます：<a href="/rss.xml">すべて</a>／<a href="/rss-general.xml">話題</a>／<a href="/rss-gallery.xml">女子アナ・アイドル・スポーツ</a></p></section>
 ${ad('side-sticky') ? `<div class="side-sticky">${ad('side-sticky')}</div>` : ''}</aside>`;
@@ -247,7 +247,7 @@ const layout = ({ title, desc, canonical, body, active, wide, noindex, image }) 
 <link rel="stylesheet" href="/assets/matome.css?v=${CSSV}"></head><body${/<article class="art/.test(body) ? ' class="is-art"' : ''}>
 <header class="hd"><div class="wrap hd-in"><a class="logo" href="/">レコ速</a><form class="sbox" action="/search/" method="get" role="search"><input type="search" name="q" placeholder="記事・レスを検索" aria-label="サイト内検索" autocomplete="off"><button type="submit" aria-label="検索"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg></button></form></div>
 <nav class="gnav"><div class="wrap"><a href="/" class="${active === 'top' ? 'on' : ''}">新着</a>${CATS.map((c) => `<a href="/c/${c.id}/" style="--c:${c.color}" class="${active === c.id ? 'on' : ''}">${esc(c.label)}</a>`).join('')}<a href="/people/" style="--c:#E64980">人物・キャラ</a></div></nav></header>
-<div class="wrap grid${wide ? ' wide' : ''}"><main>${/data-slot="5ch-required"/.test(body) ? '' : ad('5ch-required')}${body}</main>${sidebar()}</div>
+<div class="wrap grid${wide ? ' wide' : ''}"><main>${/data-slot="5ch-required"/.test(body) ? '' : ad('5ch-required')}${body}</main>${sidebar(canonical)}</div>
 <footer class="ft"><div class="wrap"><a class="logo small" href="/">レコ速</a><nav><a href="/about/">運営者情報・削除依頼</a><a href="/privacy/">プライバシーポリシー</a><a href="/rss.xml">RSS</a></nav>
 <p>まとめ記事は5ちゃんねるのスレッドを、書き込みを改変せずに引用元を明記して掲載しています。削除のご依頼は運営者情報のページからお送りください。当サイトはアフィリエイト広告（Amazonアソシエイト含む）を利用しています。Amazonのアソシエイトとして、レコ速は適格販売により収入を得ています。</p></div></footer>${ad('sticky-sp') ? `<div class="sticky-sp" id="stsp"><button class="stsp-x" aria-label="広告を閉じる" onclick="this.parentNode.remove()">×</button>${ad('sticky-sp')}</div>` : ''}${/class="cm-l"/.test(body) ? `<script src="/assets/counts.js?v=${CSSV}" defer></script>` : ''}${/class="img"|class="(vid|yt)/.test(body) ? `<script src="/assets/nextimg.js?v=${CSSV}" defer></script>` : ''}${/class="res"/.test(body) ? `<script src="/assets/seek.js?v=${CSSV}" defer></script>` : ''}${/data-wk=|id="wk-ero"/.test(body) ? `<script src="/assets/weekly.js?v=${CSSV}" defer></script>` : ''}<script src="/assets/adfill.js?v=${CSSV}" defer></script><script src="/assets/nav.js?v=${CSSV}" defer></script></body></html>`;
 
@@ -362,7 +362,7 @@ const tiles = `<nav class="tiles">${[
   tileOf('/c/athlete/', 'スポーツ選手', arts.filter((a) => a.cat === 'athlete' && thumbCands(a)[0])),
 ].join('')}</nav>`;
 const todayRank = eroArtRank(7, 20);
-if (arts.length) await writeList('', '/', arts, `<h1 class="site-h1">レコ速（れこそく）｜5ch・2chまとめ</h1>${rankStrip(todayRank, '今週のエッッ記事', ' <a class="sec-more" href="/ero/">もっと見る</a>')}${top10}<h2 class="sec">新着</h2>`, { title: `${SITE.name}｜まとめ速報`, desc: SITE.tagline, active: 'top' });
+if (arts.length) await writeList('', '/', arts, `<h1 class="site-h1">レコ速｜まとめ速報</h1>${rankStrip(todayRank, '今週のエッッ記事', ' <a class="sec-more" href="/ero/">もっと見る</a>')}${top10}<h2 class="sec">新着</h2>`, { title: `${SITE.name}｜まとめ速報`, desc: SITE.tagline, active: 'top' });
 else await write('', layout({ title: SITE.name, desc: SITE.tagline, canonical: '/', active: 'top', body: `<div class="soon"><p class="big">近日オープン</p><p>5ちゃんねるで盛り上がっているスレッドを、いちばん読みやすくまとめるサイトです。</p></div>` }));
 // エッッ画像ランキングのページ（直近3日・7日）
 { const d3 = eroArtRank(3, 60), d7 = eroArtRank(7, 60);
