@@ -55,3 +55,6 @@
 - DLsite アフィリエイトID recosoku 登録（審査1〜2営業日）。承認後 config/ads.json affiliate.dlsite.on を true に
 - 12/19 17:00〜 アンテナのRSSから募集中サイトを機械的に探索（find-partners workflow、639サイト）。送信：ハウメニージャパン！（Googleフォーム）、mashlife通信（formzu）、NEWSぽけまとめーる（メール）、動画ライダー（問い合わせ）、2ch大相撲（メール）。画像認証待ち（運営者）：アイドル・女子アナ★吟じます、SAMURAI Footballers（livedoor メッセージ）。RSS・リンクだけ設置（連絡手段がFC2フォーム/不明）：まとめたニュース、ROMれ！ペンギン、ベースボール速報、フットボール速報、footballnet、国家総動員報、なんまめ、とらほー速報
 - 依頼送信の累計：15件＋認証待ち2件（目標30件）。残りの候補はFC2フォーム（Claudeは開けない）か画像認証か連絡先なし
+- 12/19 17:40〜 追加送信：まとめランキング w-jp.com（2ch5chカテゴリーのお問い合わせ）、二度見速報 poketuu@outlook.jp、生きもの地球わくわくランド！ ikimono_tikyu@outlook.jp、漫画まとめ速報 manga.systech@gmail.com、哲学ニュースnwk zarathustra1116@yahoo.co.jp、原神速報 info@genshin-soku.com（ゲームRSS）、mutyunのゲーム+αブログ admin@mutyun.com（ゲームRSS）、海外トークログ kanri@toku-log.com、海外の反応リサーチ info@dietlife-withyou.com。うま速は問い合わせフォームが「送信に失敗」→後日再送。いずれもRSS・リンク設置済み
+- 見送り：2chまとめミャアーの戯言（未成年を性的に扱う記事あり）、厳選！韓国情報・easterEgg・いたしん（内容を確認していない／ERO?）、全速・アウトロー速報・趣味のまとめ（更新停止）
+- 依頼送信の累計：24件（＋吟じます・SAMURAI は画像認証待ち）
