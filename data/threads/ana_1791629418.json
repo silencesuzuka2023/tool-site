@@ -3,13 +3,13 @@
  "key": "1791629418",
  "bbs": "ana",
  "title": "【めざましテレビ】井上清華 Part32",
- "res": 310,
- "ageHours": 1676.8,
+ "res": 312,
+ "ageHours": 1677.8,
  "ikioi": 4,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1791629418/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 2,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -29,7 +29,7 @@
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2026-12-19T07:38:27.624Z",
+ "fetchedAt": "2026-12-19T08:36:49.656Z",
  "posts": [
   {
    "no": 1,
@@ -2200,6 +2200,20 @@
    "date": "2026/12/19(土) 16:16:11.71",
    "id": "K1siYvn6",
    "text": "あっても映してくれる時間極端に少ねえからなあ\nあの番組のスタッフは無能すぎる\nというか席が一番端っこという意味がそもそも不明"
+  },
+  {
+   "no": 311,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/19(土) 17:17:28.30",
+   "id": "5t6FyQMR",
+   "text": ">>308\nフット後藤、映さないで下さい🤧"
+  },
+  {
+   "no": 312,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/19(土) 17:24:33.65",
+   "id": "IPLi+69m",
+   "text": ">>307\nこのコピペって何を意味するの？"
   }
  ]
 }
