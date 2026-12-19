@@ -154,6 +154,18 @@
    "active": false,
    "link": true,
    "status": "2026-12-19 逆アクセスで自動審査（申請フォームなし）"
+  },
+  {
+   "id": "newpuru",
+   "name": "にゅーぷる",
+   "url": "https://newpuru.doorblog.jp/",
+   "rss": "https://newpuru.com/rss/2ch-noadult.xml",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS・リンク設置、一般カテゴリー用フォームで申請"
   }
  ]
 }
