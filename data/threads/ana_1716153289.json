@@ -3,12 +3,30 @@
  "key": "1716153289",
  "bbs": "ana",
  "title": "【メ～テレ】小松崎花菜",
- "res": 229,
+ "res": 231,
+ "ageHours": 22654.9,
+ "ikioi": 0,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1716153289/",
  "cat": "ana",
  "board": "アナウンサー",
- "images": 16,
- "fetchedAt": "2026-12-15T13:19:55.528Z",
+ "growth": 4,
+ "trend": null,
+ "periodic": false,
+ "must": null,
+ "score": 0,
+ "images": 17,
+ "reactions": 7,
+ "eroHot": [
+  109,
+  110,
+  114,
+  140,
+  171
+ ],
+ "ero": true,
+ "eroByContent": true,
+ "eroOK": true,
+ "fetchedAt": "2026-12-19T20:09:46.428Z",
  "posts": [
   {
    "no": 1,
@@ -1612,6 +1630,20 @@
    "date": "2026/12/07(月) 06:15:22.05",
    "id": "T5mA6WxN",
    "text": "表に書いてある文字情報なんて、そんなに重要に感じない\nICチップの解析でもしてるのかな、免許証"
+  },
+  {
+   "no": 230,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/20(日) 04:47:45.19",
+   "id": "ls8XfY6g",
+   "text": "覚醒剤事件の捜査の協力者の免許証だけを持って行ったんだよ\n警察と警察がケンカしてる\n警察官と警察OBの覚醒剤中毒、ちょっと酷すぎるよね"
+  },
+  {
+   "no": 231,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/20(日) 04:48:26.98",
+   "id": "ls8XfY6g",
+   "text": "組織名　忘れた"
   }
  ]
 }
