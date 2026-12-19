@@ -206,7 +206,12 @@ const ERO_TALK = /セックス|セッ[●○]?クス|セ[●○]クス|ｾｯｸ
 const REAL_UNDER = /パンツ|ぱんつ|パンチラ|下着|ランジェリー/;
 const PICWORD = /【画像】|【動画】|画像|動画|ｶﾞｿﾞｳ|貼|うｐ/;
 const MINOR = /性的暴行|性被害|強制わいせつ|不同意|逮捕|被告|容疑|求刑|書類送検|女児|男児|幼|園児|赤ちゃん|ベビー|キッズ|春高|高校|インハイ|高専|(?<!大)学生|部活|JK|JC|JS|女子高生|女子中学|中学生|小学生|高校生|幼女|ロリ|メスガキ|子供|子ども|児童|[（(]1[0-7][）)]|1[0-7]歳/;
-const isEro = (t) => !MINOR.test(t.title) && !BODY_NG_2D.test(t.title) && !(REAL_UNDER.test(t.title) && !TWO_D.test(t.title) && (PICWORD.test(t.title) || WOMAN.test(t.title) || REAL.test(t.title))) && (ERO_CORE.test(t.title) || ERO_TALK.test(t.title) || (TWO_D.test(t.title) && ERO_STRONG.test(t.title)) || ERO_STRONG.test(t.title) && (PICWORD.test(t.title) || WOMAN.test(t.title)) || (PICWORD.test(t.title) && WOMAN.test(t.title)));
+// 2026-12-19 運営者「キニ速・ラビット速報のエロ記事を逃さない」：ラビット速報の直近30本のうち、うちの候補に入らなかった型を足す。
+// 「【画像】宇垣美里さん、デカかった」「38歳のおばさん、サンタコス」「山崎邦正の娘、可愛すぎる」「顔面偏差値50.0の女」のように、女性の言葉が「〇〇さん、」「娘」「おばさん」「(44)」で、体・見た目の言葉が「デカ」「可愛」「コス」の題名
+const WOMAN2 = /娘|おばさん|おばちゃん|熟女|美魔女|人妻|嬢|ねーちゃん|姉ちゃん|姉さん|の女(?![将王])|女$|女[、,ｗw！!]|さん[、,（(　 ]|ちゃん[、,（(　 ]|[（(](?:[2-9]\d)[）)]|(?:[2-9]\d)歳/;
+const ERO_LOOK = /デカ|でか|お乳|恵体|豊満|ボディ|むっち|美人|美女|美少女|可愛|かわい|カワイイ|綺麗|きれい|美しすぎ|顔面偏差値|偏差値|コス|サンタ|バニー|ニット|ミニスカ|衣装|写真集|グラビア|水着|ビキニ|色っぽ|艶|大胆|攻め|解禁|露出|ドレス|スタイル|とかいう/;
+const isEro0 = (t) => PICWORD.test(t.title) && WOMAN2.test(t.title) && ERO_LOOK.test(t.title) && !MINOR.test(t.title) && !BODY_NG_REAL.test(t.title);
+const isEro = (t) => !MINOR.test(t.title) && !BODY_NG_2D.test(t.title) && !(REAL_UNDER.test(t.title) && !TWO_D.test(t.title) && (PICWORD.test(t.title) || WOMAN.test(t.title) || REAL.test(t.title))) && (ERO_CORE.test(t.title) || ERO_TALK.test(t.title) || (TWO_D.test(t.title) && ERO_STRONG.test(t.title)) || ERO_STRONG.test(t.title) && (PICWORD.test(t.title) || WOMAN.test(t.title)) || (PICWORD.test(t.title) && WOMAN.test(t.title)) || isEro0(t));
 const score = (t) => {
   let s = 0;
   if (isEro(t)) { s += 4; t.ero = true; }
@@ -317,6 +322,8 @@ await fs.writeFile(snapPath, JSON.stringify(newSnap));
 for (const k of Object.keys(scanned)) if (!candidates.some((t) => t.id === k)) delete scanned[k];
 await fs.writeFile(scannedPath, JSON.stringify(scanned));
 await fs.writeFile(path.join(DATA, 'trends.json'), JSON.stringify({ at: stamp, words: trends }, null, 1));
+// なんJ・なんG・VIP・ニュー速の全スレ題名（取りこぼしの点検用。2026-12-19）
+await fs.writeFile(path.join(DATA, 'quick_titles.json'), JSON.stringify(all.filter((t) => QUICK_B.includes(t.bbs)).map((t) => [t.id, t.title, t.res, isEro(t) ? 1 : 0]))).catch(() => {});
 await fs.writeFile(path.join(DATA, 'candidates.json'), JSON.stringify({ at: stamp, fetched, must: mustCands.map((t) => ({ id: t.id, must: t.must, cat: t.cat, title: t.title, res: t.res, url: t.url })), ero: eroCands.filter((t, i, a) => a.findIndex((x) => x.id === t.id) === i).map((t) => ({ id: t.id, title: t.title, res: t.res, url: t.url, board: t.board, images: t.images, reactions: t.reactions, eroOK: t.eroOK, fanservice: t.fanservice, byContent: t.eroByContent || false, eroHot: t.eroHot || [] })), top: CATS_ALL.flatMap((c) => candidates.filter((t) => t.cat === c).slice(0, 10)) }, null, 1));
 console.log(`kyokyo ${candidates.filter((t) => t.kyokyo).length}, fanservice ${candidates.filter((t) => t.fanservice).length}: ${candidates.filter((t) => t.kyokyo || t.fanservice).slice(0, 15).map((t) => t.title.slice(0, 30)).join(' / ')}`);
 console.log(`boards ${BOARDS.length}, threads ${all.length}, candidates ${candidates.length}, fetched ${fetched.length}, trends ${trends.length}`);
