@@ -551,6 +551,54 @@
    "active": true,
    "link": true,
    "status": "2026-12-19 相互RSS設置、依頼"
+  },
+  {
+   "id": "dougarider",
+   "name": "動画ライダー",
+   "url": "https://dougarider.com/",
+   "rss": "https://dougarider.com/feed",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼"
+  },
+  {
+   "id": "oozumou",
+   "name": "2ch大相撲",
+   "url": "http://xn--2ch-2d8eo32c60z.xyz/",
+   "rss": "http://xn--2ch-2d8eo32c60z.xyz/index.rdf",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼"
+  },
+  {
+   "id": "nanmame",
+   "name": "なんまめ",
+   "url": "https://nanmame.livedoor.blog/",
+   "rss": "https://nanmame.livedoor.blog/index.rdf",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼"
+  },
+  {
+   "id": "toraho",
+   "name": "とらほー速報",
+   "url": "https://toraho.blog.jp/",
+   "rss": "https://toraho.blog.jp/index.rdf",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼"
   }
  ]
 }
