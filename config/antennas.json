@@ -236,6 +236,139 @@
    "active": true,
    "link": true,
    "status": "2026-12-19 相互RSS設置、メール申請（contact@netahori.com）"
+  },
+  {
+   "id": "kyousoku",
+   "name": "今日速2ch",
+   "url": "http://kyousoku.net/",
+   "rss": "http://kyousoku.net/index.rdf",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼送信"
+  },
+  {
+   "id": "gotagota",
+   "name": "ゴタゴタシタニュース",
+   "url": "https://gotagotashita.livedoor.blog/",
+   "rss": "https://gotagotashita.livedoor.blog/index.rdf",
+   "g": [
+    "anime",
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼送信"
+  },
+  {
+   "id": "aobatushin",
+   "name": "青葉通信！",
+   "url": "https://aobatushin-kankore.doorblog.jp/",
+   "rss": "https://aobatushin-kankore.doorblog.jp/index.rdf",
+   "g": [
+    "anime"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼送信"
+  },
+  {
+   "id": "yaruo",
+   "name": "やる夫達のいる日常",
+   "url": "https://yaruonichijou.com/",
+   "rss": "https://yaruonichijou.com/?xml",
+   "g": [
+    "anime"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼送信"
+  },
+  {
+   "id": "gamekouryaku",
+   "name": "ゲーム攻略ブログ",
+   "url": "https://gamekouryaku.livedoor.biz/",
+   "rss": "https://gamekouryaku.livedoor.biz/index.rdf",
+   "g": [
+    "anime"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼送信"
+  },
+  {
+   "id": "hagesoku",
+   "name": "ルッキズム速報",
+   "url": "https://hagesokuho.livedoor.blog/",
+   "rss": "https://hagesokuho.livedoor.blog/index.rdf",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼送信"
+  },
+  {
+   "id": "anige",
+   "name": "アニゲー速報",
+   "url": "http://www.anige-sokuhouvip.com/",
+   "rss": "http://www.anige-sokuhouvip.com/?xml",
+   "g": [
+    "anime"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼送信"
+  },
+  {
+   "id": "airline",
+   "name": "エアライン本舗",
+   "url": "http://airlinehonpo.blog.fc2.com/",
+   "rss": "http://airlinehonpo.blog.fc2.com/?xml",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼送信"
+  },
+  {
+   "id": "shitsumonaru",
+   "name": "為になる？質問ある？まとめ",
+   "url": "https://shitsumonaru.com/",
+   "rss": "https://shitsumonaru.com/feed",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼送信"
+  },
+  {
+   "id": "niwaka",
+   "name": "にわか日報",
+   "url": "http://niwaka2pow.blog.fc2.com/",
+   "rss": "http://niwaka2pow.blog.fc2.com/?xml",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼送信"
+  },
+  {
+   "id": "momiage",
+   "name": "もみあげチャ～シュ～",
+   "url": "https://michaelsan.livedoor.biz/",
+   "rss": "https://michaelsan.livedoor.biz/index.rdf",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼送信"
   }
  ]
 }
