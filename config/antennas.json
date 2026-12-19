@@ -98,24 +98,6 @@
    "status": "2026-12-19 申請（サイドバーに相互リンク）"
   },
   {
-   "id": "newmofu",
-   "name": "にゅーもふ",
-   "url": "https://newmofu.doorblog.jp/",
-   "g": [],
-   "active": false,
-   "link": true,
-   "status": "2026-12-19 申請（サイドバーに相互リンク）"
-  },
-  {
-   "id": "newpuru",
-   "name": "にゅーぷる",
-   "url": "https://newpuru.doorblog.jp/",
-   "g": [],
-   "active": false,
-   "link": true,
-   "status": "2026-12-19 申請（サイドバーに相互リンク）"
-  },
-  {
    "id": "sokuhoulinks",
    "name": "速報リンクス",
    "url": "https://sokuhoulinks.ldblog.jp/",
