@@ -4,7 +4,10 @@ export async function onRequestGet({ request, env }) {
   const q = new URL(request.url).searchParams; const id = q.get('p') || ''; const to = q.get('u') || '';
   const p = (partners.partners || []).find((x) => x.id === id);
   let host = ''; try { host = new URL(to).hostname; } catch {}
-  if (!p || !host || !(p.domains || [new URL(p.url).hostname]).some((d) => host === d || host.endsWith('.' + d))) return Response.redirect('https://reco-soku.com/', 302);
+  // 提携先のサイトと RSS のドメイン（www. は外す）だけ許す。2026-12-19：RSS 側のドメインの記事が飛ばずトップに戻っていたのを直す
+  const base = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
+  const ok = p && (p.domains || [base(p.url), base(p.rss)]).filter(Boolean);
+  if (!p || !host || !ok.some((d) => host === d || host.endsWith('.' + d))) return Response.redirect('https://reco-soku.com/', 302);
   try {
     await env.DB.prepare('CREATE TABLE IF NOT EXISTS outclicks (p TEXT, c TEXT, day TEXT, n INTEGER, PRIMARY KEY (p, c, day))').run();
     const day = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);

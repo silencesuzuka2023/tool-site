@@ -17,10 +17,17 @@ async function feed(p, ctx) {
 }
 // 他サイトの見出しで、性的なもの・未成年を性的に扱うもの・アダルト・賭博は出さない（サムネも出さない）
 const NG = /[（(]1[0-7][）)]|1[0-7]歳|JK|JC|女子高生|女子中学生|中学生|小学生|少女|エロ|エッ[チッ]|おっぱい|乳|谷間|パンツ|パンチラ|下着|水着|グラビア|セクシー|際どい|格好|裸|AV|風俗|ソープ|カジノ|オンカジ|出会い/i;
+// 行き先が go.js で許すドメイン（提携先のサイト・RSS）の記事だけ出す（他ドメインはトップに戻ってしまうため）
+const base = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
+const okHost = (p, u) => { const h = base(u); return !!h && (p.domains || [base(p.url), base(p.rss)]).filter(Boolean).some((d) => h === d || h.endsWith('.' + d)); };
 export async function onRequestGet({ request, waitUntil }) {
   const g = new URL(request.url).searchParams.get('g') || 'general';
-  const list = (partners.partners || []).filter((p) => p.active && (p.g || ['general']).includes(g));
-  const all = (await Promise.all(list.map((p) => feed(p, { waitUntil })))).flat();
+  // 2026-12-19：提携先が50を超え、1回で全部取りに行くと Workers の取得回数の上限で大半が空になり、1サイトだけが並んでいた。
+  // 10分ごとに順番を回して、1回あたり12サイトだけ読む（全サイトが順に表示される）
+  const all0 = (partners.partners || []).filter((p) => p.active && p.rss && (p.g || ['general']).includes(g));
+  const k = Math.floor(Date.now() / 600e3) * 12 % Math.max(all0.length, 1);
+  const list = [...all0.slice(k), ...all0.slice(0, k)].slice(0, 12);
+  const all = (await Promise.all(list.map((p) => feed(p, { waitUntil }).catch(() => [])))).flat().filter((x) => okHost(list.find((p) => p.id === x.p), x.u));
   const out = []; const used = new Set();
   for (let i = 0; out.length < 5 && i < 10; i++) for (const p of list) { const x = all.filter((y) => y.p === p.id)[i]; if (x && !used.has(x.u) && out.length < 5) { used.add(x.u); out.push(x); } }
   return new Response(JSON.stringify({ items: out }), { headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=300' } });
