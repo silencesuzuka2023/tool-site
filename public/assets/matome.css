@@ -363,6 +363,3 @@ body.has-rknav .sticky-sp{bottom:56px}
 .site-h1{font-size:.8rem;font-weight:700;color:#666;margin:4px 0 8px}
 /* タグの帯：上は白・タグの部分だけグレー、タグは白（2026-12-19 運営者が9番を選択） */.gnav{background:#ECEEF1}.gnav a{background:#fff;color:#333}.gnav a.on{background:#111;color:#fff}
 /* 2026-12-19 運営者：上は追従しない／文字を気持ち小さく（キニ速くらい） */.hd{position:static}body{font-size:15px}.ttl{font-size:.98rem}.row.big .ttl{font-size:1.02rem}.gnav a{font-size:.78rem}
-/* スレのデータ・沸点ジャンプ（2026-12-19） */
-.tstat{margin:6px 0 4px;font-size:.78rem;color:var(--sub)}
-.ts-jump{display:inline-block;margin:0 0 10px;padding:6px 12px;border-radius:999px;background:#fff1eb;color:#c2410c;font-size:.85rem;font-weight:700;text-decoration:none}
