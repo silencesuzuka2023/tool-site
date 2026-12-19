@@ -64,11 +64,13 @@ function stagger(list) {
   const note = (a, t) => { const k = (a.tags || [])[0]; if (k && t > (lastBy.get(k) || 0)) lastBy.set(k, t); };
   for (const a of list) if (Date.parse(a.publishedAt) < STAGGER_FROM) note(a, Date.parse(a.publishedAt));
   const neu = list.filter((a) => Date.parse(a.publishedAt) >= STAGGER_FROM).sort((a, b) => Date.parse(a.publishedAt) - Date.parse(b.publishedAt) || (b.ikioi || 0) - (a.ikioi || 0));
-  let slot = 0;
+  let slot = 0, hotSlot = 0;
   for (const a of neu) {
     const base = Date.parse(a.publishedAt), hot = (a.ikioi || 0) >= 3000;
     const k = (a.tags || [])[0], last = k && lastBy.get(k);
-    let rel = hot ? base : Math.min(Math.max(base, slot), base + 45 * 60e3); // 溜まりすぎないよう最大45分
+    // 勢いの高い記事もすぐ出すが、同じ時刻に重ならないよう5分ずつ空ける（2026-12-19 Muse：RSSに同時刻の束が残っていた）
+    let rel = hot ? Math.max(base, hotSlot) : Math.min(Math.max(base, slot), base + 45 * 60e3); // 溜まりすぎないよう最大45分
+    if (hot) hotSlot = rel + 5 * 60e3;
     if (last && rel < last + 3 * 3600e3) rel = last + 3 * 3600e3; // 同じ人物：枠は使わない
     else slot = Math.max(slot, rel + 15 * 60e3);
     note(a, rel);
@@ -496,7 +498,8 @@ const capFeed = (list, [hour, night, day]) => { const ch = {}, cd = {}, last = {
   if ((ch[hk] || 0) >= (hh < 6 ? night : hour) || (cd[dk] || 0) >= day) return false;
   if (k && last[k] && Math.abs(last[k] - t) < 3 * 3600e3) return false;
   ch[hk] = (ch[hk] || 0) + 1; cd[dk] = (cd[dk] || 0) + 1; if (k) last[k] = t; return true; }); };
-const rssOf = (list0, title, lim = [4, 2, 60]) => { const list = capFeed(list0, lim); return `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>${esc(title)}</title><link>${SITE.url}/</link><description>${esc(SITE.tagline)}</description>${list.slice(0, 30).map((a) => `<item><title>${esc(a.title)}</title><link>${SITE.url}/a/${a.slug}/</link><guid>${SITE.url}/a/${a.slug}/</guid><pubDate>${new Date(a.publishedAt).toUTCString()}</pubDate><category>${esc(cat(a.cat).label)}</category>${heroOf(a) ? `<enclosure url="${esc(imgUrl(heroOf(a)))}" type="image/jpeg" length="0"/>` : ''}<description>${esc(`${a.threadTitle || ''}（5ちゃんねる ${a.board || ''}板）`)}</description></item>`).join('')}</channel></rss>`; };
+// RSS は公開時刻の新しい順（2026-12-19 Muse：追記で上がった古い記事が混ざり、順が乱れていた）
+const rssOf = (list0, title, lim = [4, 2, 60]) => { const list = capFeed([...list0].sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt)), lim); return `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>${esc(title)}</title><link>${SITE.url}/</link><description>${esc(SITE.tagline)}</description>${list.slice(0, 30).map((a) => `<item><title>${esc(a.title)}</title><link>${SITE.url}/a/${a.slug}/</link><guid>${SITE.url}/a/${a.slug}/</guid><pubDate>${new Date(a.publishedAt).toUTCString()}</pubDate><category>${esc(cat(a.cat).label)}</category>${heroOf(a) ? `<enclosure url="${esc(imgUrl(heroOf(a)))}" type="image/jpeg" length="0"/>` : ''}<description>${esc(`${a.threadTitle || ''}（5ちゃんねる ${a.board || ''}板）`)}</description></item>`).join('')}</channel></rss>`; };
 // 本物の404（2026-12-19）：404.html が無いと Cloudflare Pages は存在しないURLにトップを200で返す（ソフト404）
 await fs.writeFile(path.join(OUT, '404.html'), layout({ title: `ページが見つかりません｜${SITE.name}`, desc: 'お探しのページは見つかりませんでした', canonical: '/404/', active: '', noindex: true, body: `<div class="soon"><p class="big">ページが見つかりません</p><p>記事が削除されたか、URLが変わった可能性があります。</p><p><a href="/">トップへ</a>／<a href="/search/">記事を検索</a></p></div>` }));
 // IndexNow の鍵ファイル（2026-12-19：新しい記事を Bing・Yahoo! 等にすぐ知らせる。scripts/indexnow.mjs）
