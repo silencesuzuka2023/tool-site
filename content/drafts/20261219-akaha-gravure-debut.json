@@ -41,14 +41,17 @@
    "name": "",
    "date": "2026/12/19(土) 20:32:34.94",
    "id": "2KWU2hYO0",
-   "text": "バトミントンって美人が多いわ\n手足長いし"
+   "text": "バトミントンって美人が多いわ\n手足長いし",
+   "style": "bold"
   },
   {
    "no": 6,
    "name": "",
    "date": "2026/12/19(土) 20:32:38.50",
    "id": "KlRTMgvN0",
-   "text": "ここまで乳デカくなるのはおかしい"
+   "text": "ここまで乳デカくなるのはおかしい",
+   "style": "xl",
+   "react": true
   },
   {
    "no": 7,
@@ -76,7 +79,8 @@
    "name": "",
    "date": "2026/12/19(土) 20:34:14.92",
    "id": "Ho4Xcos/0",
-   "text": "「バトミントン」って書く奴なんなの？"
+   "text": "「バトミントン」って書く奴なんなの？",
+   "style": "purple"
   },
   {
    "no": 11,
@@ -97,7 +101,8 @@
    "name": "",
    "date": "2026/12/19(土) 20:36:30.53",
    "id": "n6aeUPu/0",
-   "text": "クリニックの手柄なのかAIの手柄なのか教えて"
+   "text": "クリニックの手柄なのかAIの手柄なのか教えて",
+   "style": "bold"
   },
   {
    "no": 17,
@@ -146,17 +151,22 @@
    "name": "",
    "date": "2026/12/19(土) 20:37:25.84",
    "id": "zaydSDow0",
-   "text": "別人になってるじゃなくて、元から別人の写真だろが。"
+   "text": "別人になってるじゃなくて、元から別人の写真だろが。",
+   "style": "bold"
   },
   {
    "no": 24,
    "name": "",
    "date": "2026/12/19(土) 20:38:27.81",
    "id": "uT7LS+Kk0",
-   "text": "化け物になってるじゃん　選手時代は美しいのに"
+   "text": "化け物になってるじゃん　選手時代は美しいのに",
+   "style": "red"
   }
  ],
- "approvedImages": [],
+ "approvedImages": [
+  "https://dec.2chan.net/up2/src/fu7713691.png",
+  "https://dec.2chan.net/up2/src/fu7713694.jpg"
+ ],
  "rejectedImages": [],
  "shop": {
   "items": [
@@ -187,5 +197,6 @@
    "https://dec.2chan.net/up2/src/fu7713694.jpg"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/4b7aafd4e705e42668cb191e4df100c7860c69d7"
+ "newsUrl": "https://news.yahoo.co.jp/articles/4b7aafd4e705e42668cb191e4df100c7860c69d7",
+ "thumb": "https://dec.2chan.net/up2/src/fu7713694.jpg"
 }
