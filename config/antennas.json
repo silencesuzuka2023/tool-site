@@ -86,7 +86,7 @@
    "g": [],
    "active": false,
    "link": true,
-   "status": "2026-12-19 申請（サイドバーに相互リンク）"
+   "status": "2026-12-19 申請済（regi.html）"
   },
   {
    "id": "anaguro",
@@ -113,7 +113,7 @@
    "g": [],
    "active": false,
    "link": true,
-   "status": "2026-12-19 申請（サイドバーに相互リンク）"
+   "status": "2026-12-19 申請済（regi.html）"
   },
   {
    "id": "2chc",
@@ -122,7 +122,34 @@
    "g": [],
    "active": false,
    "link": true,
-   "status": "2026-12-19 申請（サイドバーに相互リンク）"
+   "status": "2026-12-19 お問い合わせフォームから自薦済"
+  },
+  {
+   "id": "katuru",
+   "name": "勝つるあんてな！",
+   "url": "https://katuru.com/",
+   "g": [],
+   "active": false,
+   "link": true,
+   "status": "2026-12-19 逆アクセスで自動審査（申請フォームなし）"
+  },
+  {
+   "id": "5chmm",
+   "name": "5chまとめのまとめ",
+   "url": "https://5chmm.jp/",
+   "g": [],
+   "active": false,
+   "link": true,
+   "status": "2026-12-19 逆アクセスで自動審査（申請フォームなし）"
+  },
+  {
+   "id": "2chmm",
+   "name": "2chまとめのまとめ",
+   "url": "https://2chmm.com/",
+   "g": [],
+   "active": false,
+   "link": true,
+   "status": "2026-12-19 逆アクセスで自動審査（申請フォームなし）"
   }
  ]
 }
