@@ -25,6 +25,7 @@
    "note": "19:10｜黒卓 第1戦 対局者（試合開始）",
    "scene": {
     "tb": "黒卓",
+    "h": "東1局",
     "g": 1
    }
   },
@@ -357,7 +358,7 @@
    "note": "19:51｜EARTH JETS：3着に浮上！！",
    "scene": {
     "tb": "白卓",
-    "h": "南3局",
+    "h": "南4局",
     "kind": "result",
     "g": 1
    }
@@ -466,20 +467,6 @@
     "https://pbs.twimg.com/media/HZ0Rv4FaEAAm0p1.jpg"
    ],
    "note": "20:05｜Mリーグ実況：麻雀ch実況：第1試合の詳しい結果",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "白卓"
-   }
-  },
-  {
-   "after": 353,
-   "url": "https://x.com/m_league_/status/2133882208368853449",
-   "by": "m_league_",
-   "img": [
-    "https://pbs.twimg.com/media/HZ0RW0eakAAbmKi.jpg"
-   ],
-   "note": "20:08｜Mリーグ公式：麻雀ch 第2試合の対局者発表",
    "scene": {
     "kind": "post",
     "g": 1,
@@ -6912,8 +6899,7 @@
    "text": ">>145\n♯03 日吉の絶叫ポイント！同時視聴で辰盛！　27:42～\n・もう古橋プロメインでいいんじゃねーのMリーグは\n日吉「僕もそう思います。あなたの言うとおりですね、この人のね。はい。一生そう言っててください」",
    "part": 1,
    "partTitle": "【プロ麻雀リーグ】Mリーグ Part6789",
-   "dno": 167,
-   "style": "green"
+   "dno": 167
   },
   {
    "no": 10168,
@@ -14668,8 +14654,7 @@
    "text": "♯03 日吉の絶叫ポイント！同時視聴で辰盛！　27:42～\n・もう古橋プロメインでいいんじゃねーのMリーグは\n日吉「僕もそう思います。あなたの言うとおりですね、この人のね。はい。一生そう言っててください」",
    "part": 1,
    "partTitle": "【プロ麻雀リーグ】Mリーグ Part6789",
-   "dno": 925,
-   "style": "green"
+   "dno": 925
   },
   {
    "no": 10926,
@@ -15496,5 +15481,5 @@
   "https://i.imgur.com/vJjlqua.png",
   "https://pbs.twimg.com/media/HZ04nI_a8AAIfsr.jpg"
  ],
- "updatedAt": "2026-12-19T00:01:20.606699+00:00"
+ "updatedAt": "2026-12-19T00:03:48.736615+00:00"
 }
