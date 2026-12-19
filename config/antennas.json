@@ -53,10 +53,13 @@
    "id": "bluea",
    "name": "ブルーアンテナ",
    "url": "https://blue-a.org/",
-   "g": [],
-   "active": false,
+   "g": [
+    "general"
+   ],
+   "active": true,
    "link": true,
-   "status": "2026-12-19 申請（サイドバーに相互リンク）"
+   "status": "2026-12-19 申請（サイドバーに相互リンク）",
+   "rss": "https://blue-a.org/index.xml"
   },
   {
    "id": "2chnavi",
