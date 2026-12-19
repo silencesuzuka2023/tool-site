@@ -3,13 +3,13 @@
  "key": "1792725807",
  "bbs": "mj",
  "title": "麻雀一番街 35丁目",
- "res": 651,
- "ageHours": 1372.2,
+ "res": 653,
+ "ageHours": 1379.2,
  "ikioi": 11,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1792725807/",
  "cat": "mahjong",
  "board": "麻雀・他",
- "growth": 2,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -18,7 +18,7 @@
  "images": 9,
  "reactions": 20,
  "eroHot": [],
- "fetchedAt": "2026-12-19T07:38:56.785Z",
+ "fetchedAt": "2026-12-19T14:38:52.010Z",
  "posts": [
   {
    "no": 1,
@@ -4576,6 +4576,20 @@
    "date": "2026/12/19(土) 16:25:08.66",
    "id": "Z6l2PQGT",
    "text": "真の本スレはこちら\n\n麻雀一番街 35丁目\nhttps://jbbs.shitaraba.net/bbs/read.cgi/internet/22249/1791868653/"
+  },
+  {
+   "no": 652,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/19(土) 23:14:22.42",
+   "id": "lu4J3jFt",
+   "text": "ひさしぶりにプレイしたが相変わらずだな・・・\n俺オーラスリーチ→汁柿即ツモ終了\nやっぱだめだな"
+  },
+  {
+   "no": 653,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/19(土) 23:28:56.71",
+   "id": "lu4J3jFt",
+   "text": "どんだけ当たり牌来るんだよｗ\nはい、アンインスト決定！\n無駄！"
   }
  ]
 }

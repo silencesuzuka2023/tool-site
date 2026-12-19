@@ -3,13 +3,13 @@
  "key": "1793238100",
  "bbs": "ana",
  "title": "北海道 NHK・STV・HBC・UHB・HTB・TVh 39",
- "res": 501,
- "ageHours": 1220.4,
+ "res": 504,
+ "ageHours": 1236.9,
  "ikioi": 10,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1793238100/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 3,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 11,
  "reactions": 2,
  "eroHot": [],
- "fetchedAt": "2026-12-18T22:09:42.414Z",
+ "fetchedAt": "2026-12-19T14:38:56.380Z",
  "posts": [
   {
    "no": 1,
@@ -3525,6 +3525,27 @@
    "date": "2026/12/19(土) 06:51:21.43",
    "id": "bc8RcJO0",
    "text": "いおちゃん、かわいいね"
+  },
+  {
+   "no": 502,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/19(土) 14:46:02.68",
+   "id": "npSnc2XH",
+   "text": "バスケ中継のレポーターしてんね"
+  },
+  {
+   "no": 503,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/19(土) 23:22:54.58",
+   "id": "OhCbrIw8",
+   "text": ">>492\nよう、バカ！首吊れよ\n\nククククク\n俺らが気になって仕方ないw\n俺らごときに時間を取られてるバカw"
+  },
+  {
+   "no": 504,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/19(土) 23:29:22.57",
+   "id": "Ejwbbx+s",
+   "text": ">>503\n\n爺首吊れよ"
   }
  ]
 }
