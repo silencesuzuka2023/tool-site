@@ -39,3 +39,10 @@ jobs:
           fi
       - name: IndexNow
         run: '[ -s /tmp/ping.txt ] && node scripts/indexnow.mjs $(cat /tmp/ping.txt) || echo なし'
+      - name: 記事の更新が止まっていないか（4時間新しい記事がなければ1回だけ失敗にして、GitHub の失敗メールで知らせる）
+        run: |
+          node -e '
+          const fs=require("fs");const now=Date.now();
+          const ts=fs.readdirSync("content/articles").filter(f=>f.endsWith(".json")).map(f=>{try{return Date.parse(JSON.parse(fs.readFileSync("content/articles/"+f,"utf8")).publishedAt)}catch{return 0}}).filter(t=>t<=now);
+          const gap=(now-Math.max(...ts))/3600e3; console.log("最新記事から",gap.toFixed(1),"時間");
+          if(gap>=4&&gap<4.5){console.log("::error::記事の更新が4時間止まっています");process.exit(1)}'

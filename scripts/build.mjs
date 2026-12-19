@@ -260,6 +260,21 @@ const row = (a) => `<li class="row${bigRow(a) ? ' big' : ''}"><a href="/a/${a.sl
 const PARTNERS = JSON.parse(await fs.readFile('config/antennas.json', 'utf8')).partners.filter((p) => p.active || p.link);
 // 記事下「他のまとめサイトの新着」：静的HTMLにも提携先（相互RSS）の名前とリンクを出す。JSが読めたら見出しに差し替える（2026-12-19：アンテナの掲載確認はJSを読まないことがあるため）
 // 薄い記事は検索に出さない（2026-12-19 Muse：レス100未満かつ画像10枚未満。新しい記事は48時間は様子を見る）
+// スレのデータ（2026-12-19 Muse「転載だけではない痕跡」「沸点ジャンプ」）：総レス数・参加ID数・時間帯と、一番盛り上がった10分へ飛ぶボタン
+const pdate = (d) => { const m = (d || '').match(/(\d{4})\/(\d{2})\/(\d{2})\D+(\d{2}):(\d{2})/); return m ? Date.UTC(+m[1], m[2] - 1, +m[3], +m[4] - 9, +m[5]) : NaN; };
+function tstat(a) {
+  if (/mleague/.test(a.slug)) return '';
+  const ps = (a.posts || []).filter((p) => p.no && p.text && !isNaN(pdate(p.date)));
+  if (ps.length < 20) return '';
+  const ts = ps.map((p) => pdate(p.date)); const t0 = Math.min(...ts), t1 = Math.max(...ts);
+  const ids = new Set(ps.map((p) => p.id).filter((x) => x && !/^\?+$/.test(x))).size;
+  const b = new Map(); ps.forEach((p, i) => { const k = Math.floor(ts[i] / 600e3); if (!b.has(k)) b.set(k, []); b.get(k).push(p); });
+  const [pk, pl] = [...b.entries()].sort((x, y) => y[1].length - x[1].length)[0];
+  const hm = (t) => new Date(t + 9 * 3600e3).toISOString().slice(11, 16);
+  const span = t1 - t0 > 86400e3 ? `${jst(new Date(t0).toISOString())}〜` : `${hm(t0)}〜${hm(t1)}`;
+  const jump = pl.length >= 4 && t1 - t0 > 30 * 60e3 ? `<a class="ts-jump" href="#r${pl[0].no}">🔥 一番盛り上がった ${hm(pk * 600e3)}頃へ飛ぶ（10分で${pl.length}レス）</a>` : '';
+  return `<p class="tstat">全${num(a.res || ps.length)}レス・掲載${ps.length}レス・参加ID ${ids}・${span}</p>${jump}`;
+}
 const thin = (a) => (a.res || 0) < 100 && (a.approvedImages || []).length < 10 && Date.now() - new Date(a.publishedAt) > 48 * 3600e3;
 const othersSec = (g) => { const ps = PARTNERS.filter((p) => p.active && p.rss && (p.g || ['general']).includes(g)); return `<section class="list-sec others" data-g="${g}"><h2 class="sec">他のまとめサイトの新着</h2><ul class="list ext">${ps.map((p) => `<li class="row"><a href="/go?p=${encodeURIComponent(p.id)}&amp;c=${g}&amp;u=${encodeURIComponent(p.url)}" rel="noopener" target="_blank"><span class="rt"><span class="ttl">${esc(p.name)}の新着記事</span><span class="meta">${esc(p.name)}（外部サイト）</span></span></a></li>`).join('')}</ul></section>`; };
 const sidebar = (canonical) => `<aside class="side">
@@ -352,7 +367,7 @@ const sceneOf = (no) => {
       const hasBody = (p) => { const t = p.text || ''; const imgs = t.match(/h?ttps?:\/\/\S+/g) || []; const rest = t.replace(/h?ttps?:\/\/\S+/g, '').replace(/>>\d+(-\d+)?/g, '').replace(/[\s\-ー・.。、]/g, ''); return rest.length > 0 || imgs.some((u) => APPR.has(u.replace(/^ttp/, 'http'))); };
       body = mleagueBody(a, ordered.filter(hasBody), { clipHtml: (c, kind) => clipHtml({ ...c, note: shortNote(c) }).replace('<div class="clip">', `<div class="clip k-${kind}">`), resHtml, esc });
     }
-    main = `${head}${(a.clips || []).length >= 15 ? `<button class="rp-open" type="button">▶ スレで追体験（試合を早送りで再生）</button><script src="/assets/replay.js?v=${CSSV}" defer></script>` : ''}${news}${ad('5ch-required')}<div class="thread">${sourceBox(a, a.source?.p1)}${body}</div>${src}${prNote}${ad('article-bottom')}${shopBox(a)}${commentBox(a)}${/twitter-tweet/.test(body) ? '<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>' : ''}${/class="rx"/.test(body) ? `<script src="/assets/rx.js?v=${CSSV}" defer></script>` : ''}`;
+    main = `${head}${tstat(a)}${(a.clips || []).length >= 15 ? `<button class="rp-open" type="button">▶ スレで追体験（試合を早送りで再生）</button><script src="/assets/replay.js?v=${CSSV}" defer></script>` : ''}${news}${ad('5ch-required')}<div class="thread">${sourceBox(a, a.source?.p1)}${body}</div>${src}${prNote}${ad('article-bottom')}${shopBox(a)}${commentBox(a)}${/twitter-tweet/.test(body) ? '<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>' : ''}${/class="rx"/.test(body) ? `<script src="/assets/rx.js?v=${CSSV}" defer></script>` : ''}`;
   } else {
     const body = a.sections.map((s) => `<h2>${esc(s.h)}</h2>${s.items ? `<ul>${s.items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : ''}${s.text ? `<p>${esc(s.text)}</p>` : ''}`).join('');
     main = `${head}<div class="orig-body">${body}<div class="sources"><h2>情報元</h2><ul>${a.sources.map((s) => `<li><a href="${s.url}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join('')}</ul></div></div>`;
