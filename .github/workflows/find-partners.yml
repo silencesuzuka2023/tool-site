@@ -1,0 +1,16 @@
+name: find-partners
+# アンテナの登録サイト一覧から相互募集中のまとめを探す（手動）
+on:
+  workflow_dispatch:
+    inputs:
+      lists: { description: '一覧ページのURL（空白区切り）', required: true }
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/find_partners.mjs ${{ inputs.lists }}
