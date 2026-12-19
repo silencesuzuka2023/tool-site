@@ -333,7 +333,9 @@ const sceneOf = (no) => {
   const person = (a.tags || [])[0];
   const same = person ? arts.filter((x) => x.slug !== a.slug && (x.tags || []).includes(person)) : [];
   const related = same.length ? `<section class="list-sec"><h2 class="sec">${esc(person)}の関連記事</h2><ul class="list">${same.slice(0, 12).map(row).join('')}</ul>${same.length > 12 ? `<p class="more-link"><a href="${tagUrl(person)}">${esc(person)}の記事をすべて見る（${same.length}本）</a></p>` : ''}</section>` : '';
-  const more = arts.filter((x) => x.slug !== a.slug && !same.includes(x) && x.cat === a.cat).slice(0, 8);
+  // 次に読む：関連度順（2026-12-19 Muse の式。3×タグ一致＋1×同カテゴリ＋1.5×新しさ(48時間で減衰)。同じ人物の記事は関連記事の側で出すので除く）
+  const at = new Set(a.tags || []); const now = Date.now();
+  const more = arts.filter((x) => x.slug !== a.slug && !same.includes(x)).map((x) => ({ x, sc: 3 * (x.tags || []).filter((t) => at.has(t)).length + (x.cat === a.cat ? 1 : 0) + 1.5 * Math.exp(-Math.max(0, now - new Date(x.publishedAt)) / 3600e3 / 48) })).filter((o) => o.sc >= 1).sort((p, q) => q.sc - p.sc).slice(0, 8).map((o) => o.x);
   const ogi = thumbCands(a)[0]; const og = ogi ? imgUrl(ogi) : '';
   const tcnt = (t) => arts.filter((x) => (x.tags || []).includes(t)).length;
   const personLink = (a.tags || []).filter((t) => tcnt(t) >= 5).slice(0, 2).map((t) => `<a class="ppl-go" href="${tagUrl(t)}">${esc(t)}の画像まとめを見る（${tcnt(t)}本）</a>`).join('');
