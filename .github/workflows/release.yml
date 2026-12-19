@@ -35,7 +35,7 @@ jobs:
           git add -A public
           if ! git diff --cached --quiet; then
             git commit -q -m "公開時刻の来た記事を出す"
-            for i in 1 2 3 4 5; do git push -q origin HEAD:main && break; sleep $((i*5)); git pull -q --rebase -X theirs origin main && node scripts/build.mjs > /dev/null && git add -A public && (git diff --cached --quiet || git commit -q -m "公開時刻の来た記事を出す"); done
+            for i in 1 2 3 4 5; do git push -q origin HEAD:main && break; sleep $((i*5)); git pull -q --rebase --autostash -X theirs origin main && node scripts/build.mjs > /dev/null && git add -A public && (git diff --cached --quiet || git commit -q -m "公開時刻の来た記事を出す"); done
           fi
       - name: IndexNow
         run: '[ -s /tmp/ping.txt ] && node scripts/indexnow.mjs $(cat /tmp/ping.txt) || echo なし'
