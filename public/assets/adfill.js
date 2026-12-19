@@ -12,6 +12,7 @@
     a.querySelector('img').src = c.i; a.querySelector('b').textContent = c.n;
     a.querySelector('em').textContent = c.p ? '¥' + Number(c.p).toLocaleString('ja-JP') : '';
     a.querySelector('img').onerror = function () { a.remove(); };
+    a.addEventListener('click', function () { try { navigator.sendBeacon('/api/shopclick', JSON.stringify({ s: (document.querySelector('article[data-slug]') || {}).dataset ? document.querySelector('article[data-slug]').dataset.slug : location.pathname, k: a.closest('.adfb-side') ? 'side' : 'fill', t: c.n.slice(0, 40) })); } catch (_) {} }); // 空き枠の商品カードのクリックも数える（2026-12-19）
     return a;
   }
   function run(list) {
