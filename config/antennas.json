@@ -599,6 +599,18 @@
    "active": true,
    "link": true,
    "status": "2026-12-19 相互RSS設置、依頼"
+  },
+  {
+   "id": "wjp",
+   "name": "まとめランキング【2ちゃんねるアンテナ】",
+   "url": "https://w-jp.com/2ch5ch/",
+   "rss": "https://w-jp.com/2ch5ch/feed",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、お問い合わせから依頼"
   }
  ]
 }
