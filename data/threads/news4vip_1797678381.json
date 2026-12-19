@@ -3,25 +3,25 @@
  "key": "1797678381",
  "bbs": "news4vip",
  "title": "VIPでアズールレーン",
- "res": 33,
- "ageHours": 10.6,
- "ikioi": 75,
+ "res": 37,
+ "ageHours": 12,
+ "ikioi": 74,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797678381/",
  "cat": "other",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 12,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
  "fanservice": true,
  "score": 3,
- "images": 27,
+ "images": 28,
  "reactions": 3,
  "eroHot": [
   22
  ],
- "fetchedAt": "2026-12-19T21:41:29.934Z",
+ "fetchedAt": "2026-12-19T23:10:34.124Z",
  "posts": [
   {
    "no": 1,
@@ -267,6 +267,20 @@
    "date": "2026/12/20(日) 06:40:35.573",
    "id": "k+4V9t0Q0",
    "text": "https://i.imgur.com/At9DnWq.jpeg"
+  },
+  {
+   "no": 36,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 07:22:05.762",
+   "id": "k+4V9t0Q0",
+   "text": "https://i.imgur.com/WD42RVg.jpeg"
+  },
+  {
+   "no": 37,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 07:51:01.592",
+   "id": "k+4V9t0Q0",
+   "text": "やっとファンタスクが正式加入\nこれで寮舎入り出来て周回がスムーズになる"
   }
  ]
 }
