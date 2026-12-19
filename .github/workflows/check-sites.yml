@@ -14,4 +14,5 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: node scripts/check_sites.mjs ${{ inputs.sites }}
+      - run: for s in ${{ inputs.sites }}; do node scripts/links_tmp.mjs "$s" || true; done
         env: { DEEP: "1" }
