@@ -11,14 +11,17 @@
    "note": "19:02｜KONAMI麻雀格闘倶楽部：がんばれ佐々木寿人！！",
    "scene": {
     "g": 1,
-    "kind": "pre"
+    "kind": "pre",
+    "tb": "白卓"
    }
   },
   {
    "after": 10195,
    "url": "https://x.com/yaginumatakao/status/2133867604691566643",
    "by": "yaginumatakao",
-   "img": [],
+   "img": [
+    "https://pbs.twimg.com/media/HZ0FRKhbUAAHoAi.jpg"
+   ],
    "note": "19:10｜黒卓 第1戦 対局者（試合開始）",
    "scene": {
     "tb": "黒卓",
@@ -284,7 +287,8 @@
    "note": "19:44｜白卓 南3局 佐々木寿人がHIRO柴田からロン（發・赤1・ドラ1（30符3翻））",
    "scene": {
     "tb": "白卓",
-    "g": 1
+    "g": 1,
+    "at": "19:44:14"
    }
   },
   {
@@ -296,9 +300,9 @@
    ],
    "note": "19:45｜赤坂ドリブンズ：早くもオーラス！アガれば2着！たろうさん頼む！",
    "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "白卓"
+    "tb": "白卓",
+    "h": "南4局",
+    "g": 1
    }
   },
   {
@@ -310,8 +314,10 @@
    ],
    "note": "19:48｜Mリーグ実況：麻雀2ch実況：仲林圭が6,000オールでトップ目に",
    "scene": {
-    "g": 1,
-    "tb": "黒卓"
+    "tb": "黒卓",
+    "h": "東2局",
+    "kind": "result",
+    "g": 1
    }
   },
   {
@@ -350,8 +356,10 @@
    "video": true,
    "note": "19:51｜EARTH JETS：3着に浮上！！",
    "scene": {
-    "g": 1,
-    "tb": "黒卓"
+    "tb": "白卓",
+    "h": "南3局",
+    "kind": "result",
+    "g": 1
    }
   },
   {
@@ -433,7 +441,7 @@
    "note": "20:01｜KONAMI麻雀格闘倶楽部：おかえり佐々木寿人！！",
    "scene": {
     "g": 1,
-    "tb": "黒卓"
+    "tb": "白卓"
    }
   },
   {
@@ -447,7 +455,7 @@
    "scene": {
     "tb": "黒卓",
     "g": 1,
-    "at": "20:01:32"
+    "at": "20:01:17"
    }
   },
   {
@@ -479,21 +487,6 @@
    }
   },
   {
-   "after": 355,
-   "url": "https://x.com/EarthJets/status/2133882303671886085",
-   "by": "EarthJets",
-   "img": [
-    "https://pbs.twimg.com/amplify_video_thumb/2133882236118429696/img/rXztIUSXLPULyIzV.jpg",
-    "https://pbs.twimg.com/amplify_video_thumb/2133881968626745344/img/SxWv6sOJ5l2i0Csp.jpg"
-   ],
-   "video": true,
-   "note": "20:09｜EARTH JETS：JETSにプラス！！",
-   "scene": {
-    "g": 1,
-    "tb": "黒卓"
-   }
-  },
-  {
    "after": 377,
    "url": "https://x.com/yaginumatakao/status/2133882990405275908",
    "by": "yaginumatakao",
@@ -507,21 +500,6 @@
    }
   },
   {
-   "after": 431,
-   "url": "https://x.com/AkasakaDrivens/status/2133883347734872356",
-   "by": "AkasakaDrivens",
-   "img": [
-    "https://pbs.twimg.com/media/HZ0TikUa4AAfMUv.jpg",
-    "https://pbs.twimg.com/media/HZ0Tj8_bkAARefg.jpg",
-    "https://pbs.twimg.com/media/HZ0Tkyza8AA4ipF.jpg"
-   ],
-   "note": "20:13｜赤坂ドリブンズ：太、いってらっしゃい！",
-   "scene": {
-    "g": 1,
-    "tb": "黒卓"
-   }
-  },
-  {
    "after": 497,
    "url": "https://x.com/yaginumatakao/status/2133884286109618223",
    "by": "yaginumatakao",
@@ -532,7 +510,7 @@
    "scene": {
     "tb": "黒卓",
     "g": 1,
-    "at": "20:16:50"
+    "at": "20:16:40"
    }
   },
   {
@@ -546,20 +524,6 @@
    "scene": {
     "tb": "黒卓",
     "g": 1
-   }
-  },
-  {
-   "after": 682,
-   "url": "https://x.com/AkasakaDrivens/status/2133885905639448617",
-   "by": "AkasakaDrivens",
-   "img": [
-    "https://pbs.twimg.com/media/HZ0V2odbQAAYh3U.jpg"
-   ],
-   "note": "20:23｜赤坂ドリブンズ：ナイス！今日初アガリ、1,000点",
-   "scene": {
-    "kind": "post",
-    "g": 1,
-    "tb": "白卓"
    }
   },
   {
@@ -620,7 +584,7 @@
   "EARTH JETS",
   "Mリーグ"
  ],
- "title": "【朗報】佐々木寿人、リーチ一発裏の跳満含む4回のアガリで50,900点の圧勝トップｗｗｗ",
+ "title": "【朗報】佐々木寿人、岡田紗佳にリーチ一発裏の跳満直撃→わずか8局で50,900点の圧勝トップｗｗｗ",
  "threadTitle": "【プロ麻雀リーグ】Mリーグ Part6790",
  "lead": "2026年12月18日のMリーグ第1試合（白卓）。佐々木寿人が東場で2連続のアガリ、南1局には岡田紗佳からリーチ一発裏の跳満を直撃。4回のアガリで50,900点の圧勝トップ。",
  "threadUrl": "https://egg.5ch.io/test/read.cgi/mj/1797589065/",
@@ -1106,7 +1070,7 @@
    "date": "2026/12/18(金) 19:52:38.57",
    "id": "/5sv6OQR0",
    "text": "まずいまずいまずい\n\n16 岡田　　 52.6　 　\n21 伊達　　 -61.2",
-   "style": "xl"
+   "style": "red"
   },
   {
    "no": 66,
@@ -11367,7 +11331,8 @@
    "text": "魔王ｷﾀ━━━━(ﾟ∀ﾟ)━━━━!!",
    "part": 1,
    "partTitle": "【プロ麻雀リーグ】Mリーグ Part6789",
-   "dno": 599
+   "dno": 599,
+   "style": "xl"
   },
   {
    "no": 10600,
@@ -11378,7 +11343,7 @@
    "part": 1,
    "partTitle": "【プロ麻雀リーグ】Mリーグ Part6789",
    "dno": 600,
-   "style": "orange"
+   "style": "xl"
   },
   {
    "no": 10601,
@@ -11389,7 +11354,7 @@
    "part": 1,
    "partTitle": "【プロ麻雀リーグ】Mリーグ Part6789",
    "dno": 601,
-   "style": "orange"
+   "style": "xl"
   },
   {
    "no": 10602,
@@ -15531,5 +15496,5 @@
   "https://i.imgur.com/vJjlqua.png",
   "https://pbs.twimg.com/media/HZ04nI_a8AAIfsr.jpg"
  ],
- "updatedAt": "2026-12-18T23:55:13.460390+00:00"
+ "updatedAt": "2026-12-19T00:01:20.606699+00:00"
 }
