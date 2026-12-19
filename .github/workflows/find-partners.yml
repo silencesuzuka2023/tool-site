@@ -6,6 +6,7 @@ on:
       lists: { description: "一覧ページのURL（空白区切り）", required: true }
       skip: { description: "先頭から飛ばす件数", required: false, default: "0" }
       known: { description: "除くホスト", required: false, default: "" }
+      mode: { description: "mail＝募集の文言がなくてもメールのある更新中サイトを出す", required: false, default: "" }
 jobs:
   find:
     runs-on: ubuntu-latest
@@ -16,4 +17,4 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: node scripts/find_partners.mjs ${{ inputs.lists }}
-        env: { SKIP: "${{ inputs.skip }}", KNOWN: "${{ inputs.known }}" }
+        env: { SKIP: "${{ inputs.skip }}", KNOWN: "${{ inputs.known }}", MODE: "${{ inputs.mode }}" }
