@@ -3,9 +3,9 @@
  "key": "1797685005",
  "bbs": "morningcoffee",
  "title": "こんな卒業バトンタッチみたいなタイミングってかつてあったの？",
- "res": 59,
- "ageHours": 5.7,
- "ikioi": 249,
+ "res": 60,
+ "ageHours": 10.7,
+ "ikioi": 134,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1797685005/",
  "cat": "idol",
  "board": "モ娘（狼）",
@@ -13,11 +13,11 @@
  "trend": null,
  "periodic": false,
  "must": null,
- "score": 1,
+ "score": 0,
  "images": 3,
  "reactions": 1,
  "eroHot": [],
- "fetchedAt": "2026-12-19T18:39:34.207Z",
+ "fetchedAt": "2026-12-19T23:41:16.982Z",
  "posts": [
   {
    "no": 1,
@@ -431,6 +431,13 @@
    "date": "2026/12/20(日) 03:38:38.41",
    "id": "",
    "text": "コロナて２０年からとしたらもうすぐ丸七年やん\nそりゃ辞めるやろ"
+  },
+  {
+   "no": 60,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/20(日) 08:40:01.32",
+   "id": "",
+   "text": ">>53\n怪我人と雑魚メンは発表から卒業まで早いってだけだ"
   }
  ]
 }
