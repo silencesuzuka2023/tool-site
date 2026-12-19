@@ -611,6 +611,114 @@
    "active": true,
    "link": true,
    "status": "2026-12-19 相互RSS設置、お問い合わせから依頼"
+  },
+  {
+   "id": "nidomi",
+   "name": "二度見速報",
+   "url": "https://poketuu.blog.jp/",
+   "rss": "https://poketuu.blog.jp/index.rdf",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼"
+  },
+  {
+   "id": "ikimono",
+   "name": "生きもの地球わくわくランド！",
+   "url": "http://creature-earth.xyz/",
+   "rss": "http://creature-earth.xyz/index.rdf",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼"
+  },
+  {
+   "id": "mangasoku",
+   "name": "漫画まとめ速報",
+   "url": "https://manga.itsys-tech.com/",
+   "rss": "https://manga.itsys-tech.com/feed",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼"
+  },
+  {
+   "id": "nwk",
+   "name": "哲学ニュースnwk",
+   "url": "https://nwknews.jp/",
+   "rss": "https://nwknews.jp/index.rdf",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼"
+  },
+  {
+   "id": "genshinsoku",
+   "name": "原神速報",
+   "url": "https://genshin-soku.com/",
+   "rss": "https://genshin-soku.com/feed",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼"
+  },
+  {
+   "id": "mutyun",
+   "name": "mutyunのゲーム+αブログ",
+   "url": "https://www.mutyun.com/",
+   "rss": "https://www.mutyun.com/feed",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼"
+  },
+  {
+   "id": "tokulog",
+   "name": "海外トークログ",
+   "url": "https://toku-log.com/",
+   "rss": "https://toku-log.com/feed/",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼"
+  },
+  {
+   "id": "kaigaires",
+   "name": "海外の反応リサーチ",
+   "url": "https://dietlife-withyou.com/",
+   "rss": "https://dietlife-withyou.com/feed/",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼"
+  },
+  {
+   "id": "umasoku",
+   "name": "うま速",
+   "url": "https://umasoku.com/",
+   "rss": "https://umasoku.com/feed",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼"
   }
  ]
 }
