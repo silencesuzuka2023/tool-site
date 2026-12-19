@@ -16,6 +16,7 @@ for (const d of list) {
       const t = m[2].replace(/<[^>]+>/g, '').trim();
       if (/登録|申請|相互|掲載|RSS募集|サイト追加|参加|お問い合わせ|問い合わせ|contact|entry|regist/i.test(t + ' ' + m[1]) && links.length < 4) { try { links.push(`${t.slice(0, 12)}=${new URL(m[1], fin || u).href}`); } catch {} }
     }
+    if (process.env.DEEP) { const txt = h.replace(/<script[\s\S]*?<\/script>/gi, '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' '); const hits = txt.match(/.{0,60}(登録|申請|相互|メール|問い合わせ|mail|@).{0,60}/g) || []; console.log('  DEEP ' + d + '\n  ' + hits.slice(0, 12).join('\n  ')); const all = [...h.matchAll(/href=["']([^"']+)["'][^>]*>([^<]{0,30})/g)].map((m) => m[2].trim() + '=' + m[1]).filter((x) => /登録|申請|相互|about|contact|問|mail|について/i.test(x)); console.log('  LINKS ' + all.slice(0, 15).join(' ; ')); }
   } catch (e) { st = 'ERR:' + (e.name || '').slice(0, 10); }
   out.push([d, st, fin && fin !== u ? fin : '', title, links.join(' ; ')].join('\t'));
   console.log(out.at(-1));
