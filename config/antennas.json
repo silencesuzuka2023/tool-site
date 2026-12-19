@@ -369,6 +369,55 @@
    "active": true,
    "link": true,
    "status": "2026-12-19 相互RSS設置、依頼送信"
+  },
+  {
+   "id": "ginnga",
+   "name": "VIPブログ銀河",
+   "url": "https://ginnga.blog.jp/",
+   "rss": "https://ginnga.blog.jp/index.rdf",
+   "g": [
+    "general",
+    "anime"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置"
+  },
+  {
+   "id": "globalmatome",
+   "name": "海外からの反応まとめCh",
+   "url": "https://global-matome.com/",
+   "rss": "https://global-matome.com/feed/",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置"
+  },
+  {
+   "id": "hagelicious",
+   "name": "ハゲリシャス速報",
+   "url": "https://hagelicious.com/",
+   "rss": "https://hagelicious.com/feed/",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置"
+  },
+  {
+   "id": "satiiya",
+   "name": "幸癒ニュー速VIP",
+   "url": "https://satiiya.doorblog.jp/",
+   "rss": "https://satiiya.doorblog.jp/index.rdf",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置"
   }
  ]
 }
