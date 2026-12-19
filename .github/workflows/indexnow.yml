@@ -1,0 +1,16 @@
+name: indexnow
+# 記事が main に入ったら IndexNow に知らせる（push で動く。定期実行はなし）
+on:
+  push:
+    branches: [main]
+    paths: ['content/articles/**']
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/indexnow.mjs $(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- content/articles/ | head -100)

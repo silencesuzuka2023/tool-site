@@ -475,6 +475,8 @@ const capFeed = (list, [hour, night, day]) => { const ch = {}, cd = {}, last = {
 const rssOf = (list0, title, lim = [4, 2, 60]) => { const list = capFeed(list0, lim); return `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>${esc(title)}</title><link>${SITE.url}/</link><description>${esc(SITE.tagline)}</description>${list.slice(0, 30).map((a) => `<item><title>${esc(a.title)}</title><link>${SITE.url}/a/${a.slug}/</link><guid>${SITE.url}/a/${a.slug}/</guid><pubDate>${new Date(a.publishedAt).toUTCString()}</pubDate><category>${esc(cat(a.cat).label)}</category>${heroOf(a) ? `<enclosure url="${esc(imgUrl(heroOf(a)))}" type="image/jpeg" length="0"/>` : ''}<description>${esc(`${a.threadTitle || ''}（5ちゃんねる ${a.board || ''}板）`)}</description></item>`).join('')}</channel></rss>`; };
 // 本物の404（2026-12-19）：404.html が無いと Cloudflare Pages は存在しないURLにトップを200で返す（ソフト404）
 await fs.writeFile(path.join(OUT, '404.html'), layout({ title: `ページが見つかりません｜${SITE.name}`, desc: 'お探しのページは見つかりませんでした', canonical: '/404/', active: '', noindex: true, body: `<div class="soon"><p class="big">ページが見つかりません</p><p>記事が削除されたか、URLが変わった可能性があります。</p><p><a href="/">トップへ</a>／<a href="/search/">記事を検索</a></p></div>` }));
+// IndexNow の鍵ファイル（2026-12-19：新しい記事を Bing・Yahoo! 等にすぐ知らせる。scripts/indexnow.mjs）
+if (SITE.indexnowKey) await fs.writeFile(path.join(OUT, `${SITE.indexnowKey}.txt`), SITE.indexnowKey);
 await fs.writeFile(path.join(OUT, 'rss.xml'), rssOf(arts, SITE.name));
 await fs.writeFile(path.join(OUT, 'rss-general.xml'), rssOf(arts.filter((a) => !GAL.includes(a.cat)), `${SITE.name}（話題）`, [2, 1, 30]));
 await fs.writeFile(path.join(OUT, 'rss-gallery.xml'), rssOf(arts.filter((a) => GAL.includes(a.cat)), `${SITE.name}（女子アナ・アイドル・スポーツ選手・声優）`, [1, 1, 12]));
