@@ -1,23 +1,29 @@
 {
- "at": "2026-12-20T05:06",
+ "at": "2026-12-20T07:49",
  "blog": "ラビット速報",
  "total": {
   "n": 45,
-  "seen": 15,
-  "fetched": 2,
+  "seen": 17,
+  "fetched": 3,
   "published": 0
  },
  "byBoard": {
+  "5ch なんG": {
+   "n": 25,
+   "seen": 9,
+   "fetched": 1,
+   "published": 0
+  },
+  "5ch VIP": {
+   "n": 2,
+   "seen": 1,
+   "fetched": 1,
+   "published": 0
+  },
   "おーぷん VIP": {
    "n": 9,
    "seen": 0,
    "fetched": 0,
-   "published": 0
-  },
-  "5ch なんG": {
-   "n": 26,
-   "seen": 8,
-   "fetched": 1,
    "published": 0
   },
   "元スレ不明": {
@@ -31,15 +37,42 @@
    "seen": 7,
    "fetched": 1,
    "published": 0
-  },
-  "5ch VIP": {
-   "n": 1,
-   "seen": 0,
-   "fetched": 0,
-   "published": 0
   }
  },
  "rows": [
+  {
+   "id": "69044249",
+   "date": "2026-12-20 07:10:00",
+   "title": "【画像】外人「NARUTOの『シ●れる女キャラtier』作ったわ。」←結果wwwwwwww",
+   "board": "5ch なんG",
+   "key": 1797687296,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1797687296"
+  },
+  {
+   "id": "69044261",
+   "date": "2026-12-20 06:20:51",
+   "title": "【画像】女の子の配信見てたら急に「生理来た！」って言って離席してワロタｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch VIP",
+   "key": 1797635979,
+   "seen": true,
+   "fetched": true,
+   "published": false,
+   "tid": "news4vip_1797635979"
+  },
+  {
+   "id": "69044189",
+   "date": "2026-12-20 05:30:19",
+   "title": "【画像】小倉優子(43)さん、男子大学生とランチを楽しむｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1797612704,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
   {
    "id": "69044221",
    "date": "2026-12-20 04:30:18",
@@ -491,39 +524,6 @@
    "date": "2026-12-18 17:26:54",
    "title": "共有されていた拷問動画  全身血だらけの三等陸尉は全裸でBGMはアルプスの少女ハイジで編集",
    "board": "元スレ不明"
-  },
-  {
-   "id": "69044118",
-   "date": "2026-12-18 16:20:24",
-   "title": "【悲報】自衛官のリンチ殺人、交代制で昼夜問わず暴行・・・",
-   "board": "5ch なんG",
-   "key": 1797568609,
-   "seen": false,
-   "fetched": false,
-   "published": false,
-   "tid": null
-  },
-  {
-   "id": "69044116",
-   "date": "2026-12-18 15:30:50",
-   "title": "河合郁人さん、発覚後1日で各所から一斉に干され始めるｗｗｗｗｗｗ（※画像あり）",
-   "board": "5ch なんG",
-   "key": 1797568370,
-   "seen": false,
-   "fetched": false,
-   "published": false,
-   "tid": null
-  },
-  {
-   "id": "69044104",
-   "date": "2026-12-18 14:43:02",
-   "title": "【悲報】逮捕された自衛官「(自衛隊の)闇に包まれている所は墓まで持っていくよ。絶対話さない」",
-   "board": "5ch なんG",
-   "key": 1797563798,
-   "seen": false,
-   "fetched": false,
-   "published": false,
-   "tid": null
   }
  ]
 }
