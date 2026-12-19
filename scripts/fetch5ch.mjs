@@ -32,10 +32,34 @@ const POLITICS = /中国|韓国|北朝鮮|南京|靖国|政権|首相|大統領|
 const KW = JSON.parse(await fs.readFile(new URL('../config/keywords.json', import.meta.url)));
 // 自動分類：先頭の【〇〇】が _tags にあればそれを優先し、なければキーワード（上のカテゴリから順に）で決める
 const TAGS = KW._tags || {};
+// 野球（2026-12-19 運営者「野球まとめの傾向を理解して、向こうを見ずに同じスレ・向こうが漏らしたスレまで拾う」。ops/BASEBALL_STUDY.md）
+// 球団名＋選手名だけの題名（「阪神工藤　840万円→6300万円」「中日ファン、流れ星に〇〇残留をお祈り」）を野球と判定する。ほかの意味の言葉（進撃の巨人・阪神高速・楽天証券・広島市 等）は外す
+const BB_TEAM = /(?<!進撃の|巨人の星|ジャイアント)巨人(?!兵|族|化|の星|伝説)|阪神(?!高速|淡路|電車|電鉄|百貨店|大震災|間|梅田|甲子園駅)|中日(?!新聞|関係|友好|首脳|大使)|広島(?!市|県|駅|大学|原爆|平和|大|空港|焼き|風)|ヤクルト(?!1000|レディ|の(ジュース|乳酸菌))|DeNA|横浜(?:DeNA|ベイ)|ベイス|ロッテ(?!リア|の(お菓子|チョコ|ガム))|西武(?!線|鉄道|池袋|新宿|ホールディングス|百貨店)|楽天(?!証券|モバイル|カード|市場|ポイント|経済圏|グループ|銀行|トラベル|ペイ|ブックス|マガジン|ラクマ|リンク|ふるさと|モ|の三木谷)|日ハム|日本ハム(?!の(ハム|ウインナー))|オリックス(?!生命|銀行|レンタ|不動産|グループ)|ソフトバンク(?!G|グループ|モバイル|の孫|携帯|回線)|ホークス|ライオンズ|ファイターズ|イーグルス|マリーンズ|バファローズ|スワローズ|ドラゴンズ|タイガース|ジャイアンツ|カープ|ベイスターズ/;
+const BB_MONEY = /\d[\d,.]*\s*(?:万|億)円?\s*(?:→|⇒|から|➡)\s*\d[\d,.]*\s*(?:万|億)/; // 契約更改の「840万円→6300万円」
+// 記事にした野球の記事の tags（選手名・監督名）を名前の一覧に足して育てる（自分の記事から学ぶ。外のまとめは見ない）
+const BB_GENERIC = /^(巨人|阪神|中日|広島|ヤクルト|DeNA|ロッテ|西武|楽天|日本ハム|オリックス|ソフトバンク|ドラフト|プロ野球|野球|MLB|NPB|WBC|メジャーリーグ|甲子園|高校野球|契約更改|FA|ポスティング|.{0,1})$/;
+let BB_NAMES = [];
+const BB_OTHER = new Set();
+try {
+  const dir = new URL('../content/articles/', import.meta.url);
+  for (const f of await fs.readdir(dir)) {
+    if (!f.endsWith('.json')) continue;
+    const a = JSON.parse(await fs.readFile(new URL(f, dir), 'utf8'));
+    for (const tg of a.tags || []) if (a.cat === 'baseball') { if (!BB_GENERIC.test(tg) && tg.length >= 3 && tg.length <= 10 && !BB_TEAM.test(tg)) BB_NAMES.push(tg); } else BB_OTHER.add(tg);
+  }
+  BB_NAMES = BB_NAMES.filter((w) => !BB_OTHER.has(w) && !/結婚|離婚|熱愛|筋トレ|ラジオ|馬鹿力|サッカー|代表$/.test(w)); // ほかのカテゴリでも使う語（結婚・芸能人の名前 等）は野球の目印にしない
+} catch (e) { console.log('NG bb names', e.message); }
+BB_NAMES = [...new Set(BB_NAMES)];
+const BB_NAME_RX = BB_NAMES.length ? new RegExp(BB_NAMES.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')) : /(?!)/;
+// 野球まとめで記事になりやすい型（契約・移籍・MLB・OBの発言・不祥事・順位ネタ）。点を足す
+const BB_HOT = /契約|更改|年俸|万円|億|FA|自由契約|戦力外|移籍|残留|人的補償|トレード|ポスティング|譲渡金|メジャー|MLB|ロックアウト|「|」|監督|OB|解説|不祥事|体罰|謹慎|Aクラス|Bクラス|最下位|優勝|この中で|順位|流行語|悲報|朗報/;
+const isBaseball = (title) => BB_TEAM.test(title) || BB_NAME_RX.test(title) || (BB_MONEY.test(title) && /選手|投手|野手|更改|契約|年俸/.test(title));
 const classify = (title) => {
   const tag = (title.trim().match(/^【([^】]+)】/) || [])[1];
   if (tag && TAGS[tag]) return TAGS[tag];
-  return Object.keys(KW).filter((c) => !c.startsWith('_')).find((c) => KW[c].some((k) => title.includes(k))) || null;
+  const c = Object.keys(KW).filter((c) => !c.startsWith('_')).find((c) => KW[c].some((k) => title.includes(k))) || null;
+  if ((!c || c === 'news' || c === 'other' || c === 'anime' || c === 'game') && isBaseball(title) && !/漫画|アニメ|ゲーム|パワプロ|プロスピ/.test(title)) return 'baseball';
+  return c;
 };
 const UA = 'Mozilla/5.0 (compatible; reco-soku-fetcher/1.0; +https://reco-soku.com/about/)';
 const sjis = new TextDecoder('shift_jis');
@@ -199,44 +223,6 @@ for (const b of BOARDS) {
   await sleep(1200);
 }
 
-// 野球まとめブログ（なんJ PRIDE・やきう速報 等、config/baseball_matome.json）が記事にした野球のスレを漏らさない（2026-12-19 運営者の指示）
-// ブログの RSS の題名（48時間以内）と、なんJ・なんG・野球板・芸スポのスレの題名を文字の2つ組で照らし、似ていれば t.matome に印を付ける
-// 印の付いたスレはレス数・勢いの足切りなしで候補にし、本文を最優先で取る。照らせなかった題名は matomeMiss に残す（もう落ちたスレ等）
-const MATOME = await readJson(new URL('../config/baseball_matome.json', import.meta.url), { feeds: [] });
-const normT = (s) => s.replace(/【[^】]*】|\[[^\]]*\]|[ｗwWＷ]{2,}|[ｗw]$|[\s　、。,.！!？?…・「」『』（）()〜~ー\-→←↑↓：:]/g, '');
-const bigrams = (s) => { const n = normT(s); const set = new Set(); for (let i = 0; i < n.length - 1; i++) set.add(n.slice(i, i + 2)); return set; };
-const MATOME_B = ['livejupiter', 'livegalileo', 'livebase', 'mnewsplus', 'news4vip', 'news', 'newsplus'];
-const matomeItems = [];
-for (const f of MATOME.feeds || []) {
-  try {
-    const xml = await get(f.url, true);
-    for (const m of xml.matchAll(/<item[\s>][\s\S]*?<\/item>/g)) {
-      const title = decode(((m[0].match(/<title>([\s\S]*?)<\/title>/) || [])[1] || '').replace(/<!\[CDATA\[|\]\]>/g, ''));
-      const link = decode(((m[0].match(/<link>([\s\S]*?)<\/link>/) || [])[1] || '').trim());
-      const date = (m[0].match(/<dc:date>([^<]+)<\/dc:date>|<pubDate>([^<]+)<\/pubDate>/) || []).slice(1).find(Boolean);
-      const at = date ? Date.parse(date) / 1000 : nowSec;
-      if (title && nowSec - at < 48 * 3600) matomeItems.push({ feed: f.name, title, link, at });
-    }
-  } catch (e) { console.log(`NG matome ${f.url}: ${e.message}`); }
-}
-const BASEBALL_RX = new RegExp((KW.baseball || []).map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + '|阪神|中日|楽天|西武|広島|ハム|ヤクルト|横浜|オリックス|鷹|虎|竜|監督|打者|投手');
-const matomeMiss = [];
-for (const it of matomeItems) {
-  const isBase = classify(it.title) === 'baseball' || BASEBALL_RX.test(it.title);
-  if (!isBase) continue;
-  const A = bigrams(it.title);
-  let best = null, bestS = 0;
-  for (const t of all) {
-    if (!MATOME_B.includes(t.bbs)) continue;
-    const B = bigrams(t.title);
-    let hit = 0; for (const g of A) if (B.has(g)) hit++;
-    const sc = hit / Math.max(1, Math.min(A.size, B.size));
-    if (hit >= 4 && sc > bestS) { bestS = sc; best = t; }
-  }
-  if (best && bestS >= 0.4) { best.matome = { feed: it.feed, title: it.title, link: it.link, sim: Math.round(bestS * 100) / 100 }; best.cat = 'baseball'; }
-  else matomeMiss.push({ feed: it.feed, title: it.title, link: it.link });
-}
-console.log(`matome: ${matomeItems.length} items, matched ${all.filter((t) => t.matome).length}, miss ${matomeMiss.length}`);
 
 // 体の話題（胸・脚）の画像スレ（2026-12-14 運営者の指示：キニ速のように積極的に取る。ops/SELECTION.md 3.58）。下着・パンチラ・透け・盗撮の話題は取らない
 const BODY_TOPIC = /巨乳|爆乳|貧乳|おっぱい|ちっぱい|谷間|胸|美脚|脚|生足|太もも|ふともも|太腿|むっちり|ムチムチ|むちむち|スタイル|美尻|お尻|ケツ|くびれ|エロ|えっち|エッチ|スケベ|ドスケベ|えちえち|エチエチ|色気|セクシー|水着|黒タイツ|タイツ|ニーソ|網タイツ|ガーター|パンツ|ぱんつ|パンチラ|下着|ランジェリー/;
@@ -279,8 +265,8 @@ const score = (t) => {
   if (t.trend) s += 3;
   if (t.ageHours <= 6) s += 1;
   if (POLITICS.test(t.title)) s -= 3;
-  // 野球まとめブログが記事にしたスレ・なんJ/なんGの野球スレ（2026-12-19）
-  if (t.matome) s += 5; else if (QUICK_B.includes(t.bbs) && t.cat === 'baseball') s += 1;
+  // なんJ・なんGの野球スレ（2026-12-19 ops/BASEBALL_STUDY.md）
+  if (QUICK_B.includes(t.bbs) && t.cat === 'baseball') s += BB_HOT.test(t.title) ? 3 : 2;
   return s;
 };
 for (const t of all) { t.must = mustOf(t.title); if (t.must) { const p = MUST_RE.find((x) => x.name === t.must); if (['ana', 'idol', 'seiyu'].includes(p.cat) && !['news', 'other'].includes(t.cat) || MUST_ONLY.includes(t.bbs)) t.cat = p.cat; } }
@@ -300,7 +286,7 @@ const candidates0 = all
   // 投資・マネー（2026-12-14 運営者の指示）：投資系の板は200レス以上を目安に、短くない限りまとめる
   .filter((t) => !INVEST_B.includes(t.bbs) || t.res >= 200)
   // なんJ・なんG・VIP・ニュー速の【画像】エロスレは1時間ほどで落ちて80レスに届かないことが多い（キニ速の元スレの大半）。10レス以上あれば候補にして、落ちる前に本文を取る（2026-12-17 運営者「このへんのエロ取ってこれてる？」）
-  .filter((t) => (t.matome && t.res >= 10) || (QUICK_B.includes(t.bbs) && t.cat === 'baseball' && t.res >= 30 && !t.periodic) || (QUICK_B.includes(t.bbs) && isEro(t) && (PICWORD.test(t.title) ? t.res >= 10 : t.res >= 20)) || (t.src === 'open2ch' && t.res >= 10) || (FAN_RX.test(t.title) && t.res >= 30 && (t.growth ?? 0) >= 1) || FAN_ONLY.includes(t.bbs) || INVEST_B.includes(t.bbs) || (t.bbs === 'mj' || ['ana', 'idol', 'nogizaka', 'keyakizaka46', 'morningcoffee', 'idolplus', 'volley', 'skate', 'athletics', 'gymnastics', 'pingpong', 'voiceactor', 'voice'].includes(t.bbs) ? (t.res >= 50 && (t.growth ?? 0) >= 3) : (t.res >= MIN_RES && t.ikioi >= MIN_IKIOI && (!t.periodic || (t.growth ?? 0) >= 150))))
+  .filter((t) => (QUICK_B.includes(t.bbs) && t.cat === 'baseball' && t.res >= 30 && !t.periodic) || (QUICK_B.includes(t.bbs) && isEro(t) && (PICWORD.test(t.title) ? t.res >= 10 : t.res >= 20)) || (t.src === 'open2ch' && t.res >= 10) || (FAN_RX.test(t.title) && t.res >= 30 && (t.growth ?? 0) >= 1) || FAN_ONLY.includes(t.bbs) || INVEST_B.includes(t.bbs) || (t.bbs === 'mj' || ['ana', 'idol', 'nogizaka', 'keyakizaka46', 'morningcoffee', 'idolplus', 'volley', 'skate', 'athletics', 'gymnastics', 'pingpong', 'voiceactor', 'voice'].includes(t.bbs) ? (t.res >= 50 && (t.growth ?? 0) >= 3) : (t.res >= MIN_RES && t.ikioi >= MIN_IKIOI && (!t.periodic || (t.growth ?? 0) >= 150))))
   .map((t) => { const sc = score(t); return { ...t, score: sc }; })
   .sort((a, b) => b.score - a.score || b.ikioi - a.ikioi);
 // 必ず追う人のスレは基準に関係なく先頭に（同じスレが両方にあれば must の方を残す）
@@ -325,10 +311,10 @@ const eroCands = candidates.filter((t) => (t.ero || t.bodypic || (t.fanservice &
 // 本文を取って「画像レス＋それへのエロの反応」が集まっている所（eroHot）を探す
 const FAN_SCAN = Number(process.env.FAN_SCAN || 100000);
 const fanScan = candidates.filter((t) => FAN_RX.test(t.title) && !BODY_NG_2D.test(t.title) && !eroCands.includes(t)).slice(0, FAN_SCAN);
-const matomeCands = candidates.filter((t) => t.matome);
-const toFetch = [...mustCands, ...eroCands, ...matomeCands, ...CATS_ALL.flatMap((c) => candidates.filter((t) => t.cat === c).slice(0, ['ana', 'idol', 'athlete', 'seiyu'].includes(c) ? PER_GAL : PER_CAT))].filter((t, i, a) => a.findIndex((x) => x.id === t.id) === i);
+const bbQuick = candidates.filter((t) => t.cat === 'baseball' && QUICK_B.includes(t.bbs));
+const toFetch = [...mustCands, ...eroCands, ...bbQuick, ...CATS_ALL.flatMap((c) => candidates.filter((t) => t.cat === c).slice(0, ['ana', 'idol', 'athlete', 'seiyu'].includes(c) ? PER_GAL : PER_CAT))].filter((t, i, a) => a.findIndex((x) => x.id === t.id) === i);
 const coreN = FETCH_TOP + PER_GAL * 2 + mustCands.length;
-const fetchList = [...toFetch.filter((t) => mustCands.includes(t) || eroCands.includes(t) || matomeCands.includes(t)), ...toFetch.filter((t) => !mustCands.includes(t) && !eroCands.includes(t)).slice(0, coreN), ...fanScan].filter((t, i, a) => a.findIndex((x) => x.id === t.id) === i);
+const fetchList = [...toFetch.filter((t) => mustCands.includes(t) || eroCands.includes(t) || bbQuick.includes(t)), ...toFetch.filter((t) => !mustCands.includes(t) && !eroCands.includes(t)).slice(0, coreN), ...fanScan].filter((t, i, a) => a.findIndex((x) => x.id === t.id) === i);
 const FETCH_MIN = Number(process.env.FETCH_MIN || 9);
 const t0 = Date.now();
 const scannedPath = path.join(DATA, 'scanned.json');
@@ -381,6 +367,6 @@ await fs.writeFile(scannedPath, JSON.stringify(scanned));
 await fs.writeFile(path.join(DATA, 'trends.json'), JSON.stringify({ at: stamp, words: trends }, null, 1));
 // なんJ・なんG・VIP・ニュー速の全スレ題名（取りこぼしの点検用。2026-12-19）
 await fs.writeFile(path.join(DATA, 'quick_titles.json'), JSON.stringify(all.filter((t) => QUICK_B.includes(t.bbs)).map((t) => [t.id, t.title, t.res, isEro(t) ? 1 : 0]))).catch(() => {});
-await fs.writeFile(path.join(DATA, 'candidates.json'), JSON.stringify({ at: stamp, fetched, must: mustCands.map((t) => ({ id: t.id, must: t.must, cat: t.cat, title: t.title, res: t.res, url: t.url })), ero: eroCands.filter((t, i, a) => a.findIndex((x) => x.id === t.id) === i).map((t) => ({ id: t.id, title: t.title, res: t.res, url: t.url, board: t.board, images: t.images, reactions: t.reactions, eroOK: t.eroOK, fanservice: t.fanservice, byContent: t.eroByContent || false, eroHot: t.eroHot || [] })), baseball: matomeCands.map((t) => ({ id: t.id, title: t.title, res: t.res, url: t.url, board: t.board, matome: t.matome })), matomeMiss, top: CATS_ALL.flatMap((c) => candidates.filter((t) => t.cat === c).slice(0, 10)) }, null, 1));
+await fs.writeFile(path.join(DATA, 'candidates.json'), JSON.stringify({ at: stamp, fetched, must: mustCands.map((t) => ({ id: t.id, must: t.must, cat: t.cat, title: t.title, res: t.res, url: t.url })), ero: eroCands.filter((t, i, a) => a.findIndex((x) => x.id === t.id) === i).map((t) => ({ id: t.id, title: t.title, res: t.res, url: t.url, board: t.board, images: t.images, reactions: t.reactions, eroOK: t.eroOK, fanservice: t.fanservice, byContent: t.eroByContent || false, eroHot: t.eroHot || [] })), baseball: bbQuick.map((t) => ({ id: t.id, title: t.title, res: t.res, url: t.url, board: t.board, score: t.score })), top: CATS_ALL.flatMap((c) => candidates.filter((t) => t.cat === c).slice(0, 10)) }, null, 1));
 console.log(`kyokyo ${candidates.filter((t) => t.kyokyo).length}, fanservice ${candidates.filter((t) => t.fanservice).length}: ${candidates.filter((t) => t.kyokyo || t.fanservice).slice(0, 15).map((t) => t.title.slice(0, 30)).join(' / ')}`);
 console.log(`boards ${BOARDS.length}, threads ${all.length}, candidates ${candidates.length}, fetched ${fetched.length}, trends ${trends.length}`);

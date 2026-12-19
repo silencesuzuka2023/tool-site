@@ -1,7 +1,0 @@
-{
- "note": "野球まとめブログ（2026-12-19 運営者の指示：ここが拾う野球の記事を漏らさない）。fetch5ch が毎回 RSS を読み、題名が似ているなんJ・なんG・野球板・芸スポのスレを candidates.json の baseball に出す。元のスレは主になんJ（livejupiter）",
- "feeds": [
-  { "name": "なんJ PRIDE", "url": "https://nanjpride.blog.jp/index.rdf" },
-  { "name": "野球速報（やきう速報）", "url": "http://blog.livedoor.jp/yakiusoku/index.rdf" }
- ]
-}
