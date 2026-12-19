@@ -92,10 +92,13 @@
    "id": "anaguro",
    "name": "アナグロあんてな",
    "url": "http://anaguro.yanen.org/",
-   "g": [],
-   "active": false,
+   "g": [
+    "general"
+   ],
+   "active": true,
    "link": true,
-   "status": "2026-12-19 申請（サイドバーに相互リンク）"
+   "status": "2026-12-19 相互RSS設置・巡回登録申請",
+   "rss": "https://anaguro.yanen.org/rss/index.xml"
   },
   {
    "id": "sokuhoulinks",
