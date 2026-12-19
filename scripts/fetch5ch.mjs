@@ -88,6 +88,20 @@ function parseSubjectTxt(txt, board) {
   }
   return out;
 }
+// 5ch の subject.txt（板の全スレ）。subback.html はなんJ・なんG で 60〜70 本しか出ず、キニ速・ラビット速報の元スレ（なんJ 49%・なんG 30%）の大半を見落としていた（2026-12-19 点検）
+function parseSubject5ch(txt, board) {
+  const host = board.url.replace(/\/[^/]+\/$/, '');
+  const bbs = board.url.split('/').slice(-2)[0];
+  const out = [];
+  for (const line of txt.split('\n')) {
+    const m = line.match(/^(\d{9,10})\.dat<>(.*)\s*\((\d+)\)\s*$/);
+    if (!m || Number(m[1]) > nowSec) continue;
+    const res = Number(m[3]);
+    const days = Math.max((nowSec - Number(m[1])) / 86400, 1 / 24);
+    out.push({ id: `${bbs}_${m[1]}`, key: m[1], bbs, title: decode(m[2]), res, ageHours: Math.round((nowSec - Number(m[1])) / 360) / 10, ikioi: Math.round(res / days), url: `${host}/test/read.cgi/${bbs}/${m[1]}/`, cat: board.cat, board: board.label });
+  }
+  return out;
+}
 function parseOpen2ch(html) {
   const title = decode((html.match(/<title>([\s\S]*?)<\/title>/) || [])[1] || '');
   const posts = [];
@@ -169,7 +183,8 @@ const all = [];
 
 for (const b of BOARDS) {
   try {
-    const list = /open2ch/.test(b.url) ? parseSubjectTxt(await get(b.url + 'subject.txt', true), b) : parseSubback(await get(b.url + 'subback.html'), b);
+    let list = /open2ch/.test(b.url) ? parseSubjectTxt(await get(b.url + 'subject.txt', true), b) : parseSubback(await get(b.url + 'subback.html'), b);
+    if (!/open2ch/.test(b.url)) { try { const full = parseSubject5ch(await get(b.url + 'subject.txt'), b); if (full.length > list.length) { console.log(`subject.txt ${b.url} ${list.length} -> ${full.length}`); list = full; } } catch (e) { console.log(`NG subject ${b.url}: ${e.message}`); } }
     for (const t of list) {
       if (t.cat === 'auto') { t.autoCat = true; t.cat = classify(t.title) || 'other'; }
       newSnap[t.id] = { res: t.res, at: nowSec };
