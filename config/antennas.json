@@ -74,10 +74,13 @@
    "id": "newser",
    "name": "News人",
    "url": "https://newser.cc/",
-   "g": [],
-   "active": false,
+   "g": [
+    "general"
+   ],
+   "active": true,
    "link": true,
-   "status": "2026-12-19 申請（サイドバーに相互リンク）"
+   "status": "2026-12-19 相互RSS（一般）設置、運営者がフォーム送信",
+   "rss": "https://newser.cc/xml/?genre=0"
   },
   {
    "id": "neraa",
