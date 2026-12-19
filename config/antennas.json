@@ -418,6 +418,139 @@
    "active": true,
    "link": true,
    "status": "2026-12-19 相互RSS設置"
+  },
+  {
+   "id": "kousokuvip",
+   "name": "ハウメニージャパン！",
+   "url": "https://kousokuvip.com/",
+   "rss": "https://kousokuvip.com/feed/",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼"
+  },
+  {
+   "id": "matometa",
+   "name": "まとめたニュース",
+   "url": "http://matometanews.com/",
+   "rss": "http://matometanews.com/index.rdf",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼"
+  },
+  {
+   "id": "pokemongoh",
+   "name": "NEWSぽけまとめーる",
+   "url": "http://pokemon-goh.doorblog.jp/",
+   "rss": "https://pokemon-goh.doorblog.jp/index.rdf",
+   "g": [
+    "anime"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼"
+  },
+  {
+   "id": "mashlife",
+   "name": "mashlife通信",
+   "url": "http://mashlife.doorblog.jp/",
+   "rss": "https://mashlife.doorblog.jp/index.rdf",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼"
+  },
+  {
+   "id": "akbrompen",
+   "name": "ROMれ！ペンギン",
+   "url": "http://www.akb48rompen.com/",
+   "rss": "https://www.akb48rompen.com/index.rdf",
+   "g": [
+    "gallery",
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼"
+  },
+  {
+   "id": "ginjimasu",
+   "name": "アイドル・女子アナ★吟じます",
+   "url": "https://ginjimasu.blog.jp/",
+   "rss": "https://ginjimasu.blog.jp/index.rdf",
+   "g": [
+    "gallery"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼"
+  },
+  {
+   "id": "samuraisoccer",
+   "name": "SAMURAI Footballers",
+   "url": "http://samuraisoccer.doorblog.jp/",
+   "rss": "https://samuraisoccer.doorblog.jp/index.rdf",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼"
+  },
+  {
+   "id": "baseballnews",
+   "name": "ベースボール速報",
+   "url": "http://baseball-news.doorblog.jp/",
+   "rss": "https://baseball-news.doorblog.jp/index.rdf",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼"
+  },
+  {
+   "id": "football2ch",
+   "name": "フットボール速報",
+   "url": "http://football-2ch.com/",
+   "rss": "http://football-2ch.com/index.rdf",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼"
+  },
+  {
+   "id": "footballnet",
+   "name": "footballnet",
+   "url": "http://footballnet.2chblog.jp/",
+   "rss": "https://footballnet.2chblog.jp/index.rdf",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼"
+  },
+  {
+   "id": "totalwar",
+   "name": "国家総動員報",
+   "url": "http://totalwar.doorblog.jp/",
+   "rss": "https://totalwar.doorblog.jp/index.rdf",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼"
   }
  ]
 }
