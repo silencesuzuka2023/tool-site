@@ -3,13 +3,13 @@
  "key": "1749220349",
  "bbs": "mj",
  "title": "伊達朱里紗って麻雀プロ以外に友達いるの？",
- "res": 633,
- "ageHours": 13404.9,
+ "res": 635,
+ "ageHours": 13451.7,
  "ikioi": 1,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1749220349/",
  "cat": "mahjong",
  "board": "麻雀・他",
- "growth": 3,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 2,
  "reactions": 9,
  "eroHot": [],
- "fetchedAt": "2026-12-17T03:30:10.434Z",
+ "fetchedAt": "2026-12-19T02:14:08.521Z",
  "posts": [
   {
    "no": 1,
@@ -4448,6 +4448,20 @@
    "name": "焼き鳥名無しさん",
    "date": "2026/12/17(木) 12:20:40.21",
    "id": "50Qipdxp",
+   "text": "浮上"
+  },
+  {
+   "no": 634,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/18(金) 11:46:45.27",
+   "id": "VuPiukLm",
+   "text": "浮上"
+  },
+  {
+   "no": 635,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/19(土) 11:11:43.47",
+   "id": "cDeTw3OP",
    "text": "浮上"
   }
  ]
