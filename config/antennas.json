@@ -227,7 +227,7 @@
   {
    "id": "netahori",
    "name": "ほりだしアンテナ",
-   "url": "https://netahori.com/",
+   "url": "https://netahori.com/?ref=343",
    "rss": "https://netahori.com/rss.xml",
    "g": [
     "general",
@@ -235,7 +235,7 @@
    ],
    "active": true,
    "link": true,
-   "status": "2026-12-19 相互RSS設置、メール申請（contact@netahori.com）"
+   "status": "2026-12-19 相互成立（ほりだしアンテナ「ニュース」に掲載。専用URL ref=343）"
   },
   {
    "id": "kyousoku",
@@ -682,7 +682,7 @@
    ],
    "active": true,
    "link": true,
-   "status": "2026-12-19 相互RSS設置、依頼"
+   "status": "2026-12-19 RSS設置。依頼メールは相手サーバーにスパム扱いで拒否（550）"
   },
   {
    "id": "tokulog",
