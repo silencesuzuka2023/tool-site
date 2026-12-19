@@ -169,6 +169,48 @@
    "active": true,
    "link": true,
    "status": "2026-12-19 相互RSS・リンク設置、一般カテゴリー用フォームで申請"
+  },
+  {
+   "id": "warota",
+   "name": "ワロタあんてな",
+   "url": "https://matomeantena.com/",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、メール申請",
+   "rss": "https://matomeantena.com/news.rdf"
+  },
+  {
+   "id": "owata",
+   "name": "オワタあんてな",
+   "url": "https://owata-net.com/",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、メール申請",
+   "rss": "https://owata-net.com/rss/news.xml"
+  },
+  {
+   "id": "get2ch",
+   "name": "2GET",
+   "url": "https://get2ch.net/",
+   "g": [],
+   "active": false,
+   "link": true,
+   "status": "2026-12-19 お問い合わせフォームで申請"
+  },
+  {
+   "id": "vipantenna",
+   "name": "VIPあんてな",
+   "url": "https://2ch-matome.net/",
+   "g": [],
+   "active": false,
+   "link": true,
+   "status": "2026-12-19 窓口なし。リンク設置で逆アクセス待ち"
   }
  ]
 }
