@@ -257,6 +257,60 @@
      "mid": "s00000023303001005000",
      "mat": "4BIRAM+5H2ISA+4ZT2+5ZEMP"
     }
+   },
+   {
+    "name": "マネーフォワード クラウド確定申告",
+    "cats": [
+     "invest"
+    ],
+    "text": "自動化でカンタンに書類作成【マネーフォワード クラウド確定申告】",
+    "mat": "4BIPPY+DWPLAY+4JGQ+BX3J6",
+    "img": "www12",
+    "ban": {
+     "w": 300,
+     "h": 250,
+     "aid": "261213622841",
+     "wid": "002",
+     "eno": "01",
+     "mid": "s00000021185002006000",
+     "mat": "4BIPPY+DWPLAY+4JGQ+BXYE9"
+    }
+   },
+   {
+    "name": "弥生",
+    "cats": [
+     "invest"
+    ],
+    "text": "確定申告はやよいの青色申告オンライン【弥生】",
+    "mat": "4BIPPY+EAEK7U+35XE+609HU",
+    "img": "www18",
+    "ban": {
+     "w": 300,
+     "h": 250,
+     "aid": "261213622864",
+     "wid": "002",
+     "eno": "01",
+     "mid": "s00000014765001036000",
+     "mat": "4BIPPY+EAEK7U+35XE+661TT"
+    }
+   },
+   {
+    "name": "freee会計",
+    "cats": [
+     "invest"
+    ],
+    "text": "記帳を自動化するクラウド会計【freee会計】",
+    "mat": "4BIPPY+EBLFFE+3SPO+9FDXOI",
+    "img": "www17",
+    "ban": {
+     "w": 300,
+     "h": 250,
+     "aid": "261213622866",
+     "wid": "002",
+     "eno": "01",
+     "mid": "s00000017718057011000",
+     "mat": "4BIPPY+EBLFFE+3SPO+9FFFOX"
+    }
    }
   ],
   "_a8note": "A8の広告文は広告主が用意した文言をそのまま使う（書き換えない）",
