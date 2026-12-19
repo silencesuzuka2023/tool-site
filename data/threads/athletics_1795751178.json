@@ -3,13 +3,13 @@
  "key": "1795751178",
  "bbs": "athletics",
  "title": "箱根駅伝予選会152",
- "res": 503,
- "ageHours": 523.7,
+ "res": 505,
+ "ageHours": 526.3,
  "ikioi": 23,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1795751178/",
  "cat": "athlete",
  "board": "陸上競技",
- "growth": 3,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 6,
  "reactions": 13,
  "eroHot": [],
- "fetchedAt": "2026-12-18T23:29:01.895Z",
+ "fetchedAt": "2026-12-19T02:06:20.993Z",
  "posts": [
   {
    "no": 1,
@@ -3539,6 +3539,20 @@
    "date": "2026/12/19(土) 08:26:13.39",
    "id": "sgJNArxO0",
    "text": "前回は確か京産と立命館のワンツーで10分以上差があったな"
+  },
+  {
+   "no": 504,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/19(土) 09:51:51.79",
+   "id": "d9XT6dFo0",
+   "text": "出雲全日本で受ける印象よりも箱根予選が悪かったからハーフ対応が出来てない感じだった\nこの為だけにハーフ対応させるのは効率悪すぎるしな…"
+  },
+  {
+   "no": 505,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/19(土) 11:03:19.02",
+   "id": "rv5rWeQ+0",
+   "text": "中村真人"
   }
  ]
 }
