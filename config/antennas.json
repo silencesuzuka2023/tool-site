@@ -101,10 +101,14 @@
    "id": "sokuhoulinks",
    "name": "速報リンクス",
    "url": "https://sokuhoulinks.ldblog.jp/",
-   "g": [],
-   "active": false,
+   "g": [
+    "anime",
+    "general"
+   ],
+   "active": true,
    "link": true,
-   "status": "2026-12-19 申請（サイドバーに相互リンク）"
+   "status": "2026-12-19 相互RSS設置、メールで連絡",
+   "rss": "https://sokuhoulinks.ldblog.jp/index.rdf"
   },
   {
    "id": "moudamepo",
