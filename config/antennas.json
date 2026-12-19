@@ -719,6 +719,42 @@
    "active": true,
    "link": true,
    "status": "2026-12-19 相互RSS設置、依頼"
+  },
+  {
+   "id": "dorahou",
+   "name": "どら報",
+   "url": "https://dorahou-matome.jp/",
+   "rss": "https://dorahou-matome.jp/index.rdf",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼"
+  },
+  {
+   "id": "kingofdragons",
+   "name": "竜王無尽",
+   "url": "https://kingofdragons.blog.jp/",
+   "rss": "https://kingofdragons.blog.jp/index.rdf",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、依頼"
+  },
+  {
+   "id": "jumpkatan",
+   "name": "ジャンプしか勝たん",
+   "url": "https://youngjumpkatan.doorblog.jp/",
+   "rss": "https://youngjumpkatan.doorblog.jp/index.rdf",
+   "g": [
+    "general"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置（連絡先なし）"
   }
  ]
 }
