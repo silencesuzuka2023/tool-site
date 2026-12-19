@@ -58,17 +58,8 @@
    ],
    "active": true,
    "link": true,
-   "status": "2026-12-19 申請（サイドバーに相互リンク）",
+   "status": "2026-12-19 申請済（掲載をもって審査結果）",
    "rss": "https://blue-a.org/index_none_adult.xml"
-  },
-  {
-   "id": "2chnavi",
-   "name": "2chnavi",
-   "url": "https://2chnavi.net/",
-   "g": [],
-   "active": false,
-   "link": true,
-   "status": "2026-12-19 申請（サイドバーに相互リンク）"
   },
   {
    "id": "2chmap",
@@ -77,7 +68,7 @@
    "g": [],
    "active": false,
    "link": true,
-   "status": "2026-12-19 申請（サイドバーに相互リンク）"
+   "status": "2026-12-19 申請済（返答なし方式、掲載で判断）"
   },
   {
    "id": "newser",
@@ -101,15 +92,6 @@
    "id": "anaguro",
    "name": "アナグロあんてな",
    "url": "http://anaguro.yanen.org/",
-   "g": [],
-   "active": false,
-   "link": true,
-   "status": "2026-12-19 申請（サイドバーに相互リンク）"
-  },
-  {
-   "id": "eroantenna",
-   "name": "エロアンテナ",
-   "url": "https://ero-antenna.net/",
    "g": [],
    "active": false,
    "link": true,
