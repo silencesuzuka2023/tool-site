@@ -223,6 +223,19 @@
    "active": false,
    "link": true,
    "status": "2026-12-19 相互RSS申請（リンク設置）"
+  },
+  {
+   "id": "netahori",
+   "name": "ほりだしアンテナ",
+   "url": "https://netahori.com/",
+   "rss": "https://netahori.com/rss.xml",
+   "g": [
+    "general",
+    "anime"
+   ],
+   "active": true,
+   "link": true,
+   "status": "2026-12-19 相互RSS設置、メール申請（contact@netahori.com）"
   }
  ]
 }
