@@ -371,6 +371,11 @@ for (const k of Object.keys(scanned)) if (!candidates.some((t) => t.id === k)) d
 await fs.writeFile(scannedPath, JSON.stringify(scanned));
 await fs.writeFile(path.join(DATA, 'trends.json'), JSON.stringify({ at: stamp, words: trends }, null, 1));
 // なんJ・なんG・VIP・ニュー速の全スレ題名（取りこぼしの点検用。2026-12-19）
+// 見たスレの記録（日ごと）：まとめブログの記事の元スレを「一覧で見たか」あとで照合するため（2026-12-19 運営者「拾えた割合を毎日」）
+{ const day = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10).replace(/-/g, ''); const f = path.join(DATA, 'seen', `${day}.json`);
+  await fs.mkdir(path.join(DATA, 'seen'), { recursive: true }); let m = {}; try { m = JSON.parse(await fs.readFile(f, 'utf8')); } catch {}
+  for (const t of all.filter((t) => QUICK_B.includes(t.bbs) || ['mnewsplus', 'newsplus', 'news'].includes(t.bbs))) m[t.id] = [t.title, Math.max(t.res, (m[t.id] || [])[1] || 0), isEro(t) ? 1 : 0];
+  await fs.writeFile(f, JSON.stringify(m)).catch(() => {}); }
 await fs.writeFile(path.join(DATA, 'quick_titles.json'), JSON.stringify(all.filter((t) => QUICK_B.includes(t.bbs)).map((t) => [t.id, t.title, t.res, isEro(t) ? 1 : 0]))).catch(() => {});
 await fs.writeFile(path.join(DATA, 'candidates.json'), JSON.stringify({ at: stamp, fetched, must: mustCands.map((t) => ({ id: t.id, must: t.must, cat: t.cat, title: t.title, res: t.res, url: t.url })), watch: watchCands.map((t) => ({ id: t.id, watch: t.watch, cat: t.cat, title: t.title, res: t.res, url: t.url, images: t.images })), ero: eroCands.filter((t, i, a) => a.findIndex((x) => x.id === t.id) === i).map((t) => ({ id: t.id, title: t.title, res: t.res, url: t.url, board: t.board, images: t.images, reactions: t.reactions, eroOK: t.eroOK, fanservice: t.fanservice, byContent: t.eroByContent || false, eroHot: t.eroHot || [] })), baseball: bbQuick.map((t) => ({ id: t.id, title: t.title, res: t.res, url: t.url, board: t.board, score: t.score })), top: CATS_ALL.flatMap((c) => candidates.filter((t) => t.cat === c).slice(0, 10)) }, null, 1));
 console.log(`kyokyo ${candidates.filter((t) => t.kyokyo).length}, fanservice ${candidates.filter((t) => t.fanservice).length}: ${candidates.filter((t) => t.kyokyo || t.fanservice).slice(0, 15).map((t) => t.title.slice(0, 30)).join(' / ')}`);

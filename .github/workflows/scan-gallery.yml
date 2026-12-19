@@ -22,6 +22,8 @@ jobs:
       - run: DATA_DIR=databranch/data node scripts/scan_gallery.mjs
         env:
           ONLY: ${{ github.event.inputs.only }}
+      - run: DATA_DIR=databranch/data node scripts/compare_blogs.mjs
+        continue-on-error: true   # ラビット速報との照合（拾えた割合）。失敗しても一覧の保存は続ける
       - name: 保存
         run: |
           cd databranch
