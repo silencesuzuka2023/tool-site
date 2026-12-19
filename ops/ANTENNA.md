@@ -58,3 +58,5 @@
 - 12/19 17:40〜 追加送信：まとめランキング w-jp.com（2ch5chカテゴリーのお問い合わせ）、二度見速報 poketuu@outlook.jp、生きもの地球わくわくランド！ ikimono_tikyu@outlook.jp、漫画まとめ速報 manga.systech@gmail.com、哲学ニュースnwk zarathustra1116@yahoo.co.jp、原神速報 info@genshin-soku.com（ゲームRSS）、mutyunのゲーム+αブログ admin@mutyun.com（ゲームRSS）、海外トークログ kanri@toku-log.com、海外の反応リサーチ info@dietlife-withyou.com。うま速は問い合わせフォームが「送信に失敗」→後日再送。いずれもRSS・リンク設置済み
 - 見送り：2chまとめミャアーの戯言（未成年を性的に扱う記事あり）、厳選！韓国情報・easterEgg・いたしん（内容を確認していない／ERO?）、全速・アウトロー速報・趣味のまとめ（更新停止）
 - 依頼送信の累計：24件（＋吟じます・SAMURAI は画像認証待ち）
+- 12/19 18:00 追加送信：どら報 dorahou.kanri@gmail.com、竜王無尽 yamato19453248@outlook.com（どちらも野球RSS）。うま速は2回とも送信失敗（相手側の不具合）。累計 送信26件。画像認証だけ残して入力済み（運営者が送る）：吟じます、SAMURAI Footballers、ジャンプしか勝たん → 送れば29件
+- 公開時刻ずらし・release workflow・IndexNow を導入（REVIEW_1219.md）
