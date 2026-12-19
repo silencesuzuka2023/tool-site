@@ -362,7 +362,7 @@ const tiles = `<nav class="tiles">${[
   tileOf('/c/athlete/', 'スポーツ選手', arts.filter((a) => a.cat === 'athlete' && thumbCands(a)[0])),
 ].join('')}</nav>`;
 const todayRank = eroArtRank(7, 20);
-if (arts.length) await writeList('', '/', arts, `<h1 class="site-h1">レコ速（れこそく）｜5ch・2chまとめ</h1>${rankStrip(todayRank, '今週のエッッ記事', ' <a class="sec-more" href="/ero/">もっと見る</a>')}${top10}<h2 class="sec">新着</h2>`, { title: `${SITE.name}（れこそく）｜5ch・2chまとめ速報`, desc: SITE.tagline, active: 'top' });
+if (arts.length) await writeList('', '/', arts, `<h1 class="site-h1">レコ速（れこそく）｜5ch・2chまとめ</h1>${rankStrip(todayRank, '今週のエッッ記事', ' <a class="sec-more" href="/ero/">もっと見る</a>')}${top10}<h2 class="sec">新着</h2>`, { title: `${SITE.name}（れこそく）｜まとめ速報`, desc: SITE.tagline, active: 'top' });
 else await write('', layout({ title: SITE.name, desc: SITE.tagline, canonical: '/', active: 'top', body: `<div class="soon"><p class="big">近日オープン</p><p>5ちゃんねるで盛り上がっているスレッドを、いちばん読みやすくまとめるサイトです。</p></div>` }));
 // エッッ画像ランキングのページ（直近3日・7日）
 { const d3 = eroArtRank(3, 60), d7 = eroArtRank(7, 60);
