@@ -8,7 +8,7 @@ for (const L of lists) { try { const { h } = await get(L); const H = h.replace(/
 console.log('CANDIDATES', hosts.size);
 let n = 0;
 for (const [host, root] of hosts) {
-  if (n++ > 220) break;
+  n++; if (n <= +(process.env.SKIP || 0)) continue; if (n > +(process.env.SKIP || 0) + 450) break;
   try { const { st, h } = await get(root); if (st !== 200) continue;
     const txt = h.replace(/<script[\s\S]*?<\/script>/gi, '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
     if (!/相互(RSS|ＲＳＳ|リンク)[^。]{0,20}(募集|歓迎|受付|お気軽)/.test(txt)) continue;
