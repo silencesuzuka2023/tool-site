@@ -23,6 +23,10 @@ jobs:
         env:
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           CF_ACCOUNT_ID: 9e955459b037aefa1e968881d4fa3f2f
+      - run: node scripts/daily_pv.mjs
+        env:
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_ACCOUNT_ID: 9e955459b037aefa1e968881d4fa3f2f
       - run: node scripts/stats.mjs
       - run: node scripts/shop_yahoo.mjs
         if: matrix.branch == 'main'
