@@ -184,6 +184,9 @@ const hashN = (s) => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7
 const rkUrl = (q) => `https://hb.afl.rakuten.co.jp/hgc/${AFF.rakutenId}/?pc=${encodeURIComponent('https://search.rakuten.co.jp/search/mall/' + encodeURIComponent(q) + '/')}`;
 const SHOP_NG = /死亡|死去|訃報|殺|逮捕|事故|災害|地震|被害|事件|容疑|遺体|自殺/; // 事件・災害・訃報には物販を出さない（2026-12-17 Muse）
 const shopBox = (a, mid = false) => {
+  // 二次元エロ記事は A8・楽天（アダルトページ不可）を出さず、DLsite（全年齢の検索）だけ（2026-12-19。config/ads.json affiliate.dlsite.on で切り替え）
+  if (AFF.dlsite?.on && isEroArt(a) && ['anime', 'game'].includes(a.cat)) { if (mid) return '<script>window.__FB=[]</script>'; const n = (a.tags || [])[0] || cat(a.cat).label; const to = `https://www.dlsite.com/home/fsr/=/keyword/${encodeURIComponent(n)}/`;
+    return `<script>window.__FB=[]</script><section class="shop" data-slug="${a.slug}"><p class="shop-pr"><span class="pr">PR</span></p><div class="shop-btns"><a class="sb sb-dl" href="https://dlaf.jp/home/dlaf/=/aid/${AFF.dlsite.aid}/url/${encodeURIComponent(to)}" target="_blank" rel="sponsored noopener" data-k="dlsite">DLsiteで「${esc(n)}」の作品を見る<small>PR</small></a></div></section>`; }
   if (!AFF.rakutenId || a.shop?.none || (!a.shop?.items && SHOP_NG.test(a.title))) return '<script>window.__FB=[]</script>';
   let title, items;
   if (a.shop?.items?.length) { title = a.shop.title; items = a.shop.items; }
