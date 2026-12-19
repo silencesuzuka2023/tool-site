@@ -471,6 +471,8 @@ await fs.writeFile(path.join(OUT, '404.html'), layout({ title: `ページが見�
 await fs.writeFile(path.join(OUT, 'rss.xml'), rssOf(arts, SITE.name));
 await fs.writeFile(path.join(OUT, 'rss-general.xml'), rssOf(arts.filter((a) => !GAL.includes(a.cat)), `${SITE.name}（話題）`, [2, 1, 30]));
 await fs.writeFile(path.join(OUT, 'rss-gallery.xml'), rssOf(arts.filter((a) => GAL.includes(a.cat)), `${SITE.name}（女子アナ・アイドル・スポーツ選手・声優）`, [1, 1, 12]));
+// カテゴリ別RSS（2026-12-19）：ジャンル特化アンテナに申請するため。/rss-<カテゴリid>.xml。絞りは話題と同じ程度
+for (const c of CATS) { const l = arts.filter((a) => a.cat === c.id); if (l.length) await fs.writeFile(path.join(OUT, `rss-${c.id}.xml`), rssOf(l, `${SITE.name}（${c.label}）`, [2, 1, 30])); }
 // 画像検索から人が来るように：画像サイトマップ（運営者 2026-12-18 #36）
 { const xe = (t) => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   const rows = arts.filter((a) => a.cat !== 'mahjong').map((a) => { const us = [...new Set([...(a.approvedImages || []).filter((u) => IS_IMG.test(fixUrl(u))).map(fixUrl)])].slice(0, 30); if (!us.length) return ''; const cap = ((a.tags || [])[0] ? a.tags[0] + ' ' : '') + a.title.replace(/【[^】]*】/g, '').slice(0, 60);
