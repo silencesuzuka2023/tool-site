@@ -3,13 +3,13 @@
  "key": "1789524732",
  "bbs": "ana",
  "title": "ウェザーニュースキャスター総合スレ Part 6",
- "res": 921,
- "ageHours": 2254.9,
+ "res": 922,
+ "ageHours": 2256.4,
  "ikioi": 10,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1789524732/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 5,
+ "growth": 3,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -26,7 +26,7 @@
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2026-12-19T01:10:01.838Z",
+ "fetchedAt": "2026-12-19T02:36:33.502Z",
  "posts": [
   {
    "no": 1,
@@ -6474,6 +6474,13 @@
    "date": "2026/12/19(土) 10:06:44.62",
    "id": "SRkVbxiZ",
    "text": ">>917\nキモｗｗ\n\nカレンダー何部買った?"
+  },
+  {
+   "no": 922,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/19(土) 11:17:54.00",
+   "id": "YZHDpo1+",
+   "text": "明日の雪関連の動画で再生数ウェザーマップに負けてるじゃん\nいつの間に立場逆転してたんだ？\nていうかウェザーマップなんであんなに回ってんの\n登録者数は個人チャンネルより少ないのに"
   }
  ]
 }

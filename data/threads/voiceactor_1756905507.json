@@ -3,12 +3,24 @@
  "key": "1756905507",
  "bbs": "voiceactor",
  "title": "青山吉能 Part180",
- "res": 603,
+ "res": 605,
+ "ageHours": 11317.3,
+ "ikioi": 1,
  "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1756905507/",
  "cat": "seiyu",
  "board": "声優個人",
+ "growth": 3,
+ "trend": null,
+ "periodic": true,
+ "must": null,
+ "score": 0,
  "images": 7,
- "fetchedAt": "2026-12-15T12:42:37.650Z",
+ "reactions": 25,
+ "eroHot": [
+  98,
+  143
+ ],
+ "fetchedAt": "2026-12-19T02:37:26.074Z",
  "posts": [
   {
    "no": 1,
@@ -4230,6 +4242,20 @@
    "date": "2026/12/08(火) 23:10:46.29",
    "id": "JUp8w3VZ0",
    "text": "よぴちゃん演技力高まってきてるな"
+  },
+  {
+   "no": 604,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2026/12/19(土) 10:03:56.30",
+   "id": "PR6TQPhX0",
+   "text": "TVアニメ「ラスボス少女アカリ～ワタシより強いやつに会いに現代に行く～」\n\nキャスト\n山本アカリ：青山吉能"
+  },
+  {
+   "no": 605,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2026/12/19(土) 11:23:33.65",
+   "id": "rIvpg7bq0",
+   "text": ">>604\nこの人好きだからちょっと気になる\nキモオタに媚びたような百合要素さえなけりゃ見るかな"
   }
  ]
 }
