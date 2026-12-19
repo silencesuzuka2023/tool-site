@@ -19,10 +19,11 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: node scripts/study_titles.mjs "${{ inputs.site }}" "${{ inputs.from }}" "${{ inputs.to }}" "/tmp/${{ inputs.name }}_titles.tsv"
+        env: { SAMPLE: "/tmp/${{ inputs.name }}_sample.html" }
       - name: data ブランチに保存
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git clone --depth 1 --branch data "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" databranch
-          mkdir -p databranch/study && cp "/tmp/${{ inputs.name }}_titles.tsv" databranch/study/
+          mkdir -p databranch/study && cp /tmp/${{ inputs.name }}_* databranch/study/
           cd databranch && git add -A && git commit -q -m "題名の一覧（${{ inputs.name }}）" && (for i in 1 2 3 4 5; do git push -q origin HEAD:data && break; sleep $((i*5)); git fetch -q origin data; git rebase -q FETCH_HEAD; done)

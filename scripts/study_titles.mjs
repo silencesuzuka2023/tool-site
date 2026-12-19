@@ -21,6 +21,7 @@ for (const mo of months) {
       catch (e) { console.log('retry', url, e.message); await sleep(5000); }
     }
     if (!html) break;
+    if (p === 1 && process.env.SAMPLE) await fs.writeFile(process.env.SAMPLE, html);
     const size0 = seen.size;
     // 記事ブロックごと（livedoor ブログの article / 見出し）に、リンク・題名・日時・カテゴリを取る
     const blocks = html.split(/<article|<div class="article-outer|<div class="article"|<h2 class="article-title/i).slice(1);
