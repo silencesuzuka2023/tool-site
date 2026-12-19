@@ -214,6 +214,15 @@
    "active": false,
    "link": true,
    "status": "2026-12-19 窓口なし。リンク設置で逆アクセス待ち"
+  },
+  {
+   "id": "mirai",
+   "name": "ミライまとめアンテナ",
+   "url": "https://miraiantena.com/",
+   "g": [],
+   "active": false,
+   "link": true,
+   "status": "2026-12-19 相互RSS申請（リンク設置）"
   }
  ]
 }
