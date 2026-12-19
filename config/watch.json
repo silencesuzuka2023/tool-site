@@ -1,0 +1,305 @@
+{
+ "_note": "まとめブログ（anacap.doorblog.jp の 2026-11〜12 に4回以上出た女子アナ、minkch.com の直近の記事に出た人）を真似て、5ch にスレがあれば優先して候補にする人（2026-12-19）。must.json（運営者の指名）より下、ふつうの候補より上。題名の基準（実在の女性の体の言葉は使わない）・①〜⑤の除外はそのまま。",
+ "people": [
+  {
+   "name": "森山みなみ",
+   "re": "森山みなみ",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "井上清華",
+   "re": "井上清華",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "河出奈都美",
+   "re": "河出奈都美",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "若林有子",
+   "re": "若林有子",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "田原萌々",
+   "re": "田原萌々",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "石渡花菜",
+   "re": "石渡花菜",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "松岡朱里",
+   "re": "松岡朱里",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "後呂有紗",
+   "re": "後呂有紗",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "安藤萌々",
+   "re": "安藤萌々",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "今井春花",
+   "re": "今井春花",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "黒田みゆ",
+   "re": "黒田みゆ",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "御手洗菜々",
+   "re": "御手洗菜々",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "高崎春",
+   "re": "高崎春",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "浅田春奈",
+   "re": "浅田春奈",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "川口由梨香",
+   "re": "川口由梨香",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "吉井明子",
+   "re": "吉井明子",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "副島萌生",
+   "re": "副島萌生",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "三山賀子",
+   "re": "三山賀子",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "トラウデン直美",
+   "re": "トラウデン直美",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "阿部華也子",
+   "re": "阿部華也子",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "嶺百花",
+   "re": "嶺百花",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "大谷舞風",
+   "re": "大谷舞風",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "中原みなみ",
+   "re": "中原みなみ",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "竹俣紅",
+   "re": "竹俣紅",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "海老原優香",
+   "re": "海老原優香",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "永田莉紗",
+   "re": "永田莉紗",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "森千晴",
+   "re": "森千晴",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "市村紗弥香",
+   "re": "市村紗弥香",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "堤礼実",
+   "re": "堤礼実",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "友廣南実",
+   "re": "友廣南実",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "鈴江奈々",
+   "re": "鈴江奈々",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "鈴木奈穂子",
+   "re": "鈴木奈穂子",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "赤木野々花",
+   "re": "赤木野々花",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "羽田優里奈",
+   "re": "羽田優里奈",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "細川栞",
+   "re": "細川栞",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "皆藤愛子",
+   "re": "皆藤愛子",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "畑下由佳",
+   "re": "畑下由佳",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "田中美都",
+   "re": "田中美都",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "瀧口麻衣",
+   "re": "瀧口麻衣",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "水卜麻美",
+   "re": "水卜麻美",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "林美沙希",
+   "re": "林美沙希",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "岩﨑果歩",
+   "re": "岩﨑果歩",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "姫野美南",
+   "re": "姫野美南",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "南後杏子",
+   "re": "南後杏子",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "冨田有紀",
+   "re": "冨田有紀",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "佐々木若葉",
+   "re": "佐々木若葉",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "並木雲楓",
+   "re": "並木雲楓",
+   "cat": "ana",
+   "from": "anacap"
+  },
+  {
+   "name": "田村友里",
+   "re": "田村友里",
+   "cat": "ana",
+   "from": "minkch"
+  },
+  {
+   "name": "上坂すみれ",
+   "re": "上坂すみれ",
+   "cat": "seiyu",
+   "from": "minkch"
+  },
+  {
+   "name": "池田瑛紗",
+   "re": "池田瑛紗|てれさ",
+   "cat": "idol",
+   "from": "minkch"
+  }
+ ]
+}

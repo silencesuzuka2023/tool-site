@@ -9,6 +9,9 @@ const BOARDS0 = JSON.parse(await fs.readFile(new URL('../config/boards.json', im
 // 必ず追う人（config/must.json、運営者の指名）：その人のスレだけを拾う板も見る
 const MUST = JSON.parse(await fs.readFile(new URL('../config/must.json', import.meta.url)));
 const MUST_RE = MUST.people.map((p) => ({ ...p, rx: new RegExp(p.re, 'i') }));
+// まとめブログを真似て優先する人（config/watch.json。2026-12-19 運営者「anacap・minkch を模倣して」）
+const WATCH = JSON.parse(await fs.readFile(new URL('../config/watch.json', import.meta.url))).people.map((p) => ({ ...p, rx: new RegExp(p.re) }));
+const watchOf = (title) => (WATCH.find((p) => p.rx.test(title)) || {}).name || null;
 const mustOf = (title) => (MUST_RE.find((p) => p.rx.test(title)) || {}).name || null;
 const MUST_ONLY = MUST.boards.map((b) => b.url.split('/').slice(-2)[0]);
 const FAN = JSON.parse(await fs.readFile(new URL('../config/fanservice.json', import.meta.url)));
@@ -289,8 +292,9 @@ const candidates0 = all
   .filter((t) => (QUICK_B.includes(t.bbs) && t.cat === 'baseball' && t.res >= 30 && !t.periodic) || (QUICK_B.includes(t.bbs) && isEro(t) && (PICWORD.test(t.title) ? t.res >= 10 : t.res >= 20)) || (t.src === 'open2ch' && t.res >= 10) || (FAN_RX.test(t.title) && t.res >= 30 && (t.growth ?? 0) >= 1) || FAN_ONLY.includes(t.bbs) || INVEST_B.includes(t.bbs) || (t.bbs === 'mj' || ['ana', 'idol', 'nogizaka', 'keyakizaka46', 'morningcoffee', 'idolplus', 'volley', 'skate', 'athletics', 'gymnastics', 'pingpong', 'voiceactor', 'voice'].includes(t.bbs) ? (t.res >= 50 && (t.growth ?? 0) >= 3) : (t.res >= MIN_RES && t.ikioi >= MIN_IKIOI && (!t.periodic || (t.growth ?? 0) >= 150))))
   .map((t) => { const sc = score(t); return { ...t, score: sc }; })
   .sort((a, b) => b.score - a.score || b.ikioi - a.ikioi);
-// 必ず追う人のスレは基準に関係なく先頭に（同じスレが両方にあれば must の方を残す）
-const candidates = [...mustCands, ...candidates0.filter((t) => !mustCands.some((m) => m.id === t.id))];
+const watchCands = all.filter((t) => !t.must && (t.watch = watchOf(t.title)) && t.res >= 10 && t.res < 1002 && !published.has(t.id) && !EXCLUDE.test(t.title) && !BODY.test(t.title) && (t.growth ?? 0) >= 1).map((t) => ({ ...t, score: score(t) }));
+// 必ず追う人のスレは基準に関係なく先頭に、続いて watch の人（同じスレが両方にあれば前の方を残す）
+const candidates = [...mustCands, ...watchCands.filter((t) => !mustCands.some((m) => m.id === t.id)), ...candidates0.filter((t) => !mustCands.some((m) => m.id === t.id) && !watchCands.some((m) => m.id === t.id))];
 
 const stamp = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 16).replace(/[-:T]/g, '');
 const tdir = path.join(DATA, 'threads');
@@ -312,9 +316,9 @@ const eroCands = candidates.filter((t) => (t.ero || t.bodypic || (t.fanservice &
 const FAN_SCAN = Number(process.env.FAN_SCAN || 100000);
 const fanScan = candidates.filter((t) => FAN_RX.test(t.title) && !BODY_NG_2D.test(t.title) && !eroCands.includes(t)).slice(0, FAN_SCAN);
 const bbQuick = candidates.filter((t) => t.cat === 'baseball' && QUICK_B.includes(t.bbs));
-const toFetch = [...mustCands, ...eroCands, ...bbQuick, ...CATS_ALL.flatMap((c) => candidates.filter((t) => t.cat === c).slice(0, ['ana', 'idol', 'athlete', 'seiyu'].includes(c) ? PER_GAL : PER_CAT))].filter((t, i, a) => a.findIndex((x) => x.id === t.id) === i);
+const toFetch = [...mustCands, ...watchCands, ...eroCands, ...bbQuick, ...CATS_ALL.flatMap((c) => candidates.filter((t) => t.cat === c).slice(0, ['ana', 'idol', 'athlete', 'seiyu'].includes(c) ? PER_GAL : PER_CAT))].filter((t, i, a) => a.findIndex((x) => x.id === t.id) === i);
 const coreN = FETCH_TOP + PER_GAL * 2 + mustCands.length;
-const fetchList = [...toFetch.filter((t) => mustCands.includes(t) || eroCands.includes(t) || bbQuick.includes(t)), ...toFetch.filter((t) => !mustCands.includes(t) && !eroCands.includes(t)).slice(0, coreN), ...fanScan].filter((t, i, a) => a.findIndex((x) => x.id === t.id) === i);
+const fetchList = [...toFetch.filter((t) => mustCands.includes(t) || watchCands.includes(t) || eroCands.includes(t) || bbQuick.includes(t)), ...toFetch.filter((t) => !mustCands.includes(t) && !watchCands.includes(t) && !eroCands.includes(t)).slice(0, coreN), ...fanScan].filter((t, i, a) => a.findIndex((x) => x.id === t.id) === i);
 const FETCH_MIN = Number(process.env.FETCH_MIN || 9);
 const t0 = Date.now();
 const scannedPath = path.join(DATA, 'scanned.json');
