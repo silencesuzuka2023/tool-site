@@ -1,0 +1,41 @@
+name: release
+# 時刻をずらした記事を順に出す：作り直して public/ に差があれば push し、新しく出た記事を IndexNow に知らせる。
+# 記事の push のたび、と fetch5ch の終わり（30分おき）に動く。定期実行の行は持たない。
+on:
+  push:
+    branches: [main]
+    paths: ['content/articles/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: release
+  cancel-in-progress: false
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 30 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: 作り直して出す
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          ls public/a > /tmp/before.txt
+          # この push で記事の push 側がすでに出した記事も知らせる
+          if [ "${{ github.event_name }}" = push ]; then git diff --name-only --diff-filter=A "${{ github.event.before }}" HEAD -- public/a/ 2>/dev/null | cut -d/ -f3 | sort -u > /tmp/pushed.txt || true; else : > /tmp/pushed.txt; fi
+          node scripts/build.mjs > /dev/null
+          ls public/a > /tmp/after.txt
+          comm -13 /tmp/before.txt /tmp/after.txt > /tmp/new.txt
+          cat /tmp/new.txt /tmp/pushed.txt | sort -u | sed 's#^#content/articles/#; s#$#.json#' > /tmp/ping.txt
+          echo "新しく出た記事:"; cat /tmp/ping.txt
+          git add -A public
+          if ! git diff --cached --quiet; then
+            git commit -q -m "公開時刻の来た記事を出す"
+            for i in 1 2 3 4 5; do git push -q origin HEAD:main && break; sleep $((i*5)); git pull -q --rebase -X theirs origin main && node scripts/build.mjs > /dev/null && git add -A public && (git diff --cached --quiet || git commit -q -m "公開時刻の来た記事を出す"); done
+          fi
+      - name: IndexNow
+        run: '[ -s /tmp/ping.txt ] && node scripts/indexnow.mjs $(cat /tmp/ping.txt) || echo なし'

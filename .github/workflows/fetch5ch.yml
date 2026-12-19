@@ -8,6 +8,7 @@ on:
       cat: { description: '指定スレのカテゴリ', required: false, default: 'other' }
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: fetch5ch
   cancel-in-progress: false
@@ -39,3 +40,7 @@ jobs:
           # 他の作業（画像の保存・確認など）と同時に data を書き換えても失敗しないよう、取り込み直して最大5回押し直す
           for i in 1 2 3 4 5; do git push -q origin HEAD:data && break; sleep $((i*5)); git fetch -q --deepen=100 origin data; git rebase -q FETCH_HEAD; done
           git push -q origin HEAD:data --dry-run
+      - name: 時刻の来た記事を出す（release）
+        if: always()
+        run: gh workflow run release.yml -R ${{ github.repository }} --ref main || true
+        env: { GH_TOKEN: "${{ github.token }}" }

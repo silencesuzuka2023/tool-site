@@ -54,7 +54,31 @@ function threadOrder(posts) {
 
 
 const files = (await fs.readdir('content/articles').catch(() => [])).filter((f) => f.endsWith('.json'));
-const arts = (await Promise.all(files.map(async (f) => JSON.parse(await fs.readFile(path.join('content/articles', f), 'utf8')))))
+// 公開時刻をずらす（2026-12-19 Muse 提案・運営者「全部やって」）。17:30 以降の記事だけが対象。
+// 勢い3000以上はすぐ出す。他は15分おきに1本ずつ（遅らせるのは最大45分）。同じ人物（tags の先頭）は前の記事から3時間空ける。
+// 時刻が来ていない記事は一覧・RSS・ページに出さない。release workflow が30分おきに作り直して順に出す。
+const STAGGER_FROM = Date.parse('2026-12-19T17:30:00+09:00');
+const jstIso = (t) => new Date(t + 9 * 3600e3).toISOString().replace(/\.\d+Z$/, '+09:00');
+function stagger(list) {
+  const lastBy = new Map();
+  const note = (a, t) => { const k = (a.tags || [])[0]; if (k && t > (lastBy.get(k) || 0)) lastBy.set(k, t); };
+  for (const a of list) if (Date.parse(a.publishedAt) < STAGGER_FROM) note(a, Date.parse(a.publishedAt));
+  const neu = list.filter((a) => Date.parse(a.publishedAt) >= STAGGER_FROM).sort((a, b) => Date.parse(a.publishedAt) - Date.parse(b.publishedAt) || (b.ikioi || 0) - (a.ikioi || 0));
+  let slot = 0;
+  for (const a of neu) {
+    const base = Date.parse(a.publishedAt), hot = (a.ikioi || 0) >= 3000;
+    const k = (a.tags || [])[0], last = k && lastBy.get(k);
+    let rel = hot ? base : Math.min(Math.max(base, slot), base + 45 * 60e3); // 溜まりすぎないよう最大45分
+    if (last && rel < last + 3 * 3600e3) rel = last + 3 * 3600e3; // 同じ人物：枠は使わない
+    else slot = Math.max(slot, rel + 15 * 60e3);
+    note(a, rel);
+    if (rel !== base) a.publishedAt = jstIso(rel);
+  }
+  return list;
+}
+const NOW = Date.now();
+const arts = stagger(await Promise.all(files.map(async (f) => JSON.parse(await fs.readFile(path.join('content/articles', f), 'utf8')))))
+  .filter((a) => Date.parse(a.publishedAt) <= NOW)
   .sort((a, b) => (b.updatedAt || b.publishedAt).localeCompare(a.updatedAt || a.publishedAt)); // 次スレの続きを追記した記事は上に上がる（機能7）
 const threads = arts.filter((a) => a.type === 'thread');
 // 取り下げた記事のページを残さない（content/articles に無い public/a/◯◯ を消す）

@@ -33,7 +33,7 @@
 ## ツール
 - `node scripts/autopick.mjs <スレJSON>` … 載せてよいレスを選ぶ
 - `node scripts/autostyle.mjs <記事JSON> 0.3` … 強調を約3割まで補う（手で付けた強調は残る）
-- `node scripts/build.mjs` … public/ を生成（返信の並べ替え、画像の表示もここ）
+- `node scripts/build.mjs` … public/ を生成（返信の並べ替え、画像の表示もここ）。12/19 から公開時刻をずらす：勢い3000未満は15分おき（最大45分）、同じ人物（tags の先頭）は3時間空ける。時刻前の記事は出ない（release workflow が順に出す）
 - GitHub Actions：`fetch5ch`（30分おきの取得 → data ブランチ）、`image-review`（画像確認用の一覧画像）
 
 ## 注意（スケジュール）
