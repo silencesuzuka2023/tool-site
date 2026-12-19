@@ -293,6 +293,7 @@ const candidates0 = all
   .map((t) => { const sc = score(t); return { ...t, score: sc }; })
   .sort((a, b) => b.score - a.score || b.ikioi - a.ikioi);
 const watchCands = all.filter((t) => !t.must && (t.watch = watchOf(t.title)) && t.res >= 10 && t.res < 1002 && !published.has(t.id) && !EXCLUDE.test(t.title) && !BODY.test(t.title) && (t.growth ?? 0) >= 1).map((t) => ({ ...t, score: score(t) }));
+{ const wm = all.filter((t) => watchOf(t.title)); console.log('watch 題名一致', wm.length, wm.slice(0, 12).map((t) => `${t.bbs}:${t.res}:g${t.growth ?? '-'}:${t.title.slice(0, 24)}`).join(' / ')); }
 // 必ず追う人のスレは基準に関係なく先頭に、続いて watch の人（同じスレが両方にあれば前の方を残す）
 const candidates = [...mustCands, ...watchCands.filter((t) => !mustCands.some((m) => m.id === t.id)), ...candidates0.filter((t) => !mustCands.some((m) => m.id === t.id) && !watchCands.some((m) => m.id === t.id))];
 
