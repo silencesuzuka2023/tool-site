@@ -3,13 +3,13 @@
  "key": "1792725807",
  "bbs": "mj",
  "title": "麻雀一番街 35丁目",
- "res": 649,
- "ageHours": 1366.6,
+ "res": 650,
+ "ageHours": 1367.7,
  "ikioi": 11,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1792725807/",
  "cat": "mahjong",
  "board": "麻雀・他",
- "growth": 3,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -18,7 +18,7 @@
  "images": 9,
  "reactions": 20,
  "eroHot": [],
- "fetchedAt": "2026-12-19T02:02:52.899Z",
+ "fetchedAt": "2026-12-19T03:09:54.936Z",
  "posts": [
   {
    "no": 1,
@@ -4562,6 +4562,13 @@
    "date": "2026/12/19(土) 10:55:12.83",
    "id": "HaTlNGzP",
    "text": "ジャン爺復活はアツい\n株価が変わるぞ"
+  },
+  {
+   "no": 650,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/19(土) 11:43:21.54",
+   "id": "JadAJyQd",
+   "text": ">>648\n雀歴40年なのにそんなに振り込むのか？"
   }
  ]
 }
