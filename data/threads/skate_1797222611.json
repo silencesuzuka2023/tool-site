@@ -3,21 +3,21 @@
  "key": "1797222611",
  "bbs": "skate",
  "title": "フィギュアスケート★女子シングル part1391(SLIP)",
- "res": 410,
- "ageHours": 115,
+ "res": 415,
+ "ageHours": 116.1,
  "ikioi": 86,
  "url": "https://mevius.5ch.io/test/read.cgi/skate/1797222611/",
  "cat": "athlete",
  "board": "スケート",
- "growth": 6,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
  "score": 0,
  "images": 3,
- "reactions": 13,
+ "reactions": 14,
  "eroHot": [],
- "fetchedAt": "2026-12-18T23:28:56.012Z",
+ "fetchedAt": "2026-12-19T00:36:49.312Z",
  "posts": [
   {
    "no": 1,
@@ -2895,6 +2895,34 @@
    "date": "2026/12/19(土) 08:28:33.09",
    "id": "zUsI51J/0",
    "text": "2024 Junior Granx Prix Final Women\nhttps://skatingscores.com/0405/jgpf/jr/women/results/\nこれ見たら、何とかしないと競争が無くなってしまうと思うだろ。"
+  },
+  {
+   "no": 412,
+   "name": "氷上の名無しさん＠実況厳禁",
+   "date": "2026/12/19(土) 08:29:43.79",
+   "id": "zUsI51J/0",
+   "text": "訂正　2004 Granx Prix Final Junior Women"
+  },
+  {
+   "no": 413,
+   "name": "氷上の名無しさん＠実況厳禁",
+   "date": "2026/12/19(土) 09:04:36.71",
+   "id": "grwMcFHX0",
+   "text": "素人の判定批判とSNSの組み合わせは害が大きいと思う。\nISUは苦情の多い判定については動画サイトで容赦なく個々の判定理由を開示していくようにしたらいい。"
+  },
+  {
+   "no": 414,
+   "name": "氷上の名無しさん＠実況厳禁",
+   "date": "2026/12/19(土) 09:13:15.55",
+   "id": "5B0CIo6+0",
+   "text": "特にエッジ判定とかかなり誤解されて広まってるよね"
+  },
+  {
+   "no": 415,
+   "name": "氷上の名無しさん＠実況厳禁",
+   "date": "2026/12/19(土) 09:22:12.66",
+   "id": "vxYRKRnC0",
+   "text": ">>400\nネリュボアは島田に唯一対抗できるのに下げるの持ったない。\nWCは出れないから、EC枠取りの安定性重視でイグニトワなのかな。"
   }
  ]
 }
