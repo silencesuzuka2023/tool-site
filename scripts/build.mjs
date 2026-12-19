@@ -238,7 +238,7 @@ ${PARTNERS.length ? `<section class="box"><h2>相互リンク</h2><ul class="cat
 ${ad('side-sticky') ? `<div class="side-sticky">${ad('side-sticky')}</div>` : ''}</aside>`;
 
 const layout = ({ title, desc, canonical, body, active, wide, noindex, image }) => `<!DOCTYPE html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">${noindex ? '<meta name="robots" content="noindex,follow">' : '<meta name="robots" content="max-image-preview:large">'}${image ? `<meta property="og:image" content="${esc(image.startsWith('/') ? SITE.url + image : image)}"><meta name="twitter:card" content="summary_large_image">` : ''}
+<html lang="ja"><head><meta charset="utf-8">${canonical === '/' ? `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, alternateName: ['れこそく', 'レコソク', 'reco-soku', 'レコ速 5chまとめ'], url: SITE.url + '/' })}</script>` : ''}<meta name="viewport" content="width=device-width,initial-scale=1">${noindex ? '<meta name="robots" content="noindex,follow">' : '<meta name="robots" content="max-image-preview:large">'}${image ? `<meta property="og:image" content="${esc(image.startsWith('/') ? SITE.url + image : image)}"><meta name="twitter:card" content="summary_large_image">` : ''}
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${SITE.url}${canonical}">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="website"><meta name="theme-color" content="#23308C">
 <link rel="alternate" type="application/rss+xml" title="${esc(SITE.name)}" href="${SITE.url}/rss.xml">
@@ -362,7 +362,7 @@ const tiles = `<nav class="tiles">${[
   tileOf('/c/athlete/', 'スポーツ選手', arts.filter((a) => a.cat === 'athlete' && thumbCands(a)[0])),
 ].join('')}</nav>`;
 const todayRank = eroArtRank(7, 20);
-if (arts.length) await writeList('', '/', arts, `${rankStrip(todayRank, '今週のエッッ記事', ' <a class="sec-more" href="/ero/">もっと見る</a>')}${top10}<h2 class="sec">新着</h2>`, { title: SITE.name, desc: SITE.tagline, active: 'top' });
+if (arts.length) await writeList('', '/', arts, `<h1 class="site-h1">レコ速（れこそく）｜5ch・2chまとめ</h1>${rankStrip(todayRank, '今週のエッッ記事', ' <a class="sec-more" href="/ero/">もっと見る</a>')}${top10}<h2 class="sec">新着</h2>`, { title: `${SITE.name}（れこそく）｜5ch・2chまとめ速報`, desc: SITE.tagline, active: 'top' });
 else await write('', layout({ title: SITE.name, desc: SITE.tagline, canonical: '/', active: 'top', body: `<div class="soon"><p class="big">近日オープン</p><p>5ちゃんねるで盛り上がっているスレッドを、いちばん読みやすくまとめるサイトです。</p></div>` }));
 // エッッ画像ランキングのページ（直近3日・7日）
 { const d3 = eroArtRank(3, 60), d7 = eroArtRank(7, 60);

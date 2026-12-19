@@ -360,3 +360,4 @@ body.has-rknav .sticky-sp{bottom:56px}
 
 /* 右の列の商品カードを縦に並べる（2026-12-19）。長くなるので追従はやめる */.side-sticky.side-long{position:static}.adfb-side{display:flex;flex-direction:column;gap:10px}.ad-side-sticky{min-height:0}
 /* 商品カードで埋めた枠は余白を作らない（2026-12-19 運営者「白い領域が多い」） */.ad.ad-fb{min-height:0!important}.ad.ad-fb>ins:empty,.ad.ad-fb>div:empty{display:none}.adfb-side .adfb{max-width:none;flex:none;padding:6px 8px}.adfb-side .adfb img{width:72px;height:72px}
+.site-h1{font-size:.8rem;font-weight:700;color:#666;margin:4px 0 8px}
