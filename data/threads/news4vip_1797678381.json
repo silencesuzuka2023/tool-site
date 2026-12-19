@@ -3,25 +3,25 @@
  "key": "1797678381",
  "bbs": "news4vip",
  "title": "VIPでアズールレーン",
- "res": 30,
- "ageHours": 7.5,
- "ikioi": 96,
+ "res": 33,
+ "ageHours": 10.6,
+ "ikioi": 75,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797678381/",
  "cat": "other",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 2,
+ "growth": 12,
  "trend": null,
  "periodic": false,
  "must": null,
  "fanservice": true,
  "score": 3,
- "images": 25,
+ "images": 27,
  "reactions": 3,
  "eroHot": [
   22
  ],
- "fetchedAt": "2026-12-19T18:36:49.801Z",
+ "fetchedAt": "2026-12-19T21:41:29.934Z",
  "posts": [
   {
    "no": 1,
@@ -232,6 +232,41 @@
    "date": "2026/12/20(日) 03:08:52.467",
    "id": "eBIy+0ft0",
    "text": "俺もそう思うぜ！"
+  },
+  {
+   "no": 31,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 04:20:15.992",
+   "id": "xNsg5FH40",
+   "text": "ねりゅ"
+  },
+  {
+   "no": 32,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 06:37:47.934",
+   "id": "k+4V9t0Q0",
+   "text": "おちるな"
+  },
+  {
+   "no": 33,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 06:39:46.148",
+   "id": "k+4V9t0Q0",
+   "text": "【着せ替え】\nオラージュ　バニー伝令の秘密空間\n「ちょっと窮屈だけど、こう見えて必要なものは一通り揃ってるから快適よ……指揮官も入ってみる？もっと詰めてあげるから」\n\n次回メンテナンス後、オラージュ着せ替え\nプチMOTION&追加ボイスあり仕様で実装予定！"
+  },
+  {
+   "no": 34,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 06:40:14.669",
+   "id": "k+4V9t0Q0",
+   "text": "https://i.imgur.com/TCnyFZJ.jpeg"
+  },
+  {
+   "no": 35,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 06:40:35.573",
+   "id": "k+4V9t0Q0",
+   "text": "https://i.imgur.com/At9DnWq.jpeg"
   }
  ]
 }
