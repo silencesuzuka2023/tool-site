@@ -259,7 +259,7 @@ const commentBox = (a) => `<section class="cmts" id="comments" data-slug="${a.sl
 const bigRow = (a) => isEroArt(a) || (GAL.includes(a.cat) && !!thumbCands(a)[0]) || ((a.tags || []).some((t) => /グラビア|グラドル|コスプレ|水着/.test(t)) && !!thumbCands(a)[0]); // 女性・エロ系は全部デカサムネ（2026-12-17 06:48 運営者）
 const row = (a) => `<li class="row${bigRow(a) ? ' big' : ''}"><a href="/a/${a.slug}/">${thumb(a)}<span class="rt"><span class="ttl">${esc(a.title)}</span><span class="meta">${badges(a)}${jst(a.publishedAt)}<i style="--c:${cat(a.cat).color}">${esc(cat(a.cat).label)}</i><span class="cm-l" data-s="${a.slug}" role="link">コメント(<b>0</b>)</span></span></span></a></li>`;
 
-const PARTNERS = JSON.parse(await fs.readFile('config/antennas.json', 'utf8')).partners.filter((p) => p.active || p.link);
+const PARTNERS = JSON.parse(await fs.readFile('config/antennas.json', 'utf8')).partners.filter((p) => p.active || p.link).sort((a, b) => (b.listed ? 1 : 0) - (a.listed ? 1 : 0)); // 掲載してくれている先を上に
 // 記事下「他のまとめサイトの新着」：静的HTMLにも提携先（相互RSS）の名前とリンクを出す。JSが読めたら見出しに差し替える（2026-12-19：アンテナの掲載確認はJSを読まないことがあるため）
 // 薄い記事は検索に出さない（2026-12-19 Muse：レス100未満かつ画像10枚未満。新しい記事は48時間は様子を見る）
 const thin = (a) => (a.res || 0) < 100 && (a.approvedImages || []).length < 10 && Date.now() - new Date(a.publishedAt) > 48 * 3600e3;

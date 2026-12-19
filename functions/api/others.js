@@ -26,7 +26,10 @@ export async function onRequestGet({ request, waitUntil }) {
   // 10分ごとに順番を回して、1回あたり12サイトだけ読む（全サイトが順に表示される）
   const all0 = (partners.partners || []).filter((p) => p.active && p.rss && (p.g || ['general']).includes(g));
   const k = Math.floor(Date.now() / 600e3) * 12 % Math.max(all0.length, 1);
-  const list = [...all0.slice(k), ...all0.slice(0, k)].slice(0, 12);
+  // うちを掲載してくれている提携先（listed）は毎回入れる（2026-12-19 Muse「掲載先に送出を集中」）。残りは順番に回す
+  const fixed = all0.filter((p) => p.listed), rest = all0.filter((p) => !p.listed);
+  const k2 = rest.length ? k % rest.length : 0;
+  const list = [...fixed, ...[...rest.slice(k2), ...rest.slice(0, k2)]].slice(0, 12);
   const all = (await Promise.all(list.map((p) => feed(p, { waitUntil }).catch(() => [])))).flat().filter((x) => okHost(list.find((p) => p.id === x.p), x.u));
   const out = []; const used = new Set();
   for (let i = 0; out.length < 5 && i < 10; i++) for (const p of list) { const x = all.filter((y) => y.p === p.id)[i]; if (x && !used.has(x.u) && out.length < 5) { used.add(x.u); out.push(x); } }
