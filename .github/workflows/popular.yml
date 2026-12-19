@@ -23,7 +23,7 @@ jobs:
         env:
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           CF_ACCOUNT_ID: 9e955459b037aefa1e968881d4fa3f2f
-      - run: node scripts/daily_pv.mjs
+      - run: '[ -f scripts/daily_pv.mjs ] && node scripts/daily_pv.mjs || echo なし'  # fetch-test 側には無い
         env:
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           CF_ACCOUNT_ID: 9e955459b037aefa1e968881d4fa3f2f
