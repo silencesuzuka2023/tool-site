@@ -16,7 +16,7 @@ async function feed(p, ctx) {
   }).filter((x) => x.t && /^https?:\/\//.test(x.u) && !NG.test(x.t)).map((x) => ({ ...x, img: '' }));
 }
 // 他サイトの見出しで、性的なもの・未成年を性的に扱うもの・アダルト・賭博は出さない（サムネも出さない）
-const NG = /[（(]1[0-7][）)]|1[0-7]歳|JK|JC|女子高生|女子中学生|中学生|小学生|少女|エロ|エッ[チッ]|おっぱい|乳|谷間|パンツ|パンチラ|下着|水着|グラビア|セクシー|際どい|格好|裸|AV|風俗|ソープ|カジノ|オンカジ|出会い/i;
+const NG = /えちえち|えっち|エチエチ|制服|ロリ|[（(]1[0-7][）)]|1[0-7]歳|JK|JC|女子高生|女子中学生|中学生|小学生|少女|エロ|エッ[チッ]|おっぱい|乳|谷間|パンツ|パンチラ|下着|水着|グラビア|セクシー|際どい|格好|裸|AV|風俗|ソープ|カジノ|オンカジ|出会い/i;
 // 行き先が go.js で許すドメイン（提携先のサイト・RSS）の記事だけ出す（他ドメインはトップに戻ってしまうため）
 const base = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
 const okHost = (p, u) => { const h = base(u); return !!h && (p.domains || [base(p.url), base(p.rss)]).filter(Boolean).some((d) => h === d || h.endsWith('.' + d)); };
