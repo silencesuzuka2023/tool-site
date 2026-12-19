@@ -79,7 +79,14 @@ function stagger(list) {
   return list;
 }
 const NOW = Date.now();
-const arts = stagger(await Promise.all(files.map(async (f) => JSON.parse(await fs.readFile(path.join('content/articles', f), 'utf8')))))
+// publishedAt が無い記事は一覧に出ないまま消えていた（2026-12-20 見張り：12/19 19:33 以降の16本）。無ければ git に入った時刻、それも無ければ今を使う
+const { execFileSync } = await import('node:child_process');
+const withPub = (a, f) => {
+  if (a.publishedAt && !Number.isNaN(Date.parse(a.publishedAt))) return a;
+  let t = 0; try { t = Number(String(execFileSync('git', ['log', '--diff-filter=A', '--format=%ct', '--', path.join('content/articles', f)])).trim().split('\n').pop()) * 1000; } catch {}
+  a.publishedAt = jstIso(t || NOW); console.warn(`publishedAt が無い記事: ${f} → ${a.publishedAt}`); return a;
+};
+const arts = stagger(await Promise.all(files.map(async (f) => withPub(JSON.parse(await fs.readFile(path.join('content/articles', f), 'utf8')), f))))
   .filter((a) => Date.parse(a.publishedAt) <= NOW)
   .sort((a, b) => (b.updatedAt || b.publishedAt).localeCompare(a.updatedAt || a.publishedAt)); // 次スレの続きを追記した記事は上に上がる（機能7）
 const threads = arts.filter((a) => a.type === 'thread');
