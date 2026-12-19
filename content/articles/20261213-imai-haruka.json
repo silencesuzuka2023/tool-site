@@ -443,7 +443,8 @@
    "name": "名無しがお伝えします",
    "date": "2026/12/13(日) 21:47:26.80",
    "id": "m6MMaGfur",
-   "text": ">>232\n映らないようにしてお天気コーナー終わった瞬間真顔になってるよ"
+   "text": ">>232\n映らないようにしてお天気コーナー終わった瞬間真顔になってるよ",
+   "style": "blue"
   },
   {
    "no": 236,
@@ -472,7 +473,8 @@
    "name": "名無しがお伝えします",
    "date": "2026/12/14(月) 06:58:39.18",
    "id": "6cuChrEe0",
-   "text": "おいいーーーーふなしと入れ替えかよぉーーー！"
+   "text": "おいいーーーーふなしと入れ替えかよぉーーー！",
+   "style": "bold"
   },
   {
    "no": 240,
@@ -542,7 +544,8 @@
    "name": "名無しがお伝えします",
    "date": "2026/12/16(水) 12:28:46.89",
    "id": "1dx/7lVo0",
-   "text": "鮒橋のせいで春花を拝めず萎える"
+   "text": "鮒橋のせいで春花を拝めず萎える",
+   "style": "bold"
   },
   {
    "no": 253,
@@ -571,6 +574,76 @@
    "date": "2026/12/18(金) 12:55:07.42",
    "id": "GOqhEkud0",
    "text": "北陸旅"
+  },
+  {
+   "no": 261,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/18(金) 15:10:15.87",
+   "id": "uqXzTfhx0",
+   "text": "ひとりで行ってきました…かな？\n家族と行ってきました…かな？"
+  },
+  {
+   "no": 262,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/18(金) 19:00:13.93",
+   "id": "fUas3ogS0",
+   "text": "地元に来てたのかよお"
+  },
+  {
+   "no": 264,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/18(金) 20:33:50.53",
+   "id": "A9Umz8ln0",
+   "text": "(´･ω･｀)"
+  },
+  {
+   "no": 265,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/18(金) 20:35:26.84",
+   "id": "noQgEmln0",
+   "text": "みんなすまんな"
+  },
+  {
+   "no": 266,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/18(金) 21:02:03.55",
+   "id": "RRR0qwTW0",
+   "text": "ふなっしーがインフルになった後の代休で急遽休みになったんだから（それも平日）同行出来る人も限られると思うが"
+  },
+  {
+   "no": 270,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/19(土) 06:44:39.45",
+   "id": "3k1AziG40",
+   "text": "やっと春花きた"
+  },
+  {
+   "no": 271,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/19(土) 08:05:06.53",
+   "id": "u+85LG0T0",
+   "text": "1週間も経ってないのに長く感じた"
+  },
+  {
+   "no": 272,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/19(土) 10:02:42.24",
+   "id": "PCpYjF+HM",
+   "text": "元々北陸旅行はかなり前に決まっていたはずなので、舩橋インフルは関係ないかと。\n金曜日は元々休む予定で北陸行きを計画していたと思う"
+  },
+  {
+   "no": 273,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/19(土) 11:38:48.60",
+   "id": "0oiXXvzG0",
+   "text": "今井春花(いまいさくら) @imaisakura_ (2026/12/19 11:34:44)\nおはよ \nhttps://pbs.twimg.com/media/HZ3mcvbbYAA1ILc.jpg?name=orig\nhttps://x.com/imaisakura_/status/2134115184872694051"
+  },
+  {
+   "no": 274,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/20(日) 08:03:27.79",
+   "id": "9T6VZSo30",
+   "text": "ttps://i.imgur.com/sJEnRlN.jpeg\nttps://ul.h3z.jp/wumGTutI.jpg\nttps://ul.h3z.jp/SRBXlGI0.jpg\nttps://ul.h3z.jp/XbosIq9J.jpg\nttps://ul.h3z.jp/j4OFKHgW.jpg\nttps://ul.h3z.jp/QGSeJcsb.gif"
   }
  ],
  "approvedImages": [
@@ -679,9 +752,16 @@
   "https://pbs.twimg.com/media/HZZFNTpbcAA4dKR.jpg?name=orig",
   "https://pbs.twimg.com/media/HZUn2nvacAAowPZ.jpg?name=orig",
   "https://pbs.twimg.com/media/HZUn3vzagAEr2q_.jpg?name=orig",
-  "https://pbs.twimg.com/media/HZUn3v4b0AAccSK.jpg?name=orig"
+  "https://pbs.twimg.com/media/HZUn3v4b0AAccSK.jpg?name=orig",
+  "https://pbs.twimg.com/media/HZ3mcvbbYAA1ILc.jpg?name=orig",
+  "https://i.imgur.com/sJEnRlN.jpeg",
+  "https://ul.h3z.jp/wumGTutI.jpg",
+  "https://ul.h3z.jp/SRBXlGI0.jpg",
+  "https://ul.h3z.jp/XbosIq9J.jpg",
+  "https://ul.h3z.jp/j4OFKHgW.jpg",
+  "https://ul.h3z.jp/QGSeJcsb.gif"
  ],
  "thumb": "https://i.imgur.com/cPepxdv.png",
  "rejectedImages": [],
- "updatedAt": "2026-12-18T13:50:00+09:00"
+ "updatedAt": "2026-12-20T08:38:03+09:00"
 }
