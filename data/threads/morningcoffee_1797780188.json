@@ -3,13 +3,13 @@
  "key": "1797780188",
  "bbs": "morningcoffee",
  "title": "カラオケで洋楽縛りが発生したとき",
- "res": 58,
- "ageHours": 3.2,
- "ikioi": 429,
+ "res": 63,
+ "ageHours": 3.8,
+ "ikioi": 403,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1797780188/",
  "cat": "idol",
  "board": "モ娘（狼）",
- "growth": 6,
+ "growth": 11,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 0,
  "reactions": 1,
  "eroHot": [],
- "fetchedAt": "2026-12-20T18:39:02.887Z",
+ "fetchedAt": "2026-12-20T19:09:46.560Z",
  "posts": [
   {
    "no": 1,
@@ -424,6 +424,41 @@
    "date": "2026/12/21(月) 03:20:32.45",
    "id": "",
    "text": "アップタウン・ガール"
+  },
+  {
+   "no": 59,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/21(月) 03:41:28.26",
+   "id": "",
+   "text": "Have You Never Been Mellow"
+  },
+  {
+   "no": 60,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/21(月) 03:46:51.53",
+   "id": "",
+   "text": "ボンジョビのイッツ・マイ・ライフ\nもちろんきんに君バージョン"
+  },
+  {
+   "no": 61,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/21(月) 03:47:25.77",
+   "id": "",
+   "text": "バスケットケース"
+  },
+  {
+   "no": 62,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/21(月) 03:53:43.41",
+   "id": "",
+   "text": "ここまで Fly Me to the Moon なし"
+  },
+  {
+   "no": 63,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/21(月) 04:07:40.50",
+   "id": "",
+   "text": "ハイスタがカバーしてる曲歌うといいよ"
   }
  ]
 }
