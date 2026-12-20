@@ -21,10 +21,12 @@ const MAX = Number(process.env.MAX || 1500);
 let n = 0, ok = 0;
 for (const u of urls) {
   const key = createHash('sha1').update(u).digest('hex') + ((u.match(/\.(jpe?g|png|gif|webp)/i) || ['.jpg'])[0].toLowerCase());
-  if (done.has(key) || (failed[key] || 0) >= 3) continue;
+  const wm = /wikimedia\.org/.test(u);  // Wikimedia は連絡先入りの UA でないと断られる（2026-12-20 Commons のサムネが全部保存に失敗していた）
+  if (done.has(key) || (failed[key] || 0) >= (wm ? 8 : 3)) continue;
   if (++n > MAX) break;
   try {
-    const res = await fetch(u, { headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36' }, signal: AbortSignal.timeout(15000) });
+    if (wm) await new Promise((r) => setTimeout(r, 1500));
+    const res = await fetch(u, { headers: { 'User-Agent': wm ? 'reco-soku-thumbs/1.0 (https://reco-soku.com/; contact@reco-soku.com)' : 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36' }, signal: AbortSignal.timeout(15000) });
     if (/removed\.png/.test(res.url)) { failed[key] = 3; continue; }  // imgur の削除済み画像
     const buf = Buffer.from(await res.arrayBuffer());
     // 画像そのものか確かめる（404のHTMLを画像として保存しない）
