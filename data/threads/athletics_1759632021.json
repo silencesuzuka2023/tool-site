@@ -3,8 +3,8 @@
  "key": "1759632021",
  "bbs": "athletics",
  "title": "九州学院　Part 29",
- "res": 677,
- "ageHours": 10585,
+ "res": 679,
+ "ageHours": 10585.9,
  "ikioi": 2,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1759632021/",
  "cat": "athlete",
@@ -17,7 +17,7 @@
  "images": 0,
  "reactions": 6,
  "eroHot": [],
- "fetchedAt": "2026-12-20T03:41:41.581Z",
+ "fetchedAt": "2026-12-20T04:36:52.139Z",
  "posts": [
   {
    "no": 1,
@@ -4757,6 +4757,20 @@
    "date": "2026/12/20(日) 12:37:50.00",
    "id": "Miq1s5CP",
    "text": "1区遅れたな\nもっと前に行かないと"
+  },
+  {
+   "no": 678,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/20(日) 13:15:50.83",
+   "id": "Miq1s5CP",
+   "text": "山崎区間3位\n日本人１位！"
+  },
+  {
+   "no": 679,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/20(日) 13:34:36.65",
+   "id": "Miq1s5CP",
+   "text": "久保　不発！"
   }
  ]
 }
