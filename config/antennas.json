@@ -683,7 +683,8 @@
    ],
    "active": true,
    "link": true,
-   "status": "2026-12-19 RSS設置。依頼メールは相手サーバーにスパム扱いで拒否（550）"
+   "status": "2026-12-20 相互成立（先方がRSS「おすすめ記事一覧②」とリンク集に設置）",
+   "listed": true
   },
   {
    "id": "tokulog",
@@ -743,7 +744,8 @@
    ],
    "active": true,
    "link": true,
-   "status": "2026-12-19 相互RSS設置、依頼"
+   "status": "2026-12-20 相互成立（先方がRSSリンク設置）",
+   "listed": true
   },
   {
    "id": "jumpkatan",
