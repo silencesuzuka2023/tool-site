@@ -129,7 +129,8 @@ const heroOf = (a) => {
 };
 const thumbWord = (a) => a.thumbText || (a.tags || [])[0] || a.title.replace(/【[^】]*】/g, '').split(/[、。「」！？!?→←\s　…]/).filter(Boolean)[0]?.slice(0, 10) || '';
 // サムネ：代表画像が読めないとき（元画像の期限切れ・保存失敗）は、記事のほかの画像を順に試す（2026-12-17 運営者「サムネないよ」）
-// 画像のないスレの記事は、題名から作ったサムネ（SVG）を出す（運営者 2026-12-18「サムネ画像ないぞ！！」。ネットの写真は使わない）
+// 2026-12-20 運営者「吹き出しと集中線のサムネは二度とやらないで。ちゃんと適切な画像探してきて」→ 題名から作る SVG のサムネ（cardSvg）は使わない。
+// 画像のない記事は、元記事の og:image・記事の話題の写真（review/thumbs.json の候補）を目で見て thumb に入れる。build はサムネの無い記事を一覧で警告する
 const svgEsc = (t) => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const cardSvg = (a) => {
   const c = cat(a.cat) || { color: '#e0245e', name: '' }; const word = thumbWord(a) || 'レコ速';
@@ -146,7 +147,7 @@ const cardSvg = (a) => {
 };
 const CARD_DONE = new Set();
 const cardOf = (a) => { const f = `/tc/${a.slug}.svg`; if (!CARD_DONE.has(a.slug)) { fsSync.mkdirSync('public/tc', { recursive: true }); fsSync.writeFileSync('public' + f, cardSvg(a)); CARD_DONE.add(a.slug); } return f; };
-const thumbCands = (a) => { const h = heroOf(a); const list = [h, a.thumb, ...(a.approvedImages || []).filter((u) => IS_IMG.test(fixUrl(u))).map(fixUrl), ...(a.clips || []).flatMap((c) => c.img || [])].filter(Boolean); if (!list.length) list.push(cardOf(a)); return [...new Set(list)].slice(0, 10); };
+const thumbCands = (a) => { const h = heroOf(a); const list = [h, a.thumb, ...(a.approvedImages || []).filter((u) => IS_IMG.test(fixUrl(u))).map(fixUrl), ...(a.clips || []).flatMap((c) => c.img || [])].filter(Boolean); return [...new Set(list)].slice(0, 10); };
 const THUMB_ERR = `onerror="var a=(this.dataset.alt||'').split('|').filter(Boolean);if(this.dataset.o&&this.src!==this.dataset.o){this.src=this.dataset.o}else if(a.length){var n=a.shift();this.dataset.alt=a.join('|');this.dataset.o=n.split('^')[1];this.src=n.split('^')[0]}else{this.parentNode.classList.add('th-word');this.remove()}"`;
 const thumb = (a) => { const cs = thumbCands(a); const img = cs[0]; const c = cat(a.cat); const w = esc(thumbWord(a));
   const alt = cs.slice(1).map((u) => `${imgUrl(u)}^${u}`).join('|');
@@ -534,6 +535,7 @@ await fs.writeFile('config/shop_queries.json', JSON.stringify([...new Set(SHOPQ)
   const seenU = new Set(); for (const q of [...new Set([...qs, ...SHOPQ])]) for (const it of (SHOPI[q]?.items || []).slice(0, 3)) { if (it && !seenU.has(it.u) && fb.length < 150) { seenU.add(it.u); fb.push({ i: it.i, n: it.n, p: it.p, u: mo(it.u) }); } } // 右の列を記事の終わりまで埋めるので多めに（2026-12-19）
   await fs.writeFile('public/fb.json', JSON.stringify(fb)); }
 console.log(`built ${arts.length} articles (${threads.length} threads)`);
+{ const nt = arts.filter((a) => !thumbCands(a).length).map((a) => a.slug); if (nt.length) console.log(`⚠ サムネ画像のない記事 ${nt.length}本（review/thumbs.json の候補を目で見て thumb に入れること）: ${nt.join(' ')}`); }
 
 
 // 題名の管理画面（/admin/）用：女性の画像が載っている記事の印（2026-12-15 運営者の指示「女の画像が2次元3次元問わず載ってたら全部ほしい」）

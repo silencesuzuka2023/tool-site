@@ -11,20 +11,53 @@ for f in sorted(glob.glob(src+'/*.json')+glob.glob(os.path.join(os.path.dirname(
     for p in [{'text':' '.join(a.get('source',{}).get('images',[]))}]+a.get('posts',[])+[x for sc in a.get('scenes',[]) for x in ([sc['head']] if sc.get('head') else [])+sc.get('posts',[])]:
         for u in [('h'+x if x.startswith('ttp') else 'https'+x if x.startswith('://') else x) for x in re.findall(r'(?:h?ttps?|(?<![\w.:/])):\/\/(?:(?!h?ttps?://)[^\s"<>])+',p['text']) if re.search(r'\.(jpe?g|png|gif|webp)(:(orig|large|medium|small))?(\?.*)?$',x,re.I) or re.search(r'\.mp4(\?.*)?$',x,re.I)]:
             if u not in done and u not in urls: urls.append(u)
-# ニュース記事の代表画像（og:image）をサムネ候補にする
+# サムネの候補を探す（画像のない記事だけ。2026-12-20 運営者「吹き出しと集中線のサムネは二度とやらないで。ちゃんと適切な画像探してきて」）
+# ・元記事（newsUrl、無ければ >>1 の中の 5ch 以外のURL）の og:image / twitter:image と、Yahoo!ニュースは本文の写真（amd-img）
+# ・サイト共通の既定画像（ロゴ・ogp_default 等）は除く
+# ・元記事が無い雑談スレは、記事の thumbQuery の言葉で Wikimedia Commons を検索した写真
+# 候補は全部シートに載せ、review/thumbs.json に {slug: [候補…]} で書く（目で見て thumb に入れる）
+UA={'User-Agent':'Mozilla/5.0'}
+DEF=re.compile(r'ogp_default|og_image|/common/|logo|noimage|no_image|default|blank|icon|favicon|/site/|share\.png|ogp\.png$',re.I)
+def get(u,n=800_000):
+    return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=20).read(n).decode('utf-8','ignore')
+def metas(html):
+    r=[]
+    for k in ('og:image','twitter:image','twitter:image:src'):
+        for rx in (r'<meta[^>]+(?:property|name)=["\']'+k+r'["\'][^>]+content=["\']([^"\']+)', r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\']'+k+r'["\']'):
+            m=re.search(rx,html)
+            if m: r.append(html_lib.unescape(m.group(1)))
+    return r
+def commons(q,n=6):
+    api='https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit='+str(n)+'&prop=imageinfo&iiprop=url|mime&iiurlwidth=800&gsrsearch='+urllib.parse.quote(q+' filetype:bitmap')
+    j=json.loads(get(api,3_000_000))
+    pages=sorted((j.get('query') or {}).get('pages',{}).values(),key=lambda x:x.get('index',0))
+    return ['https://commons.wikimedia.org/wiki/Special:FilePath/'+urllib.parse.quote(pg['title'].split(':',1)[1].replace(' ','_'))+'?width=800' for pg in pages if pg.get('imageinfo') and 'image/' in pg['imageinfo'][0].get('mime','')]
+import urllib.parse
 thumbs={}
 for f in sorted(glob.glob(src+'/*.json')+glob.glob(os.path.join(os.path.dirname(src.rstrip('/')),'drafts','*.json'))):
     a=json.load(open(f,encoding='utf-8'))
-    if a.get('thumb') or a.get('approvedImages') or not a.get('newsUrl'): continue
-    try:
-        req=urllib.request.Request(a['newsUrl'],headers={'User-Agent':'Mozilla/5.0'})
-        html=urllib.request.urlopen(req,timeout=20).read(800_000).decode('utf-8','ignore')
-        m=re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)',html) or re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image',html)
-        if m:
-            og=html_lib.unescape(m.group(1))  # &amp; のままだと 400 になる（2026-12-16 産経で発生）
-            thumbs[a['slug']]=og
-            if og not in urls: urls.append(og)
-    except Exception as e: print('og NG',a['slug'],e)
+    if a.get('thumb') or a.get('approvedImages') or any(c.get('img') for c in a.get('clips',[])): continue
+    cands=[]
+    pages=[a['newsUrl']] if a.get('newsUrl') and not re.search(r'5ch\.|2ch\.',a['newsUrl']) else []
+    if not pages:
+        t=json.dumps(a.get('source',''),ensure_ascii=False)+' '+((a.get('posts') or [{}])[0].get('text',''))
+        pages=[u for u in re.findall(r'https?://[^\s"\\<>]+',t) if not re.search(r'5ch\.|2ch\.|imgur|twimg|x\.com|twitter',u)][:2]
+    for pg in pages:
+        try:
+            html=get(pg)
+            cands+=metas(html)
+            if 'news.yahoo.co.jp' in pg: cands+=list(dict.fromkeys(re.findall(r'https://newsatcl-pctr\.c\.yimg\.jp/t/amd-img/[^"\'\s?]+',html)))[:4]
+        except Exception as e: print('og NG',a['slug'],pg,e)
+    cands=[c for c in dict.fromkeys(cands) if not DEF.search(c)]
+    if a.get('thumbQuery'):
+        for q in ([a['thumbQuery']] if isinstance(a['thumbQuery'],str) else a['thumbQuery']):
+            try: cands+=commons(q)
+            except Exception as e: print('commons NG',a['slug'],q,e)
+    if cands:
+        thumbs[a['slug']]=cands
+        for c in cands:
+            if c not in urls: urls.append(c)
+    else: print('サムネ候補なし',a['slug'])
 json.dump(thumbs,open(out+'/thumbs.json','w'),indent=1,ensure_ascii=False)
 index=[]
 for i,u in enumerate(urls):
