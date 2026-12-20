@@ -3,12 +3,21 @@
  "key": "1710546702",
  "bbs": "ana",
  "title": "【セント】☆小野彩香☆Part10",
- "res": 347,
+ "res": 348,
+ "ageHours": 24234.8,
+ "ikioi": 0,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1710546702/",
  "cat": "ana",
  "board": "アナウンサー",
+ "growth": 4,
+ "trend": null,
+ "periodic": true,
+ "must": null,
+ "score": 0,
  "images": 60,
- "fetchedAt": "2026-12-15T11:15:32.805Z",
+ "reactions": 8,
+ "eroHot": [],
+ "fetchedAt": "2026-12-20T18:41:04.451Z",
  "posts": [
   {
    "no": 1,
@@ -2438,6 +2447,13 @@
    "date": "2026/12/14(月) 03:53:48.44",
    "id": "PYAhN4Jy",
    "text": "昨日青森・むつ市の親戚(90)から電話あった。\n元気だと、言ってたけど寒そうだった。"
+  },
+  {
+   "no": 348,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/21(月) 03:39:53.74",
+   "id": "6Hxg2qyE",
+   "text": "知り合いがエキストラ出てるらしいが岡山の方なので、関西が多いのかなあ"
   }
  ]
 }
