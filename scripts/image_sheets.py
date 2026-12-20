@@ -17,6 +17,7 @@ for f in sorted(glob.glob(src+'/*.json')+glob.glob(os.path.join(os.path.dirname(
 # ・元記事が無い雑談スレは、記事の thumbQuery の言葉で Wikimedia Commons を検索した写真
 # 候補は全部シートに載せ、review/thumbs.json に {slug: [候補…]} で書く（目で見て thumb に入れる）
 UA={'User-Agent':'Mozilla/5.0'}
+WMUA={'User-Agent':'reco-soku-thumbs/1.0 (https://reco-soku.com/; contact@reco-soku.com)'}  # Wikimedia の決まり：連絡先入りの UA
 DEF=re.compile(r'ogp_default|og_image|/common/|logo|noimage|no_image|default|blank|icon|favicon|/site/|share\.png|ogp\.png$',re.I)
 def get(u,n=800_000):
     return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=20).read(n).decode('utf-8','ignore')
@@ -29,7 +30,8 @@ def metas(html):
     return r
 def commons(q,n=6):
     api='https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit='+str(n)+'&prop=imageinfo&iiprop=url|mime&iiurlwidth=800&gsrsearch='+urllib.parse.quote(q+' filetype:bitmap')
-    j=json.loads(get(api,3_000_000))
+    import time; time.sleep(3)  # Commons は連続で叩くと 429 になる
+    j=json.loads(urllib.request.urlopen(urllib.request.Request(api,headers=WMUA),timeout=20).read(3_000_000).decode('utf-8','ignore'))
     pages=sorted((j.get('query') or {}).get('pages',{}).values(),key=lambda x:x.get('index',0))
     return ['https://commons.wikimedia.org/wiki/Special:FilePath/'+urllib.parse.quote(pg['title'].split(':',1)[1].replace(' ','_'))+'?width=800' for pg in pages if pg.get('imageinfo') and 'image/' in pg['imageinfo'][0].get('mime','')]
 import urllib.parse
@@ -63,7 +65,9 @@ index=[]
 for i,u in enumerate(urls):
     fn=f"{out}/img/{i:04d}"
     try:
-        req=urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0'})
+        wm='wikimedia.org' in u
+        if wm: import time; time.sleep(2)
+        req=urllib.request.Request(u,headers=WMUA if wm else {'User-Agent':'Mozilla/5.0'})
         if re.search(r'\.mp4(\?.*)?$',u,re.I):
             # 動画：先頭から最大40MBを取り、全体から9コマを抜いた3x3の一覧を1枚にして確認する（2026-12-14 動画の掲載を開始）
             open(fn+'.mp4','wb').write(urllib.request.urlopen(req,timeout=60).read(40_000_000))
