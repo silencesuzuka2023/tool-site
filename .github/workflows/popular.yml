@@ -1,7 +1,7 @@
 name: popular
 on:
   schedule:
-    - cron: '23 */3 * * *'   # 3時間おきに閲覧数を読む。所有者の保存で有効化
+    - cron: '23 */6 * * *'   # 6時間おきに閲覧数を読む（2026-12-20 予算のため3時間おきから変更）
   workflow_dispatch:
 permissions:
   contents: write

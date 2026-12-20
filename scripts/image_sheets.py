@@ -3,10 +3,18 @@
 import json,glob,re,sys,os,urllib.request,subprocess
 import html as html_lib
 src,out=sys.argv[1],sys.argv[2]
+# 2026-12-20：毎回全記事を見て5分以上かかり GitHub の予算を使い切りそうになったため、直近3日の記事だけ見る（下書きは全部）
+import datetime
+_lim=(datetime.datetime.now(datetime.timezone.utc)-datetime.timedelta(days=3)).isoformat()
+def recent(a,f):
+    if '/drafts/' in f: return True
+    try: return datetime.datetime.fromisoformat(a.get('updatedAt') or a.get('publishedAt','')).astimezone(datetime.timezone.utc).isoformat()>=_lim
+    except Exception: return True
 os.makedirs(out+'/img',exist_ok=True)
 urls=[]
 for f in sorted(glob.glob(src+'/*.json')+glob.glob(os.path.join(os.path.dirname(src.rstrip('/')),'drafts','*.json'))):
     a=json.load(open(f,encoding='utf-8'))
+    if not recent(a,f): continue
     done=set(a.get('approvedImages',[]))|set(a.get('rejectedImages',[]))
     for p in [{'text':' '.join(a.get('source',{}).get('images',[]))}]+a.get('posts',[])+[x for sc in a.get('scenes',[]) for x in ([sc['head']] if sc.get('head') else [])+sc.get('posts',[])]:
         for u in [('h'+x if x.startswith('ttp') else 'https'+x if x.startswith('://') else x) for x in re.findall(r'(?:h?ttps?|(?<![\w.:/])):\/\/(?:(?!h?ttps?://)[^\s"<>])+',p['text']) if re.search(r'\.(jpe?g|png|gif|webp)(:(orig|large|medium|small))?(\?.*)?$',x,re.I) or re.search(r'\.mp4(\?.*)?$',x,re.I)]:
@@ -38,6 +46,7 @@ import urllib.parse
 thumbs={}
 for f in sorted(glob.glob(src+'/*.json')+glob.glob(os.path.join(os.path.dirname(src.rstrip('/')),'drafts','*.json'))):
     a=json.load(open(f,encoding='utf-8'))
+    if not recent(a,f): continue
     if a.get('thumb') or a.get('approvedImages') or any(c.get('img') for c in a.get('clips',[])): continue
     cands=[]
     pages=[a['newsUrl']] if a.get('newsUrl') and not re.search(r'5ch\.|2ch\.',a['newsUrl']) else []
