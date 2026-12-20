@@ -3,13 +3,13 @@
  "key": "1792725807",
  "bbs": "mj",
  "title": "麻雀一番街 35丁目",
- "res": 653,
- "ageHours": 1379.2,
+ "res": 654,
+ "ageHours": 1390.2,
  "ikioi": 11,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1792725807/",
  "cat": "mahjong",
  "board": "麻雀・他",
- "growth": 4,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -18,7 +18,7 @@
  "images": 9,
  "reactions": 20,
  "eroHot": [],
- "fetchedAt": "2026-12-19T14:38:52.010Z",
+ "fetchedAt": "2026-12-20T01:36:23.073Z",
  "posts": [
   {
    "no": 1,
@@ -4590,6 +4590,13 @@
    "date": "2026/12/19(土) 23:28:56.71",
    "id": "lu4J3jFt",
    "text": "どんだけ当たり牌来るんだよｗ\nはい、アンインスト決定！\n無駄！"
+  },
+  {
+   "no": 654,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 10:34:07.09",
+   "id": "BD4/vdGb",
+   "text": "【悲報】じゃん爺👴、新星卓でボコられて引退"
   }
  ]
 }
