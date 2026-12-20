@@ -3,26 +3,26 @@
  "key": "1797746373",
  "bbs": "news4vip",
  "title": "【謎】すーぱーそに子←こいつがここまで落ちぶれた理由",
- "res": 36,
- "ageHours": 1.1,
- "ikioi": 754,
+ "res": 39,
+ "ageHours": 2.6,
+ "ikioi": 357,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797746373/",
  "cat": "other",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 9,
+ "growth": 6,
  "trend": null,
  "periodic": false,
  "must": null,
  "fanservice": true,
  "score": 6,
  "images": 2,
- "reactions": 12,
+ "reactions": 14,
  "eroHot": [
   1,
   14
  ],
- "fetchedAt": "2026-12-20T07:10:40.372Z",
+ "fetchedAt": "2026-12-20T08:39:20.281Z",
  "posts": [
   {
    "no": 1,
@@ -275,6 +275,27 @@
    "date": "2026/12/20(日) 16:02:58.124",
    "id": "R2z3BXcS0",
    "text": "乳首出さないから"
+  },
+  {
+   "no": 37,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 17:21:07.260",
+   "id": "Ib8wAza30",
+   "text": "エロ出さないから、なら他のコンテンツでええわってなった"
+  },
+  {
+   "no": 38,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 17:28:41.363",
+   "id": "gTV0MjVl0",
+   "text": "エロゲ会社のキャラなのにエロNGだったからじゃないですかね"
+  },
+  {
+   "no": 39,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 17:31:09.445",
+   "id": "Ib8wAza30",
+   "text": "ぽちゃ子たる子とか出てきてなんかもういいや、ってなった"
   }
  ]
 }
