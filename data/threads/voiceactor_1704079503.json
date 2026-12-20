@@ -3,12 +3,31 @@
  "key": "1704079503",
  "bbs": "voiceactor",
  "title": "日高里菜Part42",
- "res": 883,
+ "res": 884,
+ "ageHours": 26017.2,
+ "ikioi": 1,
  "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1704079503/",
- "cat": "ana",
+ "cat": "seiyu",
  "board": "声優個人",
+ "growth": 4,
+ "trend": null,
+ "periodic": true,
+ "must": null,
+ "score": 0,
  "images": 11,
- "fetchedAt": "2026-12-15T10:51:01.246Z",
+ "reactions": 23,
+ "eroHot": [
+  216,
+  284,
+  286,
+  539,
+  718,
+  776
+ ],
+ "ero": true,
+ "eroByContent": true,
+ "eroOK": true,
+ "fetchedAt": "2026-12-20T04:39:45.670Z",
  "posts": [
   {
    "no": 1,
@@ -6190,6 +6209,13 @@
    "date": "2026/12/12(土) 15:12:23.72",
    "id": "rbAyZN5Y0",
    "text": "里菜さんリスペクトです\nhttps://www.nicovideo.jp/watch/sm47152408"
+  },
+  {
+   "no": 884,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2026/12/20(日) 13:36:35.45",
+   "id": "mnSuH06e0",
+   "text": "マジックパウダーひろめ隊"
   }
  ]
 }
