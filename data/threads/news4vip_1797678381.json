@@ -3,14 +3,14 @@
  "key": "1797678381",
  "bbs": "news4vip",
  "title": "VIPでアズールレーン",
- "res": 45,
- "ageHours": 15,
- "ikioi": 72,
+ "res": 46,
+ "ageHours": 15.5,
+ "ikioi": 71,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797678381/",
  "cat": "other",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 4,
+ "growth": 3,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -21,7 +21,7 @@
  "eroHot": [
   22
  ],
- "fetchedAt": "2026-12-20T02:10:44.160Z",
+ "fetchedAt": "2026-12-20T02:37:23.124Z",
  "posts": [
   {
    "no": 1,
@@ -337,6 +337,20 @@
    "date": "2026/12/20(日) 11:00:50.971",
    "id": "k+4V9t0Q0",
    "text": "おちるな"
+  },
+  {
+   "no": 46,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 11:19:05.933",
+   "id": "k+4V9t0Q0",
+   "text": "おちるな"
+  },
+  {
+   "no": 47,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 11:36:14.992",
+   "id": "k+4V9t0Q0",
+   "text": "叡山電車コラボは今日からか・・・参加する人いる？"
   }
  ]
 }
