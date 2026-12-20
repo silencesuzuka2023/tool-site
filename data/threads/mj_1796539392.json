@@ -3,13 +3,13 @@
  "key": "1796539392",
  "bbs": "mj",
  "title": "【孤高の探究者】醍醐大 39発目",
- "res": 954,
- "ageHours": 333.9,
+ "res": 957,
+ "ageHours": 334.9,
  "ikioi": 69,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1796539392/",
  "cat": "mahjong",
  "board": "麻雀・他",
- "growth": 7,
+ "growth": 6,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -49,7 +49,7 @@
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2026-12-20T04:36:30.859Z",
+ "fetchedAt": "2026-12-20T05:38:40.997Z",
  "posts": [
   {
    "no": 1,
@@ -6728,6 +6728,27 @@
    "date": "2026/12/20(日) 13:32:03.62",
    "id": "jXJuAqs4",
    "text": ">>952\nフェニックスポーズで店員さんも探求してしまうひろし"
+  },
+  {
+   "no": 955,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 14:27:00.45",
+   "id": "hQUOjbrB",
+   "text": "3時間掛けて行こうと思ったけど吹雪いて断念すまんヒロシ"
+  },
+  {
+   "no": 956,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 14:31:23.99",
+   "id": "ye/EmGWD",
+   "text": "カツカレーチーズ入りと餃子を食す健康的兄者"
+  },
+  {
+   "no": 957,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 14:35:46.25",
+   "id": "dMONd9z4",
+   "text": "アスクカツカレー"
   }
  ]
 }

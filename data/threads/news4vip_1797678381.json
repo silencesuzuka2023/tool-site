@@ -3,25 +3,25 @@
  "key": "1797678381",
  "bbs": "news4vip",
  "title": "VIPでアズールレーン",
- "res": 49,
- "ageHours": 17,
- "ikioi": 69,
+ "res": 54,
+ "ageHours": 18.5,
+ "ikioi": 70,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797678381/",
  "cat": "other",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 2,
+ "growth": 8,
  "trend": null,
  "periodic": false,
  "must": null,
  "fanservice": true,
  "score": 3,
- "images": 30,
+ "images": 32,
  "reactions": 3,
  "eroHot": [
   22
  ],
- "fetchedAt": "2026-12-20T04:10:47.991Z",
+ "fetchedAt": "2026-12-20T05:39:25.865Z",
  "posts": [
   {
    "no": 1,
@@ -363,6 +363,41 @@
    "no": 49,
    "name": "以下、5ちゃんねるからVIPがお送りします",
    "date": "2026/12/20(日) 13:02:30.179",
+   "id": "k+4V9t0Q0",
+   "text": "おちるな"
+  },
+  {
+   "no": 50,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 13:13:45.370",
+   "id": "y8Xt+EnH0",
+   "text": "D3でMETA落ちない…"
+  },
+  {
+   "no": 51,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 14:26:18.994",
+   "id": "k+4V9t0Q0",
+   "text": "【着せ替え】\nファーゴ　ファーゴの特別さーびす\n「おかえりなさい、ご主人様。現在のあなたの「お疲れ」指数は81.26%と高いわ。私にリラックスサービスをさせて」\n\n次回メンテナンス後、ファーゴ着せ替え\nプチMOTION&追加ボイスあり仕様で実装予定！"
+  },
+  {
+   "no": 52,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 14:26:42.540",
+   "id": "k+4V9t0Q0",
+   "text": "https://i.imgur.com/SEIfRhK.jpeg"
+  },
+  {
+   "no": 53,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 14:26:58.282",
+   "id": "k+4V9t0Q0",
+   "text": "https://i.imgur.com/0Ro16XP.png"
+  },
+  {
+   "no": 54,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 14:36:09.154",
    "id": "k+4V9t0Q0",
    "text": "おちるな"
   }
