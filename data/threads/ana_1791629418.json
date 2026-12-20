@@ -3,13 +3,13 @@
  "key": "1791629418",
  "bbs": "ana",
  "title": "【めざましテレビ】井上清華 Part32",
- "res": 312,
- "ageHours": 1677.8,
+ "res": 313,
+ "ageHours": 1700.8,
  "ikioi": 4,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1791629418/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 4,
+ "growth": 2,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -29,7 +29,7 @@
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2026-12-19T08:36:49.656Z",
+ "fetchedAt": "2026-12-20T07:36:41.346Z",
  "posts": [
   {
    "no": 1,
@@ -2214,6 +2214,13 @@
    "date": "2026/12/19(土) 17:24:33.65",
    "id": "IPLi+69m",
    "text": ">>307\nこのコピペって何を意味するの？"
+  },
+  {
+   "no": 313,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/20(日) 16:08:47.95",
+   "id": "tMzx+hIG",
+   "text": ">>310\n最初の頃は全身も映ったから端っこでも良かった"
   }
  ]
 }

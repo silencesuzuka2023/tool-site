@@ -3,13 +3,13 @@
  "key": "1795396122",
  "bbs": "athletics",
  "title": "女子マラソン・長距離総合スレPart347",
- "res": 603,
- "ageHours": 651,
+ "res": 605,
+ "ageHours": 654.4,
  "ikioi": 22,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1795396122/",
  "cat": "athlete",
  "board": "陸上競技",
- "growth": 6,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 7,
  "reactions": 7,
  "eroHot": [],
- "fetchedAt": "2026-12-20T04:10:28.956Z",
+ "fetchedAt": "2026-12-20T07:37:18.289Z",
  "posts": [
   {
    "no": 1,
@@ -4239,6 +4239,20 @@
    "date": "2026/12/20(日) 13:03:29.60",
    "id": "RGDuTqr60",
    "text": "西村は安定してるな。天満屋だしMGCで代表つかむのもあり得るな"
+  },
+  {
+   "no": 604,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/20(日) 16:13:56.06",
+   "id": "+LFRYy6m0",
+   "text": "大阪国際　招待選手発表日\n2021年12月23日\n2022年12月22日\n2023年12月26日\n2024年12月24日\n2025年12月22日"
+  },
+  {
+   "no": 605,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/20(日) 16:25:58.48",
+   "id": "2PovoGOy0",
+   "text": "山陽10km佐々木強いなカマウと3秒差で後半15分38か"
   }
  ]
 }
