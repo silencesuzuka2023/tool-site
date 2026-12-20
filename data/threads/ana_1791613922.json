@@ -3,12 +3,25 @@
  "key": "1791613922",
  "bbs": "ana",
  "title": "【フジ】石渡花菜 Part3【めざまし・イット・競馬】",
- "res": 43,
+ "res": 44,
+ "ageHours": 1705.6,
+ "ikioi": 1,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1791613922/",
- "cat": "idol",
+ "cat": "ana",
  "board": "アナウンサー",
+ "growth": 2,
+ "trend": null,
+ "periodic": true,
+ "must": null,
+ "watch": "石渡花菜",
+ "score": 0,
  "images": 10,
- "fetchedAt": "2026-12-15T09:27:29.540Z",
+ "reactions": 2,
+ "eroHot": [
+  18,
+  34
+ ],
+ "fetchedAt": "2026-12-20T08:09:42.026Z",
  "posts": [
   {
    "no": 1,
@@ -310,6 +323,13 @@
    "date": "2026/12/12(土) 08:33:10.28",
    "id": "PAYsrFed",
    "text": "石渡アナとトルコに旅行する人生が良かった。かなわないならせめて石渡アナ激似嬢の勤めるトルコ風呂に(;´Д｀)ﾊｧﾊｧ"
+  },
+  {
+   "no": 44,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/20(日) 17:07:43.26",
+   "id": "NvgYiFSC",
+   "text": "トルコ風呂とか70代以上の老人だろ"
   }
  ]
 }

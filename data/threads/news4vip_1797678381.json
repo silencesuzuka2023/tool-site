@@ -3,14 +3,14 @@
  "key": "1797678381",
  "bbs": "news4vip",
  "title": "VIPでアズールレーン",
- "res": 57,
- "ageHours": 20,
+ "res": 60,
+ "ageHours": 21,
  "ikioi": 68,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797678381/",
  "cat": "other",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 2,
+ "growth": 6,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -21,7 +21,7 @@
  "eroHot": [
   22
  ],
- "fetchedAt": "2026-12-20T07:10:41.979Z",
+ "fetchedAt": "2026-12-20T08:10:41.738Z",
  "posts": [
   {
    "no": 1,
@@ -421,6 +421,27 @@
    "date": "2026/12/20(日) 16:01:44.771",
    "id": "k+4V9t0Q0",
    "text": "おちるな"
+  },
+  {
+   "no": 58,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 16:41:10.440",
+   "id": "nknU8XbF0",
+   "text": "福袋で一番お得なスキン当たった試しないわ"
+  },
+  {
+   "no": 59,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 16:54:21.933",
+   "id": "k+4V9t0Q0",
+   "text": "おちるな"
+  },
+  {
+   "no": 60,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 16:56:16.839",
+   "id": "eBIy+0ft0",
+   "text": "バルパライソ強すぎわろた"
   }
  ]
 }
