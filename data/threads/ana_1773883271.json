@@ -3,12 +3,23 @@
  "key": "1773883271",
  "bbs": "ana",
  "title": "TBS★浦野芽良 Vol.５★ジロジロ有吉　サンデーQ",
- "res": 138,
+ "res": 141,
+ "ageHours": 6636.3,
+ "ikioi": 1,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1773883271/",
  "cat": "ana",
  "board": "アナウンサー",
+ "growth": 4,
+ "trend": null,
+ "periodic": false,
+ "must": null,
+ "score": 0,
  "images": 31,
- "fetchedAt": "2026-12-15T11:18:05.321Z",
+ "reactions": 2,
+ "eroHot": [
+  114
+ ],
+ "fetchedAt": "2026-12-20T13:41:05.578Z",
  "posts": [
   {
    "no": 1,
@@ -975,6 +986,27 @@
    "date": "2026/12/14(月) 22:56:03.47",
    "id": "JUq/RZoO",
    "text": "8月の出来事を10月と12月に分けてポスト\nhttps://news.yahoo.co.jp/articles/10b3bd45daae6f310474036182ed55fa4dd61c5f"
+  },
+  {
+   "no": 139,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/17(木) 22:07:09.37",
+   "id": "QJY9BM/y",
+   "text": "赤ワインの似合う女子アナ\nfromインスタグラム"
+  },
+  {
+   "no": 140,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/17(木) 22:43:41.32",
+   "id": "4bt6j1Lz",
+   "text": "男子なら運命の人になるかも"
+  },
+  {
+   "no": 141,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/20(日) 22:38:04.46",
+   "id": "x097DICo",
+   "text": "年末ジャポンのロケでかんきも休んでたのかな\n石原ノビテル邸でパーティーしてる予告流れてたわ"
   }
  ]
 }
