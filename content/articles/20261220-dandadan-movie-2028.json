@@ -619,5 +619,8 @@
   ]
  },
  "newsUrl": "https://www.oricon.co.jp/news/2500879/",
- "thumbQuery": "UFO"
+ "thumbQuery": [
+  "flying saucer",
+  "movie theater Tokyo"
+ ]
 }
