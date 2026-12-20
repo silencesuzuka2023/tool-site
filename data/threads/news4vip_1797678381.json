@@ -3,14 +3,14 @@
  "key": "1797678381",
  "bbs": "news4vip",
  "title": "VIPでアズールレーン",
- "res": 68,
- "ageHours": 26,
+ "res": 71,
+ "ageHours": 27,
  "ikioi": 63,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797678381/",
  "cat": "other",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 6,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -21,7 +21,7 @@
  "eroHot": [
   22
  ],
- "fetchedAt": "2026-12-20T13:10:46.488Z",
+ "fetchedAt": "2026-12-20T14:10:40.401Z",
  "posts": [
   {
    "no": 1,
@@ -498,6 +498,27 @@
    "date": "2026/12/20(日) 22:04:07.756",
    "id": "yPimEEKf0",
    "text": "オラージュの魚雷弾幕ハズレまくるの悲しい\n止まってる相手にしか当たらん"
+  },
+  {
+   "no": 69,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 22:11:21.413",
+   "id": "cNDRtiaU0",
+   "text": "時間停止ものが流行ってるんだから当たる"
+  },
+  {
+   "no": 70,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 22:22:09.757",
+   "id": "k+4V9t0Q0",
+   "text": "おちるな"
+  },
+  {
+   "no": 71,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 22:58:19.337",
+   "id": "Xh0/YQ8R0",
+   "text": "ママと寝る"
   }
  ]
 }
