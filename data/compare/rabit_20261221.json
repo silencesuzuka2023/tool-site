@@ -1,0 +1,514 @@
+{
+ "at": "2026-12-21T05:05",
+ "blog": "ラビット速報",
+ "total": {
+  "n": 45,
+  "seen": 28,
+  "fetched": 4,
+  "published": 0
+ },
+ "byBoard": {
+  "5ch なんG": {
+   "n": 28,
+   "seen": 24,
+   "fetched": 2,
+   "published": 0
+  },
+  "おーぷん VIP": {
+   "n": 8,
+   "seen": 0,
+   "fetched": 0,
+   "published": 0
+  },
+  "元スレ不明": {
+   "n": 5,
+   "seen": 0,
+   "fetched": 0,
+   "published": 0
+  },
+  "5ch ニュー速・嫌儲": {
+   "n": 3,
+   "seen": 3,
+   "fetched": 1,
+   "published": 0
+  },
+  "5ch VIP": {
+   "n": 1,
+   "seen": 1,
+   "fetched": 1,
+   "published": 0
+  }
+ },
+ "rows": [
+  {
+   "id": "69044297",
+   "date": "2026-12-21 04:30:41",
+   "title": "【画像】人気歌手・BoA(40)さんの現在の姿がこちらｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1797747318,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1797747318"
+  },
+  {
+   "id": "69044236",
+   "date": "2026-12-21 03:30:35",
+   "title": "インドのスイーツ、美味そうｗｗｗｗｗｗｗ （※動画あり）",
+   "board": "おーぷん VIP",
+   "key": 1797675189,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044290",
+   "date": "2026-12-21 02:30:24",
+   "title": "【画期的】「フリーズドライの水」、発売ｗｗｗｗｗｗｗｗｗ",
+   "board": "おーぷん VIP",
+   "key": 1797741519,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044303",
+   "date": "2026-12-21 01:30:06",
+   "title": "【悲報】河合郁人がレギュラーだったラジオ番組、ヤバい面子が集まっていたｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1797727667,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044327",
+   "date": "2026-12-21 00:43:57",
+   "title": "M-1グランプリ2026決勝10組の「おもしろい／おもしろくない」をXで試算した結果ｗｗｗｗｗｗｗｗｗ",
+   "board": "元スレ不明"
+  },
+  {
+   "id": "69044322",
+   "date": "2026-12-20 23:49:35",
+   "title": "【悲報】死亡した三等陸尉、阿部亮容疑者(35)に「違約金」100万円超を支払わされていたことが判明・・・",
+   "board": "5ch なんG",
+   "key": 1797775410,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1797775408"
+  },
+  {
+   "id": "69044295",
+   "date": "2026-12-20 23:10:18",
+   "title": "【画像】あのちゃん(30＝志水彩乃)、太ももが太すぎる模様wwwwwwwwwwww",
+   "board": "5ch なんG",
+   "key": 1797746802,
+   "seen": true,
+   "fetched": true,
+   "published": false,
+   "tid": "livegalileo_1797746802"
+  },
+  {
+   "id": "69044320",
+   "date": "2026-12-20 22:24:00",
+   "title": "M-1グランプリ2026決勝　豪快キャプテン優勝も「全然面白くなかった」と炎上ｗｗｗｗｗｗｗ",
+   "board": "元スレ不明"
+  },
+  {
+   "id": "69044308",
+   "date": "2026-12-20 21:50:42",
+   "title": "ジャンポケ斎藤さん、EXILE ATSUSHIのものまね芸人に絡まれ警察沙汰になる （※動画あり）",
+   "board": "5ch なんG",
+   "key": 1797752120,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1797752120"
+  },
+  {
+   "id": "69044311",
+   "date": "2026-12-20 21:10:47",
+   "title": "【悲報】河合郁人、テレ東バス旅番組（16人出演の3時間40分）をお蔵入りにしてしまう・・・",
+   "board": "5ch なんG",
+   "key": 1797755446,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1797755446"
+  },
+  {
+   "id": "69044317",
+   "date": "2026-12-20 20:25:14",
+   "title": "M-1グランプリ2026真空ジェシカ、ネタの最後にINMU KINGネタをぶっこんできて話題にｗｗ（※動画あり）",
+   "board": "元スレ不明"
+  },
+  {
+   "id": "69044312",
+   "date": "2026-12-20 19:28:01",
+   "title": "M-1敗者復活、イチゴの「敏感楽器」ネタがヤバすぎると炎上 （※動画あり）",
+   "board": "元スレ不明"
+  },
+  {
+   "id": "69044309",
+   "date": "2026-12-20 18:40:51",
+   "title": "【恐怖】自衛隊「三等陸尉の死亡について問い合わせしてきた奴らを徹底的に調べ上げろ」←おいおい…",
+   "board": "5ch なんG",
+   "key": 1797729669,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1797729669"
+  },
+  {
+   "id": "69044293",
+   "date": "2026-12-20 17:57:07",
+   "title": "No.1美女ボディービルダー「ブラマジ田中」さん、私をHな目で見ないで…無理があるだろと問題（※画像あり）",
+   "board": "5ch ニュー速・嫌儲",
+   "key": 1797722268,
+   "seen": true,
+   "fetched": true,
+   "published": false,
+   "tid": "news_1797722268"
+  },
+  {
+   "id": "69044296",
+   "date": "2026-12-20 17:03:47",
+   "title": "阿部亮容疑者「あいつ(三等陸尉)、殺しますわ」とメッセージを残していた…ガチの殺人罪か",
+   "board": "5ch なんG",
+   "key": 1797743263,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1797743263"
+  },
+  {
+   "id": "69044294",
+   "date": "2026-12-20 16:19:58",
+   "title": "自衛官リンチ事件は自衛隊内の中国系帰化人が行った犯行との投稿が急増（※画像あり）",
+   "board": "5ch なんG",
+   "key": 1797721756,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1797721756"
+  },
+  {
+   "id": "69044289",
+   "date": "2026-12-20 15:40:02",
+   "title": "【速報】本日、笑点に「ふかわりょう」出演",
+   "board": "おーぷん VIP",
+   "key": 1797738628,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044288",
+   "date": "2026-12-20 15:00:22",
+   "title": "京都のおにぎり屋、批判されぶち切れ炎上してしまうｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1797691955,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1797691955"
+  },
+  {
+   "id": "69044287",
+   "date": "2026-12-20 14:14:06",
+   "title": "【動画】女性レポーター、生放送中に撮影用のスマホを盗まれるｗｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1797724742,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1797724740"
+  },
+  {
+   "id": "69044278",
+   "date": "2026-12-20 13:24:21",
+   "title": "自衛隊リンチ殺人、松本駐屯地の衛生担当が「訓練現場」に呼び出されていたことが判明…",
+   "board": "5ch ニュー速・嫌儲",
+   "key": 1797733805,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "news_1797733805"
+  },
+  {
+   "id": "69044230",
+   "date": "2026-12-20 13:00:53",
+   "title": "【画像】16歳のF1ドライバー、F1すら遅すぎると宇宙飛行士に転身",
+   "board": "5ch なんG",
+   "key": 1797671463,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1797671463"
+  },
+  {
+   "id": "69044251",
+   "date": "2026-12-20 12:10:41",
+   "title": "【画像】新人声優さん、爆胸過ぎる！お前らの思った2倍は爆胸wwwwwww",
+   "board": "5ch なんG",
+   "key": 1797687097,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1797687097"
+  },
+  {
+   "id": "69044225",
+   "date": "2026-12-20 11:20:44",
+   "title": "【画像】令和最新版•瀬戸環奈可愛すぎｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1797660108,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1797660108"
+  },
+  {
+   "id": "69044238",
+   "date": "2026-12-20 10:30:40",
+   "title": "【画像】ワンピース尾田栄一郎先生の描くルフィ、ガチで劣化してしまうｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1797678910,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1797678910"
+  },
+  {
+   "id": "69044250",
+   "date": "2026-12-20 09:40:39",
+   "title": "【画像】DEATH NOTEのミサミサさんのスペックｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1797686921,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1797686921"
+  },
+  {
+   "id": "69044232",
+   "date": "2026-12-20 08:50:10",
+   "title": "【画像有】めるるのフ●ラ顔wwwwwwwwwwwwwww",
+   "board": "5ch なんG",
+   "key": 1797653577,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1797653577"
+  },
+  {
+   "id": "69044260",
+   "date": "2026-12-20 08:00:49",
+   "title": "【画像】もう子作り可能なカラダしているJCギャルｗｗｗｗｗｗｗ",
+   "board": "おーぷん VIP",
+   "key": 1797643703,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044249",
+   "date": "2026-12-20 07:10:33",
+   "title": "【画像】外人「NARUTOの『シ●れる女キャラtier』作ったわ。」←結果wwwwwwww",
+   "board": "5ch なんG",
+   "key": 1797687296,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1797687296"
+  },
+  {
+   "id": "69044261",
+   "date": "2026-12-20 06:20:51",
+   "title": "【画像】女の子の配信見てたら急に「生理来た！」って言って離席してワロタｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch VIP",
+   "key": 1797635979,
+   "seen": true,
+   "fetched": true,
+   "published": false,
+   "tid": "news4vip_1797635979"
+  },
+  {
+   "id": "69044189",
+   "date": "2026-12-20 05:30:19",
+   "title": "【画像】小倉優子(43)さん、男子大学生とランチを楽しむｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1797612704,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044221",
+   "date": "2026-12-20 04:30:18",
+   "title": "大阪の女さん「関東の男は喋り方がナヨっててキショい」",
+   "board": "おーぷん VIP",
+   "key": 1797633447,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044195",
+   "date": "2026-12-20 03:30:34",
+   "title": "【悲報】老害左翼漫画家さん、台湾をブチギレさせた緒方恵美氏に「お詫びするほど酷い発言をしてない」と擁護して大炎上",
+   "board": "おーぷん VIP",
+   "key": 1797642260,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044256",
+   "date": "2026-12-20 02:30:44",
+   "title": "【悲報】小泉進次郎さん、全てを失う・・・",
+   "board": "5ch なんG",
+   "key": 1797679418,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1797679418"
+  },
+  {
+   "id": "69044253",
+   "date": "2026-12-20 01:30:57",
+   "title": "乃木坂46の人気メンバー、字が汚いと話題にｗｗｗｗｗ （※画像あり）",
+   "board": "5ch なんG",
+   "key": 1797689446,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1797689446"
+  },
+  {
+   "id": "69044259",
+   "date": "2026-12-20 00:31:12",
+   "title": "【画像】「うんこ電池」を研究する女子大学院生ｗｗｗｗｗｗｗｗ",
+   "board": "おーぷん VIP",
+   "key": 1797666554,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044252",
+   "date": "2026-12-19 23:46:28",
+   "title": "自衛隊員リンチ殺害事件　容疑者が瀕死の被害者を車で青森まで移送中、ヘビメタ大音量で中指を立てていた衝撃動画が発覚",
+   "board": "元スレ不明"
+  },
+  {
+   "id": "69044244",
+   "date": "2026-12-19 22:50:35",
+   "title": "【画像】ジャニー河合、いなかったことにされるwwwwwwwww.",
+   "board": "5ch なんG",
+   "key": 1797687365,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1797687363"
+  },
+  {
+   "id": "69044239",
+   "date": "2026-12-19 22:10:26",
+   "title": "【動画】地下アイドルさん、このレベルのメスガキがドエ□い衣装で出演してしまうwwwwwwww",
+   "board": "5ch なんG",
+   "key": 1797677958,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1797677958"
+  },
+  {
+   "id": "69044233",
+   "date": "2026-12-19 21:33:37",
+   "title": "緒方恵美から発言する権利を奪った緒方恵美が代表取締役を務める会社に批判が殺到ｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1797660588,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1797660588"
+  },
+  {
+   "id": "69044229",
+   "date": "2026-12-19 20:40:22",
+   "title": "【画像】東大のIQ140がアダビ女優デビューｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1797671832,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1797671832"
+  },
+  {
+   "id": "69044220",
+   "date": "2026-12-19 19:53:28",
+   "title": "【動画】ミニスカすぎる女子アナがこちらｗｗｗｗｗｗｗｗｗ",
+   "board": "おーぷん VIP",
+   "key": 1797651593,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044228",
+   "date": "2026-12-19 18:55:17",
+   "title": "【速報】岸本斉史氏が再びNARUTOを描くと発表",
+   "board": "5ch ニュー速・嫌儲",
+   "key": 1797671223,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "news_1797671223"
+  },
+  {
+   "id": "69044223",
+   "date": "2026-12-19 18:20:53",
+   "title": "【動画】貧胸まんさんがおつぱいを&quot;作る&quot;方法がコチラwwwwwwwwwwwwwwww",
+   "board": "5ch なんG",
+   "key": 1797660778,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1797660778"
+  },
+  {
+   "id": "69044218",
+   "date": "2026-12-19 17:30:03",
+   "title": "【画像】この程度の容姿でア●ルA●にでる理由ｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1797608456,
+   "seen": false,
+   "fetched": true,
+   "published": false,
+   "tid": "livegalileo_1797608456"
+  },
+  {
+   "id": "69044222",
+   "date": "2026-12-19 16:45:39",
+   "title": "彼氏を暴行して逮捕された格闘家ぱんちゃんが本心を呟く「彼氏が悪かったが私が庇ったから逮捕された」",
+   "board": "5ch なんG",
+   "key": 1797612351,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  }
+ ]
+}
