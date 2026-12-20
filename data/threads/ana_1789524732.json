@@ -3,13 +3,13 @@
  "key": "1789524732",
  "bbs": "ana",
  "title": "ウェザーニュースキャスター総合スレ Part 6",
- "res": 938,
- "ageHours": 2293.9,
+ "res": 942,
+ "ageHours": 2301.4,
  "ikioi": 10,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1789524732/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 4,
+ "growth": 6,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -26,7 +26,7 @@
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2026-12-20T16:09:47.440Z",
+ "fetchedAt": "2026-12-20T23:37:49.272Z",
  "posts": [
   {
    "no": 1,
@@ -6593,6 +6593,34 @@
    "date": "2026/12/21(月) 00:45:37.12",
    "id": "ym+ZQWeS",
    "text": "また新しいの入ってくるから別に"
+  },
+  {
+   "no": 939,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/21(月) 03:12:26.68",
+   "id": "xPhg/RUX",
+   "text": ">>930\n誰？"
+  },
+  {
+   "no": 940,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/21(月) 08:31:41.10",
+   "id": "ewIr7GMS",
+   "text": ">>932\n\nkwsk"
+  },
+  {
+   "no": 941,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/21(月) 08:32:23.22",
+   "id": "ewIr7GMS",
+   "text": ">>932\n\nkwsk"
+  },
+  {
+   "no": 942,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/21(月) 08:35:49.85",
+   "id": "ym+ZQWeS",
+   "text": "駅弁マニアとは"
   }
  ]
 }
