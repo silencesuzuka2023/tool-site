@@ -3,9 +3,9 @@
  "key": "1797678381",
  "bbs": "news4vip",
  "title": "VIPでアズールレーン",
- "res": 40,
- "ageHours": 13,
- "ikioi": 74,
+ "res": 41,
+ "ageHours": 14,
+ "ikioi": 70,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797678381/",
  "cat": "other",
  "board": "ニュー速VIP",
@@ -16,12 +16,12 @@
  "must": null,
  "fanservice": true,
  "score": 3,
- "images": 28,
+ "images": 30,
  "reactions": 3,
  "eroHot": [
   22
  ],
- "fetchedAt": "2026-12-20T00:10:19.366Z",
+ "fetchedAt": "2026-12-20T01:10:44.750Z",
  "posts": [
   {
    "no": 1,
@@ -302,6 +302,20 @@
    "date": "2026/12/20(日) 08:57:58.606",
    "id": "k+4V9t0Q0",
    "text": "おちるな"
+  },
+  {
+   "no": 41,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 10:05:18.682",
+   "id": "6kiVSXJp0",
+   "text": "https://i.imgur.com/k1ZjikH.jpeg"
+  },
+  {
+   "no": 42,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 10:10:37.981",
+   "id": "k+4V9t0Q0",
+   "text": "貰うのを忘れるなよ\nhttps://i.imgur.com/prq9WGJ.jpeg"
   }
  ]
 }
