@@ -28,8 +28,11 @@
    }
   ]
  },
- "thumb": "",
- "approvedImages": [],
+ "thumb": "https://img.topics.smt.news.goo.ne.jp/picture/npn/m_npn-300620955.jpg",
+ "approvedImages": [
+  "https://i.imgur.com/zO7Xc3e.jpeg",
+  "https://i.imgur.com/fintGEe.jpeg"
+ ],
  "rejectedImages": [],
  "publishedAt": "2026-12-20T12:42:35+09:00",
  "posts": [

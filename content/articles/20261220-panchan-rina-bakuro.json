@@ -16,8 +16,10 @@
  "shop": {
   "none": true
  },
- "thumb": "",
- "approvedImages": [],
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-42191151-nksports-000-14-view.jpg",
+ "approvedImages": [
+  "https://nishispo-static.nishinippon.co.jp/files/article/files/202512/29/other/tanaka/2025-12-29-16-04-03_400c9c887e.jpg"
+ ],
  "rejectedImages": [],
  "publishedAt": "2026-12-20T12:41:39+09:00",
  "posts": [
