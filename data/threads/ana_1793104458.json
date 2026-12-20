@@ -3,13 +3,13 @@
  "key": "1793104458",
  "bbs": "ana",
  "title": "【テレ朝】松岡朱里  Part5",
- "res": 378,
- "ageHours": 1300.9,
+ "res": 379,
+ "ageHours": 1302.1,
  "ikioi": 7,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1793104458/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 3,
+ "growth": 2,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -58,7 +58,7 @@
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2026-12-20T17:31:04.928Z",
+ "fetchedAt": "2026-12-20T18:38:54.713Z",
  "posts": [
   {
    "no": 1,
@@ -2705,6 +2705,13 @@
    "date": "2026/12/21(月) 02:16:21.81",
    "id": "e0aQm6EE",
    "text": "そこのロダは削除依頼できないだろ\n自分で消しておいて他人のせいにするなキチガイ"
+  },
+  {
+   "no": 379,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/21(月) 03:25:31.37",
+   "id": "K+gAOphD0",
+   "text": "お、動画消した張本人のお出ましか？"
   }
  ]
 }
