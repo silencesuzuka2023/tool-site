@@ -3,9 +3,9 @@
  "key": "1797678381",
  "bbs": "news4vip",
  "title": "VIPでアズールレーン",
- "res": 71,
- "ageHours": 27,
- "ikioi": 63,
+ "res": 72,
+ "ageHours": 28,
+ "ikioi": 62,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797678381/",
  "cat": "other",
  "board": "ニュー速VIP",
@@ -21,7 +21,7 @@
  "eroHot": [
   22
  ],
- "fetchedAt": "2026-12-20T14:10:40.401Z",
+ "fetchedAt": "2026-12-20T15:10:21.832Z",
  "posts": [
   {
    "no": 1,
@@ -519,6 +519,13 @@
    "date": "2026/12/20(日) 22:58:19.337",
    "id": "Xh0/YQ8R0",
    "text": "ママと寝る"
+  },
+  {
+   "no": 72,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 23:40:30.216",
+   "id": "n7OVS2Jx0",
+   "text": "堕ちろ！"
   }
  ]
 }
