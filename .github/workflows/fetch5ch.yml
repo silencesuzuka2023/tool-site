@@ -1,7 +1,7 @@
 name: fetch5ch
 on:
   schedule:
-    - cron: '7 * * * *'   # 1時間おき（2026-12-20 GitHub の予算が尽きそうなため30分おきから変更。運営者「回数を減らす」）
+    - cron: '7,37 * * * *'   # 30分おき（2026-12-20 一時1時間おき → リポジトリを公開にして Actions が無料になったため戻した）
   workflow_dispatch:
     inputs:
       threads: { description: '指定スレのURL（カンマ区切り）', required: false, default: '' }
