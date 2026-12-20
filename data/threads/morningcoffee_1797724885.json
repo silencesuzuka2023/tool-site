@@ -3,21 +3,21 @@
  "key": "1797724885",
  "bbs": "morningcoffee",
  "title": "Juice=Juice板見てみたけど過疎りすぎじゃね？",
- "res": 178,
- "ageHours": 4.1,
- "ikioi": 1038,
+ "res": 183,
+ "ageHours": 5.1,
+ "ikioi": 858,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1797724885/",
  "cat": "idol",
  "board": "モ娘（狼）",
- "growth": 11,
+ "growth": 6,
  "trend": null,
  "periodic": false,
  "must": null,
- "score": 4,
+ "score": 3,
  "images": 13,
  "reactions": 2,
  "eroHot": [],
- "fetchedAt": "2026-12-20T04:10:08.608Z",
+ "fetchedAt": "2026-12-20T05:09:52.324Z",
  "posts": [
   {
    "no": 1,
@@ -1278,6 +1278,27 @@
    "date": "2026/12/20(日) 13:09:39.60",
    "id": "",
    "text": "無い"
+  },
+  {
+   "no": 181,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/20(日) 13:48:59.76",
+   "id": "",
+   "text": "びっくりするほどつまんねえ書き込みしかないのがJuice板"
+  },
+  {
+   "no": 182,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/20(日) 13:56:12.63",
+   "id": "",
+   "text": "馬鹿みたいに狼は人いないとか言っててほんと哀れだなあいつら"
+  },
+  {
+   "no": 183,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/20(日) 13:59:48.11",
+   "id": "",
+   "text": "同じ工作員がID変えて書いてるだけ"
   }
  ]
 }
