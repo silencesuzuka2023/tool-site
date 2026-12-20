@@ -1,0 +1,458 @@
+{
+ "id": "mj_1797759877",
+ "key": "1797759877",
+ "bbs": "mj",
+ "title": "【雀魂】じゃんたま Part3214【majsoul】",
+ "res": 61,
+ "ageHours": 1.9,
+ "ikioi": 782,
+ "url": "https://egg.5ch.io/test/read.cgi/mj/1797759877/",
+ "cat": "mahjong",
+ "board": "麻雀・他",
+ "growth": 76,
+ "trend": null,
+ "periodic": true,
+ "must": null,
+ "fanservice": true,
+ "score": 8,
+ "images": 42,
+ "reactions": 1,
+ "eroHot": [],
+ "fetchedAt": "2026-12-20T11:38:20.976Z",
+ "posts": [
+  {
+   "no": 1,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 18:44:37.44",
+   "id": "NHHyA3iM0",
+   "text": "!extend:checked:vvvvv:1000:512\n!extend:checked:vvvvv:1000:512\n!extend:checked:vvvvv:1000:512\n!extend:checked:vvvvv:1000:512\n!extend:checked:vvvvv:1000:512\n\n「!extend:checked:vvvvv:1000:512」が3行程度になるようコピペして下さい。\n次スレは>>900が立てること。\nスレ立て宣言等が無く、スレが立っていない場合>>930が立てて下さい。\nそれも出来ない場合は、アンカーで指定すること。\n荒らしが立てたスレの再利用はしません。新しくスレを立てて下さい。\n\n日本版ホームページ\nhttp://mahjongsoul.com/\n公式問い合わせ窓口\nhttp://mahjongsoul.com/support\nようつべ公式アカウント\nhttps://youtube.com/@mahjongsoul_jp?si=HGr4fPDimC2PWZxd\n避難所 ※別板\n麻雀板避難所２\nhttps://jbbs.shitaraba.net/internet/22249/\n\n※前スレ\n【雀魂】じゃんたま Part3213【majsoul】\nhttps://egg.5ch.io/test/read.cgi/mj/1797695905/ VIPQ2_EXTDAT: checked:vvvvv:1000:512:: EXT was configured"
+  },
+  {
+   "no": 2,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 18:47:06.34",
+   "id": "NHHyA3iM0",
+   "text": "【まとめサイト】\n・雀魂 いろいろまとめ（？）　https://nekomimi.ws/~nikukyu//jantama/index.html\n・雀魂DB　https://d7.mjsdb.ovh\n\n【ポイント、コイン】\n・補助点表　https://i.imgur.com/EJZ3XVf.png\n・対局結果関係　https://i.imgur.com/z9edThf.png\n\n【便利ツール】\n・雀魂牌譜屋（四麻対局履歴）　https://saki.sapk.ch/\n・雀魂牌譜屋（三麻対局履歴）　https://momoko.sapk.ch/\n・NAGA（四麻牌譜解析）　https://naga.dmv.nico/naga_report/top/\n・Mortal（四麻牌譜解析）　https://mjai.ekyu.moe/\n・雀魂牌譜検討サポーター（Chrome用拡張機能）　https://modern-jan.com/2022/07/19/mjrs/\n・NecoNotifier(友人戦通知アプリ)　https://drive.google.com/drive/folders/1cL-jMG_tt-yLIVy6npNkGF9QBNL-1rhA\n・もーたる何切る教室　https://mortal-jan.shika.workers.dev/\n・牌を読む。運値を育てる。　https://oekakibbs.moe/nanten/\n・雀魂 キャラクター比較室　https://majsoul-ohehe.fnc9sv4mf6.chatgpt.site/\n・ポイント推移グラフ作成ツール　https://rank.royshift.com"
+  },
+  {
+   "no": 3,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 18:47:59.29",
+   "id": "NHHyA3iM0",
+   "text": "【よくある質問】\n・戦績にあるサングラスのマークって何ですモ？→四麻なら5万点、三麻なら7万点以上で1位を取ると付くにゃ！\n・着せ替えの方法が分からないモ…→寮舎＞(各雀士)＞詳細＞画面右側の服マークから変えられるにゃ！\n・使わないキャラクターを非表示にしたいモ→設定(歯車マーク)から寮舎展示のタブを開いて任意のキャラクターを非表示にできるにゃ！\n・スマホとパソコンで輝石の共有出来ないモ？→2024/9/13から有償輝石はDMM版を除きプラットフォーム間で共有可能なのですモ\n\n【スクリプト対策】\n①②両方を設定するとほぼ全てのスクリプトを退魔できるモ\n①NGID共有（NGIDをサーバーに集約してスクリプトのIDを特定・ブロック）\n・Siki　https://wikiwiki.jp/siki-app/NG機能#sikiguard\n・ChMate　https://www.balstokyo.com/senbura/chmate_ng/#rtoc-9\n②NecoGuard（NG用正規表現）　https://docs.google.com/spreadsheets/u/0/d/1yNOdCiyiWi7niB0QDkFWephcLODacVG3PEoTL0dIdsI/htmlview\n【その他】\n・ブラウザはChrome（公式推奨）かFirefox、Windowsアプリ版の他Steamでも出たモ。スマホで遊ぶならアプリ版がオススメですモ\n・四風連打と四家立直は流局、トリプルロンは有りモ\n・成績欄のスタイルグラフは、直近100局（運は直近20和了）だけを反映したもので、深い意味はないモ🍠\n・コインが無くなったら、イベントタブから1日1回だけ復活コインを受け取れるモ\n・歯車（設定）から任意のキャラボイスをミュートしたり、対戦相手のアイコンから個人のスタンプを非表示にしたり出来るモ\n・倉庫で贈り物を奉納すると星のかけらを獲得（緑:1 青:5 紫:25）、50個集めると雑貨屋でガチャ券（巻物）と交換できるモ\n・変な人を見かけたら触らずにNGするのです、触ってる人もNGするモ\n・天鳳一番街ホロじゃんとの比較？わーわー鳴いとるわー\n\n【YostarID】\nhttps://account.yostar.co.jp/login\n(YostarIDセンター)\n・ログイン方法がYostarIDに一元化したにゃ！\n・IDセンターで連携を行い移行が困難な場合は運営に問い合わせるにゃ！\n・アプリ＋win版でもシリアルコードが入力可能にゃ！"
+  },
+  {
+   "no": 4,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 18:48:20.90",
+   "id": "NHHyA3iM0",
+   "text": "■新雀士\nアナンケー\nhttps://i.imgur.com/g1POw1Q.jpeg\nhttps://i.imgur.com/wXAfJXV.jpeg\nhttps://i.imgur.com/3Pix1hY.jpeg\n\n狛良\nhttps://i.imgur.com/JwcZxDq.jpeg\nhttps://i.imgur.com/aB6hWX9.jpeg\nhttps://i.imgur.com/7gprggA.jpeg\n\n■新衣装　歓びのキャロル\nうごくかずき\nhttps://i.imgur.com/h1gs3IH.jpeg\nうごくキンウ\nhttps://i.imgur.com/3DX7gul.jpeg\nうごかない黒ギャル\nhttps://i.imgur.com/ctnwiNX.jpeg\nうごくA-37\nhttps://i.imgur.com/1lygv6e.jpeg\n\n■新衣装　ぬくもりの温泉郷\nうごく田んぼ\nhttps://i.imgur.com/8DJ39tF.jpeg\nうごかないメイド\nhttps://i.imgur.com/QPsaURY.jpeg\nフハハハハハ！\nhttps://i.imgur.com/sjAyPix.jpeg"
+  },
+  {
+   "no": 5,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 18:48:39.55",
+   "id": "NHHyA3iM0",
+   "text": "■新ヒナモ　歓びのキャモル\nうごくモ姫\nhttps://i.imgur.com/vG0TcSG.png\nhttps://i.imgur.com/kfmjkWS.png\nうごくモンウ\nhttps://i.imgur.com/Czxl1Yf.png\n黒ヒナモ\nhttps://i.imgur.com/VsyxcRf.jpeg\n白ギャル\nhttps://i.imgur.com/BQlbPns.jpeg\n藤本キモモ\nhttps://i.imgur.com/AvsaZJs.jpeg\nうごくモ-37\nhttps://i.imgur.com/ASi26yv.png\n\n■新ヒナモ　ひなもりの温泉郷\n小鳥遊雛モ\nhttps://i.imgur.com/3Sr18KX.jpeg\nモ九条璃雨\nhttps://i.imgur.com/PFYFKhb.jpeg\n四宮夏モ\nhttps://i.imgur.com/EwgWpTe.jpeg\n\n꒰\nhttps://i.imgur.com/cmQzuXd.jpeg\nhttps://i.imgur.com/Flibotu.jpeg\nhttps://i.imgur.com/0gDrQs8.jpeg\nhttps://i.imgur.com/2YRni23.jpeg\nhttps://i.imgur.com/OpoDlyy.jpeg\n\nジョセフ\nhttps://i.imgur.com/m6QoCZ3.jpeg"
+  },
+  {
+   "no": 6,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 18:48:59.83",
+   "id": "NHHyA3iM0",
+   "text": "■復刻衣装\n冬のソナタ\nhttps://i.imgur.com/kTEJGyY.jpeg\n雪間の春兆\nhttps://i.imgur.com/9O3TGzK.jpeg\n\n\n■復刻ヒナモ　ヒナノモナタ\nうごく桃川雛子\nhttps://i.imgur.com/XnkKioU.jpeg\n蠢く綾桃なのです\nhttps://i.imgur.com/jXtFbCy.jpeg\nモッライス\nhttps://i.imgur.com/2h6fvqS.jpeg\nエリモ\nhttps://i.imgur.com/sZibi1f.jpeg\nヒナモダルマとモややん\nhttps://i.imgur.com/ASFBQNZ.jpeg\nモーシー\nhttps://i.imgur.com/VYceFQ8.jpeg\n\n■復刻ヒナモ　雪間の春桃\n桃原舞\nhttps://i.imgur.com/Ig1dtpL.jpeg\nモモン\nhttps://i.imgur.com/GGwvYAk.jpeg"
+  },
+  {
+   "no": 7,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 18:49:17.96",
+   "id": "NHHyA3iM0",
+   "text": "モッ(建立)"
+  },
+  {
+   "no": 8,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 19:27:41.71",
+   "id": "QtTP3DY60",
+   "text": "モッ(バベルの塔)"
+  },
+  {
+   "no": 9,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 19:56:27.50",
+   "id": "wtd/dlVm0",
+   "text": "ﾋﾅﾓｯ"
+  },
+  {
+   "no": 10,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 19:56:29.44",
+   "id": "GFML4eBQ0",
+   "text": "モッ(慣用句の誓い)"
+  },
+  {
+   "no": 11,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 19:56:40.12",
+   "id": "qI2mWkBn0",
+   "text": "๘( ˶ᱸ 𖥦 ᷇˵ )ξ ツモォ！"
+  },
+  {
+   "no": 12,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 19:57:38.63",
+   "id": "iY9IqMc8a",
+   "text": "鷲巣おるにゃね"
+  },
+  {
+   "no": 13,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 19:57:43.29",
+   "id": "XJ3sk7A80",
+   "text": "おへへなのです\n準決勝に残って動悸がやばいのです\n緊張なんて久しぶりなのです"
+  },
+  {
+   "no": 14,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 19:58:02.41",
+   "id": "YJ7Ak3wk0",
+   "text": "おへへでち\n5ch大会準決勝は20時05分開始でち"
+  },
+  {
+   "no": 15,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 19:59:25.52",
+   "id": "qM4RhslB0",
+   "text": "おへへにゃ"
+  },
+  {
+   "no": 16,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:00:35.24",
+   "id": "B1S+S1tu0",
+   "text": "おへするわよ\n\n大会の観戦してたけど、なんかすげぇ疲れてる・・・一生懸命見過ぎたのか？"
+  },
+  {
+   "no": 17,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:00:41.54",
+   "id": "sQ7hAbA40",
+   "text": ">>13\n頑張ってにゃ！\nキャベツ齧りながら応援するにゃ！"
+  },
+  {
+   "no": 18,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:00:43.80",
+   "id": "0y0DIsl10",
+   "text": "おへへにゃ\nそろそろ豊臣兄弟みるにゃ⋯あれ？"
+  },
+  {
+   "no": 19,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:01:11.49",
+   "id": "3XYA02B40",
+   "text": "꒰( ˶ ᷇ 𖥦 ᷆ ˵ )꒰録画してたFX戦士くるみちゃん見ました…！\n麻雀もFXももしかして同じでは…？ってなりました\nたまたま幸運が続いて相場が読めている気になっているだけ…\n麻雀における場況や相手の手牌や山読みも同じ…"
+  },
+  {
+   "no": 20,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:02:41.85",
+   "id": "kutXO1aJ0",
+   "text": "スレ立ておつですことよ\n夕飯食べながらこっそり観戦するのじゃ\n\n煮付けがええ感じにどす黒くなってこれ絶対うまいやつですわ、手えとまりまへんわパクパクですわ"
+  },
+  {
+   "no": 21,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:03:26.48",
+   "id": "B1S+S1tu0",
+   "text": ">>19\nなんかオチ無しで終わった印象\nまぁくるみの母親が自殺してるから、出オチ感はあるわけだが\nあの生意気な女を風俗堕ちさせないと気が済まないにゃ"
+  },
+  {
+   "no": 22,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:05:11.22",
+   "id": "waI0RGoC0",
+   "text": "おへへにゃ\nさすがに始まる前になるとちょっとは緊張するにゃね"
+  },
+  {
+   "no": 23,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:05:42.94",
+   "id": "cTUMrdgd0",
+   "text": ">>19\n四人中二人は収支プラスで終わった所も麻雀っぽいにゃね。"
+  },
+  {
+   "no": 24,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:05:50.03",
+   "id": "gAb6ku2m0",
+   "text": "おへへにゃ\nなんかさみーにゃ"
+  },
+  {
+   "no": 25,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:06:54.09",
+   "id": "djEfscno0",
+   "text": "え？もしかして傑落ちするまでずっとこんな牌操作されるにゃ？\n\n雀魂牌譜:https://game.mahjongsoul.com/?paipu=jokmnm-2qr2t27a-8938-6f78-hjmb-phiuhwqtlu0n_a412279583_2"
+  },
+  {
+   "no": 26,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:09:32.04",
+   "id": "WyRb+FeS0",
+   "text": "大会覗きに行ったら友猫1匹残ってたにゃ\n飲みながら応援するにゃ"
+  },
+  {
+   "no": 27,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:10:30.29",
+   "id": "o0la6EVO0",
+   "text": "作り置き冷凍パスタ美味いのです"
+  },
+  {
+   "no": 28,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:11:16.18",
+   "id": "NcwlK40g0",
+   "text": "the witness酔い過ぎてリタイアなのです\n3Dゲーきつい…きつくない？"
+  },
+  {
+   "no": 29,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:11:43.58",
+   "id": "tPONmEXw0",
+   "text": "麻雀も5連勝くらいすると分かった気になるのだ\n5連敗すれば分からなくなるのだ"
+  },
+  {
+   "no": 30,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:12:15.03",
+   "id": "5DhackEu0",
+   "text": "おへへにゃ\n\n>>28\n酔い止め薬飲むにゃ！"
+  },
+  {
+   "no": 31,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:14:10.59",
+   "id": "XfzOHu800",
+   "text": "も、もう20時にゃ……あと4時間で月曜日にゃ……😿"
+  },
+  {
+   "no": 32,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:14:36.04",
+   "id": "iY9IqMc8a",
+   "text": "茹でただけのペンネ美味しいにゃ\n味気無いあの味が美味いのにゃ"
+  },
+  {
+   "no": 33,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:14:53.60",
+   "id": "FxHjgVx30",
+   "text": "꒰( ˶ ᷇ 𖥦 ᷆ ˵ )꒰月曜日…？"
+  },
+  {
+   "no": 34,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:15:48.53",
+   "id": "DSbDW6CC0",
+   "text": "꒰( ˶ ᷇ 𖥦 ᷆ ˵ )꒰知らない曜日ですね…"
+  },
+  {
+   "no": 35,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:17:08.82",
+   "id": "5DhackEu0",
+   "text": ">>31\nそれに加えてあと十日で今年が終わるにゃ\nにゃーたちは後何回これを繰り返せばいいにゃ"
+  },
+  {
+   "no": 36,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:17:58.31",
+   "id": "NcwlK40g0",
+   "text": ">>29\nわかりみなのです"
+  },
+  {
+   "no": 37,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:18:08.87",
+   "id": "qM4RhslB0",
+   "text": "꒰( ˶ ᷇ 𖥦 ᷆ ˵ )꒰金麦曜日なら知ってます"
+  },
+  {
+   "no": 38,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:18:45.12",
+   "id": "UYloEDGC0",
+   "text": ">>37\n꒰( ˶ ᷇ 𖥦 ᷆ ˵ )꒰🍺"
+  },
+  {
+   "no": 39,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:19:35.16",
+   "id": "Xg31Y08Z0",
+   "text": "月曜日がちょこ先輩にゃ"
+  },
+  {
+   "no": 40,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:20:19.27",
+   "id": "QtTP3DY60",
+   "text": "ペンネはアラビアータとかで食べたいにゃ"
+  },
+  {
+   "no": 41,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:20:35.74",
+   "id": "R/SlnqW80",
+   "text": "げっつようび♪げっつようび♪(幻聴)\nどこからともなく聞こえてくるにゃ"
+  },
+  {
+   "no": 42,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:20:37.12",
+   "id": "V38u0isX0",
+   "text": "カンネ好きにゃ"
+  },
+  {
+   "no": 43,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:21:29.05",
+   "id": "oRyymh+V0",
+   "text": "꒰( ˶ ᷇ 𖥦 ᷆ ˵ )꒰月曜がやってきマンデー"
+  },
+  {
+   "no": 44,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:22:10.76",
+   "id": "tNpod4LhH",
+   "text": "寒芋\n４°Cしかないモ\nchinpoがちっちゃくなっちゃったモ"
+  },
+  {
+   "no": 45,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:22:21.61",
+   "id": "nm6UY++k0",
+   "text": "大会、にゃーのフレンズが3人同卓してるのにゃ！？"
+  },
+  {
+   "no": 46,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:22:41.27",
+   "id": "DSbDW6CC0",
+   "text": "꒰( ˶ ᷇ 𖥦 ᷆ ˵ )꒰ 月曜日を抹消して週休2日のまま1週間の定義を6日にすべきです"
+  },
+  {
+   "no": 47,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:23:23.23",
+   "id": "p8gMsIlA0",
+   "text": "にゃーのフレンズ(けものフレンズ2エンディングテーマ)"
+  },
+  {
+   "no": 48,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:23:44.35",
+   "id": "nm6UY++k0",
+   "text": "準決勝はついにかずき不在なんにゃね"
+  },
+  {
+   "no": 49,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:24:23.34",
+   "id": "5DhackEu0",
+   "text": ">>46\n😸その場合は小糸くん休日も出勤してにゃ"
+  },
+  {
+   "no": 50,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:25:19.55",
+   "id": "o0la6EVO0",
+   "text": "おかしいなあ\n雛桃も満貫上がったのになあ"
+  },
+  {
+   "no": 51,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:25:20.06",
+   "id": "bIqSm5GD0",
+   "text": ">>28\nにゃーがおすすめしたばっかりにごめんだにゃ😿\n酔い止めがいるかも、っていうのは脳裏をよぎったんだけどこのゲームに限ってはそれもネタバレかも、って思って書かなかったにゃ"
+  },
+  {
+   "no": 52,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:25:21.55",
+   "id": "U62I1ucJ0",
+   "text": "地元は結構水っぽい雪だったにゃ\n朝はでも積もってそうにゃ🙀"
+  },
+  {
+   "no": 53,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:26:08.23",
+   "id": "nm6UY++k0",
+   "text": "あー、ヒナモリーチ威圧が効かなかったにゃあ"
+  },
+  {
+   "no": 54,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:28:48.64",
+   "id": "0y2WRlZ5M",
+   "text": "にゃーの尻元も水っぽい屁だったにゃ"
+  },
+  {
+   "no": 55,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:29:03.63",
+   "id": "fz3OxrjF0",
+   "text": "アカギが73%ポイント還元にゃ\n買おうか迷うにゃ"
+  },
+  {
+   "no": 56,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:29:23.66",
+   "id": "ZVU3GAnp0",
+   "text": "にゃーのちんぽ元も水っぽい精液だったにゃ"
+  },
+  {
+   "no": 57,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:30:50.55",
+   "id": "V38u0isX0",
+   "text": "BECKのアニメがYouTubeで全話公開中にゃ"
+  },
+  {
+   "no": 58,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:32:00.67",
+   "id": "5DhackEu0",
+   "text": ">>56\nもうキンタマもお年を召しているにゃ😿"
+  },
+  {
+   "no": 59,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:34:52.37",
+   "id": "3CRPe6+W0",
+   "text": ">>28\nそれならTaiji、Understand、Baba Is You、辺りやるでち！"
+  },
+  {
+   "no": 60,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:35:48.45",
+   "id": "tPONmEXw0",
+   "text": "ゆずと一緒にモンハンやるのだ\nオメガプラネットみたいな奴強すぎなのだ\nラスボスの3倍くらい強いのだ"
+  },
+  {
+   "no": 61,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:37:27.40",
+   "id": "bWxeqZL20",
+   "text": "今年中に昇段しようと思ってたのに気が狂いそうなのだ\nhttps://i.imgur.com/krkUSBD.jpeg"
+  },
+  {
+   "no": 62,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/20(日) 20:37:42.54",
+   "id": "5DhackEu0",
+   "text": ">>59\nBaｋa Is You\n\nChinpo Is Win"
+  }
+ ]
+}

@@ -3,12 +3,29 @@
  "key": "1748559481",
  "bbs": "ana",
  "title": "【よみうりテレビ】★中村秀香★part6【す・またん！】",
- "res": 346,
+ "res": 348,
+ "ageHours": 13668.6,
+ "ikioi": 1,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1748559481/",
  "cat": "ana",
  "board": "アナウンサー",
+ "growth": 4,
+ "trend": null,
+ "periodic": true,
+ "must": null,
+ "score": 0,
  "images": 30,
- "fetchedAt": "2026-12-15T10:43:01.955Z",
+ "reactions": 3,
+ "eroHot": [
+  19,
+  233,
+  237,
+  241
+ ],
+ "ero": true,
+ "eroByContent": true,
+ "eroOK": true,
+ "fetchedAt": "2026-12-20T11:38:26.736Z",
  "posts": [
   {
    "no": 1,
@@ -2431,6 +2448,20 @@
    "date": "2026/12/07(月) 21:23:32.49",
    "id": "M1ArdCqL",
    "text": "https://n.picvr.net/2612072119405401.jpg"
+  },
+  {
+   "no": 347,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/20(日) 20:12:20.06",
+   "id": "nvTFTHOO",
+   "text": "最近はダジャレも言わんようになって淡々と仕事してる感じやな"
+  },
+  {
+   "no": 348,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/20(日) 20:25:04.63",
+   "id": "7TArp2JF",
+   "text": "平松しっかりせえよ"
   }
  ]
 }
