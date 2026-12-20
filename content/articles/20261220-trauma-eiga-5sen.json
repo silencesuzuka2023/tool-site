@@ -28,7 +28,11 @@
    }
   ]
  },
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/9SD9Lod.jpg",
+  "https://i.imgur.com/4eSI4ql.jpg",
+  "https://i.imgur.com/gGJS5TH.gif"
+ ],
  "rejectedImages": [],
  "publishedAt": "2026-12-20T19:05:00+09:00",
  "posts": [
@@ -1716,5 +1720,6 @@
    "12/20(日) 15:00\n\n類は太古の昔より、「恐怖」を排除することで危機の時代を生き延びてきた"
   ]
  },
- "newsUrl": "https://eigachannel.jp/movie/100312/"
+ "newsUrl": "https://eigachannel.jp/movie/100312/",
+ "thumb": "https://eigachannel.jp/wp-content/uploads/2024/12/%E5%A4%B1%E7%A5%9E%E8%80%85%E9%80%94%E4%B8%AD%E9%80%80%E5%87%BA%E8%80%85%E3%81%8C%E5%87%BA%E3%81%9F%E3%83%88%E3%83%A9%E3%82%A6%E3%83%9E%E3%83%9B%E3%83%A9%E3%83%BC%E6%98%A0%E7%94%BB5%E9%81%B8-1.jpg"
 }
