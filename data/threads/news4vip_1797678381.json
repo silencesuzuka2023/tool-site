@@ -3,14 +3,14 @@
  "key": "1797678381",
  "bbs": "news4vip",
  "title": "VIPでアズールレーン",
- "res": 56,
- "ageHours": 19,
- "ikioi": 71,
+ "res": 57,
+ "ageHours": 20,
+ "ikioi": 68,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797678381/",
  "cat": "other",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 4,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -21,7 +21,7 @@
  "eroHot": [
   22
  ],
- "fetchedAt": "2026-12-20T06:10:36.822Z",
+ "fetchedAt": "2026-12-20T07:10:41.979Z",
  "posts": [
   {
    "no": 1,
@@ -414,6 +414,13 @@
    "date": "2026/12/20(日) 15:00:38.653",
    "id": "3PFbMHHa0",
    "text": "ファーゴって無表情系の印象だから最初誰か分からなかった"
+  },
+  {
+   "no": 57,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 16:01:44.771",
+   "id": "k+4V9t0Q0",
+   "text": "おちるな"
   }
  ]
 }
