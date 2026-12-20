@@ -236,229 +236,227 @@
  },
  {
   "n": 47,
-  "url": "https://video.twimg.com/amplify_video/2131308063399481344/vid/avc1/1080x1920/ktFfipH1oFzUKO1o.mp4",
-  "file": "review/img/0047.jpg",
-  "video": true
+  "url": "https://i.imgur.com/XcJlWOl.jpeg",
+  "file": "review/img/0047"
  },
  {
   "n": 48,
-  "url": "https://video.twimg.com/amplify_video/2132487829498593280/vid/avc1/1080x1920/JBKPaVZ_skprn-92.mp4",
-  "file": "review/img/0048.jpg",
-  "video": true
+  "url": "https://i.imgur.com/0TZy805.jpeg",
+  "file": "review/img/0048"
  },
  {
   "n": 49,
-  "url": "https://i.imgur.com/XcJlWOl.jpeg",
+  "url": "https://i.imgur.com/80H3Uvm.gif",
   "file": "review/img/0049"
  },
  {
   "n": 50,
-  "url": "https://i.imgur.com/0TZy805.jpeg",
-  "file": "review/img/0050"
- },
- {
-  "n": 51,
-  "url": "https://i.imgur.com/80H3Uvm.gif",
-  "file": "review/img/0051"
- },
- {
-  "n": 52,
   "url": "https://gzo.ai/i/D7fd94S.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 53,
+  "n": 51,
   "url": "https://www.shufu.co.jp/wp-content/uploads/2026/11/9784391168495.IN07-1.jpg",
   "error": "HTTP Error 403: Forbidden"
  },
  {
-  "n": 54,
-  "url": "https://tadaup.jp/CDfiIbYa.png",
-  "file": "review/img/0054"
- },
- {
-  "n": 55,
+  "n": 52,
   "url": "https://n.picvr.net/2508091320505189.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 56,
+  "n": 53,
   "url": "https://n.picvr.net/2508091320518088.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 57,
+  "n": 54,
   "url": "https://n.picvr.net/2508091732383493.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 58,
+  "n": 55,
   "url": "https://n.picvr.net/2508091732396960.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 59,
+  "n": 56,
   "url": "https://n.picvr.net/2508091732405834.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 60,
+  "n": 57,
   "url": "https://n.picvr.net/2508231218436189.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 61,
+  "n": 58,
   "url": "https://n.picvr.net/2509011120192596.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 62,
+  "n": 59,
   "url": "https://n.picvr.net/2509011120198717.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 63,
+  "n": 60,
   "url": "https://n.picvr.net/2509011120203892.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 64,
+  "n": 61,
   "url": "https://n.picvr.net/2509011120211092.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 65,
+  "n": 62,
   "url": "https://n.picvr.net/2509011120216493.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 66,
+  "n": 63,
   "url": "https://n.picvr.net/2509011120224048.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 67,
+  "n": 64,
   "url": "https://n.picvr.net/2509011120226589.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 68,
+  "n": 65,
   "url": "https://n.picvr.net/2509011120232301.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 69,
+  "n": 66,
   "url": "https://n.picvr.net/2509011120237507.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 70,
+  "n": 67,
   "url": "https://n.picvr.net/2509011120242467.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 71,
+  "n": 68,
   "url": "https://n.picvr.net/2509011120249908.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 72,
+  "n": 69,
   "url": "https://n.picvr.net/2608221755143642.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 73,
+  "n": 70,
   "url": "https://n.picvr.net/2609052255254471.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 74,
+  "n": 71,
   "url": "https://n.picvr.net/2609121229078587.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 75,
+  "n": 72,
   "url": "https://n.picvr.net/2609121229087784.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 76,
+  "n": 73,
   "url": "https://n.picvr.net/2609122334141746.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 77,
+  "n": 74,
   "url": "https://n.picvr.net/2609281237332024.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 78,
+  "n": 75,
   "url": "https://n.picvr.net/2610111809301660.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 79,
+  "n": 76,
   "url": "https://n.picvr.net/2610111809311180.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 80,
+  "n": 77,
   "url": "https://n.picvr.net/2610171154271584.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 81,
+  "n": 78,
   "url": "https://n.picvr.net/2610241403449341.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 82,
+  "n": 79,
   "url": "https://n.picvr.net/2610241403459161.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 83,
+  "n": 80,
   "url": "https://livetest.net/load/20261211-063259-890.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 84,
+  "n": 81,
   "url": "https://livetest.net/load/20261214-063553-480.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 85,
+  "n": 82,
   "url": "https://i.imgur.com/EHKEJpA.gif",
+  "file": "review/img/0082"
+ },
+ {
+  "n": 83,
+  "url": "https://i.imgur.com/HHpdkxr.jpeg",
+  "file": "review/img/0083"
+ },
+ {
+  "n": 84,
+  "url": "https://pbs.twimg.com/media/HZLK9wyaEAAJ2lX.jpg",
+  "file": "review/img/0084"
+ },
+ {
+  "n": 85,
+  "url": "https://pbs.twimg.com/media/HZuTsHCa4AEFNWM.jpg",
   "file": "review/img/0085"
  },
  {
   "n": 86,
-  "url": "https://i.imgur.com/HHpdkxr.jpeg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/EMI_RM-1B_microphone_%281930s%29%2C_Abbey_Road_Studios.jpg?width=800",
   "file": "review/img/0086"
  },
  {
   "n": 87,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-07343449-jnn-000-3-thumb.jpg?exp=10800",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Close_up_view_of_a_microphone_set_up_in_a_recording_studio.jpg?width=800",
   "file": "review/img/0087"
  },
  {
   "n": 88,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-07343449-jnn-000-3-thumb.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/EMI_HB-1E_microphone_%281930s%29%2C_Abbey_Road_Studios.jpg?width=800",
   "file": "review/img/0088"
  },
  {
   "n": 89,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00010002-shinmai-000-2-view.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dornbirn-ORF_Vorarlberg-Television_studio-recording_studio-microphone-13ASD.jpg?width=800",
   "file": "review/img/0089"
  },
  {
   "n": 90,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-03643182-tsb-000-2-view.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Neumann_U87_Condenser_Microphone_-_Studio_A%2C_In_Your_Ear_Studios.jpg?width=800",
   "file": "review/img/0090"
  },
  {
   "n": 91,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000042-jij-000-30-view.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Microphone_poised_above_drums_in_a_cozy_studio_setting_undefined.jpg?width=800",
   "file": "review/img/0091"
  }
 ]
