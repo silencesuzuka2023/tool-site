@@ -47,7 +47,7 @@
  {
   "n": 9,
   "url": "https://gzo.ai/i/jvu4ekD.png",
-  "error": "HTTP Error 404: Not Found"
+  "file": "review/img/0009"
  },
  {
   "n": 10,
@@ -1062,128 +1062,78 @@
  },
  {
   "n": 212,
-  "url": "https://imgur.com/CLXvLZz.jpeg",
+  "url": "https://i.imgur.com/otI9rVW.jpeg",
   "file": "review/img/0212"
  },
  {
   "n": 213,
-  "url": "https://i.imgur.com/Msy0rau.jpeg",
+  "url": "https://imgur.com/CLXvLZz.jpeg",
   "file": "review/img/0213"
  },
  {
   "n": 214,
-  "url": "https://i.imgur.com/wVHOOEv.jpeg",
+  "url": "https://i.imgur.com/Msy0rau.jpeg",
   "file": "review/img/0214"
  },
  {
   "n": 215,
-  "url": "https://i.imgur.com/0s5nR9h.mp4",
-  "file": "review/img/0215.jpg",
-  "video": true
+  "url": "https://i.imgur.com/wVHOOEv.jpeg",
+  "file": "review/img/0215"
  },
  {
   "n": 216,
-  "url": "https://i.imgur.com/s4zi9TT.jpeg",
-  "file": "review/img/0216"
+  "url": "https://i.imgur.com/0s5nR9h.mp4",
+  "file": "review/img/0216.jpg",
+  "video": true
  },
  {
   "n": 217,
-  "url": "https://i.imgur.com/hx3oNkj.jpeg",
+  "url": "https://i.imgur.com/s4zi9TT.jpeg",
   "file": "review/img/0217"
  },
  {
   "n": 218,
-  "url": "https://imgur.com/Gs8aVkx.jpeg",
+  "url": "https://i.imgur.com/hx3oNkj.jpeg",
   "file": "review/img/0218"
  },
  {
   "n": 219,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00413826-tospoweb-000-2-view.jpg?exp=10800",
+  "url": "https://pbs.twimg.com/media/HX86wZ5bYAEjXnB.jpg",
   "file": "review/img/0219"
  },
  {
   "n": 220,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00413826-tospoweb-000-2-view.jpg",
+  "url": "https://imgur.com/Gs8aVkx.jpeg",
   "file": "review/img/0220"
  },
  {
   "n": 221,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-02061172-fullcount-000-2-view.jpg",
+  "url": "https://img2.animatetimes.com/2022/09/9cb1d3d0dc6678193941c004a0761c086a06b5fa94ef90_51944819_4540ac4784e55572fe5b229584b415b9faabd084.png",
   "file": "review/img/0221"
  },
  {
   "n": 222,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261216-02060626-fullcount-000-1-view.jpg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-12191303-sph-000-3-view.jpg?exp=10800",
   "file": "review/img/0222"
  },
  {
   "n": 223,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-42200311-nksports-000-3-view.jpg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-12191303-sph-000-3-view.jpg",
   "file": "review/img/0223"
  },
  {
   "n": 224,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A_waiting_room_at_a_medical_healthcare_clinic%2C_doctor%27s_office%2C_hospital.jpg?width=800",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000344-spnannex-000-8-view.jpg",
   "file": "review/img/0224"
  },
  {
   "n": 225,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CCBRT_Disability_Hospital_waiting_room_1_%2810679012155%29.jpg?width=800",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000342-spnannex-000-6-view.jpg",
   "file": "review/img/0225"
  },
  {
   "n": 226,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johnson_Community_Hospital%2C_Waiting_room_-_geograph.org.uk_-_4865610.jpg?width=800",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00094585-bunshun-000-1-view.jpg",
   "file": "review/img/0226"
- },
- {
-  "n": 227,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johnson_Community_Hospital%2C_waiting_room_-_geograph.org.uk_-_4865612.jpg?width=800",
-  "file": "review/img/0227"
- },
- {
-  "n": 228,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Waiting_Room%2C_St._Bartholomew%27s_Hospital._Wellcome_L0000239.jpg?width=800",
-  "file": "review/img/0228"
- },
- {
-  "n": 229,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Waiting_Room%2C_Greenslopes_Private_Hospital%2C_2025%2C_01.jpg?width=800",
-  "file": "review/img/0229"
- },
- {
-  "n": 230,
-  "url": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4018504011122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.43&fp-y=0.26&h=630&w=1200&s=b6a942a5faa61ab4ddf40d74105f6bbc",
-  "file": "review/img/0230"
- },
- {
-  "n": 231,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rakuten_HQ.jpg?width=800",
-  "file": "review/img/0231"
- },
- {
-  "n": 232,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yuuma_Yasuda_Rakuten_Eagles_20230420.jpg?width=800",
-  "file": "review/img/0232"
- },
- {
-  "n": 233,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mao_Itoh_Rakuten_Eagles_20230418.jpg?width=800",
-  "file": "review/img/0233"
- },
- {
-  "n": 234,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rakuten_HQ2.jpg?width=800",
-  "file": "review/img/0234"
- },
- {
-  "n": 235,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/202505_Rakuten_Monkeys_Flag.jpg?width=800",
-  "file": "review/img/0235"
- },
- {
-  "n": 236,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mao_Itoh_Rakuten_Eagles_20230420.jpg?width=800",
-  "file": "review/img/0236"
  }
 ]
