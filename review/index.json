@@ -52,7 +52,7 @@
  {
   "n": 10,
   "url": "https://gzo.ai/i/jvu4ekD.png",
-  "error": "HTTP Error 404: Not Found"
+  "file": "review/img/0010"
  },
  {
   "n": 11,
@@ -1067,42 +1067,42 @@
  },
  {
   "n": 213,
-  "url": "https://www.videor.co.jp/press/assets_c/2026/06/press260629_01-thumb-autoxauto-q80-115459.webp",
+  "url": "https://i.imgur.com/UST0dmj.jpg",
   "file": "review/img/0213"
  },
  {
   "n": 214,
-  "url": "https://i.imgur.com/e1bBI1Z.jpeg",
+  "url": "https://cdn.sarah30.com/reviews/photos/000/330/831/x_large/1b5cec8f479c122faf7680a88e2e39aa3d6e9200.jpg",
   "file": "review/img/0214"
  },
  {
   "n": 215,
-  "url": "https://i.imgur.com/9mu5nwM.jpeg",
+  "url": "https://pbs.twimg.com/media/GpwSNwSacAAPwb2.jpg",
   "file": "review/img/0215"
  },
  {
   "n": 216,
-  "url": "https://i.imgur.com/dBoha63.jpeg",
+  "url": "https://i.imgur.com/NMW24cZ.jpg",
   "file": "review/img/0216"
  },
  {
   "n": 217,
-  "url": "https://i.imgur.com/F87UX8V.png",
+  "url": "https://i.imgur.com/cAJP1NO.jpeg",
   "file": "review/img/0217"
  },
  {
   "n": 218,
-  "url": "https://i.imgur.com/pqeGtao.png",
+  "url": "https://i.imgur.com/kix4rJg.jpeg",
   "file": "review/img/0218"
  },
  {
   "n": 219,
-  "url": "https://i.imgur.com/gv6PeUQ.jpeg",
+  "url": "https://i.imgur.com/86ZnqEX.jpeg",
   "file": "review/img/0219"
  },
  {
   "n": 220,
-  "url": "https://i.imgur.com/9mCdzF0.jpeg",
+  "url": "https://i.imgur.com/FIwZh3L.jpeg",
   "file": "review/img/0220"
  },
  {
@@ -1138,37 +1138,67 @@
  },
  {
   "n": 227,
-  "url": "https://imgur.com/Gs8aVkx.jpeg",
+  "url": "https://pbs.twimg.com/media/HZvEBp3aQAA74fS.jpg",
   "file": "review/img/0227"
  },
  {
   "n": 228,
-  "url": "https://hochi.news/images/2026/12/19/20261219-OHT1I51229-C.jpg",
+  "url": "https://imgur.com/Gs8aVkx.jpeg",
   "file": "review/img/0228"
  },
  {
   "n": 229,
-  "url": "https://jprime.ismcdn.jp/mwimgs/b/6/-/img_b6cb86ebfee86c7daaa9feff2455e71492549.jpg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-12191041-sph-000-3-view.jpg?exp=10800",
   "file": "review/img/0229"
  },
  {
   "n": 230,
-  "url": "https://www.nikkansports.com/soccer/world/news/img/202612200000194-w500_0.jpg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-12191041-sph-000-3-view.jpg",
   "file": "review/img/0230"
  },
  {
   "n": 231,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-12201383-sph-000-1-view.jpg?exp=10800",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-12191023-sph-000-7-view.jpg",
   "file": "review/img/0231"
  },
  {
   "n": 232,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-12201383-sph-000-1-view.jpg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-01534770-shincho-000-1-view.jpg",
   "file": "review/img/0232"
  },
  {
   "n": 233,
-  "url": "https://www.sankei.com/resizer/v2/Y7OQ2UKUJFMQBLN5PTVQHPM6VY.jpg?auth=4f2ea11e0ea22dd94ebcb0fbc31da9c2701cadcaf4cefa7e1a5d2a57be86d64c&quality=50&focal=1743%2C392&width=1200&height=675",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-42190436-nksports-000-8-view.jpg",
   "file": "review/img/0233"
+ },
+ {
+  "n": 234,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hyogo_Prefectural_Government_-_panoramio.jpg?width=800",
+  "file": "review/img/0234"
+ },
+ {
+  "n": 235,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hyogo_Prefectural_Government_-_panoramio_%283%29.jpg?width=800",
+  "file": "review/img/0235"
+ },
+ {
+  "n": 236,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hyogo_Prefectural_Government_-_panoramio_%284%29.jpg?width=800",
+  "file": "review/img/0236"
+ },
+ {
+  "n": 237,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hyogo_Prefectural_Government_-_panoramio_%281%29.jpg?width=800",
+  "file": "review/img/0237"
+ },
+ {
+  "n": 238,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hyogo_Prefectural_Government_-_panoramio_%282%29.jpg?width=800",
+  "file": "review/img/0238"
+ },
+ {
+  "n": 239,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hyogo_Pref_Hall_1-3.jpg?width=800",
+  "file": "review/img/0239"
  }
 ]
