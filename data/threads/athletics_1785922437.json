@@ -3,13 +3,13 @@
  "key": "1785922437",
  "bbs": "athletics",
  "title": "日本女子短距離・フィールド総合part65",
- "res": 693,
- "ageHours": 3296.1,
+ "res": 697,
+ "ageHours": 3296.6,
  "ikioi": 5,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1785922437/",
  "cat": "athlete",
  "board": "陸上競技",
- "growth": 4,
+ "growth": 8,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 24,
  "reactions": 20,
  "eroHot": [],
- "fetchedAt": "2026-12-20T17:38:42.844Z",
+ "fetchedAt": "2026-12-20T18:09:49.751Z",
  "posts": [
   {
    "no": 1,
@@ -4869,6 +4869,34 @@
    "date": "2026/12/21(月) 02:36:25.22",
    "id": "QsAHgBc1",
    "text": "陸上シーズンの開幕を告げる毎年恒例の4月の出雲陸上だけど、2027年・2028年の2年間は開催休止だって\n\n会場の島根県立浜山公園陸上競技場が2030年国スポ・全スポに向けた改修工事（2026年7月～2029年3月末予定）で使えなくなることが理由らしい"
+  },
+  {
+   "no": 694,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/21(月) 02:52:19.19",
+   "id": "HbqZlOMI",
+   "text": "https://video.twimg.com/amplify_video/2134118394068975617/vid/avc1/720x982/HrIhuEL8rd25uOnA.mp4?tag=29"
+  },
+  {
+   "no": 695,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/21(月) 02:57:21.84",
+   "id": "HbqZlOMI",
+   "text": "https://video.twimg.com/amplify_video/2124151706556755968/vid/avc1/720x1280/KWmm3AAWe1BAalR1.mp4?tag=14"
+  },
+  {
+   "no": 696,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/21(月) 02:57:51.92",
+   "id": "HbqZlOMI",
+   "text": "https://video.twimg.com/amplify_video/2134212524828770304/vid/avc1/1280x720/K0v-WId-rE342VGf.mp4?tag=14"
+  },
+  {
+   "no": 697,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/21(月) 02:59:18.22",
+   "id": "HbqZlOMI",
+   "text": "https://video.twimg.com/amplify_video/2109955761464131584/vid/avc1/2160x3840/6n3GGiBuQf-yNU6_.mp4"
   }
  ]
 }
