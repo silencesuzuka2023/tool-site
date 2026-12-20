@@ -3,13 +3,13 @@
  "key": "1791625216",
  "bbs": "ana",
  "title": "TBS★篠原梨菜 Vol.29★THE TIME",
- "res": 230,
- "ageHours": 1646.8,
+ "res": 237,
+ "ageHours": 1700,
  "ikioi": 3,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1791625216/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 3,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -26,7 +26,7 @@
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2026-12-18T00:29:11.726Z",
+ "fetchedAt": "2026-12-20T05:41:38.559Z",
  "posts": [
   {
    "no": 1,
@@ -1637,6 +1637,55 @@
    "date": "2026/12/18(金) 09:26:46.96",
    "id": "2BtgFZcS",
    "text": "ペヤング"
+  },
+  {
+   "no": 231,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/18(金) 10:08:49.87",
+   "id": "qHY2G6DI",
+   "text": "飯食うだけの人"
+  },
+  {
+   "no": 232,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/18(金) 12:23:30.33",
+   "id": "/cMe6NKD",
+   "text": ">>231\nおまえと変わんないじゃん"
+  },
+  {
+   "no": 233,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/18(金) 16:54:38.17",
+   "id": "eU4khd6t",
+   "text": "河出さんが結婚してシノリナはいつかなあ"
+  },
+  {
+   "no": 234,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/18(金) 19:22:29.76",
+   "id": "6B7pFYlM",
+   "text": ">>231\nしのりなに失礼過ぎる"
+  },
+  {
+   "no": 235,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/20(日) 07:59:49.38",
+   "id": "Qq8dP2hl",
+   "text": "四角い顔が強そう"
+  },
+  {
+   "no": 236,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/20(日) 14:16:26.28",
+   "id": "upZ9dhWm",
+   "text": "https://pbs.twimg.com/media/HZ9RrW9bMAAjH_o?format=jpg&name=4096x4096"
+  },
+  {
+   "no": 237,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/20(日) 14:37:47.47",
+   "id": "pLRYNhAa",
+   "text": "食べるだけで絶頂に達する人"
   }
  ]
 }
