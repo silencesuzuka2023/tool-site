@@ -3,14 +3,14 @@
  "key": "1797678381",
  "bbs": "news4vip",
  "title": "VIPでアズールレーン",
- "res": 62,
- "ageHours": 24,
- "ikioi": 62,
+ "res": 64,
+ "ageHours": 25,
+ "ikioi": 61,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797678381/",
  "cat": "other",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 2,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -21,7 +21,7 @@
  "eroHot": [
   22
  ],
- "fetchedAt": "2026-12-20T11:10:42.748Z",
+ "fetchedAt": "2026-12-20T12:10:09.490Z",
  "posts": [
   {
    "no": 1,
@@ -456,6 +456,20 @@
    "date": "2026/12/20(日) 19:52:38.772",
    "id": "k+4V9t0Q0",
    "text": "おちるな"
+  },
+  {
+   "no": 63,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 20:43:41.412",
+   "id": "k+4V9t0Q0",
+   "text": "おちるな"
+  },
+  {
+   "no": 64,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 21:04:45.328",
+   "id": "k+4V9t0Q0",
+   "text": "補給パックの受け取りを忘れないように"
   }
  ]
 }
