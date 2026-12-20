@@ -118,7 +118,7 @@ const sourceBox = (a, p1) => !a.source ? '' : `<div class="res" id="r1"><div cla
 const heroOf = (a) => {
   const ok = new Set(a.approvedImages || []);
   const posts = a.posts || [];
-  const urlsOf = (p) => (p.text.match(/(?:h?ttps?|(?<![\w.:/])):\/\/[^\s"<>]+/g) || []).filter((u) => ok.has(u) || ok.has(fixUrl(u))).map(fixUrl);
+  const urlsOf = (p) => (p.text.match(/(?:h?ttps?|(?<![\w.:/])):\/\/[^\s"<>]+/g) || []).filter((u) => ok.has(u) || ok.has(fixUrl(u))).map(fixUrl).filter((u) => !IS_VID.test(u)); // 動画はサムネにできない（2026-12-20）
   let best = null, bestN = 0;
   for (const p of posts) {
     const us = urlsOf(p); if (!us.length) continue;
