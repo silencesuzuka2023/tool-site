@@ -3,14 +3,14 @@
  "key": "1797746373",
  "bbs": "news4vip",
  "title": "【謎】すーぱーそに子←こいつがここまで落ちぶれた理由",
- "res": 42,
- "ageHours": 6.6,
- "ikioi": 152,
+ "res": 43,
+ "ageHours": 7.6,
+ "ikioi": 135,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797746373/",
  "cat": "other",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 4,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -22,7 +22,7 @@
   1,
   14
  ],
- "fetchedAt": "2026-12-20T12:39:49.079Z",
+ "fetchedAt": "2026-12-20T13:38:57.360Z",
  "posts": [
   {
    "no": 1,
@@ -317,6 +317,13 @@
    "date": "2026/12/20(日) 21:31:59.158",
    "id": "RDKLwNEH0",
    "text": "エロいだけだったから"
+  },
+  {
+   "no": 43,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 22:09:32.595",
+   "id": "f2VZTuVK0",
+   "text": "そにアニ2期まだ？"
   }
  ]
 }
