@@ -3,25 +3,25 @@
  "key": "1797678381",
  "bbs": "news4vip",
  "title": "VIPでアズールレーン",
- "res": 64,
- "ageHours": 25,
- "ikioi": 61,
+ "res": 68,
+ "ageHours": 26,
+ "ikioi": 63,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797678381/",
  "cat": "other",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 4,
+ "growth": 6,
  "trend": null,
  "periodic": false,
  "must": null,
  "fanservice": true,
  "score": 3,
- "images": 32,
+ "images": 33,
  "reactions": 3,
  "eroHot": [
   22
  ],
- "fetchedAt": "2026-12-20T12:10:09.490Z",
+ "fetchedAt": "2026-12-20T13:10:46.488Z",
  "posts": [
   {
    "no": 1,
@@ -470,6 +470,34 @@
    "date": "2026/12/20(日) 21:04:45.328",
    "id": "k+4V9t0Q0",
    "text": "補給パックの受け取りを忘れないように"
+  },
+  {
+   "no": 65,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 21:35:41.427",
+   "id": "g+v/+eKX0",
+   "text": "オラージュは俺の嫁\nhttps://i.imgur.com/1MbVLey.jpeg"
+  },
+  {
+   "no": 66,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 21:53:01.149",
+   "id": "k+4V9t0Q0",
+   "text": "9期の1人目はオラージュだった"
+  },
+  {
+   "no": 67,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 21:59:02.118",
+   "id": "eBIy+0ft0",
+   "text": "いきなりオラージュ！"
+  },
+  {
+   "no": 68,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/20(日) 22:04:07.756",
+   "id": "yPimEEKf0",
+   "text": "オラージュの魚雷弾幕ハズレまくるの悲しい\n止まってる相手にしか当たらん"
   }
  ]
 }
