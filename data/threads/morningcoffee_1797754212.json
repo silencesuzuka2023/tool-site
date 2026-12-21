@@ -3,13 +3,13 @@
  "key": "1797754212",
  "bbs": "morningcoffee",
  "title": "【画像】厚労省「冷蔵庫2230万台から化学物質が出たので自動製氷機能は使わないで下さい」",
- "res": 78,
- "ageHours": 9.3,
- "ikioi": 201,
+ "res": 80,
+ "ageHours": 17.5,
+ "ikioi": 110,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1797754212/",
  "cat": "idol",
  "board": "モ娘（狼）",
- "growth": 8,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -19,7 +19,7 @@
  "eroHot": [
   1
  ],
- "fetchedAt": "2026-12-20T17:31:21.939Z",
+ "fetchedAt": "2026-12-21T01:40:45.498Z",
  "posts": [
   {
    "no": 1,
@@ -566,6 +566,20 @@
    "date": "2026/12/21(月) 02:25:31.10",
    "id": "",
    "text": "俺の東芝だけセーフかよ"
+  },
+  {
+   "no": 79,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/21(月) 09:48:50.75",
+   "id": "",
+   "text": "手動で作れってどうやって作るんだ？"
+  },
+  {
+   "no": 80,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/21(月) 10:39:06.05",
+   "id": "",
+   "text": "え？"
   }
  ]
 }
