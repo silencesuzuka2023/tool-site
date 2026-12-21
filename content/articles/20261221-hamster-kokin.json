@@ -14,7 +14,7 @@
  "board": "ニュース",
  "ikioi": 4800,
  "res": 200,
- "publishedAt": "",
+ "publishedAt": "2026-12-21T12:58:00+09:00",
  "posts": [
   {
    "no": 2,
@@ -1341,7 +1341,10 @@
  "shop": {
   "none": true
  },
- "thumbQuery": "Syrian hamster",
+ "thumbQuery": [
+  "hamster",
+  "Morioka District Court"
+ ],
  "source": {
   "p1": {
    "name": "ぐれ ★",
