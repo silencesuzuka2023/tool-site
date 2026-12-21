@@ -3,13 +3,13 @@
  "key": "1797832693",
  "bbs": "mj",
  "title": "【雀魂】じゃんたま Part3215【majsoul】",
- "res": 880,
- "ageHours": 13.6,
- "ikioi": 1547,
+ "res": 881,
+ "ageHours": 14.2,
+ "ikioi": 1492,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1797832693/",
  "cat": "mahjong",
  "board": "麻雀・他",
- "growth": 4,
+ "growth": 2,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -27,7 +27,7 @@
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2026-12-21T19:38:43.069Z",
+ "fetchedAt": "2026-12-21T20:09:55.778Z",
  "posts": [
   {
    "no": 1,
@@ -6188,6 +6188,13 @@
    "date": "2026/12/22(火) 04:34:12.32",
    "id": "psVxMxsU0",
    "text": "誰もいないでち…（ﾎﾞﾛﾝ"
+  },
+  {
+   "no": 881,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/22(火) 04:41:40.93",
+   "id": "9E3biVE+0",
+   "text": "風流な音色なのです"
   }
  ]
 }
