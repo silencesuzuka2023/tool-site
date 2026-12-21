@@ -1661,5 +1661,9 @@
    }
   ]
  },
- "thumbQuery": "house construction Japan"
+ "thumbQuery": [
+  "Sekisui House",
+  "house under construction",
+  "Daiwa House"
+ ]
 }

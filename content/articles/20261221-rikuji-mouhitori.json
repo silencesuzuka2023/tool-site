@@ -1956,5 +1956,8 @@
  "shop": {
   "none": true
  },
- "thumbQuery": "Japan Ground Self-Defense Force Matsumoto"
+ "thumbQuery": [
+  "JGSDF",
+  "Camp Matsumoto"
+ ]
 }
