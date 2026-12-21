@@ -42,7 +42,7 @@
  "affiliate": {
   "rakutenId": "5ae38b8c.62883c72.5ae38b8d.e8fe57ba",
   "amazonTag": "",
-  "dmmAffiliateId": "",
+  "dmmAffiliateId": "recosoku-001",
   "a8": [
    {
     "name": "ABEMAプレミアム",
@@ -317,9 +317,10 @@
   "moshimoYahoo": "5995459",
   "dlsite": {
    "aid": "recosoku",
-   "on": false,
-   "_note": "2026-12-19 登録、審査待ち（1〜2営業日）。承認されたら on を true に。二次元エロ記事（アニメ・ゲーム）だけ、A8・楽天の代わりに DLsite 全年齢（home）の検索へのリンクを出す。成人向け（maniax）には飛ばさない：未成年に見えるキャラの作品が出るおそれがあるため"
-  }
+   "on": true,
+   "_note": "2026-12-19 登録、2026-12-21 承認（掲載サイト レコ速|まとめ速報）→ on。二次元エロ記事（アニメ・ゲーム）だけ、A8・楽天の代わりに DLsite 全年齢（home）の検索へのリンクを出す。成人向け（maniax）には飛ばさない：未成年に見えるキャラの作品が出るおそれがあるため"
+  },
+  "_dmmnote": "2026-12-21 DMMアフィリエイト承認（サイト名 レコ速、ID recosoku-001）。まだどこにもリンクは出していない。FANZA（成人向け）のサイト登録は別手続き"
  },
  "adsTxt": []
 }
