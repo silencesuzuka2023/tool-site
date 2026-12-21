@@ -32,7 +32,7 @@
  {
   "n": 6,
   "url": "https://gzo.ai/i/8hhOJ5u.jpg",
-  "error": "HTTP Error 404: Not Found"
+  "error": "The read operation timed out"
  },
  {
   "n": 7,
@@ -147,7 +147,7 @@
  {
   "n": 29,
   "url": "https://gzo.ai/i/yGmv3zS.png",
-  "error": "HTTP Error 404: Not Found"
+  "error": "The read operation timed out"
  },
  {
   "n": 30,
@@ -888,7 +888,7 @@
  {
   "n": 177,
   "url": "https://gzo.ai/i/D7fd94S.jpg",
-  "error": "HTTP Error 404: Not Found"
+  "error": "The read operation timed out"
  },
  {
   "n": 178,
@@ -1420,5 +1420,35 @@
   "n": 283,
   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sumitomo_Mitsui_Banking_Corporation_Koshigaya_Branch.jpg?width=800",
   "file": "review/img/0283"
+ },
+ {
+  "n": 284,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SMBC_Kurume_Branch.jpg?width=800",
+  "file": "review/img/0284"
+ },
+ {
+  "n": 285,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SMBC_Niigata_Branch_20131013.JPG?width=800",
+  "file": "review/img/0285"
+ },
+ {
+  "n": 286,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SMBC_Nagoya_branch_110222.jpg?width=800",
+  "file": "review/img/0286"
+ },
+ {
+  "n": 287,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SMBC_Yokohama_branch_03.jpg?width=800",
+  "file": "review/img/0287"
+ },
+ {
+  "n": 288,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SMBC_Yokohama_branch_02.jpg?width=800",
+  "file": "review/img/0288"
+ },
+ {
+  "n": 289,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SMBC_Yokohama_branch_01.jpg?width=800",
+  "file": "review/img/0289"
  }
 ]
