@@ -111,3 +111,4 @@ Muse との相談：今回はセッション内に Muse に相談する手段の
   - 承認：DMMアフィリエイト（サイト名 レコ速、ID recosoku-001。まだリンクは出していない）、DLsite アフィリエイト（掲載サイト レコ速|まとめ速報）→ ads.json の dlsite.on=true。二次元エロのアニメ・ゲーム記事8本に「DLsiteで「作品名」の作品を見る」（全年齢 home の検索）
   - 否認：TGアフィリエイト、JANet、もしも の Amazon 提携、A8 の J:COM
   - もしも：会員登録完了（ログインID silencesuzuka23）。振込口座が未登録なら登録が必要（運営者）
+- 2026-12-21 20:30 DMM のリンクを開始：アニメ・ゲーム・声優・アイドル・女子アナ・スポーツ選手の記事（290本）の商品欄の下に「DMMで「tags先頭」を探す」（DMM.com 一般の検索 /search/=/searchstr=…/ を al.dmm.com 経由、af_id recosoku-001、ch=search_link）。形式は管理画面「キーワードでリンク作成」の出力と同じ。二次元エロ記事は DLsite のまま。FANZA は使わない
