@@ -3,9 +3,9 @@
  "key": "1797850500",
  "bbs": "morningcoffee",
  "title": "狼のおっさんてMrs. GREEN APPLEのことどう思ってんの？",
- "res": 100,
- "ageHours": 6.7,
- "ikioi": 357,
+ "res": 102,
+ "ageHours": 8.7,
+ "ikioi": 280,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1797850500/",
  "cat": "idol",
  "board": "モ娘（狼）",
@@ -13,11 +13,11 @@
  "trend": null,
  "periodic": false,
  "must": null,
- "score": 2,
+ "score": 0,
  "images": 14,
  "reactions": 1,
  "eroHot": [],
- "fetchedAt": "2026-12-21T17:40:24.295Z",
+ "fetchedAt": "2026-12-21T19:41:19.458Z",
  "posts": [
   {
    "no": 1,
@@ -718,6 +718,20 @@
    "date": "2026/12/22(火) 02:36:31.35",
    "id": "",
    "text": ">>1\n何がいいの？　まったくわからん　屁みたいな楽曲　何も残らない"
+  },
+  {
+   "no": 101,
+   "name": "名無募集中。。",
+   "date": "2026/12/22(火) 04:24:56.28",
+   "id": "",
+   "text": "ミセスグリンアポー？ジャイアント馬場リスペクトなの？"
+  },
+  {
+   "no": 102,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/22(火) 04:39:46.41",
+   "id": "",
+   "text": "実はまだ一度も聴いたことない\nだからいいか悪いかすらわからない"
   }
  ]
 }
