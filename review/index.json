@@ -42,7 +42,7 @@
  {
   "n": 8,
   "url": "https://gzo.ai/i/jvu4ekD.png",
-  "error": "HTTP Error 404: Not Found"
+  "file": "review/img/0008"
  },
  {
   "n": 9,
@@ -1368,27 +1368,27 @@
  },
  {
   "n": 273,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000075-sanspo-000-6-view.jpg?exp=10800",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000075-sanspo-000-7-view.jpg?exp=10800",
   "file": "review/img/0273"
  },
  {
   "n": 274,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000075-sanspo-000-6-view.jpg",
-  "error": "HTTP Error 404: Not Found"
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000075-sanspo-000-7-view.jpg",
+  "file": "review/img/0274"
  },
  {
   "n": 275,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000075-sanspo-000-7-view.jpg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-12211085-sph-000-4-view.jpg",
   "file": "review/img/0275"
  },
  {
   "n": 276,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-12211085-sph-000-4-view.jpg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00015006-cocokara-000-1-view.jpg",
   "file": "review/img/0276"
  },
  {
   "n": 277,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00015006-cocokara-000-1-view.jpg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00124251-thedigest-000-3-view.jpg",
   "file": "review/img/0277"
  }
 ]
