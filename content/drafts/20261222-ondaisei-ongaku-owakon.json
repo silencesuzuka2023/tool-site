@@ -33,7 +33,10 @@
  "res": 428,
  "approvedImages": [],
  "rejectedImages": [],
- "thumbQuery": "Compact disc and headphones",
+ "thumbQuery": [
+  "Compact disc",
+  "Gramophone record"
+ ],
  "posts": [
   {
    "no": 2,
