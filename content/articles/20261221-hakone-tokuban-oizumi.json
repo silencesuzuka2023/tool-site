@@ -17,7 +17,11 @@
  "res": 91,
  "publishedAt": "2026-12-21T09:55:00+09:00",
  "newsUrl": "https://www.oricon.co.jp/news/2501138/",
- "thumbQuery": "Hakone Ekiden",
+ "thumbQuery": [
+  "Hakone Ekiden",
+  "Hakone Ekiden runner",
+  "Tokyo Hakone round-trip college ekiden race"
+ ],
  "shop": {
   "items": [
    {
@@ -694,5 +698,9 @@
   "bold": [
    "オリコン12-21 06:00\n\n日本テレビは、1月3日（日）に『完全密着！箱根駅伝』（後6：00～9：00）を生放送す"
   ]
- }
+ },
+ "approvedImages": [],
+ "rejectedImages": [
+  "https://i.imgur.com/aR8gQK8.mp4"
+ ]
 }

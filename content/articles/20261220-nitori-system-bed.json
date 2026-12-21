@@ -10276,7 +10276,10 @@
   ]
  },
  "newsUrl": "https://topics.smt.docomo.ne.jp/article/shueisha/nation/shueisha-259700",
- "approvedImages": [],
+ "approvedImages": [
+  "https://xxup.org/QXdYJqs3.gif",
+  "https://www.nitori-net.jp/ecstatic/image/product/2190800005461/219080000546102.jpg"
+ ],
  "rejectedImages": [],
  "thumb": "https://img.topics.smt.news.goo.ne.jp/picture/shueisha/m_shueisha-259700.jpg",
  "parts": [

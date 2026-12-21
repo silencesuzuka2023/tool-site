@@ -16,7 +16,11 @@
  "ikioi": 7272,
  "res": 354,
  "publishedAt": "2026-12-21T09:55:00+09:00",
- "thumbQuery": "Kioxia",
+ "thumbQuery": [
+  "Tokyo Stock Exchange",
+  "Kioxia",
+  "Arrows Tokyo Stock Exchange"
+ ],
  "shop": {
   "items": [
    {
