@@ -32,7 +32,7 @@
  {
   "n": 6,
   "url": "https://gzo.ai/i/jvu4ekD.png",
-  "file": "review/img/0006"
+  "error": "HTTP Error 404: Not Found"
  },
  {
   "n": 7,
@@ -1698,53 +1698,37 @@
  },
  {
   "n": 339,
-  "url": "https://video.twimg.com/amplify_video/2134951714184970242/vid/avc1/1280x720/-2PsKcUY6-x0vHE2.mp4?tag=14",
-  "file": "review/img/0339.jpg",
-  "video": true
+  "url": "https://fukanok.life.coocan.jp/3_yokohama/3926_shichou-kousya/02.png",
+  "file": "review/img/0339"
  },
  {
   "n": 340,
-  "url": "https://i.imgur.com/NDyr6xD.jpg",
+  "url": "https://fukanok.life.coocan.jp/3_yokohama/3926_shichou-kousya/07.png",
   "file": "review/img/0340"
  },
  {
   "n": 341,
-  "url": "https://i.imgur.com/tmKPVLc.jpg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/dk/yvpub-bucket001-west/contents/yvpub-content-0485a50d4bd6e8b602de5e9e7eb7de1d/images/deedf03a-b332-41f3-8c9d-987053e56860.jpg?exp=10800",
   "file": "review/img/0341"
  },
  {
   "n": 342,
-  "url": "https://i.imgur.com/Yft8ZkQ.jpg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00010011-annd-001-4-view.jpg",
   "file": "review/img/0342"
  },
  {
   "n": 343,
-  "url": "https://i.imgur.com/3b7Ds39.png",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-01329502-kana-000-1-view.jpg",
   "file": "review/img/0343"
  },
  {
   "n": 344,
-  "url": "https://i.imgur.com/rKs6tEJ.jpeg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00000129-jij-000-8-view.jpg",
   "file": "review/img/0344"
  },
  {
   "n": 345,
-  "url": "https://i.imgur.com/2kzaHoW.jpeg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000080-san-000-3-view.jpg",
   "file": "review/img/0345"
- },
- {
-  "n": 346,
-  "url": "https://i.imgur.com/qReFiLs.jpeg",
-  "file": "review/img/0346"
- },
- {
-  "n": 347,
-  "url": "https://i.imgur.com/Cx7dA7J.jpeg",
-  "file": "review/img/0347"
- },
- {
-  "n": 348,
-  "url": "https://imgbbs.dtn.jp/politics/data/655209aa93007.jpg",
-  "file": "review/img/0348"
  }
 ]
