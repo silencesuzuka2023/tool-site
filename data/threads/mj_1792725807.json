@@ -3,13 +3,13 @@
  "key": "1792725807",
  "bbs": "mj",
  "title": "麻雀一番街 35丁目",
- "res": 661,
- "ageHours": 1405.2,
+ "res": 663,
+ "ageHours": 1413.7,
  "ikioi": 11,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1792725807/",
  "cat": "mahjong",
  "board": "麻雀・他",
- "growth": 2,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -18,7 +18,7 @@
  "images": 9,
  "reactions": 20,
  "eroHot": [],
- "fetchedAt": "2026-12-20T16:38:38.710Z",
+ "fetchedAt": "2026-12-21T01:09:37.004Z",
  "posts": [
   {
    "no": 1,
@@ -4646,6 +4646,20 @@
    "date": "2026/12/21(月) 01:29:00.43",
    "id": "q0g/xjUL",
    "text": "2024年は12/10、2025年は12/19にクリスマスイベントを告知してる\nhttps://x.com/RiichiCity_JP/status/1866334743563993344\nhttps://x.com/RiichiCity_JP/status/2001940576393159101\n今日中に告知がなければイベント仕立てはちょっと厳しいかもね\n無料配布とかはあると思うが"
+  },
+  {
+   "no": 662,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/21(月) 09:42:40.59",
+   "id": "kxQeGqQ1",
+   "text": "クリスマスイベントは好評だから毎年恒例イベントにしていくと思いたい"
+  },
+  {
+   "no": 663,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/21(月) 10:08:38.00",
+   "id": "NuDcQawO",
+   "text": "【ギフトコード】：happynewyear2026\n\n※このギフトコードは2026年内のみ有効です"
   }
  ]
 }
