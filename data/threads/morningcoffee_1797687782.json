@@ -3,20 +3,20 @@
  "key": "1797687782",
  "bbs": "morningcoffee",
  "title": "鈴木もあちゃん「ソロアップトゥボーイの発売が決まりました！2回目のソログラビアですとっても嬉しいです！」",
- "res": 100,
- "ageHours": 14.4,
- "ikioi": 166,
+ "res": 108,
+ "ageHours": 44.9,
+ "ikioi": 58,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1797687782/",
  "cat": "idol",
  "board": "モ娘（狼）",
- "growth": 25,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "ero": true,
  "kyokyo": true,
  "score": 7,
- "images": 15,
+ "images": 20,
  "reactions": 1,
  "eroOK": false,
  "eroHot": [
@@ -24,7 +24,7 @@
   45,
   65
  ],
- "fetchedAt": "2026-12-20T04:09:38.117Z",
+ "fetchedAt": "2026-12-21T10:38:58.392Z",
  "posts": [
   {
    "no": 1,
@@ -725,6 +725,62 @@
    "date": "2026/12/20(日) 12:50:38.12",
    "id": "",
    "text": "i.imgur.com/UzjdMxm"
+  },
+  {
+   "no": 101,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/20(日) 15:35:36.17",
+   "id": "",
+   "text": "シュール臥薪嘗胆"
+  },
+  {
+   "no": 102,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/20(日) 17:32:12.17",
+   "id": "",
+   "text": "とどまって解貝"
+  },
+  {
+   "no": 103,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/20(日) 20:42:56.72",
+   "id": "",
+   "text": "もう素人がいじれる"
+  },
+  {
+   "no": 104,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/20(日) 23:02:22.01",
+   "id": "",
+   "text": "アニメしか見てない"
+  },
+  {
+   "no": 105,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/21(月) 07:43:40.64",
+   "id": "",
+   "text": "レジェンドコラボSPステージ"
+  },
+  {
+   "no": 106,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/21(月) 16:36:45.05",
+   "id": "",
+   "text": "正統派のキャラ"
+  },
+  {
+   "no": 107,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/21(月) 19:10:54.77",
+   "id": "",
+   "text": "事法消火訓"
+  },
+  {
+   "no": 108,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/21(月) 19:16:28.56",
+   "id": "",
+   "text": "https://pbs.twimg.com/media/HXtDaIJaoAA2e1R.jpg\nhttps://pbs.twimg.com/media/HXtDozCbQAAkjc5.jpg\nhttps://pbs.twimg.com/media/HX5aFf7aEAECcdT.jpg\nhttps://pbs.twimg.com/media/HX5aSptawAAWPBp.jpg\nhttps://pbs.twimg.com/media/HX5bDq6bQAE982i.jpg"
   }
  ]
 }
