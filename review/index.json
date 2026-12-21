@@ -32,7 +32,7 @@
  {
   "n": 6,
   "url": "https://gzo.ai/i/jvu4ekD.png",
-  "error": "HTTP Error 404: Not Found"
+  "file": "review/img/0006"
  },
  {
   "n": 7,
@@ -1698,32 +1698,53 @@
  },
  {
   "n": 339,
-  "url": "https://i.imgur.com/3b7Ds39.png",
-  "file": "review/img/0339"
+  "url": "https://video.twimg.com/amplify_video/2134951714184970242/vid/avc1/1280x720/-2PsKcUY6-x0vHE2.mp4?tag=14",
+  "file": "review/img/0339.jpg",
+  "video": true
  },
  {
   "n": 340,
-  "url": "https://i.imgur.com/rKs6tEJ.jpeg",
+  "url": "https://i.imgur.com/NDyr6xD.jpg",
   "file": "review/img/0340"
  },
  {
   "n": 341,
-  "url": "https://i.imgur.com/2kzaHoW.jpeg",
+  "url": "https://i.imgur.com/tmKPVLc.jpg",
   "file": "review/img/0341"
  },
  {
   "n": 342,
-  "url": "https://i.imgur.com/qReFiLs.jpeg",
+  "url": "https://i.imgur.com/Yft8ZkQ.jpg",
   "file": "review/img/0342"
  },
  {
   "n": 343,
-  "url": "https://i.imgur.com/Cx7dA7J.jpeg",
+  "url": "https://i.imgur.com/3b7Ds39.png",
   "file": "review/img/0343"
  },
  {
   "n": 344,
-  "url": "https://imgbbs.dtn.jp/politics/data/655209aa93007.jpg",
+  "url": "https://i.imgur.com/rKs6tEJ.jpeg",
   "file": "review/img/0344"
+ },
+ {
+  "n": 345,
+  "url": "https://i.imgur.com/2kzaHoW.jpeg",
+  "file": "review/img/0345"
+ },
+ {
+  "n": 346,
+  "url": "https://i.imgur.com/qReFiLs.jpeg",
+  "file": "review/img/0346"
+ },
+ {
+  "n": 347,
+  "url": "https://i.imgur.com/Cx7dA7J.jpeg",
+  "file": "review/img/0347"
+ },
+ {
+  "n": 348,
+  "url": "https://imgbbs.dtn.jp/politics/data/655209aa93007.jpg",
+  "file": "review/img/0348"
  }
 ]
