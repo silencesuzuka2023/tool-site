@@ -3,13 +3,13 @@
  "key": "1762124744",
  "bbs": "nogizaka",
  "title": "仲良しスキンシップに心躍るメンバーの組み合わせ Part.15",
- "res": 739,
- "ageHours": 9916.5,
+ "res": 740,
+ "ageHours": 9917,
  "ikioi": 2,
  "url": "https://mevius.5ch.io/test/read.cgi/nogizaka/1762124744/",
  "cat": "idol",
  "board": "乃木坂46",
- "growth": 4,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -68,7 +68,7 @@
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2026-12-21T03:38:40.464Z",
+ "fetchedAt": "2026-12-21T04:10:11.009Z",
  "posts": [
   {
    "no": 1,
@@ -5242,6 +5242,13 @@
    "date": "2026/12/21(月) 12:29:36.78",
    "id": "vPb2IvDp0",
    "text": "ボクのお嫁さんを連れてきたよ！"
+  },
+  {
+   "no": 740,
+   "name": "君の名は",
+   "date": "2026/12/21(月) 13:07:24.63",
+   "id": "WlFagqTk0",
+   "text": "なぜかホテルだし"
   }
  ]
 }
