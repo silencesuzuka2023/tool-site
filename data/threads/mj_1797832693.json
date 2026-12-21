@@ -1,0 +1,241 @@
+{
+ "id": "mj_1797832693",
+ "key": "1797832693",
+ "bbs": "mj",
+ "title": "【雀魂】じゃんたま Part3215【majsoul】",
+ "res": 30,
+ "ageHours": 1.7,
+ "ikioi": 424,
+ "url": "https://egg.5ch.io/test/read.cgi/mj/1797832693/",
+ "cat": "mahjong",
+ "board": "麻雀・他",
+ "growth": 8,
+ "trend": null,
+ "periodic": true,
+ "must": null,
+ "fanservice": true,
+ "score": 6,
+ "images": 41,
+ "reactions": 0,
+ "eroHot": [],
+ "fetchedAt": "2026-12-21T07:41:27.234Z",
+ "posts": [
+  {
+   "no": 1,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/21(月) 14:58:13.90",
+   "id": "oCI39e600",
+   "text": "!extend:checked:vvvvv:1000:512\n!extend:checked:vvvvv:1000:512\n!extend:checked:vvvvv:1000:512\n!extend:checked:vvvvv:1000:512\n!extend:checked:vvvvv:1000:512\n\n「!extend:checked:vvvvv:1000:512」が3行程度になるようコピペして下さい。\n次スレは>>900が立てること。\nスレ立て宣言等が無く、スレが立っていない場合>>930が立てて下さい。\nそれも出来ない場合は、アンカーで指定すること。\n荒らしが立てたスレの再利用はしません。新しくスレを立てて下さい。\n\n日本版ホームページ\nhttp://mahjongsoul.com/\n公式問い合わせ窓口\nhttp://mahjongsoul.com/support\nようつべ公式アカウント\nhttps://youtube.com/@mahjongsoul_jp?si=HGr4fPDimC2PWZxd\n避難所 ※別板\n麻雀板避難所２\nhttps://jbbs.shitaraba.net/internet/22249/\n\n※前スレ\n【雀魂】じゃんたま Part3214【majsoul】\nhttps://egg.5ch.io/test/read.cgi/mj/1797759877/ VIPQ2_EXTDAT: checked:vvvvv:1000:512:: EXT was configured"
+  },
+  {
+   "no": 2,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/21(月) 14:58:41.02",
+   "id": "oCI39e600",
+   "text": "【まとめサイト】\n・雀魂 いろいろまとめ（？）　https://nekomimi.ws/~nikukyu//jantama/index.html\n・雀魂DB　https://d7.mjsdb.ovh\n\n【ポイント、コイン】\n・補助点表　https://i.imgur.com/EJZ3XVf.png\n・対局結果関係　https://i.imgur.com/z9edThf.png\n\n【便利ツール】\n・雀魂牌譜屋（四麻対局履歴）　https://saki.sapk.ch/\n・雀魂牌譜屋（三麻対局履歴）　https://momoko.sapk.ch/\n・NAGA（四麻牌譜解析）　https://naga.dmv.nico/naga_report/top/\n・Mortal（四麻牌譜解析）　https://mjai.ekyu.moe/\n・雀魂牌譜検討サポーター（Chrome用拡張機能）　https://modern-jan.com/2022/07/19/mjrs/\n・NecoNotifier(友人戦通知アプリ)　https://drive.google.com/drive/folders/1cL-jMG_tt-yLIVy6npNkGF9QBNL-1rhA\n・もーたる何切る教室　https://mortal-jan.shika.workers.dev/\n・牌を読む。運値を育てる。　https://oekakibbs.moe/nanten/\n・雀魂 キャラクター比較室　https://majsoul-ohehe.fnc9sv4mf6.chatgpt.site/\n・ポイント推移グラフ作成ツール　https://rank.royshift.com"
+  },
+  {
+   "no": 3,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/21(月) 14:59:37.06",
+   "id": "oCI39e600",
+   "text": "【よくある質問】\n・戦績にあるサングラスのマークって何ですモ？→四麻なら5万点、三麻なら7万点以上で1位を取ると付くにゃ！\n・着せ替えの方法が分からないモ…→寮舎＞(各雀士)＞詳細＞画面右側の服マークから変えられるにゃ！\n・使わないキャラクターを非表示にしたいモ→設定(歯車マーク)から寮舎展示のタブを開いて任意のキャラクターを非表示にできるにゃ！\n・スマホとパソコンで輝石の共有出来ないモ？→2024/9/13から有償輝石はDMM版を除きプラットフォーム間で共有可能なのですモ\n\n【スクリプト対策】\n①②両方を設定するとほぼ全てのスクリプトを退魔できるモ\n①NGID共有（NGIDをサーバーに集約してスクリプトのIDを特定・ブロック）\n・Siki　https://wikiwiki.jp/siki-app/NG機能#sikiguard\n・ChMate　https://www.balstokyo.com/senbura/chmate_ng/#rtoc-9\n②NecoGuard（NG用正規表現）　https://docs.google.com/spreadsheets/u/0/d/1yNOdCiyiWi7niB0QDkFWephcLODacVG3PEoTL0dIdsI/htmlview\n【その他】\n・ブラウザはChrome（公式推奨）かFirefox、Windowsアプリ版の他Steamでも出たモ。スマホで遊ぶならアプリ版がオススメですモ\n・四風連打と四家立直は流局、トリプルロンは有りモ\n・成績欄のスタイルグラフは、直近100局（運は直近20和了）だけを反映したもので、深い意味はないモ🍠\n・コインが無くなったら、イベントタブから1日1回だけ復活コインを受け取れるモ\n・歯車（設定）から任意のキャラボイスをミュートしたり、対戦相手のアイコンから個人のスタンプを非表示にしたり出来るモ\n・倉庫で贈り物を奉納すると星のかけらを獲得（緑:1 青:5 紫:25）、50個集めると雑貨屋でガチャ券（巻物）と交換できるモ\n・変な人を見かけたら触らずにNGするのです、触ってる人もNGするモ\n・天鳳一番街ホロじゃんとの比較？꒰( ˶ ᷇ 𖥦 ᷆ ˵ )꒰小糸になれば万事解決！\n\n【YostarID】\nhttps://account.yostar.co.jp/login\n(YostarIDセンター)\n・ログイン方法がYostarIDに一元化したにゃ！\n・IDセンターで連携を行い移行が困難な場合は運営に問い合わせるにゃ！\n・アプリ＋win版でもシリアルコードが入力可能にゃ！"
+  },
+  {
+   "no": 4,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/21(月) 15:01:36.39",
+   "id": "oCI39e600",
+   "text": "■新雀士\nアナンケー\nhttps://i.imgur.com/g1POw1Q.jpeg\nhttps://i.imgur.com/wXAfJXV.jpeg\nhttps://i.imgur.com/3Pix1hY.jpeg\n\n狛良\nhttps://i.imgur.com/JwcZxDq.jpeg\nhttps://i.imgur.com/aB6hWX9.jpeg\nhttps://i.imgur.com/7gprggA.jpeg\n\n■新衣装　歓びのキャロル\nうごくかずき\nhttps://i.imgur.com/h1gs3IH.jpeg\nうごくキンウ\nhttps://i.imgur.com/3DX7gul.jpeg\nうごかない黒ギャル\nhttps://i.imgur.com/ctnwiNX.jpeg\nうごくA-37\nhttps://i.imgur.com/1lygv6e.jpeg\n\n■新衣装　ぬくもりの温泉郷\nうごく田んぼ\nhttps://i.imgur.com/8DJ39tF.jpeg\nうごかないメイド\nhttps://i.imgur.com/QPsaURY.jpeg\nフハハハハハ！\nhttps://i.imgur.com/sjAyPix.jpeg"
+  },
+  {
+   "no": 5,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/21(月) 15:01:59.98",
+   "id": "oCI39e600",
+   "text": "■新ヒナモ　歓びのキャモル\nうごくモ姫\nhttps://i.imgur.com/vG0TcSG.png\nhttps://i.imgur.com/kfmjkWS.png\nうごくモンウ\nhttps://i.imgur.com/Czxl1Yf.png\n黒ヒナモ\nhttps://i.imgur.com/VsyxcRf.jpeg\n白ギャル\nhttps://i.imgur.com/BQlbPns.jpeg\n藤本キモモ\nhttps://i.imgur.com/AvsaZJs.jpeg\nうごくモ-37\nhttps://i.imgur.com/ASi26yv.png\n\n■新ヒナモ　ひなもりの温泉郷\n小鳥遊雛モ\nhttps://i.imgur.com/3Sr18KX.jpeg\nモ九条璃雨\nhttps://i.imgur.com/PFYFKhb.jpeg\n四宮夏モ\nhttps://i.imgur.com/EwgWpTe.jpeg\n\n꒰\nhttps://i.imgur.com/cmQzuXd.jpeg\nhttps://i.imgur.com/Flibotu.jpeg\nhttps://i.imgur.com/0gDrQs8.jpeg\nhttps://i.imgur.com/2YRni23.jpeg\nhttps://i.imgur.com/OpoDlyy.jpeg\n\nジョセフ\nhttps://i.imgur.com/m6QoCZ3.jpeg"
+  },
+  {
+   "no": 6,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/21(月) 15:02:32.96",
+   "id": "oCI39e600",
+   "text": "■復刻衣装\n冬のソナタ\nhttps://i.imgur.com/kTEJGyY.jpeg\n雪間の春兆\nhttps://i.imgur.com/9O3TGzK.jpeg\n\n\n■復刻ヒナモ　ヒナノモナタ\nうごく桃川雛子\nhttps://i.imgur.com/XnkKioU.jpeg\n蠢く綾桃なのです\nhttps://i.imgur.com/jXtFbCy.jpeg\nモッライス\nhttps://i.imgur.com/2h6fvqS.jpeg\nエリモ\nhttps://i.imgur.com/sZibi1f.jpeg\nヒナモダルマとモややん\nhttps://i.imgur.com/ASFBQNZ.jpeg\nモーシー\nhttps://i.imgur.com/VYceFQ8.jpeg\n\n■復刻ヒナモ　雪間の春桃\n桃原舞\nhttps://i.imgur.com/Ig1dtpL.jpeg\nモモン\nhttps://i.imgur.com/GGwvYAk.jpeg"
+  },
+  {
+   "no": 7,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/21(月) 15:32:26.16",
+   "id": "nDz0VohJ0",
+   "text": "🧹🪼モッ(家事代行)"
+  },
+  {
+   "no": 8,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/21(月) 16:14:18.72",
+   "id": "m6dxwp9I0",
+   "text": ">>1\nhttps://imgur.com/4zs9dwO"
+  },
+  {
+   "no": 9,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/21(月) 16:21:22.59",
+   "id": "qZQrnYgq0",
+   "text": "おヘヘにゃ　今日ATMで振り込みしようとICカードいれたらこのカードは使用できません。窓口まできてくださいってなって使用できなかったにゃちんぽにゃ\nにゃーは何もしてないぞにゃ　どうなってんにゃこれ"
+  },
+  {
+   "no": 10,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/21(月) 16:21:40.04",
+   "id": "cl0uBnD90",
+   "text": "一乙おへへなのです"
+  },
+  {
+   "no": 11,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/21(月) 16:21:51.89",
+   "id": "Bdt/BNjD0",
+   "text": "モッ(自宅警備員)"
+  },
+  {
+   "no": 12,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/21(月) 16:22:16.94",
+   "id": "Hbkj0YUn0",
+   "text": "窓口に行ったら逮捕にゃよ😸"
+  },
+  {
+   "no": 13,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/21(月) 16:22:48.45",
+   "id": "cl0uBnD90",
+   "text": ">>9\n磁気エラーかもしれないのです\n別のATMで試して無理ならご愁傷さまなのです\n通帳あるなら記帳だけしといたほうがいいのです"
+  },
+  {
+   "no": 14,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/21(月) 16:23:27.29",
+   "id": "gsc2ENCp0",
+   "text": "このちんぽにゃは使用できませんにゃ"
+  },
+  {
+   "no": 15,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/21(月) 16:23:33.86",
+   "id": "hpuv0u+00",
+   "text": "いろんな会社が個人情報をお漏らししている…つまりはそういうことにゃ\n\nおへへ"
+  },
+  {
+   "no": 16,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/21(月) 16:24:44.36",
+   "id": "1eg/Rly80",
+   "text": "おヘヘにゃ"
+  },
+  {
+   "no": 17,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/21(月) 16:24:51.53",
+   "id": "qZQrnYgq0",
+   "text": ">>12\nやましいことは何もしてないにゃ！\n>>13\nマジかにゃ　給料口座にゃから何かあったら大変にゃ"
+  },
+  {
+   "no": 18,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/21(月) 16:27:57.51",
+   "id": "dSLqfq7a0",
+   "text": "おへへにゃ"
+  },
+  {
+   "no": 19,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/21(月) 16:28:18.51",
+   "id": "PvUISIdS0",
+   "text": "にゃーは最近毎日ム・ヨドバシ・コ・ドットからゴールドポイント期限切れメールが来るにゃ"
+  },
+  {
+   "no": 20,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/21(月) 16:30:42.04",
+   "id": "qZQrnYgq0",
+   "text": "関係ないけどメルカリからお漏らしメール届いたにゃ　現場からは以上ですにゃ😿👮"
+  },
+  {
+   "no": 21,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/21(月) 16:31:29.22",
+   "id": "/KAxKrH9M",
+   "text": "メルカリは潰れていいにゃ😸"
+  },
+  {
+   "no": 22,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/21(月) 16:31:56.65",
+   "id": "6b16ul7a0",
+   "text": "にゃーは遺産を相続したい金持ち未亡人からメールがくるにゃ"
+  },
+  {
+   "no": 23,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/21(月) 16:32:07.23",
+   "id": "GJTFssiCH",
+   "text": "インターネット闇市にゃ"
+  },
+  {
+   "no": 24,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/21(月) 16:32:07.58",
+   "id": "cpEj+xuO0",
+   "text": "おへへでち"
+  },
+  {
+   "no": 25,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/21(月) 16:32:55.86",
+   "id": "gsc2ENCp0",
+   "text": "永久不滅ポイントの期限切れ予告メールが来たときには笑いとか超えて脱力してしまったにゃ"
+  },
+  {
+   "no": 26,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/21(月) 16:33:33.69",
+   "id": "rrwxfDc30",
+   "text": ">>1\n꒰( ˶ ᷇ 𖥦 ᷆ ˵ )꒰おへへしたいからおへへしますっ…!!"
+  },
+  {
+   "no": 27,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/21(月) 16:34:14.31",
+   "id": "6b16ul7a0",
+   "text": "メルカリは戦後の闇市みたいに活気があって大変よろしいにゃ😸"
+  },
+  {
+   "no": 28,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/21(月) 16:37:26.86",
+   "id": "JMbpEOu70",
+   "text": "転売で社会に迷惑かける業者は滅びよ☆にゃ"
+  },
+  {
+   "no": 29,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/21(月) 16:38:20.14",
+   "id": "cpEj+xuO0",
+   "text": "雌から毎日沢山メールが来るのでち"
+  },
+  {
+   "no": 30,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/21(月) 16:40:12.87",
+   "id": "gvm/vWSR0",
+   "text": "迷惑メールフィルターも通過してくるから気をつけてにゃ\nにゃーのところにもアドレスまで巧妙に偽装したメールが何件かきてるにゃ"
+  },
+  {
+   "no": 31,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/21(月) 16:41:22.39",
+   "id": "nUisawZ60",
+   "text": "おへへにゃ\n今日あまりにも寒いからアツアツ鍋を晩御飯にしてもいいにゃ？"
+  }
+ ]
+}
