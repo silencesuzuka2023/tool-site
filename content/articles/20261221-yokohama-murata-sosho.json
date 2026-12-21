@@ -612,7 +612,6 @@
    "style": "red"
   }
  ],
- "thumbQuery": "Koshien Stadium",
  "source": {
   "p1": {
    "name": "少考さん ★",
@@ -629,5 +628,6 @@
    "横浜・村田浩明監督、NEWSポストセブン執筆の記者を名誉毀損で訴える - 高校野球 : 日刊スポーツ\n\n2026年12月"
   ]
  },
- "newsUrl": "https://www.nikkansports.com/baseball/highschool/news/202612210000781.html"
+ "newsUrl": "https://www.nikkansports.com/baseball/highschool/news/202612210000781.html",
+ "thumb": "https://www.nikkansports.com/baseball/highschool/news/img/202612210000781-w500_0.jpg"
 }
