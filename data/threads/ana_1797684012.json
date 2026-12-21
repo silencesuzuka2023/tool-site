@@ -3,13 +3,13 @@
  "key": "1797684012",
  "bbs": "ana",
  "title": "田村真子スレ89",
- "res": 290,
- "ageHours": 43.9,
- "ikioi": 158,
+ "res": 293,
+ "ageHours": 45,
+ "ikioi": 156,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1797684012/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 15,
+ "growth": 6,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 0,
  "reactions": 2,
  "eroHot": [],
- "fetchedAt": "2026-12-21T08:38:58.199Z",
+ "fetchedAt": "2026-12-21T09:39:08.643Z",
  "posts": [
   {
    "no": 1,
@@ -2048,6 +2048,27 @@
    "date": "2026/12/21(月) 17:27:00.55",
    "id": "jWpLbC3t",
    "text": "光代の塩タイムやな"
+  },
+  {
+   "no": 291,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/21(月) 18:26:25.13",
+   "id": "jWpLbC3t",
+   "text": "ここ無理化"
+  },
+  {
+   "no": 292,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/21(月) 18:26:52.11",
+   "id": "jWpLbC3t",
+   "text": "上手く移動出来たな"
+  },
+  {
+   "no": 293,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/21(月) 18:27:28.14",
+   "id": "jWpLbC3t",
+   "text": "光代のロケが代わりにしてたな"
   }
  ]
 }
