@@ -32,7 +32,7 @@
  {
   "n": 6,
   "url": "https://gzo.ai/i/8hhOJ5u.jpg",
-  "error": "HTTP Error 522: <none>"
+  "error": "HTTP Error 404: Not Found"
  },
  {
   "n": 7,
@@ -42,7 +42,7 @@
  {
   "n": 8,
   "url": "https://gzo.ai/i/jvu4ekD.png",
-  "error": "HTTP Error 522: <none>"
+  "file": "review/img/0008"
  },
  {
   "n": 9,
@@ -147,7 +147,7 @@
  {
   "n": 29,
   "url": "https://gzo.ai/i/yGmv3zS.png",
-  "error": "HTTP Error 522: <none>"
+  "error": "HTTP Error 404: Not Found"
  },
  {
   "n": 30,
@@ -888,7 +888,7 @@
  {
   "n": 177,
   "url": "https://gzo.ai/i/D7fd94S.jpg",
-  "error": "HTTP Error 522: <none>"
+  "error": "HTTP Error 404: Not Found"
  },
  {
   "n": 178,
@@ -1339,16 +1339,11 @@
  {
   "n": 267,
   "url": "http://pbs.twimg.com/media/HZ0EmHGboAAW3n8.jpg:orig#.jpg",
-  "file": "review/img/0267"
+  "error": "HTTP Error 520: <none>"
  },
  {
   "n": 268,
   "url": "https://dec.2chan.net/up2/src/fu7709661.jpeg",
   "error": "HTTP Error 404: Not Found"
- },
- {
-  "n": 269,
-  "url": "https://www.nikkansports.com/baseball/highschool/news/img/202612210000781-w500_0.jpg",
-  "file": "review/img/0269"
  }
 ]
