@@ -3,13 +3,13 @@
  "key": "1797684012",
  "bbs": "ana",
  "title": "田村真子スレ89",
- "res": 269,
- "ageHours": 40.9,
- "ikioi": 158,
+ "res": 271,
+ "ageHours": 42,
+ "ikioi": 155,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1797684012/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 8,
+ "growth": 5,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 0,
  "reactions": 2,
  "eroHot": [],
- "fetchedAt": "2026-12-21T05:38:27.372Z",
+ "fetchedAt": "2026-12-21T06:38:56.952Z",
  "posts": [
   {
    "no": 1,
@@ -1901,6 +1901,20 @@
    "date": "2026/12/21(月) 14:36:45.05",
    "id": "jWpLbC3t",
    "text": "御堂筋のイルミネーション行く言うてたな"
+  },
+  {
+   "no": 270,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/21(月) 15:35:24.90",
+   "id": "jWpLbC3t",
+   "text": "小林旭出よるしテレ東から変えるか悩ましいな"
+  },
+  {
+   "no": 271,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/21(月) 15:36:14.86",
+   "id": "jWpLbC3t",
+   "text": "女の方は坂本冬美と水森かおりとピンクレディーぐらいやろな"
   }
  ]
 }
