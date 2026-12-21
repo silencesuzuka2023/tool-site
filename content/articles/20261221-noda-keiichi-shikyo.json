@@ -11,7 +11,6 @@
  "title": "【悲報】声優・野田圭一さん死去（83）→「新右衛門さん…」「戦闘のプロが」「ビッテンフェルトがヴァルハラに」と悲しみの声",
  "lead": "一休さんの蜷川新右衛門、グレートマジンガーの剣鉄也、世界まる見えのナレーションなどで知られる声優・野田圭一さんが大動脈解離のため83歳で亡くなったことを受けたスレ。",
  "publishedAt": "2026-12-21T14:42:00+09:00",
- "newsUrl": "https://www.oricon.co.jp/news/2501281/full/",
  "shop": {
   "none": true
  },
@@ -1337,8 +1336,6 @@
    "クローズアップ現代"
   ]
  },
- "thumbQuery": [
-  "studio microphone",
-  "condenser microphone"
- ]
+ "thumbQuery": "microphone",
+ "_newsUrl": "https://www.oricon.co.jp/news/2501281/full/"
 }
