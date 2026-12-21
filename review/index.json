@@ -1384,7 +1384,7 @@
  {
   "n": 276,
   "url": "http://pbs.twimg.com/media/HZ0EmHGboAAW3n8.jpg:orig#.jpg",
-  "file": "review/img/0276"
+  "error": "HTTP Error 520: <none>"
  },
  {
   "n": 277,
@@ -1393,37 +1393,17 @@
  },
  {
   "n": 278,
-  "url": "https://tadaup.jp/CqsTQ3ou.jpg",
-  "error": "HTTP Error 404: Not Found"
+  "url": "https://www.sankei.com/resizer/v2/STZQ2MQTAJOM3LYJ2R3UIMB3RU.jpg?auth=8ada133b5b140cefcef62c79699a6b596f830348e8c0b5b2dfd1d6c23b976210&quality=50&smart=true&width=1200&height=675",
+  "file": "review/img/0278"
  },
  {
   "n": 279,
-  "url": "https://i.imgur.com/91aym2D.jpeg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000023-jisin-000-2-view.jpg?exp=10800",
   "file": "review/img/0279"
  },
  {
   "n": 280,
-  "url": "https://i.imgur.com/4KQPs5V.jpeg",
-  "file": "review/img/0280"
- },
- {
-  "n": 281,
-  "url": "https://i.imgur.com/ZD4YFsw.jpeg",
-  "file": "review/img/0281"
- },
- {
-  "n": 282,
-  "url": "https://www.sankei.com/resizer/v2/STZQ2MQTAJOM3LYJ2R3UIMB3RU.jpg?auth=8ada133b5b140cefcef62c79699a6b596f830348e8c0b5b2dfd1d6c23b976210&quality=50&smart=true&width=1200&height=675",
-  "file": "review/img/0282"
- },
- {
-  "n": 283,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000023-jisin-000-2-view.jpg?exp=10800",
-  "file": "review/img/0283"
- },
- {
-  "n": 284,
   "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000023-jisin-000-2-view.jpg",
-  "file": "review/img/0284"
+  "file": "review/img/0280"
  }
 ]
