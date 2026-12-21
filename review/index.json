@@ -32,7 +32,7 @@
  {
   "n": 6,
   "url": "https://gzo.ai/i/jvu4ekD.png",
-  "file": "review/img/0006"
+  "error": "HTTP Error 404: Not Found"
  },
  {
   "n": 7,
@@ -1684,7 +1684,7 @@
  {
   "n": 336,
   "url": "http://pbs.twimg.com/media/HZ0EmHGboAAW3n8.jpg:orig#.jpg",
-  "file": "review/img/0336"
+  "error": "HTTP Error 520: <none>"
  },
  {
   "n": 337,
@@ -1693,37 +1693,57 @@
  },
  {
   "n": 338,
+  "url": "https://i.imgur.com/KsCJkV2.jpeg",
+  "file": "review/img/0338"
+ },
+ {
+  "n": 339,
   "url": "https://dic.nicovideo.jp/oekaki/126177.png",
   "error": "HTTP Error 403: Forbidden"
  },
  {
-  "n": 339,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Compact_Disc_%2BURW_and_-URW_%28UltraReWritable%29.png?width=800",
-  "file": "review/img/0339"
- },
- {
   "n": 340,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Copy_Protection_Logo_on_a_Compact_Disc_2.jpg?width=800",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000361-spnannex-000-5-view.jpg?exp=10800",
   "file": "review/img/0340"
  },
  {
   "n": 341,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CDs%2C_Seitenansicht_--_2017_--_2212.jpg?width=800",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000361-spnannex-000-5-view.jpg",
   "file": "review/img/0341"
  },
  {
   "n": 342,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CDs%2C_Seitenansicht_--_2017_--_2218.jpg?width=800",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000340-spnannex-000-4-view.jpg",
   "file": "review/img/0342"
  },
  {
   "n": 343,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Audio_CD_with_Copy_Protection_%28Open_Jewel_Case_%E2%80%93_With_Compact_Disc%29.jpg?width=800",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000032-flash-000-3-view.jpg",
   "file": "review/img/0343"
  },
  {
   "n": 344,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Compact-disc_in_de_handel%2C_Bestanddeelnr_932-5170.jpg?width=800",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00367460-hintpot-000-6-view.jpg",
   "file": "review/img/0344"
+ },
+ {
+  "n": 345,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000010-kobenext-000-5-view.jpg?exp=10800",
+  "file": "review/img/0345"
+ },
+ {
+  "n": 346,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000010-kobenext-000-5-view.jpg",
+  "file": "review/img/0346"
+ },
+ {
+  "n": 347,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000009-kobenext-000-7-view.jpg",
+  "file": "review/img/0347"
+ },
+ {
+  "n": 348,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-35256707-cnetj-000-2-view.jpg",
+  "file": "review/img/0348"
  }
 ]
