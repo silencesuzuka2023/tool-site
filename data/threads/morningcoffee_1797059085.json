@@ -3,19 +3,19 @@
  "key": "1797059085",
  "bbs": "morningcoffee",
  "title": "オナニー大会2026 第2会場",
- "res": 396,
- "ageHours": 231.1,
+ "res": 397,
+ "ageHours": 232.1,
  "ikioi": 41,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1797059085/",
  "cat": "idol",
  "board": "モ娘（狼）",
- "growth": 6,
- "trend": "2026",
+ "growth": 4,
+ "trend": null,
  "periodic": false,
  "must": null,
  "ero": true,
- "score": 7,
- "images": 635,
+ "score": 4,
+ "images": 636,
  "reactions": 19,
  "eroOK": true,
  "eroHot": [
@@ -100,7 +100,7 @@
   370,
   371
  ],
- "fetchedAt": "2026-12-21T22:10:03.234Z",
+ "fetchedAt": "2026-12-21T23:09:59.052Z",
  "posts": [
   {
    "no": 1,
@@ -2873,6 +2873,13 @@
    "date": "2026/12/22(火) 07:06:03.00",
    "id": "",
    "text": "今日はどうかな"
+  },
+  {
+   "no": 397,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/22(火) 08:02:14.83",
+   "id": "",
+   "text": "https://i.imgur.com/cKQ18bn.jpeg"
   }
  ]
 }
