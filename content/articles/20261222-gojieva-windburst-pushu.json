@@ -15,7 +15,10 @@
  "ikioi": 40,
  "res": 121,
  "publishedAt": "2026-12-22T04:10:00+09:00",
- "thumbQuery": "pachinko machine",
+ "thumbQuery": [
+  "Pachinko",
+  "pachinko parlor Japan"
+ ],
  "shop": {
   "items": [
    {
