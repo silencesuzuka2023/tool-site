@@ -47,7 +47,7 @@
  {
   "n": 9,
   "url": "https://gzo.ai/i/jvu4ekD.png",
-  "file": "review/img/0009"
+  "error": "HTTP Error 404: Not Found"
  },
  {
   "n": 10,
@@ -1349,7 +1349,7 @@
  {
   "n": 269,
   "url": "http://pbs.twimg.com/media/HZ0EmHGboAAW3n8.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0269"
  },
  {
   "n": 270,
@@ -1475,5 +1475,35 @@
   "n": 294,
   "url": "https://i.imgur.com/FlScLng.jpeg",
   "file": "review/img/0294"
+ },
+ {
+  "n": 295,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/UCB_Mahjong_Tiles.png?width=800",
+  "file": "review/img/0295"
+ },
+ {
+  "n": 296,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Western_mahjong_tiles_eg.jpg?width=800",
+  "file": "review/img/0296"
+ },
+ {
+  "n": 297,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mahjong_Tiles_%282%29.jpg?width=800",
+  "file": "review/img/0297"
+ },
+ {
+  "n": 298,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mahjong_Tiles_%28195606345%29.jpeg?width=800",
+  "file": "review/img/0298"
+ },
+ {
+  "n": 299,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mahjong_tiles_on_angle.jpg?width=800",
+  "file": "review/img/0299"
+ },
+ {
+  "n": 300,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese_Mahjong_Tiles_2.jpg?width=800",
+  "file": "review/img/0300"
  }
 ]
