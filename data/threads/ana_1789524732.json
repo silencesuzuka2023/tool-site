@@ -3,13 +3,13 @@
  "key": "1789524732",
  "bbs": "ana",
  "title": "ウェザーニュースキャスター総合スレ Part 6",
- "res": 970,
- "ageHours": 2326.4,
+ "res": 972,
+ "ageHours": 2327.9,
  "ikioi": 10,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1789524732/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 10,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -26,7 +26,7 @@
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2026-12-22T00:38:52.092Z",
+ "fetchedAt": "2026-12-22T02:10:17.412Z",
  "posts": [
   {
    "no": 1,
@@ -6817,6 +6817,20 @@
    "date": "2026/12/22(火) 09:21:50.13",
    "id": "HvfvBD1V",
    "text": "個別スレ完全に止まってるからここまで出て来るんだろうw"
+  },
+  {
+   "no": 971,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/22(火) 11:07:08.37",
+   "id": "fAI5pYtu",
+   "text": ">>970\n実況スレにまで宣伝に来るからな\nマジで池沼だろ"
+  },
+  {
+   "no": 972,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/22(火) 11:07:31.19",
+   "id": "fAI5pYtu",
+   "text": "売れねーよムリ"
   }
  ]
 }
