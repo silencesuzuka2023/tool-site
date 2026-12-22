@@ -1634,7 +1634,7 @@
  {
   "n": 326,
   "url": "http://pbs.twimg.com/media/HZ0EmHGboAAW3n8.jpg:orig#.jpg",
-  "file": "review/img/0326"
+  "error": "HTTP Error 520: <none>"
  },
  {
   "n": 327,
@@ -1716,5 +1716,65 @@
   "n": 342,
   "url": "https://i.imgur.com/NQtkQzR.jpeg",
   "file": "review/img/0342"
+ },
+ {
+  "n": 343,
+  "url": "https://i.imgur.com/lkM2hiy.jpeg",
+  "file": "review/img/0343"
+ },
+ {
+  "n": 344,
+  "url": "https://i.imgur.com/iBO6kKC.jpeg",
+  "file": "review/img/0344"
+ },
+ {
+  "n": 345,
+  "url": "https://i.imgur.com/Z3g5KC3.jpeg",
+  "file": "review/img/0345"
+ },
+ {
+  "n": 346,
+  "url": "https://news.1242.com/wp-content/uploads/2026/12/3d8ccf80d6235b59e784285190ae13fd.jpg",
+  "file": "review/img/0346"
+ },
+ {
+  "n": 347,
+  "url": "https://pbs.twimg.com/media/HaH8DjhaIAAaNcc.jpg?name=orig",
+  "file": "review/img/0347"
+ },
+ {
+  "n": 348,
+  "url": "https://ix-news.aacdn.jp/aa_news/article/2026/12/22/6b29db7cae50a.jpg?im=AspectCrop=(16,9);Resize=(1600,900)",
+  "file": "review/img/0348"
+ },
+ {
+  "n": 349,
+  "url": "https://www.yomiuri.co.jp/media/2026/12/20261222-GYT1I00327-1.jpg?type=ogp",
+  "file": "review/img/0349"
+ },
+ {
+  "n": 350,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-12221032-sph-000-15-view.jpg?exp=10800",
+  "file": "review/img/0350"
+ },
+ {
+  "n": 351,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-12221032-sph-000-15-view.jpg",
+  "file": "review/img/0351"
+ },
+ {
+  "n": 352,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-42221017-nksports-000-5-view.jpg",
+  "file": "review/img/0352"
+ },
+ {
+  "n": 353,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00414058-tospoweb-000-2-view.jpg",
+  "file": "review/img/0353"
+ },
+ {
+  "n": 354,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000137-spnannex-000-13-view.jpg",
+  "file": "review/img/0354"
  }
 ]
