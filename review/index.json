@@ -1,152 +1,78 @@
 [
  {
   "n": 0,
-  "url": "https://i.imgur.com/Kt8hQha.jpeg",
-  "file": "review/img/0000"
+  "url": "https://i.imgur.com/UZBkswM.mp4",
+  "file": "review/img/0000.jpg",
+  "video": true
  },
  {
   "n": 1,
-  "url": "https://i.imgur.com/LhWLQcI.jpeg",
+  "url": "https://i.imgur.com/Ij4ACUV.png",
   "file": "review/img/0001"
  },
  {
   "n": 2,
-  "url": "https://i.imgur.com/zVO1qw7.jpeg",
+  "url": "https://i.imgur.com/ILsLOcF.jpeg",
   "file": "review/img/0002"
  },
  {
   "n": 3,
-  "url": "https://i.imgur.com/uRkJZg7.jpeg",
+  "url": "https://i.imgur.com/roBUKhE.jpeg",
   "file": "review/img/0003"
  },
  {
   "n": 4,
-  "url": "https://pbs.twimg.com/media/HZPwoR2b0AALN0n.jpg",
+  "url": "https://i.imgur.com/d2N3lSA.jpeg",
   "file": "review/img/0004"
  },
  {
   "n": 5,
-  "url": "https://pbs.twimg.com/media/HZPwoR3aAAALyJs.jpg",
+  "url": "https://i.imgur.com/yVSHEmm.jpeg",
   "file": "review/img/0005"
  },
  {
   "n": 6,
-  "url": "https://i.imgur.com/zpVJ8wE.jpeg",
+  "url": "https://i.imgur.com/FDsYFGE.jpeg",
   "file": "review/img/0006"
  },
  {
   "n": 7,
-  "url": "https://i.imgur.com/jnsYmsZ.jpeg",
+  "url": "https://i.imgur.com/2EdGI6a.jpeg",
   "file": "review/img/0007"
  },
  {
   "n": 8,
-  "url": "http://i.imgur.com/CEMp5rI.jpg",
+  "url": "https://i.imgur.com/o2im8yh.jpeg",
   "file": "review/img/0008"
  },
  {
   "n": 9,
-  "url": "http://i.imgur.com/jPb2Ls2.jpg",
+  "url": "https://i.imgur.com/yYkqR3u.jpeg",
   "file": "review/img/0009"
  },
  {
   "n": 10,
-  "url": "http://i.imgur.com/gtCTB87.jpg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000132-spnannex-000-8-view.jpg?exp=10800",
   "file": "review/img/0010"
  },
  {
   "n": 11,
-  "url": "https://i.imgur.com/Z4n2QCS.jpeg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000132-spnannex-000-8-view.jpg",
   "file": "review/img/0011"
  },
  {
   "n": 12,
-  "url": "https://i.imgur.com/R0Zz6fz.jpeg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-42210923-nksports-000-2-view.jpg",
   "file": "review/img/0012"
  },
  {
   "n": 13,
-  "url": "https://i.imgur.com/DVVh9xE.jpeg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-42220276-nksports-000-4-view.jpg",
   "file": "review/img/0013"
  },
  {
   "n": 14,
-  "url": "https://i.imgur.com/HfkTunN.jpeg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-42220260-nksports-000-4-view.jpg",
   "file": "review/img/0014"
- },
- {
-  "n": 15,
-  "url": "https://i.imgur.com/hp3JyM8.jpeg",
-  "file": "review/img/0015"
- },
- {
-  "n": 16,
-  "url": "https://i.imgur.com/qZBmLPu.jpeg",
-  "file": "review/img/0016"
- },
- {
-  "n": 17,
-  "url": "https://i.imgur.com/Qw4NjEr.jpeg",
-  "file": "review/img/0017"
- },
- {
-  "n": 18,
-  "url": "https://i.imgur.com/pPRU2D4.jpeg",
-  "file": "review/img/0018"
- },
- {
-  "n": 19,
-  "url": "https://i.imgur.com/7SpHeVR.jpeg",
-  "file": "review/img/0019"
- },
- {
-  "n": 20,
-  "url": "https://i.imgur.com/pcycj6C.jpeg",
-  "file": "review/img/0020"
- },
- {
-  "n": 21,
-  "url": "https://i.imgur.com/puQ5HWY.jpeg",
-  "file": "review/img/0021"
- },
- {
-  "n": 22,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000006-impiw-000-2-view.jpg?exp=10800",
-  "file": "review/img/0022"
- },
- {
-  "n": 23,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000006-impiw-000-2-view.jpg",
-  "file": "review/img/0023"
- },
- {
-  "n": 24,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Drum_of_a_washing_machine_%28Bosch_Maxx_WFO_2440%29.jpg?width=800",
-  "file": "review/img/0024"
- },
- {
-  "n": 25,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Open_top-loading_washing_machine.jpg?width=800",
-  "file": "review/img/0025"
- },
- {
-  "n": 26,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Washing_Machine_Drum_%28102440309%29.jpeg?width=800",
-  "file": "review/img/0026"
- },
- {
-  "n": 27,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Washing_machine_drum.jpeg?width=800",
-  "file": "review/img/0027"
- },
- {
-  "n": 28,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Washing_Drum_%2830970234520%29.jpg?width=800",
-  "file": "review/img/0028"
- },
- {
-  "n": 29,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Metal_washing_machine_from_the_1920s_or_1930s%2C_manufactured_by_GEM.jpg?width=800",
-  "file": "review/img/0029"
  }
 ]
