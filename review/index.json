@@ -27,7 +27,7 @@
  {
   "n": 5,
   "url": "https://gzo.ai/i/jvu4ekD.png",
-  "error": "HTTP Error 404: Not Found"
+  "file": "review/img/0005"
  },
  {
   "n": 6,
@@ -1683,69 +1683,17 @@
  },
  {
   "n": 336,
-  "url": "https://i.imgur.com/ELuVjXe.mp4",
-  "file": "review/img/0336.jpg",
-  "video": true
+  "url": "https://gzo.ai/i/TS2Pp54.jpg",
+  "file": "review/img/0336"
  },
  {
   "n": 337,
-  "url": "https://i.imgur.com/cYaUn3Q.mp4",
-  "file": "review/img/0337.jpg",
-  "video": true
- },
- {
-  "n": 338,
   "url": "https://dic.nicovideo.jp/oekaki/126177.png",
   "error": "HTTP Error 403: Forbidden"
  },
  {
-  "n": 339,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-12211007-sph-000-1-view.jpg?exp=10800",
-  "file": "review/img/0339"
- },
- {
-  "n": 340,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-12211007-sph-000-1-view.jpg",
-  "file": "review/img/0340"
- },
- {
-  "n": 341,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-11819363-maidonans-000-1-view.jpg",
-  "file": "review/img/0341"
- },
- {
-  "n": 342,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-12211018-sph-000-2-view.jpg",
-  "file": "review/img/0342"
- },
- {
-  "n": 343,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000189-spnannex-000-3-view.jpg",
-  "file": "review/img/0343"
- },
- {
-  "n": 344,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-10265359-egolf-000-14-view.jpg?exp=10800",
-  "file": "review/img/0344"
- },
- {
-  "n": 345,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-10265359-egolf-000-14-view.jpg",
-  "file": "review/img/0345"
- },
- {
-  "n": 346,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-10265359-egolf-001-14-view.jpg",
-  "file": "review/img/0346"
- },
- {
-  "n": 347,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-10265359-egolf-002-14-view.jpg",
-  "file": "review/img/0347"
- },
- {
-  "n": 348,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000011-alba-000-1-view.jpg",
-  "file": "review/img/0348"
+  "n": 338,
+  "url": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4063047021122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=144b9a6efdd618e47845c575a4a6ec32",
+  "file": "review/img/0338"
  }
 ]
