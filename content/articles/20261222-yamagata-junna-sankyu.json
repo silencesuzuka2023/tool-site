@@ -16,7 +16,39 @@
  "board": "アナウンサー",
  "ikioi": 10,
  "res": 151,
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/CTkN8vn.jpeg",
+  "https://i.imgur.com/SFnv66J.jpeg",
+  "https://i.imgur.com/5peiXhS.jpeg",
+  "https://i.imgur.com/hwIwPzO.jpeg",
+  "https://i.imgur.com/HkerJg6.jpeg",
+  "https://i.imgur.com/HZdFvI9.jpeg",
+  "https://i.imgur.com/AFGb5TO.jpeg",
+  "https://i.imgur.com/HolcKM1.png",
+  "https://i.imgur.com/n0fcNEL.png",
+  "https://i.imgur.com/zrVgBl0.jpeg",
+  "https://i.imgur.com/ughgLsh.jpeg",
+  "https://i.imgur.com/G3y8oxO.jpeg",
+  "https://i.imgur.com/6utXfFG.jpeg",
+  "https://i.imgur.com/IlaOUKU.jpeg",
+  "https://n.picvr.net/2612122008201224.jpg",
+  "https://i.imgur.com/7UbMgXV.jpeg",
+  "https://i.imgur.com/v5die7K.jpeg",
+  "https://i.imgur.com/N8ZuY5Y.jpeg",
+  "https://i.imgur.com/DVjjZPx.jpeg",
+  "https://i.imgur.com/tMNfQoo.jpeg",
+  "https://pbs.twimg.com/media/HZKHCU2bQAAjRz3.jpg",
+  "https://i.imgur.com/tUnaQex.png",
+  "https://pbs.twimg.com/media/HZuDJ4sbIAAfqaM.jpg?name=orig",
+  "https://pbs.twimg.com/media/HZrWMOoakAAtt6l.jpg?name=orig",
+  "https://i.imgur.com/JrGlmYG.jpeg",
+  "https://i.imgur.com/wwKtVyq.jpeg",
+  "https://i.imgur.com/6O7Jf0I.jpeg",
+  "https://i.imgur.com/eeyXgNC.jpeg",
+  "https://i.imgur.com/0DUDeAF.jpeg",
+  "https://i.imgur.com/qn5mrxx.jpeg",
+  "https://pbs.twimg.com/media/HaH6AqwaUAAQg2z.jpg?name=orig"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -833,5 +865,6 @@
     "k": "thread"
    }
   ]
- }
+ },
+ "thumb": "https://pbs.twimg.com/media/HZrWMOoakAAtt6l.jpg?name=orig"
 }
