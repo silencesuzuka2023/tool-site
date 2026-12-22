@@ -571,7 +571,9 @@
   }
  ],
  "approvedImages": [],
- "rejectedImages": [],
+ "rejectedImages": [
+  "https://i.imgur.com/ELuVjXe.mp4"
+ ],
  "source": {
   "p1": {
    "name": "冬月記者 ★",
@@ -591,5 +593,6 @@
    "「元アナウンサー　４０代会社員ママ」"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/311fc1eda21c36977b35a9b5e1f42ccaf8fcd0e7"
+ "newsUrl": "https://news.yahoo.co.jp/articles/311fc1eda21c36977b35a9b5e1f42ccaf8fcd0e7",
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-12211007-sph-000-1-view.jpg"
 }

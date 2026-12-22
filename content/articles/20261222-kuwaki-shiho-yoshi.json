@@ -1366,7 +1366,9 @@
   }
  ],
  "approvedImages": [],
- "rejectedImages": [],
+ "rejectedImages": [
+  "https://i.imgur.com/cYaUn3Q.mp4"
+ ],
  "source": {
   "p1": {
    "name": "冬月記者 ★",
@@ -1388,5 +1390,6 @@
    "個性を出してなんぼじゃないか"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/b6c7a85ba7c44f3161e23ce47ceb2408bfa784a2?page=1"
+ "newsUrl": "https://news.yahoo.co.jp/articles/b6c7a85ba7c44f3161e23ce47ceb2408bfa784a2?page=1",
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-10265359-egolf-000-14-view.jpg"
 }
