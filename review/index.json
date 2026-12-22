@@ -1634,7 +1634,7 @@
  {
   "n": 326,
   "url": "http://pbs.twimg.com/media/HZ0EmHGboAAW3n8.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0326"
  },
  {
   "n": 327,
@@ -1716,35 +1716,5 @@
   "n": 342,
   "url": "https://i.imgur.com/NQtkQzR.jpeg",
   "file": "review/img/0342"
- },
- {
-  "n": 343,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Billy_Idol_Copenhell_2025.jpg?width=800",
-  "file": "review/img/0343"
- },
- {
-  "n": 344,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/230923_Arin_%40_Idol_Radio_Concert_02.jpg?width=800",
-  "file": "review/img/0344"
- },
- {
-  "n": 345,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/230923_Arin_%40_Idol_Radio_Concert_01.jpg?width=800",
-  "file": "review/img/0345"
- },
- {
-  "n": 346,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/230923_Arin_%40_Idol_Radio_Concert_03.jpg?width=800",
-  "file": "review/img/0346"
- },
- {
-  "n": 347,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/230923_Hyojung_%40_Idol_Radio_Concert_01.jpg?width=800",
-  "file": "review/img/0347"
- },
- {
-  "n": 348,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/230923_Hyojung_%40_Idol_Radio_Concert_02.jpg?width=800",
-  "file": "review/img/0348"
  }
 ]
