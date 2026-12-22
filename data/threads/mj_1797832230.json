@@ -3,9 +3,9 @@
  "key": "1797832230",
  "bbs": "mj",
  "title": "【孤高の探究者】醍醐大 40発目",
- "res": 72,
- "ageHours": 22,
- "ikioi": 78,
+ "res": 76,
+ "ageHours": 26.8,
+ "ikioi": 68,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1797832230/",
  "cat": "mahjong",
  "board": "麻雀・他",
@@ -14,13 +14,13 @@
  "periodic": false,
  "must": null,
  "score": 0,
- "images": 98,
+ "images": 99,
  "reactions": 12,
  "eroHot": [
   22,
   35
  ],
- "fetchedAt": "2026-12-22T03:53:18.896Z",
+ "fetchedAt": "2026-12-22T08:39:05.915Z",
  "posts": [
   {
    "no": 1,
@@ -525,6 +525,34 @@
    "date": "2026/12/22(火) 12:46:54.82",
    "id": "1Xab5OgA",
    "text": "あまりにも雄卓が多すぎてモチベーション下降中"
+  },
+  {
+   "no": 73,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/22(火) 14:23:14.91",
+   "id": "X3xSPqfE",
+   "text": ">>58\n兄者どっち選ぶんや？"
+  },
+  {
+   "no": 74,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/22(火) 15:16:26.97",
+   "id": "a5uQPzDe",
+   "text": "https://i.imgur.com/8KIkd4I.jpeg"
+  },
+  {
+   "no": 75,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/22(火) 17:16:15.04",
+   "id": "ZMKiuvxA",
+   "text": "今日は出ないみたいに言ってたよな"
+  },
+  {
+   "no": 76,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/22(火) 17:19:10.50",
+   "id": "VntrNUV/",
+   "text": "視聴者から需要ないから出なくていいよ\n竹内も"
   }
  ]
 }
