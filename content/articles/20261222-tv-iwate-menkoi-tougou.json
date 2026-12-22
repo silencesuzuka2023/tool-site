@@ -25,7 +25,11 @@
    }
   ]
  },
- "thumbQuery": "Morioka Iwate",
+ "thumbQuery": [
+  "Morioka",
+  "Iwate Prefecture",
+  "Kitakami River Morioka"
+ ],
  "posts": [
   {
    "no": 2,
