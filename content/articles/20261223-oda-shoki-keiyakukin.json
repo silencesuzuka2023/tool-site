@@ -13,7 +13,7 @@
  "board": "芸スポ速報+",
  "ikioi": 521,
  "res": 92,
- "publishedAt": "2026-12-23T07:05:00+09:00",
+ "publishedAt": "2026-12-23T06:50:00+09:00",
  "posts": [
   {
    "no": 2,
@@ -665,5 +665,9 @@
    "【巨人】織田翔希は契約金、年俸とも最高条件　球団の高卒ドラフト１位選手では史上初\n\n巨人ドラフト1位の織田翔希投手（18"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/c9b4ee2b5f177086540c513d44075dbf2fc6974d"
+ "newsUrl": "https://news.yahoo.co.jp/articles/c9b4ee2b5f177086540c513d44075dbf2fc6974d",
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-42222096-nksports-000-8-view.jpg",
+ "approvedImages": [
+  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-42222096-nksports-000-8-view.jpg"
+ ]
 }

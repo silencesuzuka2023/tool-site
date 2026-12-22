@@ -13,7 +13,7 @@
  "board": "ニュース",
  "ikioi": 1271,
  "res": 535,
- "publishedAt": "2026-12-23T07:15:00+09:00",
+ "publishedAt": "2026-12-23T06:54:00+09:00",
  "posts": [
   {
    "no": 2,
@@ -1074,5 +1074,8 @@
   ]
  },
  "newsUrl": "https://asahi.5ch.io/test/read.cgi/newsplus/1797917787",
- "thumbQuery": "Takarazuka Hyogo"
+ "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Takarazuka_city-office.jpg?width=800",
+ "approvedImages": [
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Takarazuka_city-office.jpg?width=800"
+ ]
 }

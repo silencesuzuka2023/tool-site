@@ -14,7 +14,7 @@
  "board": "ニュース",
  "ikioi": 1220,
  "res": 780,
- "publishedAt": "2026-12-23T07:10:00+09:00",
+ "publishedAt": "2026-12-23T06:52:00+09:00",
  "posts": [
   {
    "no": 3,
@@ -1636,5 +1636,8 @@
   ]
  },
  "newsUrl": "https://topics.smt.docomo.ne.jp/article/sankei/nation/sankei-_affairs_crime_OHQTUJ5H2ZAEDL4SRXIOXDEEOU",
- "thumbQuery": "Ministry of Defense Japan Ichigaya"
+ "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_Ministry_of_Defense_Temporary_Plaque_2007.png?width=800",
+ "approvedImages": [
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_Ministry_of_Defense_Temporary_Plaque_2007.png?width=800"
+ ]
 }
