@@ -1914,52 +1914,67 @@
  },
  {
   "n": 382,
-  "url": "https://i.imgur.com/NnCaGdu.jpeg",
+  "url": "https://i.imgur.com/bdEnXk6.jpeg",
   "file": "review/img/0382"
  },
  {
   "n": 383,
-  "url": "https://i.imgur.com/dRLXEnS.jpeg",
+  "url": "https://kokkororen.com/wp-content/uploads/2025/06/kokko_ro20250625_03.jpg",
   "file": "review/img/0383"
  },
  {
   "n": 384,
-  "url": "https://i.imgur.com/npBwdkj.jpeg",
+  "url": "https://rocketnews24.com/wp-content/uploads/sites/2/2023/01/IMG_6011-3.jpg",
   "file": "review/img/0384"
  },
  {
   "n": 385,
-  "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/22/jpeg/20261222s10041000034000p_view.webp",
+  "url": "https://i.imgur.com/NnCaGdu.jpeg",
   "file": "review/img/0385"
  },
  {
   "n": 386,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-02062677-fullcount-000-4-view.jpg?exp=10800",
+  "url": "https://i.imgur.com/dRLXEnS.jpeg",
   "file": "review/img/0386"
  },
  {
   "n": 387,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-02062677-fullcount-000-4-view.jpg",
+  "url": "https://i.imgur.com/npBwdkj.jpeg",
   "file": "review/img/0387"
  },
  {
   "n": 388,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-02062677-fullcount-000-8-view.jpg",
+  "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/22/jpeg/20261222s10041000034000p_view.webp",
   "file": "review/img/0388"
  },
  {
   "n": 389,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-12221024-sph-000-4-view.jpg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-02062677-fullcount-000-4-view.jpg?exp=10800",
   "file": "review/img/0389"
  },
  {
   "n": 390,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000041-sanspo-000-1-view.jpg",
-  "file": "review/img/0390"
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-02062677-fullcount-000-4-view.jpg",
+  "error": "HTTP Error 404: Not Found"
  },
  {
   "n": 391,
-  "url": "https://pc.watch.impress.co.jp/img/pcw/list/2166/348/P1018770.jpg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-02062677-fullcount-000-8-view.jpg",
   "file": "review/img/0391"
+ },
+ {
+  "n": 392,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-12221024-sph-000-4-view.jpg",
+  "file": "review/img/0392"
+ },
+ {
+  "n": 393,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000041-sanspo-000-1-view.jpg",
+  "file": "review/img/0393"
+ },
+ {
+  "n": 394,
+  "url": "https://pc.watch.impress.co.jp/img/pcw/list/2166/348/P1018770.jpg",
+  "file": "review/img/0394"
  }
 ]
