@@ -3,8 +3,8 @@
  "key": "1797832230",
  "bbs": "mj",
  "title": "【孤高の探究者】醍醐大 40発目",
- "res": 82,
- "ageHours": 29.3,
+ "res": 83,
+ "ageHours": 29.8,
  "ikioi": 67,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1797832230/",
  "cat": "mahjong",
@@ -15,7 +15,7 @@
  "must": null,
  "score": 0,
  "images": 99,
- "reactions": 14,
+ "reactions": 15,
  "eroHot": [
   22,
   35,
@@ -24,7 +24,7 @@
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2026-12-22T11:10:02.583Z",
+ "fetchedAt": "2026-12-22T11:38:47.429Z",
  "posts": [
   {
    "no": 1,
@@ -599,6 +599,20 @@
    "date": "2026/12/22(火) 19:45:10.35",
    "id": "JrWdzV04",
    "text": "今日ひろしと佐野楽屋にいるん？"
+  },
+  {
+   "no": 83,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/22(火) 20:35:25.03",
+   "id": "fYvQuWcM",
+   "text": "やっぱ最高顧問強いな"
+  },
+  {
+   "no": 84,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/22(火) 20:38:44.47",
+   "id": "boe3lnEc",
+   "text": "元太は強いよ\nあの防御力は流石やわ"
   }
  ]
 }
