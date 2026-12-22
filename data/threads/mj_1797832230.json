@@ -3,9 +3,9 @@
  "key": "1797832230",
  "bbs": "mj",
  "title": "【孤高の探究者】醍醐大 40発目",
- "res": 76,
- "ageHours": 26.8,
- "ikioi": 68,
+ "res": 78,
+ "ageHours": 27.8,
+ "ikioi": 67,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1797832230/",
  "cat": "mahjong",
  "board": "麻雀・他",
@@ -15,12 +15,16 @@
  "must": null,
  "score": 0,
  "images": 99,
- "reactions": 12,
+ "reactions": 13,
  "eroHot": [
   22,
-  35
+  35,
+  74
  ],
- "fetchedAt": "2026-12-22T08:39:05.915Z",
+ "ero": true,
+ "eroByContent": true,
+ "eroOK": true,
+ "fetchedAt": "2026-12-22T09:39:02.071Z",
  "posts": [
   {
    "no": 1,
@@ -553,6 +557,20 @@
    "date": "2026/12/22(火) 17:19:10.50",
    "id": "VntrNUV/",
    "text": "視聴者から需要ないから出なくていいよ\n竹内も"
+  },
+  {
+   "no": 77,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/22(火) 18:25:13.88",
+   "id": "Yu10r5Ss",
+   "text": "へ～変わってるね\n俺は見たいよ"
+  },
+  {
+   "no": 78,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/22(火) 18:33:07.00",
+   "id": "oe4t9WP0",
+   "text": "アベマで監督肩出して麻雀しててエロい"
   }
  ]
 }
