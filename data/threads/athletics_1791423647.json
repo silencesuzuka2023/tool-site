@@ -3,13 +3,13 @@
  "key": "1791423647",
  "bbs": "athletics",
  "title": "【市民】マラソン＆ロードレース238レース目【総合】",
- "res": 865,
- "ageHours": 1805.5,
- "ikioi": 11,
+ "res": 867,
+ "ageHours": 1806,
+ "ikioi": 12,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1791423647/",
  "cat": "athlete",
  "board": "陸上競技",
- "growth": 6,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 8,
  "reactions": 24,
  "eroHot": [],
- "fetchedAt": "2026-12-22T07:10:03.543Z",
+ "fetchedAt": "2026-12-22T07:41:14.837Z",
  "posts": [
   {
    "no": 1,
@@ -6080,6 +6080,13 @@
    "date": "2026/12/22(火) 16:09:56.23",
    "id": "v9k58lgI",
    "text": ">>863\n強風だとエナジーボンボンが千切れてどっかに飛んでいったりする？"
+  },
+  {
+   "no": 867,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/22(火) 16:37:24.56",
+   "id": "O1TxRh+8",
+   "text": "どのレースか言ったら身バレするからな\n伏せとく"
   }
  ]
 }
