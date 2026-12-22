@@ -3,13 +3,13 @@
  "key": "1793104458",
  "bbs": "ana",
  "title": "【テレ朝】松岡朱里  Part5",
- "res": 400,
- "ageHours": 1337.6,
+ "res": 402,
+ "ageHours": 1338.6,
  "ikioi": 7,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1793104458/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 20,
+ "growth": 2,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -62,7 +62,7 @@
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2026-12-22T06:09:36.051Z",
+ "fetchedAt": "2026-12-22T07:09:38.143Z",
  "posts": [
   {
    "no": 1,
@@ -2863,6 +2863,20 @@
    "date": "2026/12/22(火) 14:44:01.47",
    "id": "ysiMKz4s",
    "text": ">>300"
+  },
+  {
+   "no": 401,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/22(火) 15:26:54.92",
+   "id": "556mP2fV",
+   "text": ">>388\n消したのはその人じゃないしｗｗ\n嫌いのはＡＩじゃなくてキチガイのお雨だけ"
+  },
+  {
+   "no": 402,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/22(火) 15:50:52.50",
+   "id": "Z+z6TpBv0",
+   "text": ">>401\n自白したな森山スレのsage"
   }
  ]
 }

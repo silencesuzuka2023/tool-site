@@ -3,13 +3,13 @@
  "key": "1792725807",
  "bbs": "mj",
  "title": "麻雀一番街 35丁目",
- "res": 665,
- "ageHours": 1440.2,
+ "res": 667,
+ "ageHours": 1443.7,
  "ikioi": 11,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1792725807/",
  "cat": "mahjong",
  "board": "麻雀・他",
- "growth": 2,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -18,7 +18,7 @@
  "images": 10,
  "reactions": 20,
  "eroHot": [],
- "fetchedAt": "2026-12-22T03:38:47.895Z",
+ "fetchedAt": "2026-12-22T07:09:42.136Z",
  "posts": [
   {
    "no": 1,
@@ -4674,6 +4674,20 @@
    "date": "2026/12/22(火) 12:16:17.81",
    "id": "FkRGwwT6",
    "text": "課金中華勢と当たった時の絶望感"
+  },
+  {
+   "no": 666,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/22(火) 15:53:58.75",
+   "id": "+c7dh0dn",
+   "text": "「SCREEN CAPTUREフォルダに保存しました」って表示されてもそのフォルダどこにあるか分からんのだが…\nこのフォルダどこにあるんだ？"
+  },
+  {
+   "no": 667,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/22(火) 16:02:31.48",
+   "id": "+c7dh0dn",
+   "text": "ごめん。AIに聞いたら解決した"
   }
  ]
 }
