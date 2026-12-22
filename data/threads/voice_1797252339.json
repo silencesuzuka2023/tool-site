@@ -3,13 +3,13 @@
  "key": "1797252339",
  "bbs": "voice",
  "title": "声優総合板　雑談スレ★84",
- "res": 160,
- "ageHours": 170.4,
- "ikioi": 23,
+ "res": 164,
+ "ageHours": 189.4,
+ "ikioi": 21,
  "url": "https://rio2016.5ch.io/test/read.cgi/voice/1797252339/",
  "cat": "seiyu",
  "board": "声優総合",
- "growth": 4,
+ "growth": 9,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 22,
  "reactions": 4,
  "eroHot": [],
- "fetchedAt": "2026-12-21T15:10:35.669Z",
+ "fetchedAt": "2026-12-22T10:10:37.317Z",
  "posts": [
   {
    "no": 1,
@@ -1138,6 +1138,34 @@
    "date": "2026/12/21(月) 23:59:30.02",
    "id": "SS+Wdg/3",
    "text": ">>134\n俺の常識受け入れない香具師はガソリン撒こうぜ"
+  },
+  {
+   "no": 161,
+   "name": "声の出演：名無しさん",
+   "date": "2026/12/22(火) 18:45:24.66",
+   "id": "byDKmEBz",
+   "text": "宮内萌李 \nhttps://video.twimg.com/amplify_video/2134903560798392320/vid/avc1/1920x1920/DaywkHRHnfH82U4r.mp4"
+  },
+  {
+   "no": 162,
+   "name": "声の出演：名無しさん",
+   "date": "2026/12/22(火) 18:49:47.32",
+   "id": "byDKmEBz",
+   "text": "飯田ヒカル\n小林ゆう\n新井里美\n長谷川育美\n東ゆの\n\nhttps://video.twimg.com/amplify_video/2135240440781955072/vid/avc1/1280x720/Ly2GQTrrnjZPggpu.mp4"
+  },
+  {
+   "no": 163,
+   "name": "声の出演：名無しさん",
+   "date": "2026/12/22(火) 18:53:44.84",
+   "id": "byDKmEBz",
+   "text": "風間万裕子\nhttps://video.twimg.com/amplify_video/2132784804999700480/vid/avc1/1280x720/gvd2vrP54TNbnwH9.mp4"
+  },
+  {
+   "no": 164,
+   "name": "声の出演：名無しさん",
+   "date": "2026/12/22(火) 19:00:07.17",
+   "id": "byDKmEBz",
+   "text": "宮松芽叶\nhttps://video.twimg.com/ext_tw_video/2135299687125233664/pu/vid/avc1/1280x720/off9wcIvyyeb8aZs.mp4"
   }
  ]
 }
