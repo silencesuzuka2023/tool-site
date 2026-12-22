@@ -3,13 +3,13 @@
  "key": "1797410536",
  "bbs": "skate",
  "title": "日本のアイスダンス Part172",
- "res": 382,
- "ageHours": 144.4,
+ "res": 384,
+ "ageHours": 146,
  "ikioi": 63,
  "url": "https://mevius.5ch.io/test/read.cgi/skate/1797410536/",
  "cat": "athlete",
  "board": "スケート",
- "growth": 6,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 0,
  "reactions": 5,
  "eroHot": [],
- "fetchedAt": "2026-12-22T09:10:16.718Z",
+ "fetchedAt": "2026-12-22T10:42:43.410Z",
  "posts": [
   {
    "no": 1,
@@ -2692,6 +2692,20 @@
    "date": "2026/12/22(火) 17:56:47.88",
    "id": "bU3GwA6A0",
    "text": ">>379\n道民だが残念ながら靴はスピスケ指定なんだわ"
+  },
+  {
+   "no": 383,
+   "name": "氷上の名無しさん＠実況厳禁",
+   "date": "2026/12/22(火) 19:38:08.12",
+   "id": "HfBJgFUY0",
+   "text": "やっぱそうかｗ　スピスケ王国だもんね"
+  },
+  {
+   "no": 384,
+   "name": "氷上の名無しさん＠実況厳禁",
+   "date": "2026/12/22(火) 19:40:57.41",
+   "id": "AfdnNK/50",
+   "text": ">>383\n道央部だとスキーのとこもある\nでも個人で板と靴揃えないといけないので、やれない子もいた"
   }
  ]
 }
