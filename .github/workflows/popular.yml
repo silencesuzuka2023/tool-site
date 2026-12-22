@@ -36,7 +36,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add config/popular.json ops/STATS.md; [ -f config/shop_items.json ] && git add config/shop_items.json || true
+          git add config/popular.json ops/STATS.md; [ -f ops/PV.md ] && git add ops/PV.md; [ -f config/shop_items.json ] && git add config/shop_items.json || true
           git diff --cached --quiet || git commit -q -m "人気のスレ（閲覧数）を更新"
           # 記事の push・release と重なっても失敗しないよう、取り込み直して最大5回押し直す（2026-12-19）
           for i in 1 2 3 4 5; do git pull --rebase -q -X theirs && git push -q && break; sleep $((i*7)); done
