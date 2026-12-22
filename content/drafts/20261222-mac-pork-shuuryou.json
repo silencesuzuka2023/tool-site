@@ -780,8 +780,5 @@
   ]
  },
  "newsUrl": "https://topics.smt.docomo.ne.jp/article/oricon/entertainment/oricon-2500330",
- "thumbQuery": [
-  "hamburger",
-  "french fries"
- ]
+ "thumbQuery": "hamburger"
 }
