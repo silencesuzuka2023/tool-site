@@ -1679,7 +1679,9 @@
    "text": "最低でも陸自は据え置きにしろよ\n\nこんな腐った組織に1割アップとか終わってる"
   }
  ],
- "approvedImages": [],
+ "approvedImages": [
+  "https://gzo.ai/i/TS2Pp54.jpg"
+ ],
  "rejectedImages": [],
  "source": {
   "p1": {
@@ -1700,5 +1702,6 @@
    "給与法改正案の提出を目指す"
   ]
  },
- "newsUrl": "https://www.nikkei.com/article/DGXZQOUA212WS0R21C26A2000000/"
+ "newsUrl": "https://www.nikkei.com/article/DGXZQOUA212WS0R21C26A2000000/",
+ "thumb": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4063047021122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=144b9a6efdd618e47845c575a4a6ec32"
 }
