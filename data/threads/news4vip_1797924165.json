@@ -3,14 +3,14 @@
  "key": "1797924165",
  "bbs": "news4vip",
  "title": "VIPでアズールレーン",
- "res": 56,
- "ageHours": 7.8,
- "ikioi": 173,
+ "res": 58,
+ "ageHours": 9.8,
+ "ikioi": 143,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797924165/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 2,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -19,7 +19,7 @@
  "images": 26,
  "reactions": 5,
  "eroHot": [],
- "fetchedAt": "2026-12-22T15:11:00.127Z",
+ "fetchedAt": "2026-12-22T17:10:00.189Z",
  "posts": [
   {
    "no": 1,
@@ -419,6 +419,13 @@
    "date": "2026/12/23(水) 00:07:44.157",
    "id": "xGWrcl2m0",
    "text": "長風ママしか興味ない"
+  },
+  {
+   "no": 58,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/23(水) 01:44:39.665",
+   "id": "lK7oWV2C0",
+   "text": "去年はあったのに大黒湯結局再販しなかったか\nひよりやがって"
   }
  ]
 }
