@@ -3,13 +3,13 @@
  "key": "1789524732",
  "bbs": "ana",
  "title": "ウェザーニュースキャスター総合スレ Part 6",
- "res": 979,
- "ageHours": 2340.4,
+ "res": 981,
+ "ageHours": 2345.4,
  "ikioi": 10,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1789524732/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 6,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -26,7 +26,7 @@
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2026-12-22T14:39:16.342Z",
+ "fetchedAt": "2026-12-22T19:38:34.325Z",
  "posts": [
   {
    "no": 1,
@@ -6880,6 +6880,20 @@
    "date": "2026/12/22(火) 23:36:02.65",
    "id": "FLq/1bgE",
    "text": "結婚公表したら人気落ちるし、駒木みたいに反転アンチが暴れるようになるからそこは慎重なんだろ"
+  },
+  {
+   "no": 980,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/23(水) 04:16:42.98",
+   "id": "iWNv5LUy",
+   "text": ">>976\nクリスマスはどうすんの？"
+  },
+  {
+   "no": 981,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/23(水) 04:17:43.33",
+   "id": "iWNv5LUy",
+   "text": "彼氏いたら何か問題なのか、ウケる\n\nいるだろ普通は、気持ち悪い"
   }
  ]
 }

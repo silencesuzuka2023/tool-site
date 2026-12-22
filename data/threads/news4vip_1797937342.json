@@ -3,9 +3,9 @@
  "key": "1797937342",
  "bbs": "news4vip",
  "title": "VIPで原神 -GENSHIN INPACTO-",
- "res": 59,
- "ageHours": 7.1,
- "ikioi": 199,
+ "res": 60,
+ "ageHours": 8.6,
+ "ikioi": 168,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1797937342/",
  "cat": "game",
  "board": "ニュー速VIP",
@@ -22,7 +22,7 @@
   29,
   30
  ],
- "fetchedAt": "2026-12-22T18:09:50.479Z",
+ "fetchedAt": "2026-12-22T19:38:32.209Z",
  "posts": [
   {
    "no": 1,
@@ -436,6 +436,13 @@
    "date": "2026/12/23(水) 02:46:33.626",
    "id": "765eveDA0",
    "text": "https://i.imgur.com/3gX7RuS.gif\n\nそうだね、ハイエースだね"
+  },
+  {
+   "no": 60,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/23(水) 04:14:06.525",
+   "id": "qC4qrkyQ0",
+   "text": "スクロース激かわ"
   }
  ]
 }
