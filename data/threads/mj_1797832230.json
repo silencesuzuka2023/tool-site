@@ -3,13 +3,13 @@
  "key": "1797832230",
  "bbs": "mj",
  "title": "【孤高の探究者】醍醐大 40発目",
- "res": 98,
- "ageHours": 41.7,
- "ikioi": 56,
+ "res": 99,
+ "ageHours": 41.8,
+ "ikioi": 57,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1797832230/",
  "cat": "mahjong",
  "board": "麻雀・他",
- "growth": 3,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -24,7 +24,7 @@
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2026-12-22T23:32:24.639Z",
+ "fetchedAt": "2026-12-22T23:41:01.501Z",
  "posts": [
   {
    "no": 1,
@@ -711,6 +711,13 @@
    "date": "2026/12/23(水) 08:27:05.63",
    "id": "odYVvwCo",
    "text": "流石の兄者\n\nhttps://x.com/sonodamaru_zntr/status/2135305131004748056?a=tHv4qTuTZMlgKCJPEtk&s=46"
+  },
+  {
+   "no": 99,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/23(水) 08:39:14.15",
+   "id": "Eb0B/JLf",
+   "text": "みんなひなことさや姉が見たいからあまり出ないでね\n竹内も\nこの人出ても視聴者がまったく盛り上がらない"
   }
  ]
 }
