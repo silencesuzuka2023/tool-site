@@ -3,13 +3,13 @@
  "key": "1746873526",
  "bbs": "idol",
  "title": "アイドルの競泳水着画像 5着目",
- "res": 495,
- "ageHours": 14142.5,
+ "res": 497,
+ "ageHours": 14182,
  "ikioi": 1,
  "url": "https://fate.5ch.io/test/read.cgi/idol/1746873526/",
  "cat": "idol",
  "board": "女性アイドル",
- "growth": 4,
+ "growth": 8,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -17,7 +17,7 @@
  "bodypic": true,
  "kyokyo": true,
  "score": 10,
- "images": 397,
+ "images": 403,
  "reactions": 15,
  "eroOK": true,
  "eroHot": [
@@ -65,7 +65,7 @@
   453,
   455
  ],
- "fetchedAt": "2026-12-20T17:09:42.602Z",
+ "fetchedAt": "2026-12-22T08:41:51.035Z",
  "posts": [
   {
    "no": 1,
@@ -3531,6 +3531,20 @@
    "date": "2026/12/21(月) 02:00:14.67",
    "id": "y5D2O1BL",
    "text": "https://pbs.twimg.com/media/HMeZ6DLaIAAlQ56.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HMN9nfoa0AAMSMv.jpg:orig#.jpg\n\nhttps://pbs.twimg.com/media/HODxq7bbsAAK7yN.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HODxphtaoAAtdrM.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HODxqNOaMAAoWQm.jpg:orig#.jpg"
+  },
+  {
+   "no": 496,
+   "name": "ファンクラブ会員番号７７４",
+   "date": "2026/12/22(火) 17:39:24.99",
+   "id": "NuiuXtTI",
+   "text": "稲盛美優\nhttps://x.com/inamorimiyuu/status/2133321578326929842\nhttps://pbs.twimg.com/media/HZsUqrdacAAoRcA.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HZsUqrWaUAAVP8S.jpg:orig#.jpg"
+  },
+  {
+   "no": 497,
+   "name": "ファンクラブ会員番号７７４",
+   "date": "2026/12/22(火) 17:40:44.18",
+   "id": "NuiuXtTI",
+   "text": "澄田綾乃\nhttps://i.imgur.com/kKT0DKr.jpeg\nhttps://i.imgur.com/FRbvrTy.jpeg\nhttps://i.imgur.com/f1Aezsq.jpeg\nhttps://i.imgur.com/IvnUVif.jpeg"
   }
  ]
 }
