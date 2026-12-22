@@ -3,13 +3,13 @@
  "key": "1789304980",
  "bbs": "athletics",
  "title": "不破聖衣来 64",
- "res": 910,
- "ageHours": 2390.7,
+ "res": 912,
+ "ageHours": 2392,
  "ikioi": 9,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1789304980/",
  "cat": "athlete",
  "board": "陸上競技",
- "growth": 8,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 45,
  "reactions": 25,
  "eroHot": [],
- "fetchedAt": "2026-12-22T03:53:38.464Z",
+ "fetchedAt": "2026-12-22T05:10:03.593Z",
  "posts": [
   {
    "no": 1,
@@ -6388,6 +6388,20 @@
    "date": "2026/12/22(火) 12:52:06.32",
    "id": "1fjoJcCx",
    "text": "トラックより駅伝の方がTV出れるし人気だからな１０キロ行くだろ"
+  },
+  {
+   "no": 911,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/22(火) 13:58:17.80",
+   "id": "DrzXTrcb",
+   "text": "せいらは出ないだろうし、アリスが風邪でも引いた日にゃどうなることやら"
+  },
+  {
+   "no": 912,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/22(火) 14:01:29.97",
+   "id": "1fjoJcCx",
+   "text": "じゅえる10キロ行けるだろ"
   }
  ]
 }
