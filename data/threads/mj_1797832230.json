@@ -3,8 +3,8 @@
  "key": "1797832230",
  "bbs": "mj",
  "title": "【孤高の探究者】醍醐大 40発目",
- "res": 136,
- "ageHours": 59.8,
+ "res": 137,
+ "ageHours": 60,
  "ikioi": 55,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1797832230/",
  "cat": "mahjong",
@@ -15,7 +15,7 @@
  "must": null,
  "score": 0,
  "images": 102,
- "reactions": 16,
+ "reactions": 17,
  "eroHot": [
   22,
   35,
@@ -24,7 +24,7 @@
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2026-12-23T17:39:04.014Z",
+ "fetchedAt": "2026-12-23T17:53:45.082Z",
  "posts": [
   {
    "no": 1,
@@ -977,6 +977,13 @@
    "date": "2026/12/24(木) 02:24:34.90",
    "id": "5OCpb75u",
    "text": "りおって本当に心の優しい女の子だと思う"
+  },
+  {
+   "no": 137,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/24(木) 02:52:02.99",
+   "id": "yj/dsA74",
+   "text": "元太は永世最高位も夢ではなくなってきてるというのにヒロシときたら"
   }
  ]
 }
