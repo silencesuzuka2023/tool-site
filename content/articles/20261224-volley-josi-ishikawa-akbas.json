@@ -30,11 +30,6 @@
       }
     ]
   },
-  "thumbQuery": [
-    "バレーボール",
-    "Volleyball ball",
-    "sports arena japan"
-  ],
   "posts": [
     {
       "no": 2,
@@ -402,5 +397,6 @@
       "id": "+TzXqNRu",
       "text": "他責がキャプテンやってる時点でチーム一丸になれないのが目の前の課題ではあるよな\n育成とかその前の次元の問題が代表で浮上したのは初めてみた\n歴代最低キャプテンなのは間違いない"
     }
-  ]
+  ],
+  "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Volleyball_game.jpg?width=800"
 }
