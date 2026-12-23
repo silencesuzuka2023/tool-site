@@ -1661,5 +1661,10 @@
    "id": "",
    "text": "TikTokのさっき上がったやつめっさ楽しそう"
   }
- ]
+ ],
+ "rejectedImages": [
+  "https://pbs.twimg.com/media/HZ6GXQfbYAIkQXF.jpg",
+  "https://pbs.twimg.com/media/HZqqH-5b0AAibLk.jpg"
+ ],
+ "thumbQuery": "Nippon Budokan"
 }
