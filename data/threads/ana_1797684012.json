@@ -3,13 +3,13 @@
  "key": "1797684012",
  "bbs": "ana",
  "title": "田村真子スレ89",
- "res": 582,
- "ageHours": 86.5,
- "ikioi": 162,
+ "res": 584,
+ "ageHours": 87.5,
+ "ikioi": 160,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1797684012/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 37,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 0,
  "reactions": 2,
  "eroHot": [],
- "fetchedAt": "2026-12-23T03:10:01.557Z",
+ "fetchedAt": "2026-12-23T04:10:08.080Z",
  "posts": [
   {
    "no": 1,
@@ -4092,6 +4092,20 @@
    "date": "2026/12/23(水) 12:01:23.67",
    "id": "8r3N05aN",
    "text": "京成電鉄押上線やな"
+  },
+  {
+   "no": 583,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/23(水) 13:05:17.39",
+   "id": "8r3N05aN",
+   "text": "福島のどっかの校歌やったな"
+  },
+  {
+   "no": 584,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/23(水) 13:05:50.36",
+   "id": "8r3N05aN",
+   "text": "映画"
   }
  ]
 }
