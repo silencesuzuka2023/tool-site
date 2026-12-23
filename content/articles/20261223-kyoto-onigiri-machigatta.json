@@ -31,6 +31,19 @@
    }
   ]
  },
+ "approvedImages": [
+  "https://i.imgur.com/OFnOrg4.jpeg",
+  "https://i.imgur.com/XI7tFs6.jpeg",
+  "https://i.imgur.com/XLsOgf8.jpeg",
+  "https://i.imgur.com/pJtzznI.png",
+  "https://i.imgur.com/mGnH5LG.png",
+  "https://i.imgur.com/LcilDC6.jpeg",
+  "https://i.imgur.com/oHlKUJK.jpeg"
+ ],
+ "rejectedImages": [
+  "http://i.imgur.com/pZvcJee.jpg"
+ ],
+ "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Salmon_onigiri_by_yomi955.jpg?width=800",
  "posts": [
   {
    "no": 1,
@@ -178,13 +191,6 @@
    "date": "2026/12/23(水) 07:14:48.17",
    "id": "1ky5gVrK0",
    "text": "これと同じ脳内\n\nhttp://i.imgur.com/pZvcJee.jpg"
-  },
-  {
-   "no": 24,
-   "name": "",
-   "date": "2026/12/23(水) 07:16:36.22",
-   "id": "dkmsWlrm0",
-   "text": ">>22\nこれはむしろ好感持てるだろwww"
   },
   {
    "no": 25,

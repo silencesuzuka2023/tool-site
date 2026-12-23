@@ -52,6 +52,12 @@
    }
   ]
  },
+ "approvedImages": [
+  "https://i.imgur.com/MkvT199.png",
+  "https://i.imgur.com/xXXD5rM.jpeg",
+  "https://pbs.twimg.com/media/HUysnWUaEAAenN2.jpg"
+ ],
+ "thumb": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4067656022122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=3c0f45e025bcfa839cb7a2abbb3e537b",
  "posts": [
   {
    "no": 2,

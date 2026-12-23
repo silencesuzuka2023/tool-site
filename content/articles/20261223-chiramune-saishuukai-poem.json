@@ -15,7 +15,10 @@
  "ikioi": 39,
  "res": 100,
  "publishedAt": "2026-12-23T09:43:45+09:00",
- "thumbQuery": "Fukui Station",
+ "thumbQuery": [
+  "Fukui city",
+  "Ramune bottle"
+ ],
  "shop": {
   "items": [
    {
