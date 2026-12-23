@@ -1018,5 +1018,10 @@
    "ホームの手前200メートル"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/438d16b81ef24e22717cc0a5253b469cb5848d46"
+ "newsUrl": "https://news.yahoo.co.jp/articles/438d16b81ef24e22717cc0a5253b469cb5848d46",
+ "approvedImages": [
+  "https://i.imgur.com/SJpOp4H.jpeg",
+  "https://i.imgur.com/xAK2jmI.png"
+ ],
+ "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Keisei-Oshiage-line_Series3700_3848.jpg?width=800"
 }
