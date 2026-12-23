@@ -30,7 +30,11 @@
       }
     ]
   },
-  "thumbQuery": "volleyball",
+  "thumbQuery": [
+    "volleyball net",
+    "beach volleyball",
+    "volleyball ball"
+  ],
   "posts": [
     {
       "no": 2,
