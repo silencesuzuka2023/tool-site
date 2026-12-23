@@ -1,17 +1,10 @@
 {
- "20261223-nvidia-iran-drone-kabu": [
-  "https://commons.wikimedia.org/wiki/Special:FilePath/Nvidia-GPU_and_passive_cooled_VRAM.jpg?width=800",
-  "https://commons.wikimedia.org/wiki/Special:FilePath/NVIDIA_G80_GPU_Core.jpg?width=800",
-  "https://commons.wikimedia.org/wiki/Special:FilePath/NVIDIA_GPU_workstation.webp?width=800",
-  "https://commons.wikimedia.org/wiki/Special:FilePath/Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_%28Lawrence_Systems%29_08.png?width=800",
-  "https://commons.wikimedia.org/wiki/Special:FilePath/NVIDIA_GPU_workstation_2.webp?width=800",
-  "https://commons.wikimedia.org/wiki/Special:FilePath/Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_%28Lawrence_Systems%29_04.png?width=800"
- ],
- "20261223-ukraine-drone-ikkitsukan": [
-  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000019-jij-000-8-view.jpg?exp=10800",
-  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000019-jij-000-8-view.jpg",
-  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-01276864-fnn-000-1-view.jpg",
-  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000046-mai-000-1-view.jpg",
-  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-07343995-jnn-000-2-view.jpg"
+ "20261223-teisu-sakugen-kaketsu": [
+  "https://commons.wikimedia.org/wiki/Special:FilePath/National_Diet_Building_-_Tokyo%2C_Japan_-_DSC06736.JPG?width=800",
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Diet_of_Japan_Kokkai_2009.jpg?width=800",
+  "https://commons.wikimedia.org/wiki/Special:FilePath/National_Diet_Building.jpg?width=800",
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Kokkaigijido.jpg?width=800",
+  "https://commons.wikimedia.org/wiki/Special:FilePath/National_Diet_in_1930s.jpg?width=800",
+  "https://commons.wikimedia.org/wiki/Special:FilePath/National_Diet_Building_20170209.jpg?width=800"
  ]
 }
