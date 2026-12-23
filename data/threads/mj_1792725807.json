@@ -3,13 +3,13 @@
  "key": "1792725807",
  "bbs": "mj",
  "title": "麻雀一番街 35丁目",
- "res": 667,
- "ageHours": 1443.7,
+ "res": 668,
+ "ageHours": 1475.8,
  "ikioi": 11,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1792725807/",
  "cat": "mahjong",
  "board": "麻雀・他",
- "growth": 4,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -18,7 +18,7 @@
  "images": 10,
  "reactions": 20,
  "eroHot": [],
- "fetchedAt": "2026-12-22T07:09:42.136Z",
+ "fetchedAt": "2026-12-23T15:10:10.282Z",
  "posts": [
   {
    "no": 1,
@@ -4688,6 +4688,13 @@
    "date": "2026/12/22(火) 16:02:31.48",
    "id": "+c7dh0dn",
    "text": "ごめん。AIに聞いたら解決した"
+  },
+  {
+   "no": 668,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/24(木) 00:07:49.75",
+   "id": "NmTdxMG5",
+   "text": "クリスマスイベきたね\nこの時期だけはサンマ東を鬼打ちや"
   }
  ]
 }
