@@ -3,8 +3,8 @@
  "key": "1794394592",
  "bbs": "mj",
  "title": "麻雀格闘倶楽部sp Part.46",
- "res": 214,
- "ageHours": 1010.8,
+ "res": 216,
+ "ageHours": 1018.2,
  "ikioi": 5,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1794394592/",
  "cat": "mahjong",
@@ -14,10 +14,10 @@
  "periodic": false,
  "must": null,
  "score": 0,
- "images": 0,
+ "images": 1,
  "reactions": 6,
  "eroHot": [],
- "fetchedAt": "2026-12-23T13:43:13.652Z",
+ "fetchedAt": "2026-12-23T21:09:52.873Z",
  "posts": [
   {
    "no": 1,
@@ -1516,6 +1516,20 @@
    "date": "2026/12/23(水) 22:40:01.70",
    "id": "mpPsGeKR0",
    "text": "そんな無駄なことしてる時点で自分もｋｓ雑魚って自己紹介してるようなもん"
+  },
+  {
+   "no": 215,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/24(木) 05:41:59.49",
+   "id": "23ecmz/x0",
+   "text": "ファイトガール卓にSp牌ないのにSp牌って表示出た\n頼むからもう新しいことをするな\nSp牌とかおでかけツアーとか余計なものはいらない\nhttps://i.imgx.site/fNarbhB.jpg"
+  },
+  {
+   "no": 216,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/24(木) 05:54:40.39",
+   "id": "gRDQeks40",
+   "text": ">>215\nそれSP卓始まる前から有ったわ"
   }
  ]
 }
