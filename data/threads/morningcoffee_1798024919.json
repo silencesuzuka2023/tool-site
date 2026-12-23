@@ -3,9 +3,9 @@
  "key": "1798024919",
  "bbs": "morningcoffee",
  "title": "アンジュルムの停滞感の原因は何なんだ？",
- "res": 51,
- "ageHours": 5.8,
- "ikioi": 212,
+ "res": 52,
+ "ageHours": 6.3,
+ "ikioi": 198,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1798024919/",
  "cat": "idol",
  "board": "モ娘（狼）",
@@ -13,11 +13,11 @@
  "trend": null,
  "periodic": false,
  "must": null,
- "score": 1,
+ "score": 0,
  "images": 83,
  "reactions": 1,
  "eroHot": [],
- "fetchedAt": "2026-12-23T17:09:52.953Z",
+ "fetchedAt": "2026-12-23T17:41:54.351Z",
  "posts": [
   {
    "no": 1,
@@ -375,6 +375,13 @@
    "date": "2026/12/24(木) 01:59:37.09",
    "id": "",
    "text": "伊勢と為永はよくやってる\n他のメンバーがだらしなさすぎる"
+  },
+  {
+   "no": 52,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/24(木) 02:40:37.37",
+   "id": "",
+   "text": "伊勢リーダー為永サブリーダーという点を取れるフォワードがが前線で待ってるに誰もパスを出せないのが悔やまれる"
   }
  ]
 }
