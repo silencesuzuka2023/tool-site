@@ -3,13 +3,13 @@
  "key": "1793764454",
  "bbs": "athletics",
  "title": "日本男子短距離・フィールド総合297",
- "res": 447,
- "ageHours": 1182.2,
+ "res": 448,
+ "ageHours": 1183.2,
  "ikioi": 9,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1793764454/",
  "cat": "athlete",
  "board": "陸上競技",
- "growth": 11,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 4,
  "reactions": 15,
  "eroHot": [],
- "fetchedAt": "2026-12-23T10:10:27.462Z",
+ "fetchedAt": "2026-12-23T11:10:22.514Z",
  "posts": [
   {
    "no": 1,
@@ -3147,6 +3147,13 @@
    "date": "2026/12/23(水) 19:02:23.25",
    "id": "1HsD7QCx",
    "text": "そっか・・"
+  },
+  {
+   "no": 448,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/23(水) 20:08:40.80",
+   "id": "b6v0aDkt",
+   "text": "カーリーはアシックスに変えて初戦のセイコーで好タイム出してるからアシックスのせいなわけないんだよな\nフォームいじって自爆しただけだろ"
   }
  ]
 }

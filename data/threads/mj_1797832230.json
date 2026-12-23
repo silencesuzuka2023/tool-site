@@ -3,13 +3,13 @@
  "key": "1797832230",
  "bbs": "mj",
  "title": "【孤高の探究者】醍醐大 40発目",
- "res": 120,
- "ageHours": 52.8,
- "ikioi": 55,
+ "res": 121,
+ "ageHours": 53.3,
+ "ikioi": 54,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1797832230/",
  "cat": "mahjong",
  "board": "麻雀・他",
- "growth": 6,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -24,7 +24,7 @@
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2026-12-23T10:39:24.822Z",
+ "fetchedAt": "2026-12-23T11:09:55.700Z",
  "posts": [
   {
    "no": 1,
@@ -865,6 +865,13 @@
    "date": "2026/12/23(水) 19:35:20.47",
    "id": "/kl7I66R",
    "text": "最高位決定戦に最高顧問\nBSに誠一とりおに堂岐は謎のショート動画\nフェニックスの日にひろしはなにをしとるんた？"
+  },
+  {
+   "no": 121,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/23(水) 20:01:17.45",
+   "id": "GpWjtIql",
+   "text": "そら亀頭のメンテナンスよ"
   }
  ]
 }
