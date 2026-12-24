@@ -168,17 +168,17 @@
  {
   "n": 33,
   "url": "http://pbs.twimg.com/media/HaCrSdRbYAEWXnC.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0033"
  },
  {
   "n": 34,
   "url": "http://pbs.twimg.com/media/HaCrSdVaIAA0KP7.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0034"
  },
  {
   "n": 35,
   "url": "http://pbs.twimg.com/media/HaEl4YFa8AE0v1E.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0035"
  },
  {
   "n": 36,
@@ -223,17 +223,17 @@
  {
   "n": 44,
   "url": "http://pbs.twimg.com/media/HX37o1kbMAAzG8s.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
+  "error": "HTTP Error 404: Not Found"
  },
  {
   "n": 45,
   "url": "http://pbs.twimg.com/media/HX37rG2bQAAF1Jp.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
+  "error": "HTTP Error 404: Not Found"
  },
  {
   "n": 46,
   "url": "http://pbs.twimg.com/media/HX37xDragAA7pc7.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
+  "error": "HTTP Error 404: Not Found"
  },
  {
   "n": 47,
@@ -598,12 +598,12 @@
  {
   "n": 119,
   "url": "http://pbs.twimg.com/media/HZ5u-GmaAAAcwvg.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0119"
  },
  {
   "n": 120,
   "url": "http://pbs.twimg.com/media/HZ5r3LZasAAH8ng.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0120"
  },
  {
   "n": 121,
@@ -663,37 +663,37 @@
  {
   "n": 132,
   "url": "http://pbs.twimg.com/media/HZt7feraAAA24LQ.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0132"
  },
  {
   "n": 133,
   "url": "http://pbs.twimg.com/media/HZz6REaaMAAwSN1.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0133"
  },
  {
   "n": 134,
   "url": "http://pbs.twimg.com/media/HZ0beHyawAEJryH.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0134"
  },
  {
   "n": 135,
   "url": "http://pbs.twimg.com/media/HZ04ttJaIAEjWuD.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0135"
  },
  {
   "n": 136,
   "url": "http://pbs.twimg.com/media/HZz6VeSbwAAGMeh.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0136"
  },
  {
   "n": 137,
   "url": "http://pbs.twimg.com/media/HZz6VeWbYAA1tKn.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0137"
  },
  {
   "n": 138,
   "url": "http://pbs.twimg.com/media/HZz6VeRa0AA8J83.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0138"
  },
  {
   "n": 139,
@@ -713,27 +713,27 @@
  {
   "n": 142,
   "url": "http://pbs.twimg.com/media/HZ3hdQlaEAAtNch.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0142"
  },
  {
   "n": 143,
   "url": "http://pbs.twimg.com/media/HZ3hdtBaoAAQIxd.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0143"
  },
  {
   "n": 144,
   "url": "http://pbs.twimg.com/media/HZ3heOGbMAAlnHu.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0144"
  },
  {
   "n": 145,
   "url": "http://pbs.twimg.com/media/HZ4hCRab0AAak8K.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0145"
  },
  {
   "n": 146,
   "url": "http://pbs.twimg.com/media/HZ5JystbwAE_bNC.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0146"
  },
  {
   "n": 147,
@@ -805,35 +805,5 @@
   "n": 160,
   "url": "https://bbs.forestofbreast.com/red/img/133153.jpg",
   "file": "review/img/0160"
- },
- {
-  "n": 161,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Second_generation_baseball_bat_using_charges_to_launch_the_ball.jpg?width=800",
-  "file": "review/img/0161"
- },
- {
-  "n": 162,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Baseball_bat_uses_a_charge_to_launch_the_ball.jpg?width=800",
-  "file": "review/img/0162"
- },
- {
-  "n": 163,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Derek_Jeter_batting_stance_allison.jpg?width=800",
-  "file": "review/img/0163"
- },
- {
-  "n": 164,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fourbats.jpg?width=800",
-  "file": "review/img/0164"
- },
- {
-  "n": 165,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wiffle_bat_and_ball.jpg?width=800",
-  "file": "review/img/0165"
- },
- {
-  "n": 166,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Custom_wood_bat_01.webp?width=800",
-  "file": "review/img/0166"
  }
 ]
