@@ -518,7 +518,7 @@
  {
   "n": 103,
   "url": "https://dec.2chan.net/up2/src/fu7722744.jpeg",
-  "file": "review/img/0103"
+  "error": "HTTP Error 404: Not Found"
  },
  {
   "n": 104,
@@ -1242,17 +1242,12 @@
  },
  {
   "n": 248,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-23182062-ohbsn-000-3-thumb.jpg?exp=10800",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-23182062-ohbsn-000-5-thumb.jpg?exp=10800",
   "file": "review/img/0248"
  },
  {
   "n": 249,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-23182062-ohbsn-000-3-thumb.jpg",
-  "error": "HTTP Error 404: Not Found"
- },
- {
-  "n": 250,
   "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-23182062-ohbsn-000-5-thumb.jpg",
-  "file": "review/img/0250"
+  "file": "review/img/0249"
  }
 ]
