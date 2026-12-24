@@ -3,21 +3,21 @@
  "key": "1798081177",
  "bbs": "morningcoffee",
  "title": "狼に板違いベビメタスレを立て続けてる狂人のログを自動で取るスレ",
- "res": 53,
- "ageHours": 0.6,
- "ikioi": 1272,
+ "res": 55,
+ "ageHours": 1.2,
+ "ikioi": 1147,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1798081177/",
  "cat": "idol",
  "board": "モ娘（狼）",
- "growth": 111,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
- "score": 6,
+ "score": 4,
  "images": 0,
  "reactions": 0,
  "eroHot": [],
- "fetchedAt": "2026-12-24T03:39:35.044Z",
+ "fetchedAt": "2026-12-24T04:10:19.954Z",
  "posts": [
   {
    "no": 1,
@@ -389,6 +389,20 @@
    "date": "2026/12/24(木) 12:36:10.33",
    "id": "",
    "text": "グラミー賞で新設された「最優秀アジアン・ポップ・ミュージック・パフォーマンス部門」でBABYMETALが最有力候補に78\nhttps://kizuna.5ch.io/test/read.cgi/morningcoffee/1798071675/\nスレ立て時間\n2026/12/24 09:21:15"
+  },
+  {
+   "no": 54,
+   "name": "fusianasan",
+   "date": "2026/12/24(木) 12:46:54.34",
+   "id": "",
+   "text": "944 名無し募集中。。。＠無断転載は禁止 2017/05/16(火) 18:34:43.37 0\nぐーちょき2週目88位609枚\nももクリ円盤3週目で圏外\n累計がー総売上がーｗｗｗｗｗｗｗｗｗ"
+  },
+  {
+   "no": 55,
+   "name": "fusianasan",
+   "date": "2026/12/24(木) 12:47:02.09",
+   "id": "",
+   "text": "流氷の上とかでもよし"
   }
  ]
 }
