@@ -3,13 +3,13 @@
  "key": "1797922530",
  "bbs": "athletics",
  "title": "高校駅伝・長距離男子総合スレ「第427区」",
- "res": 190,
- "ageHours": 47.7,
+ "res": 192,
+ "ageHours": 48.2,
  "ikioi": 96,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1797922530/",
  "cat": "athlete",
  "board": "陸上競技",
- "growth": 8,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 0,
  "reactions": 4,
  "eroHot": [],
- "fetchedAt": "2026-12-24T06:39:46.989Z",
+ "fetchedAt": "2026-12-24T07:10:13.062Z",
  "posts": [
   {
    "no": 1,
@@ -1348,6 +1348,20 @@
    "date": "2026/12/24(木) 15:24:50.44",
    "id": "3kDGrjpO",
    "text": "逆に県内でも自宅通学困難な場合も多々ある\n距離や始発などで"
+  },
+  {
+   "no": 191,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/24(木) 16:01:50.92",
+   "id": "LCNIX62H",
+   "text": "都道府県には\n米永と竹信も揃うので\n選手達も楽しみだと思う"
+  },
+  {
+   "no": 192,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/24(木) 16:02:53.90",
+   "id": "LCNIX62H",
+   "text": "一般区間は仕上がりに差があるけど"
   }
  ]
 }
