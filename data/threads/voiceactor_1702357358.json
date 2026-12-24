@@ -3,12 +3,30 @@
  "key": "1702357358",
  "bbs": "voiceactor",
  "title": "藤村歩 part11",
- "res": 134,
+ "res": 137,
+ "ageHours": 26589.6,
+ "ikioi": 0,
  "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1702357358/",
  "cat": "seiyu",
  "board": "声優個人",
+ "growth": 4,
+ "trend": null,
+ "periodic": true,
+ "must": null,
+ "score": 0,
  "images": 18,
- "fetchedAt": "2026-12-15T13:20:34.258Z",
+ "reactions": 3,
+ "eroHot": [
+  107,
+  109,
+  110,
+  116,
+  119
+ ],
+ "ero": true,
+ "eroByContent": true,
+ "eroOK": true,
+ "fetchedAt": "2026-12-24T02:42:37.632Z",
  "posts": [
   {
    "no": 1,
@@ -947,6 +965,20 @@
    "date": "2026/12/06(日) 11:24:28.53",
    "id": "",
    "text": "https://pbs.twimg.com/media/HBuoqC6bgAMsDEt.jpg"
+  },
+  {
+   "no": 136,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2026/12/19(土) 16:14:14.35",
+   "id": "",
+   "text": "最近ジャンプチャンネルでハンターのアニメ配信やってて、\n毎週のようにネフェルピトーを見れる\n今週はゴンと対峙したとこまでやったから佳境に入った"
+  },
+  {
+   "no": 137,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2026/12/24(木) 11:38:24.05",
+   "id": "",
+   "text": "バナージ..."
   }
  ]
 }
