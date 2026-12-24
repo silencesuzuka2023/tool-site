@@ -3,21 +3,21 @@
  "key": "1798082777",
  "bbs": "morningcoffee",
  "title": "狼に板違いベビメタスレを立て続けてる狂人のログを自動で取るスレ",
- "res": 60,
- "ageHours": 0.7,
- "ikioi": 1440,
+ "res": 62,
+ "ageHours": 2.2,
+ "ikioi": 679,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1798082777/",
  "cat": "idol",
  "board": "モ娘（狼）",
- "growth": 83,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
- "score": 6,
+ "score": 3,
  "images": 0,
  "reactions": 0,
  "eroHot": [],
- "fetchedAt": "2026-12-24T04:10:16.774Z",
+ "fetchedAt": "2026-12-24T05:39:42.033Z",
  "posts": [
   {
    "no": 1,
@@ -438,6 +438,20 @@
    "date": "2026/12/24(木) 13:03:34.16",
    "id": "",
    "text": "グラミー賞で新設された「最優秀アジアン・ポップ・ミュージック・パフォーマンス部門」でBABYMETALが最有力候補に79\nhttps://kizuna.5ch.io/test/read.cgi/morningcoffee/1798081308/\nスレ立て時間\n2026/12/24 12:01:48"
+  },
+  {
+   "no": 61,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/24(木) 14:29:48.57",
+   "id": "",
+   "text": "【ハロプロ】 鞘師里保雑談スレ★467【BABYMETAL】\nhttps://kizuna.5ch.io/test/read.cgi/morningcoffee/1798090100/\nスレ立て時間\n2026/12/24 14:28:20"
+  },
+  {
+   "no": 62,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/24(木) 14:35:00.76",
+   "id": "",
+   "text": "グラミー賞で新設された「最優秀アジアン・ポップ・ミュージック・パフォーマンス部門」でBABYMETALが最有力候補に80\nhttps://kizuna.5ch.io/test/read.cgi/morningcoffee/1798090395/\nスレ立て時間\n2026/12/24 14:33:15"
   }
  ]
 }
