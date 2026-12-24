@@ -3,8 +3,8 @@
  "key": "1780575036",
  "bbs": "ana",
  "title": "TBS★御手洗菜々 Vol.6★S☆1　ひるおび",
- "res": 612,
- "ageHours": 4876,
+ "res": 613,
+ "ageHours": 4879.4,
  "ikioi": 3,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1780575036/",
  "cat": "ana",
@@ -51,7 +51,7 @@
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2026-12-24T16:09:44.620Z",
+ "fetchedAt": "2026-12-24T19:38:45.563Z",
  "posts": [
   {
    "no": 1,
@@ -4336,6 +4336,13 @@
    "date": "2026/12/25(金) 00:51:55.98",
    "id": "76yzkAHc",
    "text": "卒業かよ"
+  },
+  {
+   "no": 613,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/25(金) 04:16:48.02",
+   "id": "7GfAxFkg",
+   "text": "東京ローカルの番組に出たら\n見られなくなるやん"
   }
  ]
 }
