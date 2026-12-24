@@ -29,7 +29,10 @@
    }
   ]
  },
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/E3UukHs.jpg",
+  "https://i.imgur.com/T4FZqrE.jpg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -614,5 +617,6 @@
   ]
  },
  "newsUrl": "https://www.asahi.com/articles/ASVDR3S3GVDRULFA02MM.html?iref=_business_industry_list_n",
- "thumbQuery": "Toyota hybrid engine"
+ "thumbQuery": "Toyota hybrid engine",
+ "thumb": "https://imgopt.asahi.com/ogp/AS20261223004457_comm.jpg"
 }

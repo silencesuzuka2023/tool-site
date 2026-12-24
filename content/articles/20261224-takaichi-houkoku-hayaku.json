@@ -19,7 +19,12 @@
   "none": true
  },
  "thumbQuery": "Prime Minister's Office of Japan Kantei",
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/8f1QrAu.jpeg",
+  "https://i.imgur.com/b5JgcPA.jpeg",
+  "https://i.imgur.com/qiGGHL7.jpeg",
+  "https://i.imgur.com/tp5VNmp.jpeg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -2887,5 +2892,6 @@
    "陸上自衛隊の男性3等陸尉が「私的訓練」に参加後、死亡した事件"
   ]
  },
- "newsUrl": "https://asahi.5ch.io/test/read.cgi/newsplus/1798036967/"
+ "newsUrl": "https://asahi.5ch.io/test/read.cgi/newsplus/1798036967/",
+ "thumb": "https://i.imgur.com/tp5VNmp.jpeg"
 }
