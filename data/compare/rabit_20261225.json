@@ -1,0 +1,510 @@
+{
+ "at": "2026-12-25T04:56",
+ "blog": "ラビット速報",
+ "total": {
+  "n": 45,
+  "seen": 34,
+  "fetched": 1,
+  "published": 0
+ },
+ "byBoard": {
+  "5ch なんG": {
+   "n": 29,
+   "seen": 29,
+   "fetched": 1,
+   "published": 0
+  },
+  "おーぷん VIP": {
+   "n": 3,
+   "seen": 0,
+   "fetched": 0,
+   "published": 0
+  },
+  "5ch ニュー速・嫌儲": {
+   "n": 4,
+   "seen": 4,
+   "fetched": 0,
+   "published": 0
+  },
+  "元スレ不明": {
+   "n": 7,
+   "seen": 0,
+   "fetched": 0,
+   "published": 0
+  },
+  "5ch VIP": {
+   "n": 1,
+   "seen": 1,
+   "fetched": 0,
+   "published": 0
+  },
+  "その他": {
+   "n": 1,
+   "seen": 0,
+   "fetched": 0,
+   "published": 0
+  }
+ },
+ "rows": [
+  {
+   "id": "69044607",
+   "date": "2026-12-25 04:00:06",
+   "title": "【画像】愛子さまのランチｗｗｗｗｗｗｗｗ（学生時代）",
+   "board": "5ch なんG",
+   "key": 1798080986,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798080985"
+  },
+  {
+   "id": "69044580",
+   "date": "2026-12-25 03:00:35",
+   "title": "【速報】「忍者ハットリくん」来春テレ朝で実写ドラマ化ｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798029014,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798029014"
+  },
+  {
+   "id": "69044665",
+   "date": "2026-12-25 02:00:17",
+   "title": "【画像】二郎系ワンカップｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "おーぷん VIP",
+   "key": 1798115525,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044672",
+   "date": "2026-12-25 01:00:24",
+   "title": "【画像】イオン、かまぼこを100円で販売するかのような紛らわしい値札で日本人を騙しに来る・・・",
+   "board": "5ch ニュー速・嫌儲",
+   "key": 1798115836,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "news_1798115836"
+  },
+  {
+   "id": "69044678",
+   "date": "2026-12-25 00:00:29",
+   "title": "DJ SODAさん、サンタクロースになった結果ｗｗｗｗｗｗ （※動画あり）",
+   "board": "5ch なんG",
+   "key": 1798120038,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798120038"
+  },
+  {
+   "id": "69044675",
+   "date": "2026-12-24 23:13:42",
+   "title": "SASUKEに出ていた岩本理瑚ちゃん、可愛すぎると話題に（※画像あり）",
+   "board": "元スレ不明"
+  },
+  {
+   "id": "69044659",
+   "date": "2026-12-24 22:20:17",
+   "title": "【画像】女性声優さん、とんでもない契約書を渡されてしまう…",
+   "board": "5ch なんG",
+   "key": 1798102358,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798102358"
+  },
+  {
+   "id": "69044658",
+   "date": "2026-12-24 21:30:41",
+   "title": "【画像】セツクスしたい女子アナランキング2026がついに発表されるｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798106629,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798106629"
+  },
+  {
+   "id": "69044644",
+   "date": "2026-12-24 20:40:59",
+   "title": "ワイの嫁、オツパイが大きい。メーター超えの巨胸♡ （※画像あり）",
+   "board": "5ch なんG",
+   "key": 1798001206,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798001206"
+  },
+  {
+   "id": "69044616",
+   "date": "2026-12-24 20:00:40",
+   "title": "【悲報】河合郁人さん、嫌がる女性を個室に閉じ込めて強制性交&amp;動画撮影←これ ｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798083955,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798083955"
+  },
+  {
+   "id": "69044640",
+   "date": "2026-12-24 19:10:08",
+   "title": "【悲報】Vtuberさん、急に体調不良が多発してしまう ｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798003047,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798003048"
+  },
+  {
+   "id": "69044643",
+   "date": "2026-12-24 18:20:41",
+   "title": "【動画】ディズニー・シー、車椅子の人を四つん這いで歩かせて大炎上・・・",
+   "board": "5ch VIP",
+   "key": 1798089695,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "news4vip_1798089695"
+  },
+  {
+   "id": "69044638",
+   "date": "2026-12-24 17:43:27",
+   "title": "【画像】佳子さまがクリスマスイブに履いてるパンティｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798095604,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798095604"
+  },
+  {
+   "id": "69044611",
+   "date": "2026-12-24 16:50:50",
+   "title": "【動画】セクサロイドがもう完成間近な件wwwwwwwwwwwwwwwwww",
+   "board": "5ch なんG",
+   "key": 1798081543,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798081543"
+  },
+  {
+   "id": "69044606",
+   "date": "2026-12-24 15:50:40",
+   "title": "溝口の友達の逮捕されたキャバ嬢の自宅から現金1億wwwwwwwww",
+   "board": "5ch なんG",
+   "key": 1798082284,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798082284"
+  },
+  {
+   "id": "69044610",
+   "date": "2026-12-24 15:00:10",
+   "title": "【悲報】河合郁人さん、スピードワゴン小沢ファミリーで松本人志パーティにも参加していた・・・",
+   "board": "5ch なんG",
+   "key": 1798084351,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798084351"
+  },
+  {
+   "id": "69044614",
+   "date": "2026-12-24 14:15:14",
+   "title": "VTuberさん、クリスマスイブにリスナーとの結婚を発表→高額プランで聞かされた他リスナーがブチギレwwwwwwwwwwww",
+   "board": "元スレ不明"
+  },
+  {
+   "id": "69044602",
+   "date": "2026-12-24 13:50:28",
+   "title": "飯島愛（享年36）　没18年　なぜクリスマスイブに「孤独死」姿で発見されたのか",
+   "board": "5ch ニュー速・嫌儲",
+   "key": 1798075538,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "news_1798075538"
+  },
+  {
+   "id": "69044601",
+   "date": "2026-12-24 13:00:30",
+   "title": "悠仁さま、ご学友をケツバットでしばき遊ばせられるｗｗｗｗ （※画像あり）",
+   "board": "5ch なんG",
+   "key": 1798074444,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798074444"
+  },
+  {
+   "id": "69044600",
+   "date": "2026-12-24 12:12:31",
+   "title": "河合郁人、性的動画を女性から消すように言われ「俺しか見ない。流出したら俺が終わる」",
+   "board": "5ch なんG",
+   "key": 1798063994,
+   "seen": true,
+   "fetched": true,
+   "published": false,
+   "tid": "livegalileo_1798063994"
+  },
+  {
+   "id": "69044478",
+   "date": "2026-12-24 11:20:31",
+   "title": "【動画】炭治郎、メスガキを討伐wwwwwwwww",
+   "board": "5ch なんG",
+   "key": 1797933333,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1797933333"
+  },
+  {
+   "id": "69044599",
+   "date": "2026-12-24 11:08:07",
+   "title": "【速報】不正アクセスにより全国の競輪全レースが中止となり騒然",
+   "board": "元スレ不明"
+  },
+  {
+   "id": "69044497",
+   "date": "2026-12-24 10:30:45",
+   "title": "【画像】トヨタの女性社員ってこないな恰好してたんかｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "その他",
+   "key": 1797942892,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044504",
+   "date": "2026-12-24 09:40:26",
+   "title": "【悲報】寺内はっぴぃ(29)名前が理由で相手親から結婚を断られるｗｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "元スレ不明"
+  },
+  {
+   "id": "69044564",
+   "date": "2026-12-24 08:50:51",
+   "title": "新美味しんぼの栗田ゆう子ちゃん、エ□すぎるｗｗｗｗｗ （※画像あり）",
+   "board": "5ch なんG",
+   "key": 1798023223,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798023223"
+  },
+  {
+   "id": "69044531",
+   "date": "2026-12-24 08:00:01",
+   "title": "【動画】撮り鉄さん、楽しみにしてた電車の前に別の電車が来てしまったため罵声大会ｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch ニュー速・嫌儲",
+   "key": 1797983817,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "news_1797983817"
+  },
+  {
+   "id": "69044575",
+   "date": "2026-12-24 07:10:17",
+   "title": "ベトナムJKの制服、アジアで一番可愛いことが判明ｗｗｗｗ （※画像あり）",
+   "board": "5ch なんG",
+   "key": 1798035168,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798035168"
+  },
+  {
+   "id": "69044576",
+   "date": "2026-12-24 06:20:33",
+   "title": "【画像】最新の吉岡里帆さん(33)エチエチwwwwwwwwwwwwwwwwww",
+   "board": "5ch なんG",
+   "key": 1798038591,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798038591"
+  },
+  {
+   "id": "69044535",
+   "date": "2026-12-24 05:30:56",
+   "title": "【画像】新人声優さん、お胸営業をしてしまうｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1797991738,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1797991738"
+  },
+  {
+   "id": "69044577",
+   "date": "2026-12-24 04:30:58",
+   "title": "スリムクラブ真栄田「М-1叩いてるのは生活が上手くいっていない素人で性格悪いやつ」",
+   "board": "5ch なんG",
+   "key": 1798033790,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798033790"
+  },
+  {
+   "id": "69044554",
+   "date": "2026-12-24 03:30:33",
+   "title": "【動画】イギリスの首都ロンドンで月家賃1850ポンドで借りれる部屋wwwwwwwwwwwwwwww",
+   "board": "おーぷん VIP",
+   "key": 1798011121,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044551",
+   "date": "2026-12-24 02:30:42",
+   "title": "【悲報】阿部亮、「LIVE IN THE DARKNESS」と刻印したコインを作って配布していたｗｗ （※画像あり）",
+   "board": "5ch なんG",
+   "key": 1798007713,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798007713"
+  },
+  {
+   "id": "69044578",
+   "date": "2026-12-24 01:36:19",
+   "title": "U-NEXTがSASUKE2026の明日放送分をフライング配信ｗｗｗｗｗｗｗｗ",
+   "board": "元スレ不明"
+  },
+  {
+   "id": "69044571",
+   "date": "2026-12-24 00:20:27",
+   "title": "日刊スポーツ「国民民主以外の野郎は法案に反対している」（※原文ママ）",
+   "board": "5ch ニュー速・嫌儲",
+   "key": 1798029543,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "news_1798029543"
+  },
+  {
+   "id": "69044540",
+   "date": "2026-12-23 23:26:52",
+   "title": "【動画】令和の忘年会、とんでもないことになってしまうｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "おーぷん VIP",
+   "key": 1797998784,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044565",
+   "date": "2026-12-23 22:35:16",
+   "title": "【動画】ちゃんぴおんず、2024年の「タッチ」ネタを今年のM-1ファイナルで披露していたら優勝できたんじゃないかと話題に",
+   "board": "元スレ不明"
+  },
+  {
+   "id": "69044550",
+   "date": "2026-12-23 21:40:59",
+   "title": "人気av女優の撮影会限界突破wwwwwwwww （※画像あり）",
+   "board": "5ch なんG",
+   "key": 1797993914,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1797993914"
+  },
+  {
+   "id": "69044548",
+   "date": "2026-12-23 21:00:30",
+   "title": "福留光帆「事務所都合」で欠席、風吹ケイが代演へｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798008490,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798008490"
+  },
+  {
+   "id": "69044561",
+   "date": "2026-12-23 20:10:10",
+   "title": "【悲報】阿部亮容疑者、亡くなった三尉に妹の名前を呼ばせ何度も「ごめんなさい……」と言わせていた・・・",
+   "board": "5ch なんG",
+   "key": 1798002128,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798002128"
+  },
+  {
+   "id": "69044552",
+   "date": "2026-12-23 19:32:18",
+   "title": "【動画】ソープ嬢の女の子が&quot;指名を待ってる間&quot;にやってることがコチラwwwwwwwww",
+   "board": "5ch なんG",
+   "key": 1798009782,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798009782"
+  },
+  {
+   "id": "69044553",
+   "date": "2026-12-23 18:00:48",
+   "title": "河合郁人“ラブホ合コン”衝撃の実態「王様ゲームで男女を別室に誘導」ｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798013383,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798013383"
+  },
+  {
+   "id": "69044549",
+   "date": "2026-12-23 17:16:49",
+   "title": "「四千頭身」の都築拓紀さん、不起訴ｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1797987642,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1797987642"
+  },
+  {
+   "id": "69044544",
+   "date": "2026-12-23 16:30:06",
+   "title": "ちゃんぴおんずの敗者復活と決勝のネタを比較した動画が凄すぎると話題に（※動画あり）",
+   "board": "元スレ不明"
+  },
+  {
+   "id": "69044537",
+   "date": "2026-12-23 15:42:04",
+   "title": "【悲報】賢いAI、バカなAI、ついに頭脳に格差が出てきてしまうwwwwwwwwwwwwwwwwwwwwwwwwwww",
+   "board": "5ch なんG",
+   "key": 1797992379,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1797992379"
+  },
+  {
+   "id": "69044533",
+   "date": "2026-12-23 14:50:15",
+   "title": "『M-1』2026年大会はなぜネガティブ反応が目立つのか？「史上最低」と酷評される背景",
+   "board": "5ch なんG",
+   "key": 1797986671,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1797986669"
+  }
+ ]
+}
