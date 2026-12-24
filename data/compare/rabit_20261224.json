@@ -1,35 +1,35 @@
 {
- "at": "2026-12-24T05:07",
+ "at": "2026-12-24T09:44",
  "blog": "ラビット速報",
  "total": {
   "n": 45,
-  "seen": 32,
-  "fetched": 5,
+  "seen": 31,
+  "fetched": 4,
   "published": 1
  },
  "byBoard": {
+  "元スレ不明": {
+   "n": 5,
+   "seen": 0,
+   "fetched": 0,
+   "published": 0
+  },
   "5ch なんG": {
-   "n": 30,
-   "seen": 27,
-   "fetched": 2,
+   "n": 28,
+   "seen": 25,
+   "fetched": 1,
+   "published": 0
+  },
+  "5ch ニュー速・嫌儲": {
+   "n": 4,
+   "seen": 3,
+   "fetched": 1,
    "published": 0
   },
   "おーぷん VIP": {
    "n": 5,
    "seen": 0,
    "fetched": 0,
-   "published": 0
-  },
-  "元スレ不明": {
-   "n": 4,
-   "seen": 0,
-   "fetched": 0,
-   "published": 0
-  },
-  "5ch ニュー速・嫌儲": {
-   "n": 3,
-   "seen": 2,
-   "fetched": 1,
    "published": 0
   },
   "5ch ニュース速報+・芸スポ": {
@@ -46,6 +46,67 @@
   }
  },
  "rows": [
+  {
+   "id": "69044504",
+   "date": "2026-12-24 09:40:26",
+   "title": "【悲報】寺内はっぴぃ(29)名前が理由で相手親から結婚を断られるｗｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "元スレ不明"
+  },
+  {
+   "id": "69044564",
+   "date": "2026-12-24 08:50:51",
+   "title": "新美味しんぼの栗田ゆう子ちゃん、エ□すぎるｗｗｗｗｗ （※画像あり）",
+   "board": "5ch なんG",
+   "key": 1798023223,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798023223"
+  },
+  {
+   "id": "69044531",
+   "date": "2026-12-24 08:00:01",
+   "title": "【動画】撮り鉄さん、楽しみにしてた電車の前に別の電車が来てしまったため罵声大会ｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch ニュー速・嫌儲",
+   "key": 1797983817,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "news_1797983817"
+  },
+  {
+   "id": "69044575",
+   "date": "2026-12-24 07:10:31",
+   "title": "ベトナムJKの制服、アジアで一番可愛いことが判明ｗｗｗｗ （※画像あり）",
+   "board": "5ch なんG",
+   "key": 1798035168,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798035168"
+  },
+  {
+   "id": "69044576",
+   "date": "2026-12-24 06:20:33",
+   "title": "【画像】最新の吉岡里帆さん(33)エチエチwwwwwwwwwwwwwwwwww",
+   "board": "5ch なんG",
+   "key": 1798038591,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798038591"
+  },
+  {
+   "id": "69044535",
+   "date": "2026-12-24 05:30:56",
+   "title": "【画像】新人声優さん、お胸営業をしてしまうｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1797991738,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1797991738"
+  },
   {
    "id": "69044577",
    "date": "2026-12-24 04:30:58",
@@ -454,72 +515,6 @@
    "fetched": false,
    "published": false,
    "tid": "livegalileo_1797938042"
-  },
-  {
-   "id": "69044458",
-   "date": "2026-12-22 20:05:51",
-   "title": "【画像】テコンダー朴、「格闘を伴うイベント」に触れてしまうｗｗｗｗｗｗｗｗｗ",
-   "board": "5ch なんG",
-   "key": 1797899578,
-   "seen": true,
-   "fetched": false,
-   "published": false,
-   "tid": "livegalileo_1797899578"
-  },
-  {
-   "id": "69044471",
-   "date": "2026-12-22 19:18:19",
-   "title": "【画像】母子家庭の織田翔希くん、エルメスのコートを着て訪問ｗｗｗｗｗｗｗｗ",
-   "board": "5ch なんG",
-   "key": 1797924287,
-   "seen": true,
-   "fetched": true,
-   "published": false,
-   "tid": "livegalileo_1797924287"
-  },
-  {
-   "id": "69044461",
-   "date": "2026-12-22 18:30:28",
-   "title": "河合郁人「松本人志さんのパーティーによく参加してました」",
-   "board": "5ch なんG",
-   "key": 1797899531,
-   "seen": true,
-   "fetched": false,
-   "published": false,
-   "tid": "livegalileo_1797899531"
-  },
-  {
-   "id": "69044460",
-   "date": "2026-12-22 17:40:02",
-   "title": "【悲報】兵庫県女市議、不登校をポンコツ呼ばわりして大炎上wwwwwwwww",
-   "board": "5ch なんG",
-   "key": 1797911212,
-   "seen": true,
-   "fetched": false,
-   "published": false,
-   "tid": "livegalileo_1797911211"
-  },
-  {
-   "id": "69044459",
-   "date": "2026-12-22 17:00:40",
-   "title": "進次郎逆ギレwww「3通で想像つきますか」",
-   "board": "5ch なんG",
-   "key": 1797918241,
-   "seen": true,
-   "fetched": false,
-   "published": false,
-   "tid": "livegalileo_1797918241"
-  },
-  {
-   "id": "69044453",
-   "date": "2026-12-22 16:18:58",
-   "title": "【悲報】河合郁人さん、本人と連絡が取れない状態ｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗ",
-   "board": "5ch なんG",
-   "key": 1797898976,
-   "seen": true,
-   "fetched": false,
-   "published": false,
-   "tid": "livegalileo_1797898976"
   }
  ]
 }
