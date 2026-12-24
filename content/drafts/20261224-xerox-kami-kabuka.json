@@ -1256,5 +1256,8 @@
    "text": "AIに39+25の答えと計算方法を尋ねる。すると内部では全く違う計算方法なんだけども、指示された計算方法の提示には人間が理解しやすい計算方法を出してくる。\n\n外から観察して、内部で何をしてるのかがよく見えないらしいね。人間が賢いようにチューニングしたんだけど、どうやらその結果として、なかでやってることを隠して外に出力するようになったらしい。\nそして人間は賢くなったと喜んでる。"
   }
  ],
- "thumbQuery": "fax machine office"
+ "thumbQuery": "fax machine office",
+ "approvedImages": [
+  "https://jbpress.ismcdn.jp/mwimgs/3/e/600mw/img_3e74b4d7e0035c2597cffdaa2195e034193182.jpg"
+ ]
 }
