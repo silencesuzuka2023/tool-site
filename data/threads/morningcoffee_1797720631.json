@@ -3,23 +3,28 @@
  "key": "1797720631",
  "bbs": "morningcoffee",
  "title": "半年はアレしないでくださいとすごく念を押されたナマポ芸人、大谷雅恵さん(44) 24オーバーナイトおーつ",
- "res": 491,
- "ageHours": 115.8,
- "ikioi": 102,
+ "res": 497,
+ "ageHours": 117.8,
+ "ikioi": 101,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1797720631/",
  "cat": "idol",
  "board": "モ娘（狼）",
- "growth": 4,
+ "growth": 8,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
- "images": 119,
+ "images": 123,
  "reactions": 14,
  "eroHot": [
-  32
+  32,
+  491,
+  493
  ],
- "fetchedAt": "2026-12-24T18:39:47.554Z",
+ "ero": true,
+ "eroByContent": true,
+ "eroOK": true,
+ "fetchedAt": "2026-12-24T20:38:48.044Z",
  "posts": [
   {
    "no": 1,
@@ -3457,6 +3462,48 @@
    "date": "2026/12/25(金) 03:36:54.89",
    "id": "",
    "text": "結局忙しくなくて草\n\n215 ねぇ、名乗って  2026/12/25(金) 00:52:41.47 ID:ei5N137h0\nhttps://i.imgur.com/uPzF2dq.jpeg\nhttps://i.imgur.com/k28RnNu.jpeg\n\nhttps://i.imgur.com/jQEWPvt.jpeg"
+  },
+  {
+   "no": 492,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/25(金) 03:59:15.15",
+   "id": "",
+   "text": ">>215\n大方の予想通りマチアプブロックもしくは逃亡されたか"
+  },
+  {
+   "no": 493,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/25(金) 04:17:52.54",
+   "id": "",
+   "text": "https://i.imgur.com/Aq5Dx4X.jpeg\nhttps://i.imgur.com/bcqhGCZ.jpeg\nhttps://i.imgur.com/t4EBSwy.jpeg\nhttps://i.imgur.com/iiDeta5.jpeg"
+  },
+  {
+   "no": 494,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/25(金) 05:16:36.00",
+   "id": "",
+   "text": "なんで保護費入ったらその日のうちにすぐ使うんだよ\n貯めることを覚えろ"
+  },
+  {
+   "no": 495,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/25(金) 05:24:05.43",
+   "id": "",
+   "text": "男は食えなかったので食に走るか実に卑しくてわかりやすいｗ\n年末年始ヤケ喰いしまくってさらなる増量が期待される"
+  },
+  {
+   "no": 496,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/25(金) 05:27:52.82",
+   "id": "",
+   "text": "一人暮らしでホールケーキ一人で食らうってマジか"
+  },
+  {
+   "no": 497,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/25(金) 05:32:36.25",
+   "id": "",
+   "text": "毎日2合飯食らってる大谷さんの食欲を舐めてはいけない\nホールケーキもモスチキンも秒で消える"
   }
  ]
 }
