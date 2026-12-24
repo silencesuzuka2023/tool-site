@@ -3,13 +3,13 @@
  "key": "1796570087",
  "bbs": "skate",
  "title": "フィギュアスケート★女子ジュニア Part172(SLIP)",
- "res": 211,
- "ageHours": 439.9,
+ "res": 213,
+ "ageHours": 440.4,
  "ikioi": 12,
  "url": "https://mevius.5ch.io/test/read.cgi/skate/1796570087/",
  "cat": "athlete",
  "board": "スケート",
- "growth": 3,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 0,
  "reactions": 13,
  "eroHot": [],
- "fetchedAt": "2026-12-24T23:10:13.230Z",
+ "fetchedAt": "2026-12-24T23:40:50.202Z",
  "posts": [
   {
    "no": 1,
@@ -1495,6 +1495,20 @@
    "date": "2026/12/25(金) 07:57:56.35",
    "id": "S3JAPgGl0XMAS",
    "text": "テレビで観られるのは後半Ｇだけか、残念。"
+  },
+  {
+   "no": 212,
+   "name": "氷上の名無しさん＠実況厳禁",
+   "date": "2026/12/25(金) 08:26:14.34",
+   "id": "kz5tnydC0XMAS",
+   "text": "CSでライブ中継あるよ"
+  },
+  {
+   "no": 213,
+   "name": "氷上の名無しさん＠実況厳禁",
+   "date": "2026/12/25(金) 08:38:38.59",
+   "id": "+MFkvMe50XMAS",
+   "text": "FODをテレビで見たらいい\n対応してないテレビでもストリーミングデバイス買えば見られる"
   }
  ]
 }
