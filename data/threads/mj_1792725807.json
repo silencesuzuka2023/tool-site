@@ -3,13 +3,13 @@
  "key": "1792725807",
  "bbs": "mj",
  "title": "麻雀一番街 35丁目",
- "res": 672,
- "ageHours": 1492.2,
+ "res": 673,
+ "ageHours": 1497.8,
  "ikioi": 11,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1792725807/",
  "cat": "mahjong",
  "board": "麻雀・他",
- "growth": 6,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -18,7 +18,7 @@
  "images": 10,
  "reactions": 20,
  "eroHot": [],
- "fetchedAt": "2026-12-24T07:38:15.438Z",
+ "fetchedAt": "2026-12-24T13:09:56.080Z",
  "posts": [
   {
    "no": 1,
@@ -4723,6 +4723,13 @@
    "date": "2026/12/24(木) 16:20:16.80",
    "id": "BJgKK/24",
    "text": ">>671\nサンキュー"
+  },
+  {
+   "no": 673,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/24(木) 21:46:39.42",
+   "id": "MMxwWhh2",
+   "text": "プレゼント目当てで三東を打ってるけど\nやっぱ半荘と違って肉入率が高いから理不尽すぎる展開が少ないし\n気前よく振り込んでくれるの多いから打ってて楽しいわ"
   }
  ]
 }
