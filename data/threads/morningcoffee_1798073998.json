@@ -3,13 +3,13 @@
  "key": "1798073998",
  "bbs": "morningcoffee",
  "title": "巨人ゴジラ30",
- "res": 471,
- "ageHours": 17.6,
- "ikioi": 643,
+ "res": 475,
+ "ageHours": 19.1,
+ "ikioi": 596,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1798073998/",
  "cat": "idol",
  "board": "モ娘（狼）",
- "growth": 4,
+ "growth": 6,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -19,7 +19,7 @@
  "eroHot": [
   8
  ],
- "fetchedAt": "2026-12-24T18:36:23.222Z",
+ "fetchedAt": "2026-12-24T20:09:53.740Z",
  "posts": [
   {
    "no": 1,
@@ -3317,6 +3317,34 @@
    "date": "2026/12/25(金) 03:15:39.17",
    "id": "",
    "text": "サメ編成トップ"
+  },
+  {
+   "no": 472,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/25(金) 04:05:18.35",
+   "id": "",
+   "text": "うない名ばかり編成トップ"
+  },
+  {
+   "no": 473,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/25(金) 05:07:56.72",
+   "id": "",
+   "text": "中日戦力外の宇佐見真吾がオイシックス入団　巨人、日本ハム、中日で通算１１年…近日中に発表\nhttps://news.yahoo.co.jp/articles/362039127588e6f2ffdeb8bc98d7a8e5ad88ccad"
+  },
+  {
+   "no": 474,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/25(金) 05:08:06.53",
+   "id": "",
+   "text": "【阪神】オリックス・ロッテへの人的保障　返答は年明け　嶌村聡球団本部長「１月の早いところで、と両球団からうかがった」\nhttps://news.yahoo.co.jp/articles/c66b2176c6490395cee2e429ae6a37535742473f"
+  },
+  {
+   "no": 475,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/25(金) 05:08:25.18",
+   "id": "",
+   "text": "【阪神】嶌村聡球団本部長「継続で１月もしていきたい」育成契約打診中の中川勇斗に言及「本人と向かい合って話をしていきたい」\nhttps://news.yahoo.co.jp/articles/de7a3968b02291c93dde9f94ee279fc52bfd612b"
   }
  ]
 }
