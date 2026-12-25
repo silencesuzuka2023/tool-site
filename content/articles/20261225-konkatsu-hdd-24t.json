@@ -105,5 +105,8 @@
    "style": "xl"
   }
  ],
- "thumbQuery": "hard disk drive"
+ "thumbQuery": [
+  "hard disk drive",
+  "HDD"
+ ]
 }
