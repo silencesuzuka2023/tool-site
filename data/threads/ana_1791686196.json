@@ -3,21 +3,21 @@
  "key": "1791686196",
  "bbs": "ana",
  "title": "テレビ朝日アナウンサーズ 71",
- "res": 252,
- "ageHours": 1805,
+ "res": 256,
+ "ageHours": 1813,
  "ikioi": 3,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1791686196/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 4,
+ "growth": 6,
  "trend": null,
  "periodic": true,
  "must": null,
  "score": 0,
- "images": 0,
+ "images": 1,
  "reactions": 2,
  "eroHot": [],
- "fetchedAt": "2026-12-25T07:39:08.972Z",
+ "fetchedAt": "2026-12-25T15:39:13.173Z",
  "posts": [
   {
    "no": 1,
@@ -1782,6 +1782,34 @@
    "date": "2026/12/25(金) 16:26:07.02",
    "id": "NPbLyKoo0",
    "text": "12月28日『スーパーJチャンネル』年内最後の放送となります。"
+  },
+  {
+   "no": 253,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/25(金) 23:54:11.48",
+   "id": "JFqvErIu0",
+   "text": "ミュージックステーション\n年明けから草薙アナがタモリさんの後釜\n10月からの谷アナとの局アナ同士での司会"
+  },
+  {
+   "no": 254,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/26(土) 00:11:13.24",
+   "id": "xMqe8Sh80",
+   "text": "米休場【25日】"
+  },
+  {
+   "no": 255,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/26(土) 00:12:01.69",
+   "id": "3Ys6nwDW0",
+   "text": "これは誰だった\nhttps://i.imgur.com/0TaQEsV.jpeg"
+  },
+  {
+   "no": 256,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/26(土) 00:32:08.46",
+   "id": "cc2F7x8y0",
+   "text": "ANNニュース（最終） 12/25\n所村武蔵"
   }
  ]
 }

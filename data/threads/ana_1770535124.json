@@ -3,13 +3,13 @@
  "key": "1770535124",
  "bbs": "ana",
  "title": "【代役】アナウンサー等担当情報 26.02 ～【変更】",
- "res": 943,
- "ageHours": 7672.3,
+ "res": 945,
+ "ageHours": 7688.3,
  "ikioi": 3,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1770535124/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 6,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 6,
  "reactions": 2,
  "eroHot": [],
- "fetchedAt": "2026-12-24T23:37:59.953Z",
+ "fetchedAt": "2026-12-25T15:39:11.229Z",
  "posts": [
   {
    "no": 1,
@@ -6619,6 +6619,20 @@
    "date": "2026/12/25(金) 08:31:47.16",
    "id": "xdpjCloR",
    "text": "EX ANNニュース(深夜) 12/25\n三山賀子"
+  },
+  {
+   "no": 944,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/26(土) 00:13:42.78",
+   "id": "xMqe8Sh8",
+   "text": "2026/12/26(土) 16:30-18:00 堀潤Times 年末SP テレビ朝日"
+  },
+  {
+   "no": 945,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/26(土) 00:26:49.08",
+   "id": "xMqe8Sh8",
+   "text": "TBS Nスタ 12/26\n杉原凜"
   }
  ]
 }
