@@ -3,13 +3,13 @@
  "key": "1797324110",
  "bbs": "ana",
  "title": "■静岡のアナ総合スレッド166■",
- "res": 204,
- "ageHours": 230.4,
+ "res": 206,
+ "ageHours": 234,
  "ikioi": 21,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1797324110/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 3,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 3,
  "reactions": 2,
  "eroHot": [],
- "fetchedAt": "2026-12-24T23:09:50.178Z",
+ "fetchedAt": "2026-12-25T02:42:24.781Z",
  "posts": [
   {
    "no": 1,
@@ -1446,6 +1446,20 @@
    "date": "2026/12/25(金) 08:00:10.16",
    "id": "CtSrFp1M",
    "text": "来週火曜日シマエナガちゃん図鑑\nTBS佐々木舞音がお渡し会\nただし\nジュンク堂本店"
+  },
+  {
+   "no": 205,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/25(金) 11:24:28.61",
+   "id": "u1YYcwW1",
+   "text": "室伏さんサンタ帽だけ被る"
+  },
+  {
+   "no": 206,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/25(金) 11:40:36.41",
+   "id": "8pNVNh8b",
+   "text": "森山ちゃん黒サンタコスプレみたいな衣装"
   }
  ]
 }
