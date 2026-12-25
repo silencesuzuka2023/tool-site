@@ -3,13 +3,13 @@
  "key": "1796570087",
  "bbs": "skate",
  "title": "フィギュアスケート★女子ジュニア Part172(SLIP)",
- "res": 223,
- "ageHours": 449.4,
+ "res": 225,
+ "ageHours": 449.9,
  "ikioi": 12,
  "url": "https://mevius.5ch.io/test/read.cgi/skate/1796570087/",
  "cat": "athlete",
  "board": "スケート",
- "growth": 6,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 0,
  "reactions": 13,
  "eroHot": [],
- "fetchedAt": "2026-12-25T08:39:20.812Z",
+ "fetchedAt": "2026-12-25T09:10:04.476Z",
  "posts": [
   {
    "no": 1,
@@ -1579,6 +1579,20 @@
    "date": "2026/12/25(金) 17:34:45.16",
    "id": "4HxoikNE0XMAS",
    "text": "全日本か世界ジュニアで台乗りすると特強になれる"
+  },
+  {
+   "no": 224,
+   "name": "氷上の名無しさん＠実況厳禁",
+   "date": "2026/12/25(金) 17:43:04.61",
+   "id": "Y2ti5KJs0XMAS",
+   "text": "まさか岡さんが山田さん宮崎さんの上をいくとは思わんかった\nこれはフリー勝負ですね"
+  },
+  {
+   "no": 225,
+   "name": "氷上の名無しさん＠実況厳禁",
+   "date": "2026/12/25(金) 17:53:16.77",
+   "id": "4HxoikNE0XMAS",
+   "text": "宮崎を代表にするのはちょっと怖い気もする"
   }
  ]
 }
