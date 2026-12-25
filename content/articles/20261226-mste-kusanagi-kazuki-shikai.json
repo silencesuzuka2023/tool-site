@@ -25,7 +25,9 @@
    }
   ]
  },
- "approvedImages": [],
+ "approvedImages": [
+  "https://pbs.twimg.com/media/HaY7DkDaoAAGtrw.jpg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
