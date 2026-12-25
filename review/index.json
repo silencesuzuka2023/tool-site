@@ -597,7 +597,7 @@
  {
   "n": 119,
   "url": "http://pbs.twimg.com/media/HZ5JystbwAE_bNC.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0119"
  },
  {
   "n": 120,
@@ -721,32 +721,47 @@
  },
  {
   "n": 144,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AKG_C214_Condenser_microphone.jpg?width=800",
+  "url": "https://pbs.twimg.com/media/HaY7DkDaoAAGtrw.jpg",
   "file": "review/img/0144"
  },
  {
   "n": 145,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ea_f20_microphone.jpg?width=800",
+  "url": "https://i.imgur.com/Kk9i1jh.jpeg",
   "file": "review/img/0145"
  },
  {
   "n": 146,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AKG_C214_condenser_microphone_with_H85_shock_mount.jpg?width=800",
+  "url": "https://i.imgur.com/UYMyDD3.jpeg",
   "file": "review/img/0146"
  },
  {
   "n": 147,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_Snowflake_USB_microphone.jpg?width=800",
+  "url": "https://i.imgur.com/MP0vZKN.jpeg",
   "file": "review/img/0147"
  },
  {
   "n": 148,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Studio_microphone_with_pop-shield_crop.jpg?width=800",
+  "url": "https://i.imgur.com/EHFjEtG.jpeg",
   "file": "review/img/0148"
  },
  {
   "n": 149,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aston_Origin_large_diaphragm_condenser_microphone.jpg?width=800",
+  "url": "https://i.imgur.com/z9HKUvv.jpeg",
   "file": "review/img/0149"
+ },
+ {
+  "n": 150,
+  "url": "https://i.imgur.com/17poM1U.jpeg",
+  "file": "review/img/0150"
+ },
+ {
+  "n": 151,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261225-00000355-spnannex-000-20-view.jpg?exp=10800",
+  "file": "review/img/0151"
+ },
+ {
+  "n": 152,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261225-00000355-spnannex-000-20-view.jpg",
+  "file": "review/img/0152"
  }
 ]
