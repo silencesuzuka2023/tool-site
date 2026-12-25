@@ -29,7 +29,8 @@
    "name": "以下、5ちゃんねるからVIPがお送りします",
    "date": "2026/12/25(金) 15:18:54.776",
    "id": "ZNuommS60XMAS",
-   "text": "これからラブホ\nhttps://i.imgur.com/Ln9ap5G.jpeg"
+   "text": "これからラブホ\nhttps://i.imgur.com/Ln9ap5G.jpeg",
+   "style": "bold"
   },
   {
    "no": 2,
@@ -85,14 +86,16 @@
    "name": "以下、5ちゃんねるからVIPがお送りします",
    "date": "2026/12/25(金) 15:23:57.586",
    "id": "x5lZ08PZ0XMAS",
-   "text": "またお前らキモい画面見ながら歩いてんのか"
+   "text": "またお前らキモい画面見ながら歩いてんのか",
+   "style": "bold"
   },
   {
    "no": 10,
    "name": "以下、5ちゃんねるからVIPがお送りします",
    "date": "2026/12/25(金) 15:26:06.903",
    "id": "ZNuommS60XMAS",
-   "text": "ラブホ着いた\nhttps://i.imgur.com/5bRLYFw.jpeg"
+   "text": "ラブホ着いた\nhttps://i.imgur.com/5bRLYFw.jpeg",
+   "style": "bold"
   },
   {
    "no": 11,
@@ -120,7 +123,8 @@
    "name": "以下、5ちゃんねるからVIPがお送りします",
    "date": "2026/12/25(金) 15:32:37.775",
    "id": "8VlYt8dG0XMAS",
-   "text": "正月休み入る前に割とマジで病院行ったほうがいい"
+   "text": "正月休み入る前に割とマジで病院行ったほうがいい",
+   "style": "red"
   }
  ]
 }
