@@ -3,13 +3,13 @@
  "key": "1789304980",
  "bbs": "athletics",
  "title": "不破聖衣来 64",
- "res": 950,
- "ageHours": 2469,
+ "res": 951,
+ "ageHours": 2469.5,
  "ikioi": 9,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1789304980/",
  "cat": "athlete",
  "board": "陸上競技",
- "growth": 4,
+ "growth": 3,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 45,
  "reactions": 25,
  "eroHot": [],
- "fetchedAt": "2026-12-25T10:10:30.903Z",
+ "fetchedAt": "2026-12-25T10:40:05.477Z",
  "posts": [
   {
    "no": 1,
@@ -6668,6 +6668,13 @@
    "date": "2026/12/25(金) 19:04:43.60",
    "id": "VRswLvW4",
    "text": "仕方がない 場合もある"
+  },
+  {
+   "no": 951,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/25(金) 19:19:32.50",
+   "id": "pcycUioZ",
+   "text": "1ミリも問題ない\n怪我が治ったなら出ればいい"
   }
  ]
 }
