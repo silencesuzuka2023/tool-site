@@ -3,24 +3,12 @@
  "key": "1798213389",
  "bbs": "news4vip",
  "title": "眼鏡女だけど偏見言ってみ",
- "res": 102,
- "ageHours": 0.9,
- "ikioi": 2448,
+ "res": 104,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1798213389/",
- "cat": "other",
+ "cat": "news",
  "board": "ニュー速VIP",
- "autoCat": true,
- "growth": 86,
- "trend": null,
- "periodic": false,
- "must": null,
- "score": 6,
  "images": 2,
- "reactions": 3,
- "eroHot": [
-  13
- ],
- "fetchedAt": "2026-12-25T16:39:44.406Z",
+ "fetchedAt": "2026-12-25T16:45:13.256Z",
  "posts": [
   {
    "no": 1,
@@ -735,6 +723,20 @@
    "date": "2026/12/26(土) 01:36:52.891",
    "id": "rlpyzEn/a",
    "text": "ストーカーはさっさと弁護士通して潰せ"
+  },
+  {
+   "no": 103,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/26(土) 01:41:50.725",
+   "id": "GfeCd6Wc0",
+   "text": ">>102\n急にどうした…？"
+  },
+  {
+   "no": 104,
+   "name": "",
+   "date": "2026/12/26(土) 01:45:05.630",
+   "id": "EMVr+IXD0",
+   "text": "どこのメガネ屋さんで買ってる？"
   }
  ]
 }
