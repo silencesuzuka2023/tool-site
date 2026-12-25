@@ -1141,5 +1141,13 @@
    "「コスプレ紅白歌合戦」",
    "「本気で作り」"
   ]
- }
+ },
+ "approvedImages": [
+  "https://i.imgur.com/YWsKYOa.jpeg",
+  "https://i.imgur.com/7bI95Cv.jpeg"
+ ],
+ "rejectedImages": [
+  "https://pbs.twimg.com/media/D8iAFqyUwAA6xKc.jpg"
+ ],
+ "thumb": "https://magmix.jp/wp-content/uploads/2027/12/261225-syo-00.jpg"
 }

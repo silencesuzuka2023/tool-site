@@ -6186,5 +6186,12 @@
   "bold": [
    "氏名、電話番号、住所、口座番号を含む情報"
   ]
- }
+ },
+ "approvedImages": [
+  "https://i.imgur.com/wum3ldI.png",
+  "https://i.imgur.com/jb5GNfp.jpeg",
+  "https://i.imgur.com/yJeQAFr.jpeg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4091070025122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=1ea53bf988c704a1cf598ef354c0f3a6"
 }
