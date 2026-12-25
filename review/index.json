@@ -32,7 +32,7 @@
  {
   "n": 6,
   "url": "http://pbs.twimg.com/media/HaCrSdRbYAEWXnC.jpg:orig#.jpg",
-  "file": "review/img/0006"
+  "error": "HTTP Error 520: <none>"
  },
  {
   "n": 7,
@@ -662,7 +662,7 @@
  {
   "n": 132,
   "url": "https://foods.jr-cross.co.jp/matsuri/lib/img/mt_upload/00000634_eye_catch_2.jpg",
-  "error": "<urlopen error timed out>"
+  "file": "review/img/0132"
  },
  {
   "n": 133,
