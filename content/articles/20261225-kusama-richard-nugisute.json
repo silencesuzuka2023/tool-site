@@ -15,7 +15,10 @@
  "ikioi": 3192,
  "res": 135,
  "publishedAt": "2026-12-25T21:20:00+09:00",
- "thumbQuery": "Shinbashi Enbujo theatre",
+ "thumbQuery": [
+  "Shinbashi Enbujo",
+  "musical theatre stage"
+ ],
  "shop": {
   "items": [
    {

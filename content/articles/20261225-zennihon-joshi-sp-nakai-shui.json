@@ -16,7 +16,10 @@
  "ikioi": 641,
  "res": 535,
  "publishedAt": "2026-12-25T21:10:00+09:00",
- "thumbQuery": "figure skating competition ice rink",
+ "thumbQuery": [
+  "figure skating",
+  "ice skating rink Japan"
+ ],
  "shop": {
   "items": [
    {
