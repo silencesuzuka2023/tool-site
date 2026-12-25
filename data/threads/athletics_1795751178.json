@@ -3,21 +3,21 @@
  "key": "1795751178",
  "bbs": "athletics",
  "title": "箱根駅伝予選会152",
- "res": 591,
- "ageHours": 673.9,
+ "res": 595,
+ "ageHours": 675.4,
  "ikioi": 21,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1795751178/",
  "cat": "athlete",
  "board": "陸上競技",
- "growth": 4,
+ "growth": 7,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
- "images": 6,
+ "images": 7,
  "reactions": 18,
  "eroHot": [],
- "fetchedAt": "2026-12-25T05:39:21.544Z",
+ "fetchedAt": "2026-12-25T07:10:11.590Z",
  "posts": [
   {
    "no": 1,
@@ -4155,6 +4155,34 @@
    "date": "2026/12/25(金) 14:20:19.73",
    "id": "FdeP0GNPr",
    "text": ">>585\n箱根は山次第\nところで各大学の山要員お前知ってるの？教えてくれ"
+  },
+  {
+   "no": 592,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/25(金) 14:58:55.18",
+   "id": "pyTeLea00",
+   "text": ">>588\nへー、法政の方が\n中央・東海よりシードを取っているのか"
+  },
+  {
+   "no": 593,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/25(金) 15:43:18.71",
+   "id": "rcxllxDA0",
+   "text": "山梨落ちぶれたなぁ\n毎回毎回山下り弱くて後はチンタラ繰り上げ連発してる印象しかない"
+  },
+  {
+   "no": 594,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/25(金) 15:44:37.84",
+   "id": "ezUoUSvl0",
+   "text": "坪田はようやっとる\n\nhttps://i.imgur.com/rbzcR2h.jpeg"
+  },
+  {
+   "no": 595,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/25(金) 15:54:28.20",
+   "id": "pyTeLea00",
+   "text": ">>594\nやり繰り上手の坪田さん"
   }
  ]
 }
