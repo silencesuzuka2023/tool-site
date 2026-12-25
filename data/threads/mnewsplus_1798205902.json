@@ -3,12 +3,22 @@
  "key": "1798205902",
  "bbs": "mnewsplus",
  "title": "Charさん息子のJESSEを在宅起訴　コカイン使用罪  [muffin★]",
- "res": 126,
+ "res": 127,
+ "ageHours": 3.5,
+ "ikioi": 870,
  "url": "https://hayabusa9.5ch.io/test/read.cgi/mnewsplus/1798205902/",
  "cat": "news",
  "board": "芸スポ速報+",
+ "autoCat": true,
+ "growth": 6,
+ "trend": null,
+ "periodic": false,
+ "must": null,
+ "score": 3,
  "images": 0,
- "fetchedAt": "2026-12-25T16:45:06.478Z",
+ "reactions": 1,
+ "eroHot": [],
+ "fetchedAt": "2026-12-25T17:10:14.540Z",
  "posts": [
   {
    "no": 1,
@@ -891,6 +901,13 @@
    "date": "2026/12/26(土) 01:43:41.13",
    "id": "7jk0mXnA0",
    "text": "アクシューーーーン\n・テテテ・テテテ"
+  },
+  {
+   "no": 127,
+   "name": "名無しさん＠恐縮です",
+   "date": "2026/12/26(土) 01:51:29.74",
+   "id": "O/atcuJE0",
+   "text": ">>123\n作曲とかには関係しそうだよな"
   }
  ]
 }
