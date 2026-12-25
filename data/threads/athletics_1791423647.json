@@ -3,21 +3,21 @@
  "key": "1791423647",
  "bbs": "athletics",
  "title": "【市民】マラソン＆ロードレース238レース目【総合】",
- "res": 930,
- "ageHours": 1881.9,
+ "res": 933,
+ "ageHours": 1882.5,
  "ikioi": 12,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1791423647/",
  "cat": "athlete",
  "board": "陸上競技",
- "growth": 4,
+ "growth": 7,
  "trend": null,
  "periodic": true,
  "must": null,
  "score": 0,
  "images": 8,
- "reactions": 24,
+ "reactions": 25,
  "eroHot": [],
- "fetchedAt": "2026-12-25T11:39:56.652Z",
+ "fetchedAt": "2026-12-25T12:10:16.103Z",
  "posts": [
   {
    "no": 1,
@@ -6528,6 +6528,27 @@
    "date": "2026/12/25(金) 20:14:22.64",
    "id": "MpsC7HS9",
    "text": ">>928\nダメダメそういうの\n初心者排除したら業界は廃れる"
+  },
+  {
+   "no": 931,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/25(金) 20:52:55.10",
+   "id": "+wwxPTrP",
+   "text": ">>929\nエリートならそうだけど市民マラソンレベルなら地元クラブか大学生でいけるやろ"
+  },
+  {
+   "no": 932,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/25(金) 20:56:49.94",
+   "id": "oYezRMdz",
+   "text": "明日は最高のマラソン日和やな"
+  },
+  {
+   "no": 933,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/25(金) 21:05:13.66",
+   "id": "XSAvwsiR",
+   "text": "明日関東は雨やろ"
   }
  ]
 }
