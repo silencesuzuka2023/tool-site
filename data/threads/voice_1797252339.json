@@ -3,13 +3,13 @@
  "key": "1797252339",
  "bbs": "voice",
  "title": "声優総合板　雑談スレ★84",
- "res": 229,
- "ageHours": 263.9,
+ "res": 232,
+ "ageHours": 264.9,
  "ikioi": 21,
  "url": "https://rio2016.5ch.io/test/read.cgi/voice/1797252339/",
  "cat": "seiyu",
  "board": "声優総合",
- "growth": 6,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 25,
  "reactions": 4,
  "eroHot": [],
- "fetchedAt": "2026-12-25T12:39:50.596Z",
+ "fetchedAt": "2026-12-25T13:40:31.491Z",
  "posts": [
   {
    "no": 1,
@@ -1621,6 +1621,27 @@
    "date": "2026/12/25(金) 21:30:46.60",
    "id": "N0ZmfoJm",
    "text": "ガイジに構うな"
+  },
+  {
+   "no": 230,
+   "name": "声の出演：名無しさん",
+   "date": "2026/12/25(金) 22:05:39.00",
+   "id": "FA3M7A8I",
+   "text": ">>222\nそれ言うなら「度肝を抜かれた」だろ\n日本語ヘタクソか"
+  },
+  {
+   "no": 231,
+   "name": "声の出演：名無しさん",
+   "date": "2026/12/25(金) 22:34:00.60",
+   "id": "eVeEURqO",
+   "text": "島袋美由利\n下地紫野\n\nhttps://video.twimg.com/amplify_video/2136278885797109760/vid/avc1/1920x1080/OWq-3bAqnkGnObFA.mp4"
+  },
+  {
+   "no": 232,
+   "name": "声の出演：名無しさん",
+   "date": "2026/12/25(金) 22:38:31.08",
+   "id": "eVeEURqO",
+   "text": "南條愛乃\nhttps://video.twimg.com/amplify_video/2136287328712941568/vid/avc1/1280x720/ApcAtI7yqX0O0DU3.mp4"
   }
  ]
 }
