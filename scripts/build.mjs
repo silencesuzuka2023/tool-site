@@ -523,7 +523,7 @@ await fs.writeFile(path.join(OUT, 'rss-gallery.xml'), rssOf(arts.filter((a) => G
 for (const c of CATS) { const l = arts.filter((a) => a.cat === c.id); if (l.length) await fs.writeFile(path.join(OUT, `rss-${c.id}.xml`), rssOf(l, `${SITE.name}（${c.label}）`, [2, 1, 30])); }
 // 画像検索から人が来るように：画像サイトマップ（運営者 2026-12-18 #36）
 { const xe = (t) => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-  const rows = arts.filter((a) => a.cat !== 'mahjong').map((a) => { const us = [...new Set([...(a.approvedImages || []).filter((u) => IS_IMG.test(fixUrl(u))).map(fixUrl)])].slice(0, 30); if (!us.length) return ''; const cap = ((a.tags || [])[0] ? a.tags[0] + ' ' : '') + a.title.replace(/【[^】]*】/g, '').slice(0, 60);
+  const rows = arts.filter((a) => a.cat !== 'mahjong' && !thin(a)).map((a) => { // noindex の薄い記事は画像サイトマップにも入れない（2026-12-25 Search Console「サイトマップ内のページが noindex」） const us = [...new Set([...(a.approvedImages || []).filter((u) => IS_IMG.test(fixUrl(u))).map(fixUrl)])].slice(0, 30); if (!us.length) return ''; const cap = ((a.tags || [])[0] ? a.tags[0] + ' ' : '') + a.title.replace(/【[^】]*】/g, '').slice(0, 60);
     return `<url><loc>${SITE.url}/a/${a.slug}/</loc>${us.map((u) => `<image:image><image:loc>${xe(imgUrl(u))}</image:loc><image:caption>${xe(cap)}</image:caption></image:image>`).join('')}</url>`; }).join('');
   await fs.writeFile(path.join(OUT, 'sitemap-images.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">${rows}</urlset>`); }
 // 人物・キャラの一覧ページ（運営者 2026-12-18 #35）
