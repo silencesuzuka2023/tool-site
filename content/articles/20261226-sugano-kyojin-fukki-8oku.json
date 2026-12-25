@@ -30,7 +30,11 @@
    }
   ]
  },
- "approvedImages": [],
+ "approvedImages": [
+  "https://pbs.twimg.com/media/HaTVGX7a4AAz4_W.jpg",
+  "https://i.imgur.com/6Dymvns.png",
+  "https://i.imgur.com/c5Ilqxa.png"
+ ],
  "rejectedImages": [],
  "thumbQuery": "Tokyo Dome baseball",
  "posts": [
@@ -3100,5 +3104,6 @@
    "id": "czEPNBmD",
    "text": "今年は異様に多いね阪神関連の荒らしが\n昔の阪神荒らしはキャラ立っててちょっと面白い奴とかもいたんだけどな"
   }
- ]
+ ],
+ "thumb": "https://pbs.twimg.com/media/HaTVGX7a4AAz4_W.jpg"
 }

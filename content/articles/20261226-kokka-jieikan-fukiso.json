@@ -19,7 +19,9 @@
  "shop": {
   "none": true
  },
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/tp5VNmp.jpeg"
+ ],
  "rejectedImages": [],
  "thumbQuery": "Japan Self-Defense Forces band",
  "posts": [
@@ -787,5 +789,6 @@
    "自民党の党大会で現役の自衛隊員が国歌を歌唱"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/58e080b1f1b7113bbaac136ea39ed63caff518f2"
+ "newsUrl": "https://news.yahoo.co.jp/articles/58e080b1f1b7113bbaac136ea39ed63caff518f2",
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261225-06657148-nnn-000-2-view.jpg"
 }

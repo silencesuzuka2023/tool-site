@@ -30,7 +30,12 @@
    }
   ]
  },
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/jaIpAyE.jpg",
+  "https://i.imgur.com/WaTYUMf.jpg",
+  "https://i.imgur.com/BloM39M.png",
+  "https://i.imgur.com/9BRf1e6.jpeg"
+ ],
  "rejectedImages": [],
  "newsUrl": "https://news.yahoo.co.jp/expert/articles/346f94d912c0fd6d456312527d8353bf904f64d5",
  "thumbQuery": "cigarette ashtray",
@@ -1497,5 +1502,6 @@
   "bold": [
    "加熱式タバコの「実験場」"
   ]
- }
+ },
+ "thumb": "https://i.imgur.com/BloM39M.png"
 }

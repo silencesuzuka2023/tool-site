@@ -697,5 +697,8 @@
   ]
  },
  "newsUrl": "https://www.oricon.co.jp/news/2502646/",
- "thumbQuery": "recording studio microphone"
+ "thumbQuery": [
+  "microphone",
+  "condenser microphone"
+ ]
 }
