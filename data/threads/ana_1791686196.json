@@ -3,13 +3,13 @@
  "key": "1791686196",
  "bbs": "ana",
  "title": "テレビ朝日アナウンサーズ 71",
- "res": 256,
- "ageHours": 1813,
+ "res": 258,
+ "ageHours": 1819.5,
  "ikioi": 3,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1791686196/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 6,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 1,
  "reactions": 2,
  "eroHot": [],
- "fetchedAt": "2026-12-25T15:39:13.173Z",
+ "fetchedAt": "2026-12-25T22:10:01.032Z",
  "posts": [
   {
    "no": 1,
@@ -1810,6 +1810,20 @@
    "date": "2026/12/26(土) 00:32:08.46",
    "id": "cc2F7x8y0",
    "text": "ANNニュース（最終） 12/25\n所村武蔵"
+  },
+  {
+   "no": 257,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/26(土) 06:49:24.50",
+   "id": "xMqe8Sh80",
+   "text": "テレ朝・野村真季アナ 50歳で逝去"
+  },
+  {
+   "no": 258,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/26(土) 06:49:48.27",
+   "id": "xMqe8Sh80",
+   "text": "テレ朝・野村真季アナ 50歳で死去"
   }
  ]
 }
