@@ -3,13 +3,13 @@
  "key": "1797832230",
  "bbs": "mj",
  "title": "【孤高の探究者】醍醐大 40発目",
- "res": 182,
- "ageHours": 95.8,
+ "res": 184,
+ "ageHours": 96.8,
  "ikioi": 46,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1797832230/",
  "cat": "mahjong",
  "board": "麻雀・他",
- "growth": 8,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -26,7 +26,7 @@
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2026-12-25T05:42:09.959Z",
+ "fetchedAt": "2026-12-25T06:39:45.601Z",
  "posts": [
   {
    "no": 1,
@@ -1301,6 +1301,20 @@
    "date": "2026/12/25(金) 14:39:09.14",
    "id": "t7hkU1F8",
    "text": "今年最後の卓は兄者で〆ようってわけか"
+  },
+  {
+   "no": 183,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/25(金) 15:14:10.83",
+   "id": "vZPAO4Qa",
+   "text": "兄者なら２戦目に出て白で和りｏｒ放銃してクリスマスを盛り上げてくれると信じているぞ"
+  },
+  {
+   "no": 184,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/25(金) 15:31:25.36",
+   "id": "RAkDUEIT",
+   "text": "兄者登板して放汁まみれのホワイトクリスマスも悪くない"
   }
  ]
 }

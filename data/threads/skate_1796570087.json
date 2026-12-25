@@ -3,13 +3,13 @@
  "key": "1796570087",
  "bbs": "skate",
  "title": "フィギュアスケート★女子ジュニア Part172(SLIP)",
- "res": 216,
- "ageHours": 441.9,
+ "res": 219,
+ "ageHours": 447.4,
  "ikioi": 12,
  "url": "https://mevius.5ch.io/test/read.cgi/skate/1796570087/",
  "cat": "athlete",
  "board": "スケート",
- "growth": 7,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 0,
  "reactions": 13,
  "eroHot": [],
- "fetchedAt": "2026-12-25T01:10:09.281Z",
+ "fetchedAt": "2026-12-25T06:39:57.944Z",
  "posts": [
   {
    "no": 1,
@@ -1530,6 +1530,27 @@
    "date": "2026/12/25(金) 10:00:35.65",
    "id": "8KTHY9ne0XMAS",
    "text": "それはありがたい"
+  },
+  {
+   "no": 217,
+   "name": "氷上の名無しさん＠実況厳禁",
+   "date": "2026/12/25(金) 10:10:29.75",
+   "id": "hUHTVcK60XMAS",
+   "text": "FODで開会式と出番抽選も配信されてるけど\nなかなか面白い"
+  },
+  {
+   "no": 218,
+   "name": "氷上の名無しさん＠実況厳禁",
+   "date": "2026/12/25(金) 15:12:54.73",
+   "id": "g4ME51GN0XMAS",
+   "text": "有識者教えてください。\n岡さんはジュニアなのになんで後半グループなの？"
+  },
+  {
+   "no": 219,
+   "name": "氷上の名無しさん＠実況厳禁",
+   "date": "2026/12/25(金) 15:16:29.67",
+   "id": "ro3u/Odr0XMAS",
+   "text": "特強だからですかね"
   }
  ]
 }
