@@ -3,13 +3,13 @@
  "key": "1797832230",
  "bbs": "mj",
  "title": "【孤高の探究者】醍醐大 40発目",
- "res": 189,
- "ageHours": 97.8,
- "ikioi": 46,
+ "res": 191,
+ "ageHours": 98.3,
+ "ikioi": 47,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1797832230/",
  "cat": "mahjong",
  "board": "麻雀・他",
- "growth": 6,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -26,7 +26,7 @@
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2026-12-25T07:39:05.534Z",
+ "fetchedAt": "2026-12-25T08:10:01.999Z",
  "posts": [
   {
    "no": 1,
@@ -1350,6 +1350,20 @@
    "date": "2026/12/25(金) 16:32:44.96",
    "id": "1+f9b/69",
    "text": "品性って大事だね"
+  },
+  {
+   "no": 190,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/25(金) 16:43:28.65",
+   "id": "WwyyBILg",
+   "text": ">>187\nよろしくお願いします！"
+  },
+  {
+   "no": 191,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/25(金) 16:55:43.96",
+   "id": "wcpv92u7",
+   "text": "2試合目りおだから楽屋大介と下石だぞ"
   }
  ]
 }
