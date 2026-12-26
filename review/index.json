@@ -198,5 +198,65 @@
   "n": 39,
   "url": "https:///pbs.twimg.com/media/HaOXnt2bIAA7EF6.jpg:orig",
   "error": "<urlopen error no host given>"
+ },
+ {
+  "n": 40,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fukuchinochi_Japanese-style_room_ac_%281%29.jpg?width=800",
+  "file": "review/img/0040"
+ },
+ {
+  "n": 41,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fukuchinochi_Japanese-style_room_ac_%283%29.jpg?width=800",
+  "file": "review/img/0041"
+ },
+ {
+  "n": 42,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fukuchinochi_Japanese-style_room_ac_%282%29.jpg?width=800",
+  "file": "review/img/0042"
+ },
+ {
+  "n": 43,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Inboard_of_Ishikari%283rd%29_Special_room_%28Japanese-style%29%2C_JAPAN.jpg?width=800",
+  "file": "review/img/0043"
+ },
+ {
+  "n": 44,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese-style_room.JPG?width=800",
+  "file": "review/img/0044"
+ },
+ {
+  "n": 45,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nukata_Center_Japanese-style_room_ac.jpg?width=800",
+  "file": "review/img/0045"
+ },
+ {
+  "n": 46,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese_room_with_tatami_mats.jpg?width=800",
+  "file": "review/img/0046"
+ },
+ {
+  "n": 47,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Seattle_Go_Center_tatami_room_01.jpg?width=800",
+  "file": "review/img/0047"
+ },
+ {
+  "n": 48,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hitane_Elementary_School_tatami_room_2.jpg?width=800",
+  "file": "review/img/0048"
+ },
+ {
+  "n": 49,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Seattle_Go_Center_tatami_room_03.jpg?width=800",
+  "file": "review/img/0049"
+ },
+ {
+  "n": 50,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Seattle_Go_Center_tatami_room_02.jpg?width=800",
+  "file": "review/img/0050"
+ },
+ {
+  "n": 51,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tatami_room_in_Dogo_Onsen_%2822408557315%29.jpg?width=800",
+  "file": "review/img/0051"
  }
 ]
