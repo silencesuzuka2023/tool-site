@@ -107,7 +107,7 @@
  {
   "n": 21,
   "url": "https://foods.jr-cross.co.jp/matsuri/lib/img/mt_upload/00000634_eye_catch_2.jpg",
-  "error": "<urlopen error timed out>"
+  "file": "review/img/0021"
  },
  {
   "n": 22,
@@ -186,22 +186,52 @@
  },
  {
   "n": 37,
-  "url": "https://img.youtube.com/vi/inHR_NmSsRs/maxresdefault.jpg",
+  "url": "https://i.imgur.com/y8M7t0M.png",
   "file": "review/img/0037"
  },
  {
   "n": 38,
-  "url": "https://i.imgur.com/tp5VNmp.jpeg",
+  "url": "https://i.imgur.com/N481SM9.jpeg",
   "file": "review/img/0038"
  },
  {
   "n": 39,
-  "url": "https://i.imgur.com/eydW30A.jpeg",
+  "url": "https://i.imgur.com/nQsKyC9.png",
   "file": "review/img/0039"
  },
  {
   "n": 40,
-  "url": "https://www.jiji.com/news2/kiji_photos/202612/20261225at74S_o.jpg",
+  "url": "https://i.imgur.com/xSDfFMg.png",
   "file": "review/img/0040"
+ },
+ {
+  "n": 41,
+  "url": "https://i.imgur.com/rhojicZ.png",
+  "file": "review/img/0041"
+ },
+ {
+  "n": 42,
+  "url": "https://i.imgur.com/myCKgAI.png",
+  "file": "review/img/0042"
+ },
+ {
+  "n": 43,
+  "url": "https://i.imgur.com/tpiLUBn.png",
+  "file": "review/img/0043"
+ },
+ {
+  "n": 44,
+  "url": "https://i.imgur.com/GZ6P7Wx.png",
+  "file": "review/img/0044"
+ },
+ {
+  "n": 45,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000013-mnet-000-1-view.jpg?exp=10800",
+  "file": "review/img/0045"
+ },
+ {
+  "n": 46,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000013-mnet-000-1-view.jpg",
+  "file": "review/img/0046"
  }
 ]
