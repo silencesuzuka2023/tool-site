@@ -3,12 +3,21 @@
  "key": "1695518585",
  "bbs": "skate",
  "title": "住吉りをん 応援！",
- "res": 131,
+ "res": 134,
+ "ageHours": 28549.3,
+ "ikioi": 0,
  "url": "https://mevius.5ch.io/test/read.cgi/skate/1695518585/",
  "cat": "athlete",
  "board": "スケート",
+ "growth": 4,
+ "trend": null,
+ "periodic": false,
+ "must": null,
+ "score": 0,
  "images": 8,
- "fetchedAt": "2026-12-14T00:37:29.229Z",
+ "reactions": 1,
+ "eroHot": [],
+ "fetchedAt": "2026-12-26T14:41:56.335Z",
  "posts": [
   {
    "no": 1,
@@ -926,6 +935,27 @@
    "date": "2026/11/29(日) 19:24:56.01",
    "id": "eRFbbqL30",
    "text": "https://i.imgur.com/iP1QZLi.jpg"
+  },
+  {
+   "no": 132,
+   "name": "氷上の名無しさん＠実況厳禁",
+   "date": "2026/12/26(土) 22:01:22.06",
+   "id": "Go3vy2kf0",
+   "text": "最後のジャンプ成功したのを見てガチ大泣きした\n\n銀メダルおめでとう！！！！！"
+  },
+  {
+   "no": 133,
+   "name": "氷上の名無しさん＠実況厳禁",
+   "date": "2026/12/26(土) 22:55:02.41",
+   "id": "SCEUET0y0",
+   "text": "テレ朝のサタステは酷い。\nスルーしやがったね。"
+  },
+  {
+   "no": 134,
+   "name": "氷上の名無しさん＠実況厳禁",
+   "date": "2026/12/26(土) 23:39:20.11",
+   "id": "K8d+0xUL0",
+   "text": "銀メダルおめでとう\n今日一番感動した\n毎年全日本苦しそうだったから"
   }
  ]
 }
