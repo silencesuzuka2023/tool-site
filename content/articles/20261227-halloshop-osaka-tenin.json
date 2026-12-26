@@ -1004,7 +1004,10 @@
    }
   ]
  },
- "thumbQuery": "Shinsaibashi shopping street Osaka",
+ "thumbQuery": [
+  "ambulance Japan",
+  "Osaka Nipponbashi"
+ ],
  "approvedImages": [],
  "rejectedImages": []
 }

@@ -2753,8 +2753,30 @@
   ]
  },
  "thumbQuery": "surgical masks COVID-19 Japan",
- "approvedImages": [],
- "rejectedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/BHUeTbI.jpeg",
+  "https://i.imgur.com/WjVq6w4.jpeg",
+  "https://i.imgur.com/JggGu2m.jpeg",
+  "https://c1.staticflickr.com/3/2521/3741438084_45fc901d52_b.jpg",
+  "https://video.twimg.com/amplify_video/1704693918364016640/vid/avc1/720x772/LbXNXgfrnUxEn_w0.mp4",
+  "https://i.imgur.com/Iw3WjT2.jpeg",
+  "https://i.imgur.com/qH64R31.jpeg",
+  "https://i.imgur.com/gXXqOzG.jpeg",
+  "https://i.imgur.com/KLjiwqY.jpeg",
+  "https://i.imgur.com/6g4Tq8i.jpeg",
+  "https://i.imgur.com/UxDWO7m.jpeg",
+  "https://i.imgur.com/0B5YX9K.jpeg",
+  "https://i.imgur.com/1jMl9yX.jpeg",
+  "https://i.imgur.com/Mug4xAC.jpeg",
+  "https://i.imgur.com/hhGg3mr.jpeg",
+  "https://tadaup.jp/CW0MHxrQ.webp",
+  "https://tadaup.jp/Cr94Pacb.webp"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/2tjix6n.jpeg",
+  "https://i.imgur.com/ZvkAic3.jpeg",
+  "https://i.imgur.com/5lDRRcF.jpeg"
+ ],
  "source": {
   "p1": {
    "name": "",
@@ -2771,5 +2793,6 @@
    "コロナ禍の学生生活"
   ]
  },
- "newsUrl": "https://news.web.nhk/newsweb/na/nd-20261225de97721"
+ "newsUrl": "https://news.web.nhk/newsweb/na/nd-20261225de97721",
+ "thumb": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97721/20261225de97721_E0000314223_1_l.jpg"
 }

@@ -605,7 +605,9 @@
   ]
  },
  "newsUrl": "https://news.yahoo.co.jp/articles/1b2378b712cc29bf74c1313f6f8faf2e2676cffa",
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/p3eQqdb.jpeg"
+ ],
  "rejectedImages": [],
  "source": {
   "p1": {
@@ -625,5 +627,6 @@
    "トイレの清掃員がトイレの前に立っていて",
    "お金を払うことが多いかも"
   ]
- }
+ },
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000182-spnannex-000-5-view.jpg"
 }
