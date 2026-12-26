@@ -107,7 +107,7 @@
  {
   "n": 21,
   "url": "https://foods.jr-cross.co.jp/matsuri/lib/img/mt_upload/00000634_eye_catch_2.jpg",
-  "file": "review/img/0021"
+  "error": "<urlopen error timed out>"
  },
  {
   "n": 22,
@@ -253,5 +253,15 @@
   "n": 50,
   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/National_Diet_Building_20170209.jpg?width=800",
   "file": "review/img/0050"
+ },
+ {
+  "n": 51,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-00000013-zdn_mkt-000-1-view.jpg?exp=10800",
+  "file": "review/img/0051"
+ },
+ {
+  "n": 52,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-00000013-zdn_mkt-000-1-view.jpg",
+  "file": "review/img/0052"
  }
 ]
