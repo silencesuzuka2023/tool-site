@@ -3,14 +3,14 @@
  "key": "1798258914",
  "bbs": "news4vip",
  "title": "あの、アーケードシューティングゲーム人気シリーズ作品がsteamに移植されましてよ！",
- "res": 14,
+ "res": 15,
  "ageHours": 0.3,
- "ikioi": 336,
+ "ikioi": 360,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1798258914/",
  "cat": "idol",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": null,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": "あの",
@@ -18,7 +18,7 @@
  "images": 0,
  "reactions": 1,
  "eroHot": [],
- "fetchedAt": "2026-12-26T04:38:26.869Z",
+ "fetchedAt": "2026-12-26T04:41:41.290Z",
  "posts": [
   {
    "no": 1,
@@ -124,6 +124,13 @@
    "date": "2026/12/26(土) 13:37:43.542",
    "id": "mQXP90RX0",
    "text": ">>14\nたぶん6800円"
+  },
+  {
+   "no": 16,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/26(土) 13:40:43.312",
+   "id": "YN6DMv1f0",
+   "text": "オトメディウスなんで移植しないのはなんでなん"
   }
  ]
 }
