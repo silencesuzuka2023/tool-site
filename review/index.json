@@ -141,258 +141,62 @@
  },
  {
   "n": 28,
-  "url": "https://i.imgur.com/tm5VlM1.jpeg",
-  "file": "review/img/0028"
- },
- {
-  "n": 29,
-  "url": "https://assets.st-note.com/production/uploads/images/6984479/picture_pc_c92edc5727317a91fcab2000981971cb.jpg?width=1200",
-  "file": "review/img/0029"
- },
- {
-  "n": 30,
-  "url": "https://i.imgur.com/IXfpKe5.jpeg",
-  "file": "review/img/0030"
- },
- {
-  "n": 31,
-  "url": "https://lds-img.finalfantasyxiv.com/accimg/90/c6/90c60c13a7d170fd831e5fb40762eb731b1cc353_400_400.jpg",
-  "file": "review/img/0031"
- },
- {
-  "n": 32,
-  "url": "https://i.imgur.com/ZFIW4Rh.jpeg",
-  "file": "review/img/0032"
- },
- {
-  "n": 33,
-  "url": "https://pbs.twimg.com/media/Gg00yAKaMAQnn5h.jpg",
-  "file": "review/img/0033"
- },
- {
-  "n": 34,
-  "url": "https://pbs.twimg.com/media/GZQs3gya0AA2EHF.jpg",
-  "file": "review/img/0034"
- },
- {
-  "n": 35,
-  "url": "https://pbs.twimg.com/media/GK3DEMAbEAAguXm.jpg",
-  "file": "review/img/0035"
- },
- {
-  "n": 36,
   "url": "https://www.ntv.co.jp/announcer/profile/images/program/lql4x091vzohsix78rw34jnks8p0wp.png",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 37,
+  "n": 29,
   "url": "https://www.ntv.co.jp/announcer/profile/images/program/vttg1t6ckas2qlm0dvbgxdg3qmcx4y.png",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 38,
+  "n": 30,
   "url": "https://tadaup.jp/CEsibVaW.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 39,
-  "url": "https://gotouchi-chara.jp/org/wp-content/uploads/2020/03/kureshi.png",
-  "file": "review/img/0039"
- },
- {
-  "n": 40,
+  "n": 31,
   "url": "https:///pbs.twimg.com/media/HZiz7OAakAIq_rz.jpg:orig",
   "error": "<urlopen error no host given>"
  },
  {
-  "n": 41,
+  "n": 32,
   "url": "https:///video.twimg.com/amplify_video/2132716090988036096/vid/avc1/1280x720/dnrxQfPAXDaLwITK.mp4",
   "error": "<urlopen error no host given>"
  },
  {
-  "n": 42,
+  "n": 33,
   "url": "https:///pbs.twimg.com/amplify_video_thumb/2132716090988036096/img/14m2Anzc8ZroObO0.jpg",
   "error": "<urlopen error no host given>"
  },
  {
-  "n": 43,
+  "n": 34,
   "url": "https:///pbs.twimg.com/media/HZz69w8aEAAkCXo.jpg:orig",
   "error": "<urlopen error no host given>"
  },
  {
-  "n": 44,
+  "n": 35,
   "url": "https:///pbs.twimg.com/media/HZ0_80fbYAA0S1h.jpg:orig",
   "error": "<urlopen error no host given>"
  },
  {
-  "n": 45,
+  "n": 36,
   "url": "https:///video.twimg.com/amplify_video/2133478850684469249/vid/avc1/1920x1080/CYPc1XLHrKOykbf4.mp4",
   "error": "<urlopen error no host given>"
  },
  {
-  "n": 46,
+  "n": 37,
   "url": "https:///pbs.twimg.com/media/HZ-6TDXbsAA4gk3.jpg:orig",
   "error": "<urlopen error no host given>"
  },
  {
-  "n": 47,
+  "n": 38,
   "url": "https:///pbs.twimg.com/media/HaNzLN4bEAAv7kP.jpg:orig",
   "error": "<urlopen error no host given>"
  },
  {
-  "n": 48,
+  "n": 39,
   "url": "https:///pbs.twimg.com/media/HaOXnt2bIAA7EF6.jpg:orig",
   "error": "<urlopen error no host given>"
- },
- {
-  "n": 49,
-  "url": "https://i.imgur.com/yGI3v78.jpeg",
-  "file": "review/img/0049"
- },
- {
-  "n": 50,
-  "url": "https://pbs.twimg.com/media/HLppXM9bEAAd7-U.jpg",
-  "file": "review/img/0050"
- },
- {
-  "n": 51,
-  "url": "https://i.imgur.com/EdcCRU3.jpg",
-  "file": "review/img/0051"
- },
- {
-  "n": 52,
-  "url": "https://pbs.twimg.com/media/HaXluJybIAAoFtL.jpg",
-  "file": "review/img/0052"
- },
- {
-  "n": 53,
-  "url": "https://i.imgur.com/1Fi2uHl.jpeg",
-  "file": "review/img/0053"
- },
- {
-  "n": 54,
-  "url": "https://pbs.twimg.com/media/HYmnktYaAAAFP35.png",
-  "file": "review/img/0054"
- },
- {
-  "n": 55,
-  "url": "https://video.twimg.com/amplify_video/2136492036215947264/vid/avc1/1280x720/-Z0ino1BHGxZn8Dk.mp4",
-  "file": "review/img/0055.jpg",
-  "video": true
- },
- {
-  "n": 56,
-  "url": "https://pbs.twimg.com/media/HaZW7NEa8AA8Hy6.jpg:orig#.jpg",
-  "file": "review/img/0056"
- },
- {
-  "n": 57,
-  "url": "https://stat.ameba.jp/user_images/20230529/20/morningmusume15ki/7b/22/j/o1080144015291216546.jpg",
-  "file": "review/img/0057"
- },
- {
-  "n": 58,
-  "url": "https://i.imgur.com/oZViSsr.jpeg",
-  "file": "review/img/0058"
- },
- {
-  "n": 59,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261225-00000146-kyodonews-000-17-view.jpg?exp=10800",
-  "file": "review/img/0059"
- },
- {
-  "n": 60,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261225-00000146-kyodonews-000-17-view.jpg",
-  "file": "review/img/0060"
- },
- {
-  "n": 61,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yamato_Museum_and_JMSDF_Kure_Museum_-_Aug_21%2C_2017.jpg?width=800",
-  "file": "review/img/0061"
- },
- {
-  "n": 62,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yamato_Museum%2CKure_%E5%A4%A7%E5%92%8C%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0_-_panoramio.jpg?width=800",
-  "file": "review/img/0062"
- },
- {
-  "n": 63,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1-10_Yamato_model%2C_Yamato_museum.jpg?width=800",
-  "file": "review/img/0063"
- },
- {
-  "n": 64,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cherry_blossoms_near_Yamato_Museum.jpg?width=800",
-  "file": "review/img/0064"
- },
- {
-  "n": 65,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_Takaramachi%2C_Kure-shi%2C_Hiroshima-ken_737-0029%2C_Japan_-_panoramio_%282%29.jpg?width=800",
-  "file": "review/img/0065"
- },
- {
-  "n": 66,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kure_20200102101248_%2850278717482%29.jpg?width=800",
-  "file": "review/img/0066"
- },
- {
-  "n": 67,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/UCB_Mahjong_Tiles.png?width=800",
-  "file": "review/img/0067"
- },
- {
-  "n": 68,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Western_mahjong_tiles_eg.jpg?width=800",
-  "file": "review/img/0068"
- },
- {
-  "n": 69,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mahjong_Tiles_%282%29.jpg?width=800",
-  "file": "review/img/0069"
- },
- {
-  "n": 70,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mahjong_Tiles_%28195606345%29.jpeg?width=800",
-  "file": "review/img/0070"
- },
- {
-  "n": 71,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mahjong_tiles_on_angle.jpg?width=800",
-  "file": "review/img/0071"
- },
- {
-  "n": 72,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese_Mahjong_Tiles_2.jpg?width=800",
-  "file": "review/img/0072"
- },
- {
-  "n": 73,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-42260394-nksports-000-5-view.jpg?exp=10800",
-  "file": "review/img/0073"
- },
- {
-  "n": 74,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-42260394-nksports-000-5-view.jpg",
-  "file": "review/img/0074"
- },
- {
-  "n": 75,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-42260258-nksports-000-4-view.jpg?exp=10800",
-  "file": "review/img/0075"
- },
- {
-  "n": 76,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-42260258-nksports-000-4-view.jpg",
-  "file": "review/img/0076"
- },
- {
-  "n": 77,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-42260201-nksports-000-4-view.jpg?exp=10800",
-  "file": "review/img/0077"
- },
- {
-  "n": 78,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-42260201-nksports-000-4-view.jpg",
-  "file": "review/img/0078"
  }
 ]
