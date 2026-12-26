@@ -3,13 +3,13 @@
  "key": "1767861886",
  "bbs": "ana",
  "title": "TBSアナウンサー総合司令室 32",
- "res": 122,
- "ageHours": 8266.9,
+ "res": 124,
+ "ageHours": 8448.3,
  "ikioi": 0,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1767861886/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 4,
+ "growth": 3,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 1,
  "reactions": 1,
  "eroHot": [],
- "fetchedAt": "2026-12-18T19:40:06.583Z",
+ "fetchedAt": "2026-12-26T09:05:32.384Z",
  "posts": [
   {
    "no": 1,
@@ -872,6 +872,20 @@
    "date": "2026/12/19(土) 04:38:58.25",
    "id": "AUJVuL6j",
    "text": "いい意味でかつてのTBS脱して行っとるから"
+  },
+  {
+   "no": 123,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/25(金) 23:29:11.15",
+   "id": "JqnTa2HE",
+   "text": ">>120\n終わったとて別の似たような番組やるだけでしょ\nああいう番組はネットでバズりやすいような濃いヲタが付くってバレちゃったんだから"
+  },
+  {
+   "no": 124,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/26(土) 17:42:29.46",
+   "id": "5PEuu+6i",
+   "text": "年末年始のJNNニュース"
   }
  ]
 }
