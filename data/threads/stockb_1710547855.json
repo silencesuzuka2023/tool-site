@@ -4,7 +4,7 @@
  "bbs": "stockb",
  "title": "【8591】オリックス34【優待廃止】",
  "res": 496,
- "ageHours": 24085,
+ "ageHours": 24376.4,
  "ikioi": 0,
  "url": "https://mao.5ch.io/test/read.cgi/stockb/1710547855/",
  "cat": "invest",
@@ -15,7 +15,12 @@
  "must": null,
  "score": 3,
  "images": 19,
- "fetchedAt": "2026-12-14T13:14:41.086Z",
+ "reactions": 14,
+ "eroHot": [
+  181,
+  185
+ ],
+ "fetchedAt": "2026-12-26T16:39:38.236Z",
  "posts": [
   {
    "no": 1,
