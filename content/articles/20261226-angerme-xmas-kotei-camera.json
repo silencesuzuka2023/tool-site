@@ -28,7 +28,11 @@
  },
  "approvedImages": [],
  "rejectedImages": [],
- "thumbQuery": "Christmas party decorations",
+ "thumbQuery": [
+  "Christmas decorations",
+  "Christmas tree ornaments",
+  "Christmas party"
+ ],
  "posts": [
   {
    "no": 1,
