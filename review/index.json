@@ -107,7 +107,7 @@
  {
   "n": 21,
   "url": "https://foods.jr-cross.co.jp/matsuri/lib/img/mt_upload/00000634_eye_catch_2.jpg",
-  "file": "review/img/0021"
+  "error": "<urlopen error timed out>"
  },
  {
   "n": 22,
@@ -201,198 +201,18 @@
  },
  {
   "n": 40,
-  "url": "https://i.imgur.com/UO4nXwv.jpg",
-  "file": "review/img/0040"
+  "url": "https://video.twimg.com/amplify_video/2136519126466064384/vid/avc1/700x526/B6w9YsAF6oWc0jlU.mp4",
+  "file": "review/img/0040.jpg",
+  "video": true
  },
  {
   "n": 41,
-  "url": "https://i.imgur.com/yRTKiEL.jpg",
+  "url": "https://i.imgur.com/9rX35zE.jpeg",
   "file": "review/img/0041"
  },
  {
   "n": 42,
-  "url": "https://i.imgur.com/0OBv28O.jpg",
+  "url": "https://cimg.kgl-systems.io/camion/files/None/ogp_DDir.jpg?x=1280",
   "file": "review/img/0042"
- },
- {
-  "n": 43,
-  "url": "https://i.imgur.com/9QHVUbo.jpeg",
-  "file": "review/img/0043"
- },
- {
-  "n": 44,
-  "url": "https://i.imgur.com/TCBaJSM.jpeg",
-  "file": "review/img/0044"
- },
- {
-  "n": 45,
-  "url": "https://i.imgur.com/jDbXqtZ.jpeg",
-  "file": "review/img/0045"
- },
- {
-  "n": 46,
-  "url": "https://i.imgur.com/4xhQpwT.jpeg",
-  "file": "review/img/0046"
- },
- {
-  "n": 47,
-  "url": "https://i.imgur.com/5KvVyxU.jpeg",
-  "file": "review/img/0047"
- },
- {
-  "n": 48,
-  "url": "https://i.imgur.com/zQDwTRf.jpeg",
-  "file": "review/img/0048"
- },
- {
-  "n": 49,
-  "url": "https://i.imgur.com/M796KdT.jpeg",
-  "file": "review/img/0049"
- },
- {
-  "n": 50,
-  "url": "https://i.imgur.com/5tMuGEC.jpeg",
-  "file": "review/img/0050"
- },
- {
-  "n": 51,
-  "url": "https://i.imgur.com/3KXRtDk.jpeg",
-  "file": "review/img/0051"
- },
- {
-  "n": 52,
-  "url": "https://i.imgur.com/ofjVszf.jpeg",
-  "file": "review/img/0052"
- },
- {
-  "n": 53,
-  "url": "https://i.imgur.com/srTU3Y1.jpeg",
-  "file": "review/img/0053"
- },
- {
-  "n": 54,
-  "url": "https://i.imgur.com/acmwLF6.jpeg",
-  "file": "review/img/0054"
- },
- {
-  "n": 55,
-  "url": "https://i.imgur.com/BDCoSLr.jpeg",
-  "file": "review/img/0055"
- },
- {
-  "n": 56,
-  "url": "https://i.imgur.com/gUrK9DH.jpeg",
-  "file": "review/img/0056"
- },
- {
-  "n": 57,
-  "url": "https://pbs.twimg.com/media/HaXJea2awAALpEj.jpg",
-  "file": "review/img/0057"
- },
- {
-  "n": 58,
-  "url": "https://i.imgur.com/QJghzfF.mp4",
-  "file": "review/img/0058.jpg",
-  "video": true
- },
- {
-  "n": 59,
-  "url": "https://i.imgur.com/r9FhLIp.jpeg",
-  "file": "review/img/0059"
- },
- {
-  "n": 60,
-  "url": "https://i.imgur.com/S4mifwI.jpeg",
-  "file": "review/img/0060"
- },
- {
-  "n": 61,
-  "url": "https://i.imgur.com/xxMvr3H.jpeg",
-  "file": "review/img/0061"
- },
- {
-  "n": 62,
-  "url": "https://i.imgur.com/jrriGpE.jpeg",
-  "file": "review/img/0062"
- },
- {
-  "n": 63,
-  "url": "https://i.imgur.com/L5tiH9W.jpg",
-  "file": "review/img/0063"
- },
- {
-  "n": 64,
-  "url": "https://i.imgur.com/fMAlFkR.jpg",
-  "file": "review/img/0064"
- },
- {
-  "n": 65,
-  "url": "https://i.imgur.com/IwtSZOc.jpg",
-  "file": "review/img/0065"
- },
- {
-  "n": 66,
-  "url": "https://i.imgur.com/TH2eAHm.jpeg",
-  "file": "review/img/0066"
- },
- {
-  "n": 67,
-  "url": "https://n.picvr.net/2612261508197116.gif",
-  "file": "review/img/0067"
- },
- {
-  "n": 68,
-  "url": "https://i.imgur.com/j2jn8bg.jpeg",
-  "file": "review/img/0068"
- },
- {
-  "n": 69,
-  "url": "https://i.imgur.com/SEU9KRn.jpeg",
-  "file": "review/img/0069"
- },
- {
-  "n": 70,
-  "url": "https://i.imgur.com/ZEsjksB.jpeg",
-  "file": "review/img/0070"
- },
- {
-  "n": 71,
-  "url": "https://i.imgur.com/bj8D6Pg.jpeg",
-  "file": "review/img/0071"
- },
- {
-  "n": 72,
-  "url": "https://i.imgur.com/NB5nxzY.jpeg",
-  "file": "review/img/0072"
- },
- {
-  "n": 73,
-  "url": "https://i.imgur.com/Krop93h.jpeg",
-  "file": "review/img/0073"
- },
- {
-  "n": 74,
-  "url": "https://i.imgx.site/dl9zGn4.png",
-  "file": "review/img/0074"
- },
- {
-  "n": 75,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-00000169-spnannex-000-5-view.jpg?exp=10800",
-  "file": "review/img/0075"
- },
- {
-  "n": 76,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-00000169-spnannex-000-5-view.jpg",
-  "file": "review/img/0076"
- },
- {
-  "n": 77,
-  "url": "https://nikkan-spa.jp/wp-content/uploads/2026/12/AdobeStock_302109556.jpg",
-  "file": "review/img/0077"
- },
- {
-  "n": 78,
-  "url": "https://www.sanspo.com/resizer/v2/KY3BSINND5B2NFL4MASLL2KM3I.jpg?auth=e8217a0d75fd3d399ad83fbfd6a83ffc413759a104e3544554df650a59674042&quality=50&focal=398%2C353&width=1200&height=675",
-  "file": "review/img/0078"
  }
 ]
