@@ -87,5 +87,10 @@
  ],
  "approvedImages": [],
  "rejectedImages": [],
- "thumbQuery": "ryokan"
+ "thumbQuery": [
+  "Japanese-style room",
+  "ryokan room",
+  "tatami room",
+  "pillow fight"
+ ]
 }
