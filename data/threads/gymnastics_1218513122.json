@@ -3,13 +3,13 @@
  "key": "1218513122",
  "bbs": "gymnastics",
  "title": "北京男子団体戦犯は？",
- "res": 200,
- "ageHours": 161038.8,
+ "res": 205,
+ "ageHours": 161040.8,
  "ikioi": 0,
  "url": "https://mao.5ch.io/test/read.cgi/gymnastics/1218513122/",
  "cat": "athlete",
  "board": "体操・新体操",
- "growth": 8,
+ "growth": 6,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 0,
  "reactions": 2,
  "eroHot": [],
- "fetchedAt": "2026-12-26T02:42:05.666Z",
+ "fetchedAt": "2026-12-26T04:39:09.971Z",
  "posts": [
   {
    "no": 1,
@@ -1425,6 +1425,34 @@
    "date": "2026/12/26(土) 11:41:11.50",
    "id": "DdhoQdpg",
    "text": "オレグのコーチが気の毒過ぎる…"
+  },
+  {
+   "no": 202,
+   "name": "ジム名無しストさん",
+   "date": "2026/12/26(土) 11:43:08.29",
+   "id": "DdhoQdpg",
+   "text": "早く戦争が終わりますように…"
+  },
+  {
+   "no": 203,
+   "name": "ジム名無しストさん",
+   "date": "2026/12/26(土) 13:19:58.67",
+   "id": "DdhoQdpg",
+   "text": "国士舘のレオタ、扇子と紅葉！"
+  },
+  {
+   "no": 204,
+   "name": "ジム名無しストさん",
+   "date": "2026/12/26(土) 13:20:23.59",
+   "id": "DdhoQdpg",
+   "text": "ササキ！"
+  },
+  {
+   "no": 205,
+   "name": "ジム名無しストさん",
+   "date": "2026/12/26(土) 13:34:28.51",
+   "id": "DdhoQdpg",
+   "text": "映らない…"
   }
  ]
 }
