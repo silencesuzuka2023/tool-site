@@ -443,5 +443,8 @@
   "https://i.imgur.com/pWeXrFO.jpeg"
  ],
  "rejectedImages": [],
- "thumbQuery": "TV Asahi headquarters Roppongi"
+ "thumbQuery": [
+  "TV Asahi",
+  "Roppongi Hills"
+ ]
 }

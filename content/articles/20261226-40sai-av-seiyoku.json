@@ -163,5 +163,8 @@
  ],
  "approvedImages": [],
  "rejectedImages": [],
- "thumbQuery": "middle aged man laptop night"
+ "thumbQuery": [
+  "Laptop computer",
+  "Television remote"
+ ]
 }
