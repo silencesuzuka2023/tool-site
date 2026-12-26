@@ -1,17 +1,21 @@
 {
- "20261227-houdoutokushu-torikeshi": [
-  "https://newsdig.ismcdn.jp/mwimgs/9/8/1200w/img_980f41c99f09b777e28d09253951d7ee162231.jpg"
- ],
- "20261227-jiatama-juken-honki": [
+ "20261227-jiatama-juken": [
   "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00406381-diamond-000-1-view.jpg?exp=10800",
   "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00406381-diamond-000-1-view.jpg"
  ],
- "20261227-zzz-elda-rocket": [
-  "https://commons.wikimedia.org/wiki/Special:FilePath/First_NASA_ISINGLASS_rocket_launch.jpg?width=800",
-  "https://commons.wikimedia.org/wiki/Special:FilePath/CRS-9_mission_%2828348649546%29.jpg?width=800",
-  "https://commons.wikimedia.org/wiki/Special:FilePath/Space_Shuttle_Columbia_launching.jpg?width=800",
-  "https://commons.wikimedia.org/wiki/Special:FilePath/Soyuz_TMA-5_launch.jpg?width=800",
-  "https://commons.wikimedia.org/wiki/Special:FilePath/Soyuz_TMA-9_launch.jpg?width=800",
-  "https://commons.wikimedia.org/wiki/Special:FilePath/Ares_I-X_launch_08.jpg?width=800"
+ "20261227-mste-ariga-satsuki": [
+  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-12261040-sph-000-4-view.jpg?exp=10800",
+  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-12261040-sph-000-4-view.jpg",
+  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-12261138-sph-000-7-view.jpg",
+  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-12261028-sph-000-6-view.jpg",
+  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261225-00000298-spnannex-000-6-view.jpg"
+ ],
+ "20261227-yumigeta-kouhaku-nhk": [
+  "https://commons.wikimedia.org/wiki/Special:FilePath/NHK-Hall.jpg?width=800",
+  "https://commons.wikimedia.org/wiki/Special:FilePath/NHK_Hall_%26_Fureai_Hall_20200607.jpg?width=800",
+  "https://commons.wikimedia.org/wiki/Special:FilePath/NHK-Hall_2016.jpg?width=800",
+  "https://commons.wikimedia.org/wiki/Special:FilePath/NHK-Hall_Ferris_queue_150420MJ.jpg?width=800",
+  "https://commons.wikimedia.org/wiki/Special:FilePath/NHK-Hall_%282%29.jpg?width=800",
+  "https://commons.wikimedia.org/wiki/Special:FilePath/NHK-Hall_Night.jpg?width=800"
  ]
 }
