@@ -1,29 +1,29 @@
 {
- "at": "2026-12-26T04:54",
+ "at": "2026-12-26T09:24",
  "blog": "ラビット速報",
  "total": {
   "n": 45,
-  "seen": 34,
-  "fetched": 2,
+  "seen": 32,
+  "fetched": 3,
   "published": 1
  },
  "byBoard": {
+  "5ch なんG": {
+   "n": 25,
+   "seen": 24,
+   "fetched": 2,
+   "published": 0
+  },
   "おーぷん VIP": {
-   "n": 8,
+   "n": 9,
    "seen": 0,
    "fetched": 0,
    "published": 0
   },
   "5ch VIP": {
-   "n": 3,
-   "seen": 2,
+   "n": 2,
+   "seen": 1,
    "fetched": 0,
-   "published": 0
-  },
-  "5ch なんG": {
-   "n": 25,
-   "seen": 25,
-   "fetched": 1,
    "published": 0
   },
   "5ch ニュー速・嫌儲": {
@@ -40,6 +40,61 @@
   }
  },
  "rows": [
+  {
+   "id": "69044714",
+   "date": "2026-12-26 08:50:27",
+   "title": "【画像】ギャルの真冬の服装、もはや暑いのか寒いのかわからないwwwwwwwwwwwwww",
+   "board": "5ch なんG",
+   "key": 1798159203,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798159203"
+  },
+  {
+   "id": "69044725",
+   "date": "2026-12-26 08:00:44",
+   "title": "【動画】東京の女性のファッションの変化、コチラWWWWWWWWWWWWWWWWWWWWWW",
+   "board": "5ch なんG",
+   "key": 1798189927,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798189927"
+  },
+  {
+   "id": "69044743",
+   "date": "2026-12-26 07:10:42",
+   "title": "【画像】平成系美人まんさん、マックのポテトを家まで我慢できず電車の中で食べてしまう🍟wwwww",
+   "board": "5ch なんG",
+   "key": 1798193161,
+   "seen": true,
+   "fetched": true,
+   "published": false,
+   "tid": "livegalileo_1798193161"
+  },
+  {
+   "id": "68963543",
+   "date": "2026-12-26 06:20:09",
+   "title": "【画像】イタリアの女子アナ(26)、お胸がヤバすぎるｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1714059947,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044718",
+   "date": "2026-12-26 05:30:25",
+   "title": "【画像】お前らこういうコスプレ好きそう(偏見)ｗｗｗｗｗｗｗｗｗ",
+   "board": "おーぷん VIP",
+   "key": 1798179149,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
   {
    "id": "69044745",
    "date": "2026-12-26 04:30:36",
@@ -469,61 +524,6 @@
    "fetched": false,
    "published": false,
    "tid": "livegalileo_1798083955"
-  },
-  {
-   "id": "69044640",
-   "date": "2026-12-24 19:10:08",
-   "title": "【悲報】Vtuberさん、急に体調不良が多発してしまう ｗｗｗｗｗｗｗｗｗｗ",
-   "board": "5ch なんG",
-   "key": 1798003047,
-   "seen": true,
-   "fetched": false,
-   "published": false,
-   "tid": "livegalileo_1798003048"
-  },
-  {
-   "id": "69044643",
-   "date": "2026-12-24 18:20:41",
-   "title": "【動画】ディズニー・シー、車椅子の人を四つん這いで歩かせて大炎上・・・",
-   "board": "5ch VIP",
-   "key": 1798089695,
-   "seen": true,
-   "fetched": false,
-   "published": false,
-   "tid": "news4vip_1798089695"
-  },
-  {
-   "id": "69044638",
-   "date": "2026-12-24 17:43:27",
-   "title": "【画像】佳子さまがクリスマスイブに履いてるパンティｗｗｗｗｗｗｗｗｗｗ",
-   "board": "5ch なんG",
-   "key": 1798095604,
-   "seen": true,
-   "fetched": false,
-   "published": false,
-   "tid": "livegalileo_1798095604"
-  },
-  {
-   "id": "69044611",
-   "date": "2026-12-24 16:50:50",
-   "title": "【動画】セクサロイドがもう完成間近な件wwwwwwwwwwwwwwwwww",
-   "board": "5ch なんG",
-   "key": 1798081543,
-   "seen": true,
-   "fetched": false,
-   "published": false,
-   "tid": "livegalileo_1798081543"
-  },
-  {
-   "id": "69044606",
-   "date": "2026-12-24 15:50:40",
-   "title": "溝口の友達の逮捕されたキャバ嬢の自宅から現金1億wwwwwwwww",
-   "board": "5ch なんG",
-   "key": 1798082284,
-   "seen": true,
-   "fetched": false,
-   "published": false,
-   "tid": "livegalileo_1798082284"
   }
  ]
 }
