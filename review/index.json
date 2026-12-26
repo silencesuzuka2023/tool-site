@@ -72,7 +72,7 @@
  {
   "n": 14,
   "url": "https://foods.jr-cross.co.jp/matsuri/lib/img/mt_upload/00000634_eye_catch_2.jpg",
-  "file": "review/img/0014"
+  "error": "<urlopen error timed out>"
  },
  {
   "n": 15,
@@ -176,32 +176,138 @@
  },
  {
   "n": 35,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Honden_fire_station_Higashi-tateishi_Katsushika_Tokyo_Japan_20200501_152254.jpg?width=800",
+  "url": "https://i.imgur.com/BHUeTbI.jpeg",
   "file": "review/img/0035"
  },
  {
   "n": 36,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Koganeisyobosyo1.jpg?width=800",
+  "url": "https://i.imgur.com/WjVq6w4.jpeg",
   "file": "review/img/0036"
  },
  {
   "n": 37,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Koganeisyobosyo.jpg?width=800",
+  "url": "https://i.imgur.com/JggGu2m.jpeg",
   "file": "review/img/0037"
  },
  {
   "n": 38,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hakata_Fire_Station_Katakasu_Branch_Fire_Station_13-7_Katakasu_2-ch%C5%8Dme_Hakata-ku_Fukuoka_20230907.jpg?width=800",
+  "url": "https://i.imgur.com/2tjix6n.jpeg",
   "file": "review/img/0038"
  },
  {
   "n": 39,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nikko_Fire_Station%2C_South_view_20190423_1.jpg?width=800",
-  "file": "review/img/0039"
+  "url": "https://c1.staticflickr.com/3/2521/3741438084_45fc901d52_b.jpg",
+  "error": "HTTP Error 403: Forbidden"
  },
  {
   "n": 40,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kamakura_Fire_Station_-_Kanagawa_-_2026_Oct_1_various_1.jpg?width=800",
-  "file": "review/img/0040"
+  "url": "https://video.twimg.com/amplify_video/1704693918364016640/vid/avc1/720x772/LbXNXgfrnUxEn_w0.mp4",
+  "file": "review/img/0040.jpg",
+  "video": true
+ },
+ {
+  "n": 41,
+  "url": "https://i.imgur.com/Iw3WjT2.jpeg",
+  "file": "review/img/0041"
+ },
+ {
+  "n": 42,
+  "url": "https://i.imgur.com/qH64R31.jpeg",
+  "file": "review/img/0042"
+ },
+ {
+  "n": 43,
+  "url": "https://i.imgur.com/gXXqOzG.jpeg",
+  "file": "review/img/0043"
+ },
+ {
+  "n": 44,
+  "url": "https://i.imgur.com/KLjiwqY.jpeg",
+  "file": "review/img/0044"
+ },
+ {
+  "n": 45,
+  "url": "https://i.imgur.com/ZvkAic3.jpeg",
+  "file": "review/img/0045"
+ },
+ {
+  "n": 46,
+  "url": "https://i.imgur.com/5lDRRcF.jpeg",
+  "file": "review/img/0046"
+ },
+ {
+  "n": 47,
+  "url": "https://i.imgur.com/6g4Tq8i.jpeg",
+  "file": "review/img/0047"
+ },
+ {
+  "n": 48,
+  "url": "https://i.imgur.com/UxDWO7m.jpeg",
+  "file": "review/img/0048"
+ },
+ {
+  "n": 49,
+  "url": "https://i.imgur.com/0B5YX9K.jpeg",
+  "file": "review/img/0049"
+ },
+ {
+  "n": 50,
+  "url": "https://i.imgur.com/1jMl9yX.jpeg",
+  "file": "review/img/0050"
+ },
+ {
+  "n": 51,
+  "url": "https://i.imgur.com/Mug4xAC.jpeg",
+  "file": "review/img/0051"
+ },
+ {
+  "n": 52,
+  "url": "https://i.imgur.com/hhGg3mr.jpeg",
+  "file": "review/img/0052"
+ },
+ {
+  "n": 53,
+  "url": "https://tadaup.jp/CW0MHxrQ.webp",
+  "file": "review/img/0053"
+ },
+ {
+  "n": 54,
+  "url": "https://tadaup.jp/Cr94Pacb.webp",
+  "file": "review/img/0054"
+ },
+ {
+  "n": 55,
+  "url": "https://i.imgur.com/p3eQqdb.jpeg",
+  "file": "review/img/0055"
+ },
+ {
+  "n": 56,
+  "url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97721/20261225de97721_E0000314223_1_l.jpg",
+  "file": "review/img/0056"
+ },
+ {
+  "n": 57,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000182-spnannex-000-5-view.jpg?exp=10800",
+  "file": "review/img/0057"
+ },
+ {
+  "n": 58,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000182-spnannex-000-5-view.jpg",
+  "file": "review/img/0058"
+ },
+ {
+  "n": 59,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00367586-hintpot-000-3-view.jpg",
+  "file": "review/img/0059"
+ },
+ {
+  "n": 60,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-42240592-nksports-000-10-view.jpg",
+  "file": "review/img/0060"
+ },
+ {
+  "n": 61,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00367662-hintpot-000-3-view.jpg",
+  "file": "review/img/0061"
  }
 ]
