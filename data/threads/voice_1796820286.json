@@ -3,8 +3,8 @@
  "key": "1796820286",
  "bbs": "voice",
  "title": "声優の胸全般を挙げるスレ part126",
- "res": 468,
- "ageHours": 399.4,
+ "res": 473,
+ "ageHours": 403.4,
  "ikioi": 28,
  "url": "https://rio2016.5ch.io/test/read.cgi/voice/1796820286/",
  "cat": "seiyu",
@@ -14,7 +14,7 @@
  "periodic": true,
  "must": null,
  "score": 0,
- "images": 27,
+ "images": 28,
  "reactions": 40,
  "eroHot": [
   75,
@@ -36,7 +36,7 @@
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2026-12-26T04:10:19.500Z",
+ "fetchedAt": "2026-12-26T08:10:24.179Z",
  "posts": [
   {
    "no": 1,
@@ -3313,6 +3313,41 @@
    "date": "2026/12/26(土) 13:05:45.06",
    "id": "n2N6P51a0",
    "text": "大倉紬\nhttps://x.com/Okura_Tsumugi/status/2136404620947923004"
+  },
+  {
+   "no": 469,
+   "name": "声の出演：名無しさん",
+   "date": "2026/12/26(土) 13:24:49.45",
+   "id": "sZXfwg0t0",
+   "text": "中島由貴\nhttps://pbs.twimg.com/media/Hab9xPAa0AAHM_H.jpg\nhttps://x.com/Yuki_Nakashim/status/2136674104120066410"
+  },
+  {
+   "no": 470,
+   "name": "声の出演：名無しさん",
+   "date": "2026/12/26(土) 13:53:37.27",
+   "id": "GQcpv3TA0",
+   "text": "反田葉月\nhttps://x.com/tanda_hazuki/status/2136481336219308256"
+  },
+  {
+   "no": 471,
+   "name": "声の出演：名無しさん",
+   "date": "2026/12/26(土) 16:09:45.19",
+   "id": "GQcpv3TA0",
+   "text": "青木陽菜\nhttps://x.com/zk39mk/status/2136697360898232722"
+  },
+  {
+   "no": 472,
+   "name": "声の出演：名無しさん",
+   "date": "2026/12/26(土) 16:49:47.98",
+   "id": "GQcpv3TA0",
+   "text": "天沢朱音\nhttps://x.com/amasawa__akane/status/2136421450152337466"
+  },
+  {
+   "no": 473,
+   "name": "声の出演：名無しさん",
+   "date": "2026/12/26(土) 16:53:05.66",
+   "id": "GQcpv3TA0",
+   "text": "森嶋優花\nhttps://x.com/yuuu_ka0316/status/2136691381964017981"
   }
  ]
 }
