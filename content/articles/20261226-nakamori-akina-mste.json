@@ -566,7 +566,9 @@
    "text": "あー、綾瀬はるかの彼氏のグループのやつなんか"
   }
  ],
- "approvedImages": [],
+ "approvedImages": [
+  "https://video.twimg.com/amplify_video/2136492036215947264/vid/avc1/1280x720/-Z0ino1BHGxZn8Dk.mp4"
+ ],
  "rejectedImages": [],
  "source": {
   "p1": {
@@ -587,5 +589,6 @@
    "私場違いかなとちょっとだけ思いました"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/b6cc8a9121f35c2b1ecf4767e667d43e5ea220b6"
+ "newsUrl": "https://news.yahoo.co.jp/articles/b6cc8a9121f35c2b1ecf4767e667d43e5ea220b6",
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-42260394-nksports-000-5-view.jpg"
 }

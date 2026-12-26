@@ -853,7 +853,15 @@
    "text": ">>116\n基本スポーツ全般エンタメやろ"
   }
  ],
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/yGI3v78.jpeg",
+  "https://pbs.twimg.com/media/HLppXM9bEAAd7-U.jpg",
+  "https://i.imgur.com/EdcCRU3.jpg",
+  "https://pbs.twimg.com/media/HaXluJybIAAoFtL.jpg",
+  "https://i.imgur.com/1Fi2uHl.jpeg",
+  "https://pbs.twimg.com/media/HYmnktYaAAAFP35.png"
+ ],
  "rejectedImages": [],
- "thumbQuery": "mahjong tiles"
+ "thumbQuery": "mahjong tiles",
+ "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese_Mahjong_Tiles_2.jpg?width=800"
 }

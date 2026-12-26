@@ -459,6 +459,12 @@
    "style": "red"
   }
  ],
- "approvedImages": [],
- "rejectedImages": []
+ "approvedImages": [
+  "https://i.imgur.com/ZFIW4Rh.jpeg",
+  "https://pbs.twimg.com/media/Gg00yAKaMAQnn5h.jpg",
+  "https://pbs.twimg.com/media/GZQs3gya0AA2EHF.jpg",
+  "https://pbs.twimg.com/media/GK3DEMAbEAAguXm.jpg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://i.imgur.com/ZFIW4Rh.jpeg"
 }

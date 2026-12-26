@@ -786,8 +786,14 @@
    "text": ">>1\nソースURLなし？"
   }
  ],
- "approvedImages": [],
- "rejectedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/tm5VlM1.jpeg",
+  "https://assets.st-note.com/production/uploads/images/6984479/picture_pc_c92edc5727317a91fcab2000981971cb.jpg?width=1200",
+  "https://i.imgur.com/IXfpKe5.jpeg"
+ ],
+ "rejectedImages": [
+  "https://lds-img.finalfantasyxiv.com/accimg/90/c6/90c60c13a7d170fd831e5fb40762eb731b1cc353_400_400.jpg"
+ ],
  "source": {
   "p1": {
    "name": "煮卵 ★",
@@ -807,5 +813,6 @@
    "「不良文化」がテーマ",
    "「ヤンキーの部屋・たまり場」を再現"
   ]
- }
+ },
+ "thumb": "https://assets.st-note.com/production/uploads/images/6984479/picture_pc_c92edc5727317a91fcab2000981971cb.jpg?width=1200"
 }

@@ -333,6 +333,11 @@
    "style": "red"
   }
  ],
- "approvedImages": [],
- "rejectedImages": []
+ "approvedImages": [
+  "https://pbs.twimg.com/media/HaZW7NEa8AA8Hy6.jpg:orig#.jpg",
+  "https://stat.ameba.jp/user_images/20230529/20/morningmusume15ki/7b/22/j/o1080144015291216546.jpg",
+  "https://i.imgur.com/oZViSsr.jpeg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://pbs.twimg.com/media/HaZW7NEa8AA8Hy6.jpg:orig#.jpg"
 }

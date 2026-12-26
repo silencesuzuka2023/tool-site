@@ -575,7 +575,10 @@
    "style": "green"
   }
  ],
- "approvedImages": [],
+ "approvedImages": [
+  "https://gotouchi-chara.jp/org/wp-content/uploads/2020/03/kureshi.png"
+ ],
  "rejectedImages": [],
- "thumbQuery": "Kure Hiroshima Yamato Museum"
+ "thumbQuery": "Kure Hiroshima Yamato Museum",
+ "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/1-10_Yamato_model%2C_Yamato_museum.jpg?width=800"
 }
