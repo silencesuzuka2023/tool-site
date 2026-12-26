@@ -141,18 +141,18 @@
  },
  {
   "n": 28,
+  "url": "https://i.imgur.com/ttVF4Zd.jpeg",
+  "file": "review/img/0028"
+ },
+ {
+  "n": 29,
   "url": "https://www.ntv.co.jp/announcer/profile/images/program/lql4x091vzohsix78rw34jnks8p0wp.png",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 29,
+  "n": 30,
   "url": "https://www.ntv.co.jp/announcer/profile/images/program/vttg1t6ckas2qlm0dvbgxdg3qmcx4y.png",
   "error": "HTTP Error 404: Not Found"
- },
- {
-  "n": 30,
-  "url": "https://n.picvr.net/2612050948192469.jpg",
-  "file": "review/img/0030"
  },
  {
   "n": 31,
@@ -161,172 +161,97 @@
  },
  {
   "n": 32,
-  "url": "https://pbs.twimg.com/media/HY14y-6aEAAu9DG.jpg:orig",
-  "file": "review/img/0032"
- },
- {
-  "n": 33,
-  "url": "https://i.imgur.com/VbPoVb7.jpeg",
-  "file": "review/img/0033"
- },
- {
-  "n": 34,
-  "url": "https://i.imgur.com/OyEmiEC.jpeg",
-  "file": "review/img/0034"
- },
- {
-  "n": 35,
-  "url": "https://i.imgur.com/GcIjVak.jpg",
-  "file": "review/img/0035"
- },
- {
-  "n": 36,
-  "url": "https://i.imgur.com/duKupBK.jpg",
-  "file": "review/img/0036"
- },
- {
-  "n": 37,
-  "url": "https://i.imgur.com/BCl5bkr.jpg",
-  "file": "review/img/0037"
- },
- {
-  "n": 38,
-  "url": "https://i.imgur.com/SRgFHsL.jpg",
-  "file": "review/img/0038"
- },
- {
-  "n": 39,
-  "url": "https://i.imgur.com/MbYW0Sq.jpg",
-  "file": "review/img/0039"
- },
- {
-  "n": 40,
-  "url": "https://i.imgur.com/wYWvmN8.jpg",
-  "file": "review/img/0040"
- },
- {
-  "n": 41,
-  "url": "https://i.imgur.com/vkEcl5m.jpg",
-  "file": "review/img/0041"
- },
- {
-  "n": 42,
-  "url": "https://i.imgur.com/kFhSDtD.jpg",
-  "file": "review/img/0042"
- },
- {
-  "n": 43,
-  "url": "https://i.imgur.com/4n0icdN.jpg",
-  "file": "review/img/0043"
- },
- {
-  "n": 44,
-  "url": "https://i.imgur.com/0nL9gv8.jpg",
-  "file": "review/img/0044"
- },
- {
-  "n": 45,
-  "url": "https://i.imgur.com/WghnWW5.jpg",
-  "file": "review/img/0045"
- },
- {
-  "n": 46,
-  "url": "https://i.imgur.com/GUJ4UFs.jpg",
-  "file": "review/img/0046"
- },
- {
-  "n": 47,
-  "url": "https://i.imgur.com/KVsMbBE.jpg",
-  "file": "review/img/0047"
- },
- {
-  "n": 48,
-  "url": "https://i.imgur.com/dYb6u0V.jpg",
-  "file": "review/img/0048"
- },
- {
-  "n": 49,
-  "url": "https://i.imgur.com/3ONen81.jpg",
-  "file": "review/img/0049"
- },
- {
-  "n": 50,
   "url": "https:///pbs.twimg.com/media/HZiz7OAakAIq_rz.jpg:orig",
   "error": "<urlopen error no host given>"
  },
  {
-  "n": 51,
+  "n": 33,
   "url": "https:///video.twimg.com/amplify_video/2132716090988036096/vid/avc1/1280x720/dnrxQfPAXDaLwITK.mp4",
   "error": "<urlopen error no host given>"
  },
  {
-  "n": 52,
+  "n": 34,
   "url": "https:///pbs.twimg.com/amplify_video_thumb/2132716090988036096/img/14m2Anzc8ZroObO0.jpg",
   "error": "<urlopen error no host given>"
  },
  {
-  "n": 53,
+  "n": 35,
   "url": "https:///pbs.twimg.com/media/HZz69w8aEAAkCXo.jpg:orig",
   "error": "<urlopen error no host given>"
  },
  {
-  "n": 54,
+  "n": 36,
   "url": "https:///pbs.twimg.com/media/HZ0_80fbYAA0S1h.jpg:orig",
   "error": "<urlopen error no host given>"
  },
  {
-  "n": 55,
+  "n": 37,
   "url": "https:///video.twimg.com/amplify_video/2133478850684469249/vid/avc1/1920x1080/CYPc1XLHrKOykbf4.mp4",
   "error": "<urlopen error no host given>"
  },
  {
-  "n": 56,
+  "n": 38,
   "url": "https:///pbs.twimg.com/media/HZ-6TDXbsAA4gk3.jpg:orig",
   "error": "<urlopen error no host given>"
  },
  {
-  "n": 57,
+  "n": 39,
   "url": "https:///pbs.twimg.com/media/HaNzLN4bEAAv7kP.jpg:orig",
   "error": "<urlopen error no host given>"
  },
  {
-  "n": 58,
+  "n": 40,
   "url": "https:///pbs.twimg.com/media/HaOXnt2bIAA7EF6.jpg:orig",
   "error": "<urlopen error no host given>"
  },
  {
-  "n": 59,
-  "url": "https://n.picvr.net/2612252109414989.jpg",
-  "file": "review/img/0059"
+  "n": 41,
+  "url": "https://i.imgur.com/pWeXrFO.jpeg",
+  "file": "review/img/0041"
  },
  {
-  "n": 60,
-  "url": "https://n.picvr.net/2612260245489654.jpg",
-  "file": "review/img/0060"
+  "n": 42,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-10183715-it_nlab-000-1-view.jpg?exp=10800",
+  "file": "review/img/0042"
  },
  {
-  "n": 61,
-  "url": "https://n.picvr.net/2612260245497505.jpg",
-  "file": "review/img/0061"
+  "n": 43,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-10183715-it_nlab-000-1-view.jpg",
+  "file": "review/img/0043"
  },
  {
-  "n": 62,
-  "url": "https://n.picvr.net/2612260943153949.jpg",
-  "file": "review/img/0062"
+  "n": 44,
+  "url": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3764639022102026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.49&fp-y=0.27&h=630&w=1200&s=03bd63a477aaffa2ad795dbf8683d7e2",
+  "file": "review/img/0044"
  },
  {
-  "n": 63,
-  "url": "https://n.picvr.net/2612260943149080.jpg",
-  "file": "review/img/0063"
+  "n": 45,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/National_Diet_Building_-_Tokyo%2C_Japan_-_DSC06736.JPG?width=800",
+  "file": "review/img/0045"
  },
  {
-  "n": 64,
-  "url": "https://n.picvr.net/2612260943151444.jpg",
-  "file": "review/img/0064"
+  "n": 46,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Diet_of_Japan_Kokkai_2009.jpg?width=800",
+  "file": "review/img/0046"
  },
  {
-  "n": 65,
-  "url": "https://www.ntv.co.jp/announcer/images/ogp.jpg",
-  "file": "review/img/0065"
+  "n": 47,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/National_Diet_Building.jpg?width=800",
+  "file": "review/img/0047"
+ },
+ {
+  "n": 48,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kokkaigijido.jpg?width=800",
+  "file": "review/img/0048"
+ },
+ {
+  "n": 49,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/National_Diet_in_1930s.jpg?width=800",
+  "file": "review/img/0049"
+ },
+ {
+  "n": 50,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/National_Diet_Building_20170209.jpg?width=800",
+  "file": "review/img/0050"
  }
 ]
