@@ -3,19 +3,19 @@
  "key": "1797832230",
  "bbs": "mj",
  "title": "【孤高の探究者】醍醐大 40発目",
- "res": 258,
- "ageHours": 128.3,
+ "res": 260,
+ "ageHours": 130.8,
  "ikioi": 48,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1797832230/",
  "cat": "mahjong",
  "board": "麻雀・他",
- "growth": 7,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 130,
- "reactions": 28,
+ "reactions": 29,
  "eroHot": [
   22,
   35,
@@ -26,7 +26,7 @@
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2026-12-26T14:10:04.883Z",
+ "fetchedAt": "2026-12-26T16:42:06.469Z",
  "posts": [
   {
    "no": 1,
@@ -1833,6 +1833,20 @@
    "date": "2026/12/26(土) 23:06:42.90",
    "id": "JICs1laf",
    "text": ">>253\nりお「タマキンをこうやって持ってｷｭｯ♫」"
+  },
+  {
+   "no": 259,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 00:01:01.80",
+   "id": "3U18mY4z",
+   "text": ">>257\nまきどんも垢抜けたよなぁ"
+  },
+  {
+   "no": 260,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 01:39:35.51",
+   "id": "erG1AadJ",
+   "text": ">>257\nきちぃ～て顔"
   }
  ]
 }
