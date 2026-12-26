@@ -19,7 +19,9 @@
  "shop": {
   "none": true
  },
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/sJ8l6Pp.jpeg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -713,5 +715,6 @@
    "2026年12月26日 13:00\n\n声優VTuber事務所「ぴありあ」が12月25日、所属タレントのYouTubeチャ"
   ]
  },
- "newsUrl": "https://yutura.net/news/archives/175020"
+ "newsUrl": "https://yutura.net/news/archives/175020",
+ "thumbQuery": "binaural microphone"
 }
