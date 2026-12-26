@@ -28,6 +28,13 @@
  "rejectedImages": [],
  "posts": [
   {
+   "no": 1,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/26(土) 16:02:21.662",
+   "id": "O+jndLoI0",
+   "text": "https://video.twimg.com/amplify_video/2136519126466064384/vid/avc1/700x526/B6w9YsAF6oWc0jlU.mp4"
+  },
+  {
    "no": 2,
    "name": "以下、5ちゃんねるからVIPがお送りします",
    "date": "2026/12/26(土) 16:02:40.190",
@@ -76,7 +83,7 @@
    "date": "2026/12/26(土) 16:06:38.610",
    "id": "EZjKTbava",
    "text": ">>1\nこれセル画なんだろ\n構図もだがカキワリだっけ？頭おかしいレベルで凝ってるな",
-   "style": "blue"
+   "style": "red"
   },
   {
    "no": 9,
@@ -85,7 +92,8 @@
    "id": "20AqVsWH0",
    "text": "エロシーンの作画は無いんですか？",
    "style": "xl",
-   "react": true
+   "react": true,
+   "under": 1
   },
   {
    "no": 10,

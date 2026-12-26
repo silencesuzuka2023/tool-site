@@ -29,7 +29,11 @@
    }
   ]
  },
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/0OBv28O.jpg",
+  "https://i.imgur.com/UO4nXwv.jpg",
+  "https://i.imgur.com/yRTKiEL.jpg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -779,5 +783,6 @@
    "12/26(土) 13:27\n\n漫画家の青山剛昌氏（63）が25日放送のニッポン放送の特別番組「名探偵コナンのオールナイ"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/fd09edbe8c7d8515768293ea72dc8197757ed6f3"
+ "newsUrl": "https://news.yahoo.co.jp/articles/fd09edbe8c7d8515768293ea72dc8197757ed6f3",
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-00000169-spnannex-000-5-view.jpg"
 }
