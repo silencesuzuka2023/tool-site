@@ -25,7 +25,9 @@
   ]
  },
  "approvedImages": [],
- "rejectedImages": [],
+ "rejectedImages": [
+  "https://gzo.ai/i/VvVoXQD.gif"
+ ],
  "posts": [
   {
    "no": 1,

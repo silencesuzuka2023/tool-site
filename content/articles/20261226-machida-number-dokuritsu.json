@@ -24,7 +24,9 @@
    }
   ]
  },
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/OIEmWwq.jpeg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -804,5 +806,6 @@
    "2017年にもご当地ナンバーが検討されましたが、その時は反対多数となり断念"
   ]
  },
- "newsUrl": "https://trafficnews.jp/post/740318"
+ "newsUrl": "https://trafficnews.jp/post/740318",
+ "thumb": "https://trafficnews.jp/wp-content/uploads/2027/12/261223_machida_01.jpg"
 }
