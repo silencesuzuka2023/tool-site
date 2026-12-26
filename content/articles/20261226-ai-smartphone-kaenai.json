@@ -30,7 +30,9 @@
    }
   ]
  },
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/tcwG7sr.jpeg"
+ ],
  "rejectedImages": [],
  "thumbQuery": "smartphone",
  "posts": [
@@ -1322,5 +1324,6 @@
    "AIのせいでスマホが買えない問題 - 週刊アスキー\n\n2026年12月25日 11時40分更新\n\n文● G.Raymon"
   ]
  },
- "newsUrl": "https://weekly.ascii.jp/elem/000/004/464/4464267/"
+ "newsUrl": "https://weekly.ascii.jp/elem/000/004/464/4464267/",
+ "thumb": "https://ascii.jp/img/2026/12/25/4570850/l/802f7db223b67c39.png"
 }
