@@ -141,78 +141,217 @@
  },
  {
   "n": 28,
-  "url": "https://www.ntv.co.jp/announcer/profile/images/program/lql4x091vzohsix78rw34jnks8p0wp.png",
-  "error": "HTTP Error 404: Not Found"
+  "url": "https://livedoor.blogimg.jp/vsokuvip/imgs/b/0/b0b210e2.jpg",
+  "file": "review/img/0028"
  },
  {
   "n": 29,
-  "url": "https://www.ntv.co.jp/announcer/profile/images/program/vttg1t6ckas2qlm0dvbgxdg3qmcx4y.png",
-  "error": "HTTP Error 404: Not Found"
+  "url": "https://i.imgur.com/5Mcw7Ii.jpeg",
+  "file": "review/img/0029"
  },
  {
   "n": 30,
-  "url": "https://tadaup.jp/CEsibVaW.jpg",
-  "error": "HTTP Error 404: Not Found"
+  "url": "https://i.imgur.com/sH6tbnv.jpeg",
+  "file": "review/img/0030"
  },
  {
   "n": 31,
-  "url": "https:///pbs.twimg.com/media/HZiz7OAakAIq_rz.jpg:orig",
-  "error": "<urlopen error no host given>"
+  "url": "https://i.imgur.com/FQMPVcL.jpeg",
+  "file": "review/img/0031"
  },
  {
   "n": 32,
-  "url": "https:///video.twimg.com/amplify_video/2132716090988036096/vid/avc1/1280x720/dnrxQfPAXDaLwITK.mp4",
-  "error": "<urlopen error no host given>"
+  "url": "https://i.imgur.com/MsJESZ3.jpeg",
+  "file": "review/img/0032"
  },
  {
   "n": 33,
-  "url": "https:///pbs.twimg.com/amplify_video_thumb/2132716090988036096/img/14m2Anzc8ZroObO0.jpg",
-  "error": "<urlopen error no host given>"
+  "url": "https://i.imgur.com/meuQSqc.jpeg",
+  "file": "review/img/0033"
  },
  {
   "n": 34,
-  "url": "https:///pbs.twimg.com/media/HZz69w8aEAAkCXo.jpg:orig",
-  "error": "<urlopen error no host given>"
+  "url": "https://i.imgur.com/EpnvOKA.jpeg",
+  "file": "review/img/0034"
  },
  {
   "n": 35,
-  "url": "https:///pbs.twimg.com/media/HZ0_80fbYAA0S1h.jpg:orig",
-  "error": "<urlopen error no host given>"
+  "url": "https://i.imgur.com/ejjXccS.jpeg",
+  "file": "review/img/0035"
  },
  {
   "n": 36,
-  "url": "https:///video.twimg.com/amplify_video/2133478850684469249/vid/avc1/1920x1080/CYPc1XLHrKOykbf4.mp4",
-  "error": "<urlopen error no host given>"
+  "url": "https://i.imgur.com/KUK5jjl.jpeg",
+  "file": "review/img/0036"
  },
  {
   "n": 37,
-  "url": "https:///pbs.twimg.com/media/HZ-6TDXbsAA4gk3.jpg:orig",
-  "error": "<urlopen error no host given>"
+  "url": "https://i.imgur.com/Z5Oe3ok.jpeg",
+  "file": "review/img/0037"
  },
  {
   "n": 38,
-  "url": "https:///pbs.twimg.com/media/HaNzLN4bEAAv7kP.jpg:orig",
-  "error": "<urlopen error no host given>"
+  "url": "https://i.imgur.com/SVoGBkW.jpeg",
+  "file": "review/img/0038"
  },
  {
   "n": 39,
-  "url": "https:///pbs.twimg.com/media/HaOXnt2bIAA7EF6.jpg:orig",
-  "error": "<urlopen error no host given>"
+  "url": "https://i.imgur.com/V0gjYKk.jpeg",
+  "file": "review/img/0039"
  },
  {
   "n": 40,
-  "url": "https://video.twimg.com/amplify_video/2136519126466064384/vid/avc1/700x526/B6w9YsAF6oWc0jlU.mp4",
-  "file": "review/img/0040.jpg",
-  "video": true
+  "url": "https://i.imgur.com/qAN90e9.jpeg",
+  "file": "review/img/0040"
  },
  {
   "n": 41,
-  "url": "https://i.imgur.com/9rX35zE.jpeg",
+  "url": "https://i.imgur.com/PZrGD2H.jpeg",
   "file": "review/img/0041"
  },
  {
   "n": 42,
-  "url": "https://cimg.kgl-systems.io/camion/files/None/ogp_DDir.jpg?x=1280",
+  "url": "https://i.imgur.com/Cj01PjA.jpeg",
   "file": "review/img/0042"
+ },
+ {
+  "n": 43,
+  "url": "https://i.imgur.com/hPqv3XL.jpeg",
+  "file": "review/img/0043"
+ },
+ {
+  "n": 44,
+  "url": "https://i.imgur.com/ZU8evKP.jpeg",
+  "file": "review/img/0044"
+ },
+ {
+  "n": 45,
+  "url": "https://i.imgur.com/BHEBqzv.jpeg",
+  "file": "review/img/0045"
+ },
+ {
+  "n": 46,
+  "url": "https://i.imgur.com/g0bsLgb.jpg",
+  "file": "review/img/0046"
+ },
+ {
+  "n": 47,
+  "url": "https://i.imgx.site/Fplvcxv.jpg",
+  "file": "review/img/0047"
+ },
+ {
+  "n": 48,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261128-00411337-tospoweb-000-1-view.jpg",
+  "file": "review/img/0048"
+ },
+ {
+  "n": 49,
+  "url": "https://i.imgur.com/f8scfut.jpg",
+  "file": "review/img/0049"
+ },
+ {
+  "n": 50,
+  "url": "https://www.ntv.co.jp/announcer/profile/images/program/lql4x091vzohsix78rw34jnks8p0wp.png",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 51,
+  "url": "https://www.ntv.co.jp/announcer/profile/images/program/vttg1t6ckas2qlm0dvbgxdg3qmcx4y.png",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 52,
+  "url": "https://tadaup.jp/CEsibVaW.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 53,
+  "url": "https:///pbs.twimg.com/media/HZiz7OAakAIq_rz.jpg:orig",
+  "error": "<urlopen error no host given>"
+ },
+ {
+  "n": 54,
+  "url": "https:///video.twimg.com/amplify_video/2132716090988036096/vid/avc1/1280x720/dnrxQfPAXDaLwITK.mp4",
+  "error": "<urlopen error no host given>"
+ },
+ {
+  "n": 55,
+  "url": "https:///pbs.twimg.com/amplify_video_thumb/2132716090988036096/img/14m2Anzc8ZroObO0.jpg",
+  "error": "<urlopen error no host given>"
+ },
+ {
+  "n": 56,
+  "url": "https:///pbs.twimg.com/media/HZz69w8aEAAkCXo.jpg:orig",
+  "error": "<urlopen error no host given>"
+ },
+ {
+  "n": 57,
+  "url": "https:///pbs.twimg.com/media/HZ0_80fbYAA0S1h.jpg:orig",
+  "error": "<urlopen error no host given>"
+ },
+ {
+  "n": 58,
+  "url": "https:///video.twimg.com/amplify_video/2133478850684469249/vid/avc1/1920x1080/CYPc1XLHrKOykbf4.mp4",
+  "error": "<urlopen error no host given>"
+ },
+ {
+  "n": 59,
+  "url": "https:///pbs.twimg.com/media/HZ-6TDXbsAA4gk3.jpg:orig",
+  "error": "<urlopen error no host given>"
+ },
+ {
+  "n": 60,
+  "url": "https:///pbs.twimg.com/media/HaNzLN4bEAAv7kP.jpg:orig",
+  "error": "<urlopen error no host given>"
+ },
+ {
+  "n": 61,
+  "url": "https:///pbs.twimg.com/media/HaOXnt2bIAA7EF6.jpg:orig",
+  "error": "<urlopen error no host given>"
+ },
+ {
+  "n": 62,
+  "url": "https://kotobank.jp/image/dictionary/nipponica/media/81306024018325.jpg",
+  "file": "review/img/0062"
+ },
+ {
+  "n": 63,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261225-00000356-spnannex-000-8-view.jpg?exp=10800",
+  "file": "review/img/0063"
+ },
+ {
+  "n": 64,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261225-00000356-spnannex-000-8-view.jpg",
+  "file": "review/img/0064"
+ },
+ {
+  "n": 65,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261225-12251305-sph-000-14-view.jpg",
+  "file": "review/img/0065"
+ },
+ {
+  "n": 66,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261225-12251093-sph-000-3-view.jpg",
+  "file": "review/img/0066"
+ },
+ {
+  "n": 67,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261225-00000561-oric-000-11-view.jpg",
+  "file": "review/img/0067"
+ },
+ {
+  "n": 68,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-00000429-oric-000-1-view.jpg?exp=10800",
+  "file": "review/img/0068"
+ },
+ {
+  "n": 69,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-00000429-oric-000-1-view.jpg",
+  "file": "review/img/0069"
+ },
+ {
+  "n": 70,
+  "url": "https://research.image.itmedia.co.jp/wp-content/uploads/2026/12/1797995759_pixta_133233250_M.jpg",
+  "file": "review/img/0070"
  }
 ]
