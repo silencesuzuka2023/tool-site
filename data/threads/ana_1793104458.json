@@ -3,13 +3,13 @@
  "key": "1793104458",
  "bbs": "ana",
  "title": "【テレ朝】松岡朱里  Part5",
- "res": 459,
- "ageHours": 1431,
+ "res": 460,
+ "ageHours": 1438.1,
  "ikioi": 8,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1793104458/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 2,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -67,7 +67,7 @@
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2026-12-26T03:36:49.000Z",
+ "fetchedAt": "2026-12-26T10:42:26.103Z",
  "posts": [
   {
    "no": 1,
@@ -3281,6 +3281,13 @@
    "date": "2026/12/26(土) 12:27:50.19",
    "id": "06s+1PWk",
    "text": "マクドで親友と2027年の目標について紙に手書きしてたんか...かわええのぉ..."
+  },
+  {
+   "no": 460,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/26(土) 19:38:49.87",
+   "id": "WpFpoJyp",
+   "text": ">>456-457\nテロップ消したらそのぶん頭削っててワロタ。ここでずっと貼ってるやつ下手くそすぎだろw"
   }
  ]
 }
