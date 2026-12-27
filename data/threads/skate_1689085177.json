@@ -3,21 +3,21 @@
  "key": "1689085177",
  "bbs": "skate",
  "title": "フィギュアスケート☆三浦佳生 Part1",
- "res": 618,
- "ageHours": 30311.8,
+ "res": 620,
+ "ageHours": 30357.7,
  "ikioi": 0,
  "url": "https://mevius.5ch.io/test/read.cgi/skate/1689085177/",
  "cat": "athlete",
  "board": "スケート",
- "growth": 4,
- "trend": null,
+ "growth": 3,
+ "trend": "三浦佳生",
  "periodic": true,
  "must": null,
- "score": 0,
+ "score": 3,
  "images": 9,
  "reactions": 7,
  "eroHot": [],
- "fetchedAt": "2026-12-25T14:10:23.168Z",
+ "fetchedAt": "2026-12-27T12:04:16.204Z",
  "posts": [
   {
    "no": 1,
@@ -4344,6 +4344,20 @@
    "date": "2026/12/25(金) 22:54:04.74",
    "id": "HT/7TdgQ0XMAS",
    "text": "凄く良かった！\n女子荒れてたから不安だったけど男子神大会になりそうだね\nフリーもがんば！"
+  },
+  {
+   "no": 619,
+   "name": "氷上の名無しさん＠実況厳禁",
+   "date": "2026/12/26(土) 22:37:36.97",
+   "id": "SCEUET0y0",
+   "text": "全日本優勝祈願あげ"
+  },
+  {
+   "no": 620,
+   "name": "氷上の名無しさん＠実況厳禁",
+   "date": "2026/12/27(日) 20:57:41.58",
+   "id": "Og/qWftt0",
+   "text": "全日本初優勝おめでとう！！\n耐えて踏ん張ってついに・・・！！！"
   }
  ]
 }

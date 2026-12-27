@@ -3,21 +3,21 @@
  "key": "1791494476",
  "bbs": "athletics",
  "title": "【2026】ランニング・ジョギング報告スレ61【令和八年】",
- "res": 814,
- "ageHours": 1908.3,
+ "res": 815,
+ "ageHours": 1910.7,
  "ikioi": 10,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1791494476/",
  "cat": "athlete",
  "board": "陸上競技",
- "growth": 4,
- "trend": "2026",
+ "growth": 3,
+ "trend": null,
  "periodic": false,
  "must": null,
- "score": 3,
+ "score": 0,
  "images": 0,
  "reactions": 21,
  "eroHot": [],
- "fetchedAt": "2026-12-27T09:42:39.183Z",
+ "fetchedAt": "2026-12-27T12:04:27.687Z",
  "posts": [
   {
    "no": 1,
@@ -5716,6 +5716,13 @@
    "date": "2026/12/27(日) 18:41:11.03",
    "id": "ItzANnzE",
    "text": "夜11.0km50分55"
+  },
+  {
+   "no": 815,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/27(日) 20:57:51.63",
+   "id": "5GHXkwwP",
+   "text": "僕のペガサスプラス2何で誰もレスしないの?"
   }
  ]
 }

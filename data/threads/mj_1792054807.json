@@ -3,13 +3,13 @@
  "key": "1792054807",
  "bbs": "mj",
  "title": "【更迭】メンヘラ大臣356弾劾【雀魂】",
- "res": 792,
- "ageHours": 1754.6,
+ "res": 795,
+ "ageHours": 1755,
  "ikioi": 11,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1792054807/",
  "cat": "mahjong",
  "board": "麻雀・他",
- "growth": 2,
+ "growth": 9,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -29,7 +29,7 @@
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2026-12-27T11:39:34.929Z",
+ "fetchedAt": "2026-12-27T12:03:46.013Z",
  "posts": [
   {
    "no": 1,
@@ -5574,6 +5574,27 @@
    "date": "2026/12/27(日) 20:19:13.22",
    "id": "s4jlISHm0",
    "text": "川田はそんなタマじゃねえだろ\nせいぜいアグモン"
+  },
+  {
+   "no": 793,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 20:54:36.84",
+   "id": "F0YWKbOT0",
+   "text": "川田さん最近長距離もできるようになってない？\nなんなんこいつ？"
+  },
+  {
+   "no": 794,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 20:55:29.97",
+   "id": "F0YWKbOT0",
+   "text": "クソほどレスついてると思ったらヒャタガキか😅"
+  },
+  {
+   "no": 795,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 21:01:32.79",
+   "id": "s4jlISHm0",
+   "text": ">>794\n薪の王だよ"
   }
  ]
 }

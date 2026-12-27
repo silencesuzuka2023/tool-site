@@ -3,13 +3,13 @@
  "key": "1716799149",
  "bbs": "ana",
  "title": "ABC朝日放送総合スレ05",
- "res": 654,
- "ageHours": 22507,
+ "res": 655,
+ "ageHours": 22659.4,
  "ikioi": 1,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1716799149/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 4,
+ "growth": 3,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 37,
  "reactions": 0,
  "eroHot": [],
- "fetchedAt": "2026-12-21T03:41:30.422Z",
+ "fetchedAt": "2026-12-27T12:03:58.004Z",
  "posts": [
   {
    "no": 1,
@@ -4596,6 +4596,13 @@
    "date": "2026/12/21(月) 12:38:08.83",
    "id": "y3BURequ",
    "text": "https://news.yahoo.co.jp/articles/ea5e9c6a34764802865807f0da8c411fe03cd70f\n谷"
+  },
+  {
+   "no": 655,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/27(日) 20:52:53.14",
+   "id": "Jr82bjqU",
+   "text": "https://www.asahi.co.jp/cp/zakuzaku年末年始"
   }
  ]
 }
