@@ -3,21 +3,21 @@
  "key": "1798366224",
  "bbs": "morningcoffee",
  "title": "今年1年で死ぬほど無理になったハロメンｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗ",
- "res": 57,
- "ageHours": 1,
- "ikioi": 1368,
+ "res": 59,
+ "ageHours": 2,
+ "ikioi": 719,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1798366224/",
  "cat": "idol",
  "board": "モ娘（狼）",
- "growth": 31,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
- "score": 4,
+ "score": 3,
  "images": 22,
  "reactions": 0,
  "eroHot": [],
- "fetchedAt": "2026-12-27T11:10:20.083Z",
+ "fetchedAt": "2026-12-27T12:09:57.669Z",
  "posts": [
   {
    "no": 1,
@@ -417,6 +417,20 @@
    "date": "2026/12/27(日) 20:05:08.97",
    "id": "",
    "text": "伊勢は去年からだろ"
+  },
+  {
+   "no": 58,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/27(日) 20:13:09.28",
+   "id": "",
+   "text": "伊勢為永後藤"
+  },
+  {
+   "no": 59,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/27(日) 21:07:53.04",
+   "id": "",
+   "text": "平山"
   }
  ]
 }
