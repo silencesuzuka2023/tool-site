@@ -1,0 +1,518 @@
+{
+ "at": "2026-12-28T05:00",
+ "blog": "ラビット速報",
+ "total": {
+  "n": 45,
+  "seen": 29,
+  "fetched": 1,
+  "published": 1
+ },
+ "byBoard": {
+  "5ch なんG": {
+   "n": 25,
+   "seen": 24,
+   "fetched": 1,
+   "published": 1
+  },
+  "5ch ニュー速・嫌儲": {
+   "n": 5,
+   "seen": 5,
+   "fetched": 0,
+   "published": 0
+  },
+  "おーぷん VIP": {
+   "n": 12,
+   "seen": 0,
+   "fetched": 0,
+   "published": 0
+  },
+  "元スレ不明": {
+   "n": 3,
+   "seen": 0,
+   "fetched": 0,
+   "published": 0
+  }
+ },
+ "rows": [
+  {
+   "id": "69044855",
+   "date": "2026-12-28 04:00:23",
+   "title": "【悲報】人気アイドル声優さん、クリスマスにアリバイ工作をするも声オタに看破されてしまうwwwwww",
+   "board": "5ch なんG",
+   "key": 1798339291,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798339291"
+  },
+  {
+   "id": "69044897",
+   "date": "2026-12-28 03:00:21",
+   "title": "【悲報】辻元清美さん、AIに悩み相談しまくってたら心療内科に行くことを勧められてしまうｗｗｗｗｗｗ",
+   "board": "5ch ニュー速・嫌儲",
+   "key": 1798360088,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "news_1798360088"
+  },
+  {
+   "id": "69044885",
+   "date": "2026-12-28 02:00:26",
+   "title": "【朗報】X民、デブキンさんのおかげでお年玉大量にゲットしてしまうwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+   "board": "5ch なんG",
+   "key": 1798370041,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044905",
+   "date": "2026-12-28 01:00:07",
+   "title": "【画像】元乃木坂の高山一実のクビレｗｗｗｗｗｗｗｗｗｗ",
+   "board": "おーぷん VIP",
+   "key": 1798375709,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044902",
+   "date": "2026-12-28 00:10:14",
+   "title": "【速報】狩野英孝「素人が！っていう芸人クソです」wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+   "board": "5ch なんG",
+   "key": 1798378329,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798378329"
+  },
+  {
+   "id": "69044861",
+   "date": "2026-12-27 23:20:15",
+   "title": "【画像】本郷柚巴ちゃんがムチムチになっててエチｗｗｗｗｗｗｗ",
+   "board": "おーぷん VIP",
+   "key": 1798235969,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044891",
+   "date": "2026-12-27 22:33:58",
+   "title": "【画像】日本の若い女、ガチで民度終わってるwwwwwwwwwwwwwwwwwwwwww",
+   "board": "5ch なんG",
+   "key": 1798373336,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798373336"
+  },
+  {
+   "id": "69044886",
+   "date": "2026-12-27 21:53:26",
+   "title": "【動画】山口百恵、桜田淳子…昔のアイドルは可愛さレベルが違うと俺の中で話題",
+   "board": "元スレ不明"
+  },
+  {
+   "id": "69044887",
+   "date": "2026-12-27 21:00:57",
+   "title": "【画像】フィギュアスケート中井亜美ちゃん(18)とかいうちょいブス界のスーパースターwwwwwwwwww",
+   "board": "5ch なんG",
+   "key": 1798333131,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798333129"
+  },
+  {
+   "id": "69044884",
+   "date": "2026-12-27 20:15:09",
+   "title": "【速報】宮崎県知事選　そのまんま東が当選　16年ぶりの知事復帰",
+   "board": "5ch ニュー速・嫌儲",
+   "key": 1798369376,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "news_1798369376"
+  },
+  {
+   "id": "69044879",
+   "date": "2026-12-27 19:25:51",
+   "title": "巨人・織田くん、銀座のクラブで豪遊ｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798338623,
+   "seen": true,
+   "fetched": true,
+   "published": true,
+   "tid": "livegalileo_1798338623"
+  },
+  {
+   "id": "69044875",
+   "date": "2026-12-27 18:30:21",
+   "title": "【動画】Vチューバーの声、「パートのおばさんみたい」と炎上してしまうwwwwwwwwww",
+   "board": "5ch なんG",
+   "key": 1798355026,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798355026"
+  },
+  {
+   "id": "69044878",
+   "date": "2026-12-27 17:44:21",
+   "title": "【悲報】自衛隊リンチ殺人容疑者、別の参加者に「他人に喋ったらお前も殺す」と脅迫・・・",
+   "board": "5ch なんG",
+   "key": 1798357403,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798357403"
+  },
+  {
+   "id": "69044859",
+   "date": "2026-12-27 16:40:20",
+   "title": "【最新】性交したい女子アナランキングｗｗｗｗｗｗｗｗｗｗ",
+   "board": "おーぷん VIP",
+   "key": 1798343472,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044860",
+   "date": "2026-12-27 15:56:54",
+   "title": "【画像】クリスマスだから女の子はみんなエッチな格好の配信しててよかったね！wwwwwwwwwwwwwwwwwwwwwwww",
+   "board": "おーぷん VIP",
+   "key": 1798246412,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044862",
+   "date": "2026-12-27 14:43:24",
+   "title": "【動画】初期M-1の空気、殺伐としすぎてるｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798340277,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798340277"
+  },
+  {
+   "id": "69044823",
+   "date": "2026-12-27 14:01:16",
+   "title": "【画像】穴がある女なら誰でもいいとか言うやつってｗｗｗｗｗｗｗｗｗ",
+   "board": "おーぷん VIP",
+   "key": 1798282802,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044853",
+   "date": "2026-12-27 13:00:40",
+   "title": "中国共産党「毛沢東の　INMU KING消せ消せ消せ消せ消せ消せ消せ消せ消せ！」",
+   "board": "5ch ニュー速・嫌儲",
+   "key": 1798336199,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "news_1798336199"
+  },
+  {
+   "id": "69044851",
+   "date": "2026-12-27 12:25:46",
+   "title": "【速報】サンシャイン池崎が結婚",
+   "board": "5ch ニュー速・嫌儲",
+   "key": 1798340087,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "news_1798340087"
+  },
+  {
+   "id": "69044700",
+   "date": "2026-12-27 11:40:39",
+   "title": "【画像】横から見た浜辺美波さんｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "おーぷん VIP",
+   "key": 1798116007,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044707",
+   "date": "2026-12-27 10:50:40",
+   "title": "【画像】本田真凜の彼氏、身長差で公開処刑されてしまうw w w w w w w w w w w",
+   "board": "5ch なんG",
+   "key": 1798178878,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798178878"
+  },
+  {
+   "id": "69044708",
+   "date": "2026-12-27 10:00:31",
+   "title": "【実話】広瀬すず、セフレ緊急募集ｗｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798175986,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798175986"
+  },
+  {
+   "id": "69044826",
+   "date": "2026-12-27 09:10:52",
+   "title": "【画像】吹石一恵さん、若い頃はロケットお胸ｗｗｗｗｗｗｗｗｗ",
+   "board": "おーぷん VIP",
+   "key": 1798253533,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044780",
+   "date": "2026-12-27 08:20:31",
+   "title": "女さん、メイクでどうとでもなってしまうwwwwwwwwwwwwwwwwww",
+   "board": "5ch なんG",
+   "key": 1798226158,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798226158"
+  },
+  {
+   "id": "69044716",
+   "date": "2026-12-27 07:30:20",
+   "title": "【画像】服着ててもわかる漫才師の池田レイラちゃんのお胸ｗｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "おーぷん VIP",
+   "key": 1798170169,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044824",
+   "date": "2026-12-27 06:40:20",
+   "title": "【画像】新たなお胸気象予報士見つかるｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "おーぷん VIP",
+   "key": 1798268511,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044790",
+   "date": "2026-12-27 05:50:37",
+   "title": "【画像】幾田りら(ikura)ちゃんの手作りパンwwwwwww",
+   "board": "5ch なんG",
+   "key": 1798262724,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798262724"
+  },
+  {
+   "id": "69044775",
+   "date": "2026-12-27 05:00:54",
+   "title": "【画像】ライザの太ももと他のキャラのを比べた結果ｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798242670,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798242670"
+  },
+  {
+   "id": "69044803",
+   "date": "2026-12-27 04:00:26",
+   "title": "日本人「キャバクラ嬢です」アメリカ人通訳「キャバ嬢？風俗かな？」アメリカ人通訳「風俗嬢です。」",
+   "board": "5ch ニュー速・嫌儲",
+   "key": 1798271786,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "news_1798271786"
+  },
+  {
+   "id": "69044787",
+   "date": "2026-12-27 03:00:04",
+   "title": "姫路市「就活イベントに420人も来た」→171人はお金で雇ったサクラでしたｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798249147,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798249147"
+  },
+  {
+   "id": "69044789",
+   "date": "2026-12-27 02:00:57",
+   "title": "【画像あり】アニメロゴクイズだけど全部わかる奴おる？",
+   "board": "5ch なんG",
+   "key": 1798250899,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798250899"
+  },
+  {
+   "id": "69044783",
+   "date": "2026-12-27 02:00:46",
+   "title": "【悲報】広末涼子さん、ボートレース会場で時速185kmトークショーwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+   "board": "おーぷん VIP",
+   "key": 1798248503,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044808",
+   "date": "2026-12-27 01:01:56",
+   "title": "自衛隊OB阿部亮容疑者(35)、松本駐屯地に「何者かへの面会」扱いで立ち入ったことが判明",
+   "board": "5ch なんG",
+   "key": 1798264357,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798264357"
+  },
+  {
+   "id": "69044812",
+   "date": "2026-12-27 00:05:37",
+   "title": "中国人女インフルエンサーさん、Hな格好で夜にランニングし中国の治安の良さをアピールする（※動画あり）",
+   "board": "5ch なんG",
+   "key": 1798295053,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798295053"
+  },
+  {
+   "id": "69044810",
+   "date": "2026-12-26 23:12:16",
+   "title": "プロ芸人「芸人批判してる素人、過去にこんなクッソつまらんツイートしてるンゴオオオｗｗｗ」（※画像あり）",
+   "board": "5ch なんG",
+   "key": 1798285569,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798285569"
+  },
+  {
+   "id": "69044809",
+   "date": "2026-12-26 22:27:37",
+   "title": "織田翔希くん、エルメスのネックレスとブレスレットにロレックスでディナーショーに参加www（※画像あり）",
+   "board": "5ch なんG",
+   "key": 1798283338,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798283338"
+  },
+  {
+   "id": "69044785",
+   "date": "2026-12-26 21:30:27",
+   "title": "【画像】横野すみれのケツ完璧すぎるｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "おーぷん VIP",
+   "key": 1798251243,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044807",
+   "date": "2026-12-26 20:40:07",
+   "title": "【動画】AIがスーパーマリオを最速攻略→特定コマンドで「別のゲームや映像」まで流せるバグ発覚　怖すぎると話題に",
+   "board": "元スレ不明"
+  },
+  {
+   "id": "69044806",
+   "date": "2026-12-26 20:00:28",
+   "title": "【画像】自衛隊OB阿部亮容疑者35歳、ただのミリオタチー牛だったｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798259690,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798259690"
+  },
+  {
+   "id": "69044804",
+   "date": "2026-12-26 19:15:03",
+   "title": "【悲報】セクシー田中さん問題の小学館、今度はファンレターを廃棄処分してしまう・・・",
+   "board": "5ch なんG",
+   "key": 1798270859,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798270857"
+  },
+  {
+   "id": "69044781",
+   "date": "2026-12-26 18:30:31",
+   "title": "【画像】リヴァイと結婚したキモオタ、可愛いと話題にｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798251981,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798251981"
+  },
+  {
+   "id": "69044794",
+   "date": "2026-12-26 17:50:04",
+   "title": "【織田悲報】巨人軍の納会、あまりにも昭和wwwwwwwwwww（※画像あり）",
+   "board": "5ch なんG",
+   "key": 1798259534,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798259534"
+  },
+  {
+   "id": "69044791",
+   "date": "2026-12-26 17:09:05",
+   "title": "バレーボールのイェーモンミャ選手(176cm女子)が日本に帰化。可愛すぎると話題に（※画像あり）",
+   "board": "5ch なんG",
+   "key": 1798264799,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798264799"
+  },
+  {
+   "id": "69044774",
+   "date": "2026-12-26 15:52:08",
+   "title": "【画像】Mステのタモさんの後任ってこいつなのwwwww",
+   "board": "おーぷん VIP",
+   "key": 1798236781,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044788",
+   "date": "2026-12-26 14:52:05",
+   "title": "阿部亮容疑者が「殺しちゃったよ、めんどくせぇな」「簡単に死にやがって」発言…田村装備開発が「暴行動画を消して回る人物がいる」と指摘し話題に",
+   "board": "元スレ不明"
+  }
+ ]
+}
