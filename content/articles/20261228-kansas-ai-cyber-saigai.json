@@ -18,7 +18,10 @@
  "shop": {
   "none": true
  },
- "thumbQuery": "Kansas State Capitol",
+ "thumbQuery": [
+  "Kansas State Capitol",
+  "Topeka Kansas"
+ ],
  "posts": [
   {
    "no": 3,

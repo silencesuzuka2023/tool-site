@@ -2436,5 +2436,22 @@
    "text": "高校球児は清く正しく質素で清貧であれってか\n何着たってええやんけ"
   }
  ],
- "newsUrl": "https://news.yahoo.co.jp/articles/4510ba6eeb65970eec270e3ff59422664059d2d8"
+ "newsUrl": "https://news.yahoo.co.jp/articles/4510ba6eeb65970eec270e3ff59422664059d2d8",
+ "approvedImages": [
+  "https://pbs.twimg.com/media/HadwJt3aMAAVE_m.jpg",
+  "https://pbs.twimg.com/media/HadwJt8acAA8hdo.jpg",
+  "https://i.imgur.com/IsTLW3z.jpg",
+  "https://i.imgur.com/lb9ArbM.jpg",
+  "https://i.imgur.com/pU51sVs.jpeg",
+  "https://i.imgur.com/YscgTQ8.jpeg",
+  "https://i.imgur.com/wki1PyM.jpeg",
+  "https://i.imgur.com/bGn2R0I.jpeg",
+  "https://i.imgur.com/1nBvJZB.jpeg",
+  "https://pbs.twimg.com/media/HahbuFLbQAADXwD.jpg:orig#.jpg"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/PVmdi49.jpeg",
+  "https://i.imgur.com/BjRIdxH.jpeg"
+ ],
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261225-00968517-toyo-000-1-view.jpg"
 }
