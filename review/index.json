@@ -42,7 +42,7 @@
  {
   "n": 8,
   "url": "https://foods.jr-cross.co.jp/matsuri/lib/img/mt_upload/00000634_eye_catch_2.jpg",
-  "error": "<urlopen error timed out>"
+  "file": "review/img/0008"
  },
  {
   "n": 9,
@@ -491,62 +491,112 @@
  },
  {
   "n": 98,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cygames_Logo.png?width=800",
+  "url": "https://pbs.twimg.com/media/HadwJt3aMAAVE_m.jpg",
   "file": "review/img/0098"
  },
  {
   "n": 99,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cygames_stage%2C_Comic_Exhibition_20170813.jpg?width=800",
+  "url": "https://pbs.twimg.com/media/HadwJt8acAA8hdo.jpg",
   "file": "review/img/0099"
  },
  {
   "n": 100,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cygames_Saga_Building_from_northeast_2021-10.jpg?width=800",
+  "url": "https://i.imgur.com/PVmdi49.jpeg",
   "file": "review/img/0100"
  },
  {
   "n": 101,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cygames_Saga_Building_from_south_2021-10.jpg?width=800",
+  "url": "https://i.imgur.com/IsTLW3z.jpg",
   "file": "review/img/0101"
  },
  {
   "n": 102,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cygames_Flower_Stand_IMAS_CG_7th_Osaka.JPG?width=800",
+  "url": "https://i.imgur.com/lb9ArbM.jpg",
   "file": "review/img/0102"
  },
  {
   "n": 103,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cygames_booth%2C_Taipei_Game_Show_20180127.jpg?width=800",
+  "url": "https://i.imgur.com/pU51sVs.jpeg",
   "file": "review/img/0103"
  },
  {
   "n": 104,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo-Game-Show-2023-Day3-2023-09-23_266.jpg?width=800",
+  "url": "https://i.imgur.com/YscgTQ8.jpeg",
   "file": "review/img/0104"
  },
  {
   "n": 105,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo-Game-Show-2023-Day3-2023-09-23_268.jpg?width=800",
+  "url": "https://i.imgur.com/wki1PyM.jpeg",
   "file": "review/img/0105"
  },
  {
   "n": 106,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo-Game-Show-2023-Day3-2023-09-23_273.jpg?width=800",
+  "url": "https://i.imgur.com/bGn2R0I.jpeg",
   "file": "review/img/0106"
  },
  {
   "n": 107,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo-Game-Show-2023-Day3-2023-09-23_276.jpg?width=800",
+  "url": "https://i.imgur.com/1nBvJZB.jpeg",
   "file": "review/img/0107"
  },
  {
   "n": 108,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo-Game-Show-2023-Day3-2023-09-23_261.jpg?width=800",
+  "url": "https://i.imgur.com/BjRIdxH.jpeg",
   "file": "review/img/0108"
  },
  {
   "n": 109,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo-Game-Show-2023-Day3-2023-09-23_275.jpg?width=800",
+  "url": "https://pbs.twimg.com/media/HahbuFLbQAADXwD.jpg:orig#.jpg",
   "file": "review/img/0109"
+ },
+ {
+  "n": 110,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-35257063-cnetj-000-1-view.jpg?exp=10800",
+  "file": "review/img/0110"
+ },
+ {
+  "n": 111,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-35257063-cnetj-000-1-view.jpg",
+  "file": "review/img/0111"
+ },
+ {
+  "n": 112,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00189732-biz_plus-000-1-view.jpg",
+  "file": "review/img/0112"
+ },
+ {
+  "n": 113,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00189505-biz_plus-000-1-view.jpg",
+  "file": "review/img/0113"
+ },
+ {
+  "n": 114,
+  "url": "https://img.biggo.com/CIuYOBT98GRrPAEanEBnRjFdmPvdr2tgU6AHu53qQjg/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzdiOWU1YjdiLTA1MWUtNDYwZS1hYjIyLTZjNjY2MzNjZTJmMF8xNzk3OTAzMDE3X2RlZmF1bHQuanBn.jpg",
+  "file": "review/img/0114"
+ },
+ {
+  "n": 115,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000007-pseven-000-1-view.jpg?exp=10800",
+  "file": "review/img/0115"
+ },
+ {
+  "n": 116,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000007-pseven-000-1-view.jpg",
+  "file": "review/img/0116"
+ },
+ {
+  "n": 117,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261225-00968517-toyo-000-1-view.jpg",
+  "file": "review/img/0117"
+ },
+ {
+  "n": 118,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00873159-number-000-2-view.jpg",
+  "file": "review/img/0118"
+ },
+ {
+  "n": 119,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-42230198-nksports-000-12-view.jpg",
+  "file": "review/img/0119"
  }
 ]
