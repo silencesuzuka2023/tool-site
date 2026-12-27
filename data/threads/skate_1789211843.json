@@ -3,21 +3,21 @@
  "key": "1789211843",
  "bbs": "skate",
  "title": "*0が指定したｽｹｰﾀｰを1～5が褒め6～9が叩くスレ38",
- "res": 300,
- "ageHours": 2541.9,
+ "res": 303,
+ "ageHours": 2546.4,
  "ikioi": 3,
  "url": "https://mevius.5ch.io/test/read.cgi/skate/1789211843/",
  "cat": "athlete",
  "board": "スケート",
- "growth": 5,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 0,
  "images": 1,
- "reactions": 8,
+ "reactions": 9,
  "eroHot": [],
- "fetchedAt": "2026-12-27T09:10:51.026Z",
+ "fetchedAt": "2026-12-27T13:42:54.533Z",
  "posts": [
   {
    "no": 1,
@@ -2118,6 +2118,27 @@
    "date": "2026/12/27(日) 18:08:37.20",
    "id": "K8lNjlX00",
    "text": "三浦佳生"
+  },
+  {
+   "no": 301,
+   "name": "氷上の名無しさん＠実況厳禁",
+   "date": "2026/12/27(日) 22:05:57.47",
+   "id": "FWL1pdgZ0",
+   "text": "成長著しい\nメイクが毎回楽しみ"
+  },
+  {
+   "no": 302,
+   "name": "氷上の名無しさん＠実況厳禁",
+   "date": "2026/12/27(日) 22:12:25.39",
+   "id": "fklZAcfy0",
+   "text": "スピード！！！前からすごかったけど、今日は一段と凄かった！"
+  },
+  {
+   "no": 303,
+   "name": "氷上の名無しさん＠実況厳禁",
+   "date": "2026/12/27(日) 22:39:00.90",
+   "id": "e6q+oVrj0",
+   "text": "そのスピードを生かして飛ぶでっかいジャンプ\n生で見ると迫力に驚く"
   }
  ]
 }
