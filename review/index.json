@@ -42,7 +42,7 @@
  {
   "n": 8,
   "url": "https://foods.jr-cross.co.jp/matsuri/lib/img/mt_upload/00000634_eye_catch_2.jpg",
-  "error": "<urlopen error timed out>"
+  "file": "review/img/0008"
  },
  {
   "n": 9,
@@ -476,122 +476,27 @@
  },
  {
   "n": 95,
-  "url": "https://i.imgur.com/4Ifnmam.jpeg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00000041-jij-000-13-view.jpg?exp=10800",
   "file": "review/img/0095"
  },
  {
   "n": 96,
-  "url": "https://i.imgur.com/OGOUn53.jpeg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00000041-jij-000-13-view.jpg",
   "file": "review/img/0096"
  },
  {
   "n": 97,
-  "url": "https://i.imgur.com/hGcU2NY.jpeg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-12271200-sph-000-9-view.jpg",
   "file": "review/img/0097"
  },
  {
   "n": 98,
-  "url": "https://i.imgur.com/L30ECfm.jpeg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00770276-theanswer-000-2-view.jpg",
   "file": "review/img/0098"
  },
  {
   "n": 99,
-  "url": "https://i.imgur.com/zSJ3bwG.jpeg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00000131-dal-000-8-view.jpg",
   "file": "review/img/0099"
- },
- {
-  "n": 100,
-  "url": "https://i.imgur.com/yr3GynJ.jpeg",
-  "file": "review/img/0100"
- },
- {
-  "n": 101,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-12271182-umatokuh-000-13-view.jpg?exp=10800",
-  "file": "review/img/0101"
- },
- {
-  "n": 102,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-12271182-umatokuh-000-13-view.jpg",
-  "file": "review/img/0102"
- },
- {
-  "n": 103,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-01124186-encount-000-7-view.jpg",
-  "file": "review/img/0103"
- },
- {
-  "n": 104,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00770175-theanswer-000-4-view.jpg",
-  "file": "review/img/0104"
- },
- {
-  "n": 105,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00143086-tspkeiba-000-2-view.jpg",
-  "file": "review/img/0105"
- },
- {
-  "n": 106,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00000004-htbv-000-4-thumb.jpg?exp=10800",
-  "file": "review/img/0106"
- },
- {
-  "n": 107,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00000004-htbv-000-4-thumb.jpg",
-  "file": "review/img/0107"
- },
- {
-  "n": 108,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00000114-spnannex-000-9-view.jpg",
-  "file": "review/img/0108"
- },
- {
-  "n": 109,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-23187340-hbcv-000-1-thumb.jpg",
-  "file": "review/img/0109"
- },
- {
-  "n": 110,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-23186929-hbcv-000-1-view.jpg",
-  "file": "review/img/0110"
- },
- {
-  "n": 111,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00000008-asahi-000-2-view.jpg?exp=10800",
-  "file": "review/img/0111"
- },
- {
-  "n": 112,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00000008-asahi-000-2-view.jpg",
-  "file": "review/img/0112"
- },
- {
-  "n": 113,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261225-00000054-jisin-000-5-view.jpg",
-  "file": "review/img/0113"
- },
- {
-  "n": 114,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-42270248-nksports-000-7-view.jpg",
-  "file": "review/img/0114"
- },
- {
-  "n": 115,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00000255-yom-000-9-view.jpg",
-  "file": "review/img/0115"
- },
- {
-  "n": 116,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-01279209-fnn-000-1-view.jpg",
-  "file": "review/img/0116"
- },
- {
-  "n": 117,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-01279794-fnn-000-2-thumb.jpg",
-  "file": "review/img/0117"
- },
- {
-  "n": 118,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-10301091-abemav-000-2-view.jpg",
-  "file": "review/img/0118"
  }
 ]
