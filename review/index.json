@@ -1,62 +1,37 @@
 [
  {
   "n": 0,
-  "url": "https://i.imgur.com/VEFurZ8.jpeg",
+  "url": "https://media.eiga.com/images/anime/program/112415/photo/0d87f15dbd13b129.jpg",
   "file": "review/img/0000"
  },
  {
   "n": 1,
-  "url": "https://i.imgur.com/kLrWzDL.png",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kyoto-Shinpuku.jpg?width=800",
   "file": "review/img/0001"
  },
  {
   "n": 2,
-  "url": "https://i.imgur.com/wmJMmEY.png",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kyoto_ramen_noodle_%2843511195405%29.jpg?width=800",
   "file": "review/img/0002"
  },
  {
   "n": 3,
-  "url": "https://pbs.twimg.com/media/Hai-gRzb0AAeB3c.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kyoto_Train_station_%2852383498360%29.jpg?width=800",
   "file": "review/img/0003"
  },
  {
   "n": 4,
-  "url": "https://pbs.twimg.com/media/DyHa5qCUUAETXeO.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kyoto_ramen_shop.jpg?width=800",
   "file": "review/img/0004"
  },
  {
   "n": 5,
-  "url": "https://pbs.twimg.com/media/DyHa5qSVAAI878D.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ramen_of_Tentenyu.jpg?width=800",
   "file": "review/img/0005"
  },
  {
   "n": 6,
-  "url": "https://i.imgur.com/d9DJSjm.png",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kyoto-Daiichiasahi.JPG?width=800",
   "file": "review/img/0006"
- },
- {
-  "n": 7,
-  "url": "https://pbs.twimg.com/media/HajYfeybQAEqLh3.jpg",
-  "file": "review/img/0007"
- },
- {
-  "n": 8,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00000112-yom-000-17-view.jpg",
-  "file": "review/img/0008"
- },
- {
-  "n": 9,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-42272425-nksports-000-11-view.jpg",
-  "file": "review/img/0009"
- },
- {
-  "n": 10,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-00967161-toyo-000-1-view.jpg",
-  "file": "review/img/0010"
- },
- {
-  "n": 11,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00000126-san-000-2-view.jpg",
-  "file": "review/img/0011"
  }
 ]
