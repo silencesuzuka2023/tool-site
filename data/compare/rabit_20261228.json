@@ -1,22 +1,22 @@
 {
- "at": "2026-12-28T05:00",
+ "at": "2026-12-28T08:36",
  "blog": "ラビット速報",
  "total": {
   "n": 45,
-  "seen": 29,
+  "seen": 28,
   "fetched": 1,
   "published": 1
  },
  "byBoard": {
   "5ch なんG": {
    "n": 25,
-   "seen": 24,
+   "seen": 23,
    "fetched": 1,
    "published": 1
   },
-  "5ch ニュー速・嫌儲": {
-   "n": 5,
-   "seen": 5,
+  "5ch なんJ": {
+   "n": 1,
+   "seen": 0,
    "fetched": 0,
    "published": 0
   },
@@ -26,14 +26,75 @@
    "fetched": 0,
    "published": 0
   },
+  "5ch ニュー速・嫌儲": {
+   "n": 5,
+   "seen": 5,
+   "fetched": 0,
+   "published": 0
+  },
   "元スレ不明": {
-   "n": 3,
+   "n": 2,
    "seen": 0,
    "fetched": 0,
    "published": 0
   }
  },
  "rows": [
+  {
+   "id": "69044877",
+   "date": "2026-12-28 08:20:35",
+   "title": "【画像】「たのピク女子」の完全上位互換、みつかるｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798348889,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798348889"
+  },
+  {
+   "id": "68791164",
+   "date": "2026-12-28 07:30:46",
+   "title": "【画像】外国のトップモデルさん、スタイルが異次元ｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんJ",
+   "key": 1575263186,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "68879361",
+   "date": "2026-12-28 06:40:38",
+   "title": "【画像】アオザイお胸ベトナム女学生たまらんｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "おーぷん VIP",
+   "key": 1637669899,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "68950807",
+   "date": "2026-12-28 05:50:32",
+   "title": "【画像】台湾人人気コスプレイヤーさん、ライザのコスプレをしてむちむち太ももを完全再現",
+   "board": "5ch なんG",
+   "key": 1700258333,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044890",
+   "date": "2026-12-28 05:00:37",
+   "title": "【画像あり】バニーガール焼肉、発見されるｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798365131,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798365131"
+  },
   {
    "id": "69044855",
    "date": "2026-12-28 04:00:23",
@@ -463,56 +524,6 @@
    "fetched": false,
    "published": false,
    "tid": "livegalileo_1798270857"
-  },
-  {
-   "id": "69044781",
-   "date": "2026-12-26 18:30:31",
-   "title": "【画像】リヴァイと結婚したキモオタ、可愛いと話題にｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗ",
-   "board": "5ch なんG",
-   "key": 1798251981,
-   "seen": true,
-   "fetched": false,
-   "published": false,
-   "tid": "livegalileo_1798251981"
-  },
-  {
-   "id": "69044794",
-   "date": "2026-12-26 17:50:04",
-   "title": "【織田悲報】巨人軍の納会、あまりにも昭和wwwwwwwwwww（※画像あり）",
-   "board": "5ch なんG",
-   "key": 1798259534,
-   "seen": true,
-   "fetched": false,
-   "published": false,
-   "tid": "livegalileo_1798259534"
-  },
-  {
-   "id": "69044791",
-   "date": "2026-12-26 17:09:05",
-   "title": "バレーボールのイェーモンミャ選手(176cm女子)が日本に帰化。可愛すぎると話題に（※画像あり）",
-   "board": "5ch なんG",
-   "key": 1798264799,
-   "seen": true,
-   "fetched": false,
-   "published": false,
-   "tid": "livegalileo_1798264799"
-  },
-  {
-   "id": "69044774",
-   "date": "2026-12-26 15:52:08",
-   "title": "【画像】Mステのタモさんの後任ってこいつなのwwwww",
-   "board": "おーぷん VIP",
-   "key": 1798236781,
-   "seen": false,
-   "fetched": false,
-   "published": false,
-   "tid": null
-  },
-  {
-   "id": "69044788",
-   "date": "2026-12-26 14:52:05",
-   "title": "阿部亮容疑者が「殺しちゃったよ、めんどくせぇな」「簡単に死にやがって」発言…田村装備開発が「暴行動画を消して回る人物がいる」と指摘し話題に",
-   "board": "元スレ不明"
   }
  ]
 }
