@@ -3,13 +3,13 @@
  "key": "1798278938",
  "bbs": "morningcoffee",
  "title": "巨人ゴジラ31",
- "res": 229,
- "ageHours": 16.2,
- "ikioi": 339,
+ "res": 230,
+ "ageHours": 16.8,
+ "ikioi": 329,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1798278938/",
  "cat": "idol",
  "board": "モ娘（狼）",
- "growth": 9,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 12,
  "reactions": 4,
  "eroHot": [],
- "fetchedAt": "2026-12-27T02:10:12.334Z",
+ "fetchedAt": "2026-12-27T02:42:23.924Z",
  "posts": [
   {
    "no": 1,
@@ -1621,6 +1621,13 @@
    "date": "2026/12/27(日) 10:59:49.49",
    "id": "",
    "text": "さすがにそこまでと言いたいところだが\nON決戦の時は学会が先約入れてて日本シリーズの日程が狂ったな"
+  },
+  {
+   "no": 230,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/27(日) 11:41:16.18",
+   "id": "",
+   "text": "野球が見たい"
   }
  ]
 }
