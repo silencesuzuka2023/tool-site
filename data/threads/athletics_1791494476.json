@@ -3,21 +3,21 @@
  "key": "1791494476",
  "bbs": "athletics",
  "title": "【2026】ランニング・ジョギング報告スレ61【令和八年】",
- "res": 812,
- "ageHours": 1907.8,
+ "res": 814,
+ "ageHours": 1908.3,
  "ikioi": 10,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1791494476/",
  "cat": "athlete",
  "board": "陸上競技",
- "growth": 7,
- "trend": null,
+ "growth": 4,
+ "trend": "2026",
  "periodic": false,
  "must": null,
- "score": 0,
+ "score": 3,
  "images": 0,
  "reactions": 21,
  "eroHot": [],
- "fetchedAt": "2026-12-27T09:10:42.847Z",
+ "fetchedAt": "2026-12-27T09:42:39.183Z",
  "posts": [
   {
    "no": 1,
@@ -5702,6 +5702,20 @@
    "date": "2026/12/27(日) 18:08:14.40",
    "id": "l4KA9Tnc",
    "text": "30km走ってきた2:41くらい\n風強すぎ"
+  },
+  {
+   "no": 813,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/27(日) 18:33:57.20",
+   "id": "xtSqZj11",
+   "text": ">>809\nどんまいける、そういうときこそ10kmTTで荒療治"
+  },
+  {
+   "no": 814,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/27(日) 18:41:11.03",
+   "id": "ItzANnzE",
+   "text": "夜11.0km50分55"
   }
  ]
 }
