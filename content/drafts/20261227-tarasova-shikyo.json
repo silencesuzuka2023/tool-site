@@ -784,5 +784,9 @@
   ]
  },
  "newsUrl": "https://news.yahoo.co.jp/articles/0056c5a80890223c5e50374c6b4716c64518e714",
- "thumbQuery": "Tatiana Tarasova"
+ "approvedImages": [
+  "https://livedoor.blogimg.jp/newscollect/imgs/4/1/415ac4b9.jpg",
+  "https://i.imgur.com/tdMmipj.jpeg"
+ ],
+ "thumb": "https://livedoor.blogimg.jp/newscollect/imgs/4/1/415ac4b9.jpg"
 }

@@ -1132,5 +1132,8 @@
   ]
  },
  "newsUrl": "https://news.yahoo.co.jp/articles/40ab89d2432842b8aa32956580473ad62e427f81",
- "thumbQuery": "Hanshin Koshien Stadium"
+ "thumbQuery": [
+  "Koshien Stadium",
+  "Hanshin Tigers"
+ ]
 }

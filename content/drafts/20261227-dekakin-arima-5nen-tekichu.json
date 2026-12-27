@@ -1691,5 +1691,12 @@
   ]
  },
  "newsUrl": "https://news.yahoo.co.jp/articles/a75158be4a2e67f3fcf7a076fddc2cb734f03f5f",
- "thumbQuery": "Arima Kinen"
+ "approvedImages": [
+  "https://i.imgur.com/Hpmacjj.jpeg",
+  "https://i.imgur.com/5io8DxV.jpeg",
+  "https://gzo.ai/i/VVDku2Z.jpg",
+  "https://i.imgur.com/Q6RF3y7.jpeg",
+  "https://pbs.twimg.com/media/Hah6q0Va4AEFNJk.jpg"
+ ],
+ "thumb": "https://i.imgur.com/Q6RF3y7.jpeg"
 }

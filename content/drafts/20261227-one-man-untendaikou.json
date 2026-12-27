@@ -1606,5 +1606,8 @@
   ]
  },
  "newsUrl": "https://www.yomiuri.co.jp/national/20261227-GYT1T00046/",
- "thumbQuery": "Folding electric scooter"
+ "approvedImages": [
+  "https://i.imgur.com/TJCAnjh.jpeg"
+ ],
+ "thumb": "https://www.yomiuri.co.jp/media/2026/12/20261227-GYT1I00076-1.jpg?type=ogp"
 }
