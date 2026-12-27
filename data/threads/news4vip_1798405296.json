@@ -3,9 +3,9 @@
  "key": "1798405296",
  "bbs": "news4vip",
  "title": "VIPでアズールレーン",
- "res": 30,
- "ageHours": 1.1,
- "ikioi": 647,
+ "res": 32,
+ "ageHours": 2.6,
+ "ikioi": 294,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1798405296/",
  "cat": "game",
  "board": "ニュー速VIP",
@@ -15,11 +15,19 @@
  "periodic": false,
  "must": null,
  "fanservice": true,
- "score": 6,
+ "score": 4,
  "images": 32,
- "reactions": 2,
- "eroHot": [],
- "fetchedAt": "2026-12-27T22:09:36.850Z",
+ "reactions": 3,
+ "eroHot": [
+  21,
+  22,
+  23,
+  24
+ ],
+ "ero": true,
+ "eroByContent": true,
+ "eroOK": true,
+ "fetchedAt": "2026-12-27T23:39:50.218Z",
  "posts": [
   {
    "no": 1,
@@ -228,6 +236,20 @@
    "no": 30,
    "name": "以下、5ちゃんねるからVIPがお送りします",
    "date": "2026/12/28(月) 07:08:27.751",
+   "id": "SOmsXdCI0",
+   "text": "おちるな"
+  },
+  {
+   "no": 31,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/28(月) 08:21:55.956",
+   "id": "VS2iVdAB0",
+   "text": "おちち"
+  },
+  {
+   "no": 32,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/28(月) 08:35:16.438",
    "id": "SOmsXdCI0",
    "text": "おちるな"
   }
