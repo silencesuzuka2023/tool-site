@@ -1,0 +1,481 @@
+{
+ "id": "mj_1798351469",
+ "key": "1798351469",
+ "bbs": "mj",
+ "title": "【雀魂】じゃんたま Part3223【majsoul】",
+ "res": 59,
+ "ageHours": 1.6,
+ "ikioi": 903,
+ "url": "https://egg.5ch.io/test/read.cgi/mj/1798351469/",
+ "cat": "mahjong",
+ "board": "麻雀・他",
+ "growth": 98,
+ "trend": null,
+ "periodic": true,
+ "must": null,
+ "fanservice": true,
+ "score": 8,
+ "images": 61,
+ "reactions": 1,
+ "eroHot": [
+  2,
+  4,
+  5,
+  6,
+  7
+ ],
+ "ero": true,
+ "eroByContent": true,
+ "eroOK": true,
+ "fetchedAt": "2026-12-27T07:40:14.189Z",
+ "posts": [
+  {
+   "no": 1,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 15:04:29.55",
+   "id": "rLBiaJeR0",
+   "text": "!extend:checked:vvvvv:1000:512\n!extend:checked:vvvvv:1000:512\n!extend:checked:vvvvv:1000:512\n\n「!extend:checked:vvvvv:1000:512」が3行程度になるようコピペして下さい。\n次スレは>>900が立てること。\nスレ立て宣言等が無く、スレが立っていない場合>>930が立てて下さい。\nそれも出来ない場合は、アンカーで指定すること。\n荒らしが立てたスレの再利用はしません。新しくスレを立てて下さい。\n\n日本版ホームページ\nhttp://mahjongsoul.com/\n公式問い合わせ窓口\nhttp://mahjongsoul.com/support\nようつべ公式アカウント\nhttps://youtube.com/@mahjongsoul_jp\n避難所 ※別板\n麻雀板避難所２\nhttps://jbbs.shitaraba.net/internet/22249/\n\n※前スレ\n【雀魂】じゃんたま Part3221【majsoul】\nhttps://egg.5ch.io/test/read.cgi/mj/1798204938/\n\n\n【雀魂】じゃんたま Part3222【majsoul】\nhttps://egg.5ch.io/test/read.cgi/mj/1798280344/ VIPQ2_EXTDAT: checked:vvvvv:1000:512:: EXT was configured"
+  },
+  {
+   "no": 2,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 15:04:52.68",
+   "id": "rLBiaJeR0",
+   "text": "【まとめサイト】\n・雀魂 いろいろまとめ（？）　https://nekomimi.ws/~nikukyu//jantama/index.html\n・雀魂DB　https://d7.mjsdb.ovh\n\n【ポイント、コイン】\n・補助点表　https://i.imgur.com/EJZ3XVf.png\n・対局結果関係　https://i.imgur.com/z9edThf.png\n\n【便利ツール】\n・雀魂牌譜屋（四麻対局履歴）　https://saki.sapk.ch/\n・雀魂牌譜屋（三麻対局履歴）　https://momoko.sapk.ch/\n・NAGA（四麻牌譜解析）　https://naga.dmv.nico/naga_report/top/\n・Mortal（四麻牌譜解析）　https://mjai.ekyu.moe/\n・雀魂牌譜検討サポーター（Chrome用拡張機能）　https://modern-jan.com/2022/07/19/mjrs/\n・NecoNotifier(友人戦通知アプリ)　https://drive.google.com/drive/folders/1cL-jMG_tt-yLIVy6npNkGF9QBNL-1rhA\n・もーたる何切る教室　https://mortal-jan.shika.workers.dev/\n・牌を読む。運値を育てる。　https://oekakibbs.moe/nanten/\n・雀魂 キャラクター比較室　https://majsoul-ohehe.fnc9sv4mf6.chatgpt.site/\n・ポイント推移グラフ作成ツール　https://rank.royshift.com"
+  },
+  {
+   "no": 3,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 15:05:02.74",
+   "id": "rLBiaJeR0",
+   "text": "【よくある質問】\n・戦績にあるサングラスのマークって何ですモ？→四麻なら5万点、三麻なら7万点以上で1位を取ると付くにゃ！\n・着せ替えの方法が分からないモ…→寮舎＞(各雀士)＞詳細＞画面右側の服マークから変えられるにゃ！\n・使わないキャラクターを非表示にしたいモ→設定(歯車マーク)から寮舎展示のタブを開いて任意のキャラクターを非表示にできるにゃ！\n・スマホとパソコンで輝石の共有出来ないモ？→2024/9/13から有償輝石はDMM版を除きプラットフォーム間で共有可能なのですモ\n\n【スクリプト対策】\n①②両方を設定するとほぼ全てのスクリプトを退魔できるモ\n①NGID共有（NGIDをサーバーに集約してスクリプトのIDを特定・ブロック）\n・Siki　https://wikiwiki.jp/siki-app/NG機能#sikiguard\n・ChMate　https://www.balstokyo.com/senbura/chmate_ng/#rtoc-9\n②NecoGuard（NG用正規表現）　https://docs.google.com/spreadsheets/u/0/d/1yNOdCiyiWi7niB0QDkFWephcLODacVG3PEoTL0dIdsI/htmlview\n【その他】\n・ブラウザはChrome（公式推奨）かFirefox、Windowsアプリ版の他Steamでも出たモ。スマホで遊ぶならアプリ版がオススメですモ\n・四風連打と四家立直は流局、トリプルロンは有りモ\n・成績欄のスタイルグラフは、直近100局（運は直近20和了）だけを反映したもので、深い意味はないモ🍠\n・コインが無くなったら、イベントタブから1日1回だけ復活コインを受け取れるモ\n・歯車（設定）から任意のキャラボイスをミュートしたり、対戦相手のアイコンから個人のスタンプを非表示にしたり出来るモ\n・倉庫で贈り物を奉納すると星のかけらを獲得（緑:1 青:5 紫:25）、50個集めると雑貨屋でガチャ券（巻物）と交換できるモ\n・変な人を見かけたら触らずにNGするのです、触ってる人もNGするモ\n・天鳳一番街ホロじゃんとの比較？そんな事よりおぱんつでち\n\n【YostarID】\nhttps://account.yostar.co.jp/login\n(YostarIDセンター)\n・ログイン方法がYostarIDに一元化したにゃ！\n・IDセンターで連携を行い移行が困難な場合は運営に問い合わせるにゃ！\n・アプリ＋win版でもシリアルコードが入力可能にゃ！"
+  },
+  {
+   "no": 4,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 15:05:14.36",
+   "id": "rLBiaJeR0",
+   "text": "■新雀士\nアナンケー\nhttps://i.imgur.com/g1POw1Q.jpeg\nhttps://i.imgur.com/wXAfJXV.jpeg\nhttps://i.imgur.com/3Pix1hY.jpeg\n狛良\nhttps://i.imgur.com/JwcZxDq.jpeg\nhttps://i.imgur.com/aB6hWX9.jpeg\nhttps://i.imgur.com/7gprggA.jpeg\n\n■新衣装　歓びのキャロル\nうごくかずき\nhttps://i.imgur.com/h1gs3IH.jpeg\nうごくキンウ\nhttps://i.imgur.com/3DX7gul.jpeg\nうごかない黒ギャル\nhttps://i.imgur.com/ctnwiNX.jpeg\nうごくA-37\nhttps://i.imgur.com/1lygv6e.jpeg\n\n■新衣装　ぬくもりの温泉郷\nうごく田んぼ\nhttps://i.imgur.com/8DJ39tF.jpeg\nうごかないメイド\nhttps://i.imgur.com/QPsaURY.jpeg\nフハハハハハ！\nhttps://i.imgur.com/sjAyPix.jpeg"
+  },
+  {
+   "no": 5,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 15:06:00.31",
+   "id": "rLBiaJeR0",
+   "text": "■復刻衣装\n冬のソナタ\nhttps://i.imgur.com/kTEJGyY.jpeg\n雪間の春兆\nhttps://i.imgur.com/9O3TGzK.jpeg"
+  },
+  {
+   "no": 6,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 15:06:13.07",
+   "id": "rLBiaJeR0",
+   "text": "■新ヒナモ　歓びのキャモル\nうごくモ姫\nhttps://i.imgur.com/vG0TcSG.png\nhttps://i.imgur.com/kfmjkWS.png\nうごくモンウ\nhttps://i.imgur.com/Czxl1Yf.png\n黒ヒナモ\nhttps://i.imgur.com/VsyxcRf.jpeg\n白ギャル\nhttps://i.imgur.com/BQlbPns.jpeg\n藤本キモモ\nhttps://i.imgur.com/AvsaZJs.jpeg\nうごくモ-37\nhttps://i.imgur.com/ASi26yv.png\n■新ヒナモ　ひなもりの温泉郷\n小鳥遊雛モ\nhttps://i.imgur.com/3Sr18KX.jpeg\nモ九条璃雨\nhttps://i.imgur.com/PFYFKhb.jpeg\n四宮夏モ\nhttps://i.imgur.com/EwgWpTe.jpeg\n꒰\nhttps://i.imgur.com/cmQzuXd.jpeg\nhttps://i.imgur.com/Flibotu.jpeg\nhttps://i.imgur.com/0gDrQs8.jpeg\nhttps://i.imgur.com/2YRni23.jpeg\nhttps://i.imgur.com/OpoDlyy.jpeg\nジョセフ\nhttps://i.imgur.com/m6QoCZ3.jpeg"
+  },
+  {
+   "no": 7,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 15:06:24.40",
+   "id": "rLBiaJeR0",
+   "text": "■復刻ヒナモ　ヒナノモナタ\nうごく桃川雛子\nhttps://i.imgur.com/XnkKioU.jpeg\n蠢く綾桃なのです\nhttps://i.imgur.com/jXtFbCy.jpeg\nモッライス\nhttps://i.imgur.com/2h6fvqS.jpeg\nエリモ\nhttps://i.imgur.com/sZibi1f.jpeg\nヒナモダルマとモややん\nhttps://i.imgur.com/ASFBQNZ.jpeg\nモーシー\nhttps://i.imgur.com/VYceFQ8.jpeg\n■復刻ヒナモ　雪間の春桃\n桃原舞\nhttps://i.imgur.com/Ig1dtpL.jpeg\nモモン\nhttps://i.imgur.com/GGwvYAk.jpeg"
+  },
+  {
+   "no": 8,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 15:06:53.46",
+   "id": "rLBiaJeR0",
+   "text": "꒰( ˶ ᷇ 𖥦 ᷆ ˵ )꒰"
+  },
+  {
+   "no": 9,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 15:52:45.62",
+   "id": "7IEOvUFM0",
+   "text": "モッ(くノ一忍法乳時雨)"
+  },
+  {
+   "no": 10,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 15:55:49.76",
+   "id": "e6mJlN1t0",
+   "text": "๘( ˶ᱸ 𖥦 ᷇˵ )ξ ツモォ！(南蛮妖術ボージョレヌーボー)"
+  },
+  {
+   "no": 11,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:12:28.97",
+   "id": "KMvRe7J10",
+   "text": "( ˶ ᷇ 𖥦 ᷆ ˵ )バステールの単勝…"
+  },
+  {
+   "no": 12,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:12:33.64",
+   "id": "zzsEuLsT0",
+   "text": "꒰(´ᵒ൧̑ ᵒ｀)꒰"
+  },
+  {
+   "no": 13,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:13:55.09",
+   "id": "JeXNvxXG0",
+   "text": "?( ? ? ﾛ ? ? )?"
+  },
+  {
+   "no": 14,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:14:36.80",
+   "id": "jlcGkkTR0",
+   "text": "おへへにゃ\n今話題のウロボロスの打ち方を真似てみたいにゃけど　コツがわからないにゃ\nとりあえず気持ち門前気味に打ってるにゃ"
+  },
+  {
+   "no": 15,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:15:01.25",
+   "id": "rS9meJpE0",
+   "text": "一乙おへへ\n雛桃の晩ごはんはぶり大根と椎茸と大根葉のすまし汁、マグロの刺身に確定したのです\n今から作るのです"
+  },
+  {
+   "no": 16,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:16:21.87",
+   "id": "8ttOSd2B0",
+   "text": "はあ…競馬おもんねぇにゃ\n全馬完走してよかったにゃね"
+  },
+  {
+   "no": 17,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:17:17.62",
+   "id": "8KojcwVwr",
+   "text": "単勝8番人気が2着で三連単1番人気ってやってるにゃろこれ三連複は6番人気にゃし"
+  },
+  {
+   "no": 18,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:17:31.22",
+   "id": "PCnM4j0H0",
+   "text": "いるかわからんけど友人戦募集してみるにゃ\n四南　14033"
+  },
+  {
+   "no": 19,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:17:31.74",
+   "id": "v5MbT/uu0",
+   "text": "AIの真似とか無理じゃないかにゃ\nAIにこの打牌は１００％ミスにゃと言われたところを\n直した方がいいにゃ"
+  },
+  {
+   "no": 20,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:18:01.39",
+   "id": "jFedAnEp0",
+   "text": "PV手は入ってるけどツキに乗れてないにゃ\n焦れる展開にゃ"
+  },
+  {
+   "no": 21,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:18:35.98",
+   "id": "j38LJ4Sp0",
+   "text": "おヘヘにゃ\n\n有馬駄目だったにゃ苦しいにゃ\nまだ東京大賞典があるにゃ"
+  },
+  {
+   "no": 22,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:18:50.10",
+   "id": "zNE5E46U0",
+   "text": "AIが１００％っていうことあるでち？"
+  },
+  {
+   "no": 23,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:18:54.90",
+   "id": "PCnM4j0H0",
+   "text": ">>18\n16:30でばくはにゃ\n\nプロフのコメ更新しようとしたらNGワードで*****になっちゃったにゃ\n「3連単」「三連単」てダメなんにゃね"
+  },
+  {
+   "no": 24,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:19:36.71",
+   "id": "PCnM4j0H0",
+   "text": ">>18\nしめ"
+  },
+  {
+   "no": 25,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:20:34.70",
+   "id": "q/9gvwbfM",
+   "text": "おへへにゃ\n「あのAIよりこのAIを真似てみようかなー」って「アサピンより太に寄せてみようかなー」とか言ってるようなもんにゃ\nそう考えると我々にはもっと先にやるべきことがある気がするにゃ"
+  },
+  {
+   "no": 26,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:21:56.44",
+   "id": "v6vJSguK0",
+   "text": "おへへにゃ"
+  },
+  {
+   "no": 27,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:22:39.10",
+   "id": "8uzs7Ax00",
+   "text": "今日の晩御飯はスレ猫が馬で当てたので奢ってもらう予定だったので買ってないにゃ\nどこ集合にゃ?"
+  },
+  {
+   "no": 28,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:23:01.32",
+   "id": "q/9gvwbfM",
+   "text": "miaiの開発者のレポートだともはやAI同士の差より人間の天鳳位とAIの差の方が大きいらしいにゃ"
+  },
+  {
+   "no": 29,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:25:55.39",
+   "id": "RS3e4gy90",
+   "text": ">>27\nオシャレにサイゼリヤでどうにゃ？"
+  },
+  {
+   "no": 30,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:27:22.27",
+   "id": "r6VPydjn0",
+   "text": "ホロライバーが50万とか70万とか賭けててイラっときたでち\n負けても痛くないだろうからムカつきまちた"
+  },
+  {
+   "no": 31,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:27:22.96",
+   "id": "CJL0stiZ0",
+   "text": "今は競馬場では女の子が走るらしいにゃね"
+  },
+  {
+   "no": 32,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:27:27.74",
+   "id": "4rq1IWSo0",
+   "text": "有馬もチャッピーに聞くにゃ"
+  },
+  {
+   "no": 33,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:27:31.78",
+   "id": "pdhB8NLI0",
+   "text": "3連単がそもそも一番人気馬券にゃ\n一点買い以外大した旨みがないにゃ"
+  },
+  {
+   "no": 34,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:28:22.75",
+   "id": "4rq1IWSo0",
+   "text": "ホロの70万はにゃーの700円にゃ😿"
+  },
+  {
+   "no": 35,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:29:51.58",
+   "id": "8uzs7Ax00",
+   "text": "なんなら所属会社じゃなくてJRAから宣伝経費として落ちてそうにゃ"
+  },
+  {
+   "no": 36,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:30:40.12",
+   "id": "03lIQzluH",
+   "text": "スパチャでプラスにゃ"
+  },
+  {
+   "no": 37,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:30:50.34",
+   "id": "j20bQQUi0",
+   "text": "にゃーはギャンブル必勝法を知ってるにゃ\nどんなギャンブルでも100%勝てるにゃ"
+  },
+  {
+   "no": 38,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:31:17.71",
+   "id": "msCl+/0r0",
+   "text": "꒰( ˶ ᷇ 𖥦 ᷆ ˵ )꒰麻雀屋さんで1万2千円負けました、、、雑草食べて帰ります🌿"
+  },
+  {
+   "no": 39,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:31:21.82",
+   "id": "rLBiaJeR0",
+   "text": ">>34\nざっと見たら四人いたにゃ\nクリスマスにおやすみしたVtuberもいるにゃ？"
+  },
+  {
+   "no": 40,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:31:42.38",
+   "id": "j38LJ4Sp0",
+   "text": "有馬取れたら行こうと思ってたにゃ苦しいにゃ\nhttps://www.asakuma.co.jp/29day.html"
+  },
+  {
+   "no": 41,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:32:20.75",
+   "id": "+n6gsiWZ0",
+   "text": ">>30\n当てたのならムカつくだろうけど外したのなら他の人の養分じゃないのにゃ？"
+  },
+  {
+   "no": 42,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:32:25.90",
+   "id": "v6vJSguK0",
+   "text": "にゃーはギャンブルで一度も負けたことがないにゃ😼\n\n勝ったこともないけどにゃ"
+  },
+  {
+   "no": 43,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:33:01.91",
+   "id": "6YC6ULSq0",
+   "text": ">>42\n護身完成猫にゃ"
+  },
+  {
+   "no": 44,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:33:39.70",
+   "id": "8uzs7Ax00",
+   "text": ">>40\nとれなかったら行ったら駄目にゃ?"
+  },
+  {
+   "no": 45,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:34:16.03",
+   "id": "bb55Q3sM0",
+   "text": ">>40\n有馬二年我慢して行けにゃ"
+  },
+  {
+   "no": 46,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:34:57.57",
+   "id": "jFedAnEp0",
+   "text": "YouTubeでバカラのカードの印刷柄のズレを覚えて30億勝ったって話見たにゃ\nマジでこの世には印南さんみたいな事が出来る超人がいるんだにゃあ\nまぁその人はイカサマと見做されて30億貰えてなかったけど"
+  },
+  {
+   "no": 47,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:35:01.08",
+   "id": "7pLQgwd70",
+   "text": "売れてるVは賭ける金をスパチャで貰えるにゃ\n当たったらお祝いスパチャやお裾分けスパチャが貰えるにゃ、負けたらよしよしスパチャがもらえるにゃ"
+  },
+  {
+   "no": 48,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:35:03.38",
+   "id": "rLBiaJeR0",
+   "text": "有馬に使ったお金でステーキ食べればよかったのでは？にゃ"
+  },
+  {
+   "no": 49,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:35:08.10",
+   "id": "e6mJlN1t0",
+   "text": ">>38\n꒰( ˶ ᷇ 𖥦 ᷆ ˵ )꒰ぴぇ…🍺❌"
+  },
+  {
+   "no": 50,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:35:08.32",
+   "id": "fM60rE6oM",
+   "text": "ステーキ450g5335円！？富豪の食べ物すぎるにゃ…"
+  },
+  {
+   "no": 51,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:35:13.86",
+   "id": "VQ1N4DkX0",
+   "text": ">>38\nコイト！ヤケ金麦にゃ！😼🍺\n実際雀荘コイトが負けてるのは珍しいにゃね"
+  },
+  {
+   "no": 52,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:36:57.67",
+   "id": "msCl+/0r0",
+   "text": ">>49,51\n🍻꒰( ˶ ᷇ 𖥦 ᷆ ˵ ꒰)"
+  },
+  {
+   "no": 53,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:37:16.16",
+   "id": "Z627+iOk0",
+   "text": "꒰( ˶ ᷇ 𖥦 ᷆ ˵ )꒰言うほど450gもステーキ食べますか？"
+  },
+  {
+   "no": 54,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:37:47.29",
+   "id": "4rq1IWSo0",
+   "text": ">>41\nパステールに70万買ったホロいたからじゃないかにゃ"
+  },
+  {
+   "no": 55,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:37:49.81",
+   "id": "BjNif7p50",
+   "text": "ふぐも6600円するしにゃー"
+  },
+  {
+   "no": 56,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:37:58.72",
+   "id": "jFedAnEp0",
+   "text": "一般的スレ猫なら500gくらいペロッといけそうにゃ"
+  },
+  {
+   "no": 57,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:38:16.84",
+   "id": "escuspKE0",
+   "text": "にゃーのワッチョイ上4桁がaaaaって揃ってるのなんか嬉しいにゃ"
+  },
+  {
+   "no": 58,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:38:26.32",
+   "id": "l2SP5uiR0",
+   "text": "ギガントかずきにゃ"
+  },
+  {
+   "no": 59,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:38:54.26",
+   "id": "msCl+/0r0",
+   "text": "꒰( ˶ ᷇ 𖥦 ᷆ ˵ )꒰雀荘は定員も客もみんなウマウマウマでした🐴\n小糸ちゃんはウマやらないの？って何回も聞かれました\n有馬始まったら全卓中断してみんなでテレビ見てました📺"
+  },
+  {
+   "no": 60,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:39:19.80",
+   "id": "Lp4xQ/1Q0",
+   "text": "なぜ創価学会が学会員が殺されているにも関わらず、つきまといや嫌がらせをさせ続けるのか。\nhttps://i.imgur.com/PUzqo1q.jpeg\nhttps://i.imgur.com/PMqA2i7.jpeg\nhttps://i.imgur.com/94S98iy.jpeg\nhttps://i.imgur.com/stF7Ote.jpeg\nhttps://i.imgur.com/FlDDOvf.jpeg\nhttps://i.imgur.com/OxukGCa.jpeg\nhttps://i.imgur.com/IInyJW9.jpeg\nhttps://i.imgur.com/HhglOmo.jpeg\nhttps://i.imgur.com/kdXRK9y.jpeg\nhttps://i.imgur.com/li2pxPz.jpeg\nhttps://i.imgur.com/VguvBGS.jpeg\nhttps://i.imgur.com/eDgJfQh.jpeg\nhttps://i.imgur.com/1TkOhqB.jpeg\nhttps://i.imgur.com/7S9b8Uz.jpeg\nhttps://i.imgur.com/RukWjhG.jpeg\nhttps://i.imgur.com/pZoX2Ve.jpeg\nhttps://i.imgur.com/cOaMpz5.jpeg\nhttps://i.imgur.com/u28a0V9.jpeg\nhttps://i.imgur.com/j7eTfEI.jpeg\nまず、K察の生活安全局が適当な一般人を危険人物とでっちあげる事で、その人物に付きまとう事が「捜査」という名目になります。なのでその人物に付きまとう、盗撮する、盗聴を行う、等が業務となり、しかも捜査という名目なので「捜査費」「危険手当て」が当該K察官(捜査員)の給料に加算されます。勿論税金からです。\n夜になれば残業代、夜間手当て、深夜手当てまで出ます。\nそして相手にストレスを与え続けて、殺人事件でも起こしてくれれば、防犯予算が我々の税金から出ます。それに加え、犯人がわかっているので、K察はすぐに殺人犯の逮捕という手柄もあげられ、検挙率も上がります。\nつまり、K察が、殺人事件や傷害事件等を誘発し、創価学会員やその協力者らは被害者になるよう利用されているという事です。そしてその金の約半分ほどが裏金、残りはK察官の小遣いや飲み代、慰安費となります。裏金は多くが、K察庁長官は投票で決まるのですが、そのネマワシの資金として使われる事が多いようです。\n以下はK察天下りの代表的企業のリスト\n創価学会と関係の噂される物も多いですね。闇が深いですね。\nhttps://i.imgur.com/lcx6UUA.jpeg"
+  },
+  {
+   "no": 61,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:39:37.73",
+   "id": "euKkivzN0",
+   "text": "スパチャはプラットフォームに取られて還元率が悪いからいらないよそのお金でグッズ買ってくれたほうが嬉しいよって言ってる人ばかりなのに\n前スレのなろうのトークもそうだけど情報が古すぎるにゃ"
+  },
+  {
+   "no": 62,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:39:47.51",
+   "id": "6YC6ULSq0",
+   "text": "にゃーは400円の鮭のハラスの西京焼きで幸せにゃ"
+  },
+  {
+   "no": 63,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:40:00.57",
+   "id": "jFedAnEp0",
+   "text": "PV乙にゃ\nナイスラス回避にゃ"
+  },
+  {
+   "no": 64,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/27(日) 16:40:03.32",
+   "id": "rLBiaJeR0",
+   "text": "スレ猫は餌与えるとなんでも言うこと聞くから飼いやすいにゃ\n\nおっと失礼。今下でにゃーのちんぽをしゃぶってるスレ猫の紹介がまだだったにゃ…"
+  }
+ ]
+}
