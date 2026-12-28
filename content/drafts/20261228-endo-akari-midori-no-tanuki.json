@@ -347,6 +347,18 @@
    }
   ]
  },
- "approvedImages": [],
- "rejectedImages": []
+ "approvedImages": [
+  "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71AA7uCzvDL._AC_SL1250_.jpg",
+  "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81doqvAfv2L._AC_SL1500_.jpg",
+  "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81LWWiv5NLL._AC_SL1500_.jpg",
+  "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81CYjcVoEDL._AC_SL1500_.jpg",
+  "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71K06muLlPL._AC_SL1250_.jpg",
+  "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/816O3Z8AjKL._AC_SL1500_.jpg",
+  "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81yFHMmX+XL._AC_SL1500_.jpg",
+  "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81ilXEsBrZL._AC_SL1500_.jpg"
+ ],
+ "rejectedImages": [
+  "https://storage.kochikame-50th.com/uploads/panels/0082_0008_0165_0003_Xbu-QNyu_01_thumb.png"
+ ],
+ "thumb": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71K06muLlPL._AC_SL1250_.jpg"
 }
