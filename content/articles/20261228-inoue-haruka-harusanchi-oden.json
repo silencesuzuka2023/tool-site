@@ -648,5 +648,8 @@
    "style": "red"
   }
  ],
- "thumbQuery": "CBC Radio Nagoya"
+ "thumbQuery": [
+  "radio microphone",
+  "radio studio japan"
+ ]
 }
