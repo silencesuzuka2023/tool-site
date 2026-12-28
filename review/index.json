@@ -412,17 +412,17 @@
  {
   "n": 82,
   "url": "http://pbs.twimg.com/media/Hai5NLwbcAEzpbA.jpg:orig#.jpg",
-  "file": "review/img/0082"
+  "error": "HTTP Error 520: <none>"
  },
  {
   "n": 83,
   "url": "http://pbs.twimg.com/media/HaYD0FXaQAANL2g.jpg:orig#.jpg",
-  "file": "review/img/0083"
+  "error": "HTTP Error 520: <none>"
  },
  {
   "n": 84,
   "url": "http://pbs.twimg.com/media/HaYD0zFawAA7txJ.jpg:orig#.jpg",
-  "file": "review/img/0084"
+  "error": "HTTP Error 520: <none>"
  },
  {
   "n": 85,
@@ -436,188 +436,52 @@
  },
  {
   "n": 87,
-  "url": "https://i.imgur.com/IYOgIB8.mp4",
-  "file": "review/img/0087.jpg",
-  "video": true
+  "url": "https://i.imgur.com/BGrg7gM.jpeg",
+  "file": "review/img/0087"
  },
  {
   "n": 88,
-  "url": "https://i.imgur.com/tp5VNmp.jpeg",
+  "url": "https://i.imgur.com/imdJRiA.jpeg",
   "file": "review/img/0088"
  },
  {
   "n": 89,
-  "url": "https://imgur.com/tA1gXAG.jpeg",
+  "url": "https://i.imgur.com/YCFHkzG.jpeg",
   "file": "review/img/0089"
  },
  {
   "n": 90,
-  "url": "https://i.imgur.com/SMrpQR3.jpeg",
+  "url": "https://pbs.twimg.com/media/HTcx9U_a4AEc67G.jpg",
   "file": "review/img/0090"
  },
  {
   "n": 91,
-  "url": "https://i.imgur.com/if0ngwp.jpg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-00000367-oric-000-12-view.jpg?exp=10800",
   "file": "review/img/0091"
  },
  {
   "n": 92,
-  "url": "https://i.imgur.com/zk4D9uj.jpeg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-00000367-oric-000-12-view.jpg",
   "file": "review/img/0092"
  },
  {
   "n": 93,
-  "url": "https://imgur.com/yeG3uxp.jpg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261225-00000589-oric-000-6-view.jpg",
   "file": "review/img/0093"
  },
  {
   "n": 94,
-  "url": "https://i.imguR.com/9oCufVK.jpeg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-01536948-shincho-000-1-view.jpg",
   "file": "review/img/0094"
  },
  {
   "n": 95,
-  "url": "https://i.imgur.com/1Sxe9zK.jpeg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-42261985-nksports-000-7-view.jpg",
   "file": "review/img/0095"
  },
  {
   "n": 96,
-  "url": "https://i.imguR.com/T7kEXa2.jpeg",
+  "url": "https://www.sanspo.com/resizer/v2/2UMBQMS5OVEV5ECZ2AX2W744F4.jpg?auth=a83d0d7cf166fe6daf98256db11930aa5be878f091a306a7e6e7165a337082e9&quality=50&focal=1133%2C1228&width=1200&height=675",
   "file": "review/img/0096"
- },
- {
-  "n": 97,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-00000393-oric-000-12-view.jpg?exp=10800",
-  "file": "review/img/0097"
- },
- {
-  "n": 98,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-00000393-oric-000-12-view.jpg",
-  "file": "review/img/0098"
- },
- {
-  "n": 99,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261225-42250183-nksports-000-2-view.jpg",
-  "file": "review/img/0099"
- },
- {
-  "n": 100,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000352-spnannex-000-10-view.jpg",
-  "file": "review/img/0100"
- },
- {
-  "n": 101,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-12281045-umatokuh-000-17-view.jpg",
-  "file": "review/img/0101"
- },
- {
-  "n": 102,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261229-00000005-kyodonews-000-5-view.jpg?exp=10800",
-  "file": "review/img/0102"
- },
- {
-  "n": 103,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261229-00000005-kyodonews-000-5-view.jpg",
-  "file": "review/img/0103"
- },
- {
-  "n": 104,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-00000018-jct-000-2-view.jpg",
-  "file": "review/img/0104"
- },
- {
-  "n": 105,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-01539567-shincho-000-3-view.jpg",
-  "file": "review/img/0105"
- },
- {
-  "n": 106,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-42230969-nksports-000-2-view.jpg",
-  "file": "review/img/0106"
- },
- {
-  "n": 107,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PAC-3_deployed_at_the_Japan_Ministry_of_Defense_%28cropped%29_-_Ministry_of_Defense_Ichigaya_Building_B.jpg?width=800",
-  "file": "review/img/0107"
- },
- {
-  "n": 108,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_Ministry_of_Defense_in_Ichigaya.png?width=800",
-  "file": "review/img/0108"
- },
- {
-  "n": 109,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PAC-3_deployed_at_the_Japan_Ministry_of_Defense.jpg?width=800",
-  "file": "review/img/0109"
- },
- {
-  "n": 110,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/US_ARMY_JAPAN_COMMANDING_GENERAL_TOURS_U.S._INSTALLATIONS%2C_VISITS_JSDF_LEADERSHIP_%28Flickr_id_19206945593%29.jpg?width=800",
-  "file": "review/img/0110"
- },
- {
-  "n": 111,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese_flag_at_night.JPG?width=800",
-  "file": "review/img/0111"
- },
- {
-  "n": 112,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/US_ARMY_JAPAN_COMMANDING_GENERAL_TOURS_U.S._INSTALLATIONS%2C_VISITS_JSDF_LEADERSHIP_%28Flickr_id_19801689736%29.jpg?width=800",
-  "file": "review/img/0112"
- },
- {
-  "n": 113,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Postman_bicycle_in_Bruges%2C_Belgium.jpg?width=800",
-  "file": "review/img/0113"
- },
- {
-  "n": 114,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Postman_with_bicycle.jpg?width=800",
-  "file": "review/img/0114"
- },
- {
-  "n": 115,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Postman%2C_post_box%2C_postal_bicycle%2C_2019_Kalocsa.jpg?width=800",
-  "file": "review/img/0115"
- },
- {
-  "n": 116,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HK_Postman_Bicycle_SheungShui.JPG?width=800",
-  "file": "review/img/0116"
- },
- {
-  "n": 117,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Postman_on_bicycle%2C_1992.jpg?width=800",
-  "file": "review/img/0117"
- },
- {
-  "n": 118,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sikh_postman_02.jpg?width=800",
-  "file": "review/img/0118"
- },
- {
-  "n": 119,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-90207716-ann-000-1-view.jpg?exp=10800",
-  "file": "review/img/0119"
- },
- {
-  "n": 120,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-90207716-ann-000-1-view.jpg",
-  "file": "review/img/0120"
- },
- {
-  "n": 121,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261225-00000299-spnannex-000-3-view.jpg",
-  "file": "review/img/0121"
- },
- {
-  "n": 122,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-12281105-sph-000-1-view.jpg",
-  "file": "review/img/0122"
- },
- {
-  "n": 123,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-90207717-ann-000-1-view.jpg",
-  "file": "review/img/0123"
  }
 ]
