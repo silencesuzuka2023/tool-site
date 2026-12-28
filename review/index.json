@@ -27,7 +27,7 @@
  {
   "n": 5,
   "url": "https://tadaup.jp/CEsibVaW.jpg",
-  "error": "HTTP Error 404: Not Found"
+  "error": "<urlopen error timed out>"
  },
  {
   "n": 6,
@@ -132,7 +132,7 @@
  {
   "n": 26,
   "url": "https://xxup.org/TsJdB.mp4",
-  "error": "HTTP Error 404: Not Found"
+  "error": "<urlopen error timed out>"
  },
  {
   "n": 27,
@@ -152,7 +152,7 @@
  {
   "n": 30,
   "url": "https://xxup.org/r3ojT.mp4",
-  "error": "HTTP Error 404: Not Found"
+  "error": "<urlopen error timed out>"
  },
  {
   "n": 31,
@@ -187,7 +187,7 @@
  {
   "n": 37,
   "url": "https://xxup.org/tGCQU7NX.mp4",
-  "error": "HTTP Error 404: Not Found"
+  "error": "<urlopen error timed out>"
  },
  {
   "n": 38,
@@ -257,7 +257,7 @@
  {
   "n": 51,
   "url": "https://xxup.org/iV8S0ej4.mp4",
-  "error": "HTTP Error 404: Not Found"
+  "error": "<urlopen error timed out>"
  },
  {
   "n": 52,
@@ -307,17 +307,17 @@
  {
   "n": 61,
   "url": "https://xxup.org/iiDtH8X9.mp4",
-  "error": "HTTP Error 404: Not Found"
+  "error": "<urlopen error timed out>"
  },
  {
   "n": 62,
   "url": "https://xxup.org/40LxWK3H.mp4",
-  "error": "HTTP Error 404: Not Found"
+  "error": "<urlopen error timed out>"
  },
  {
   "n": 63,
   "url": "https://xxup.org/45FUeRfM.mp4",
-  "error": "HTTP Error 404: Not Found"
+  "error": "<urlopen error timed out>"
  },
  {
   "n": 64,
@@ -397,7 +397,7 @@
  {
   "n": 79,
   "url": "https://tadaup.jp/Cw695CHG.jpeg",
-  "error": "HTTP Error 404: Not Found"
+  "error": "<urlopen error timed out>"
  },
  {
   "n": 80,
@@ -412,7 +412,7 @@
  {
   "n": 82,
   "url": "http://pbs.twimg.com/media/Hai5NLwbcAEzpbA.jpg:orig#.jpg",
-  "file": "review/img/0082"
+  "error": "HTTP Error 520: <none>"
  },
  {
   "n": 83,
@@ -433,35 +433,5 @@
   "n": 86,
   "url": "https://storage.kochikame-50th.com/uploads/panels/0053_0002_0039_0004_oW3cuX-g_01_thumb.png",
   "file": "review/img/0086"
- },
- {
-  "n": 87,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Photoelasticity_-_TDK_Head_Cleaner_-_Black_background.jpg?width=800",
-  "file": "review/img/0087"
- },
- {
-  "n": 88,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2023_Kaseta_VHS%2C_magnetofonowa_i_minikaseta.jpg?width=800",
-  "file": "review/img/0088"
- },
- {
-  "n": 89,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2023_Kaseta_magnetofonowa_i_minikaseta_%281%29.jpg?width=800",
-  "file": "review/img/0089"
- },
- {
-  "n": 90,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Verbatim_DC30_Cassette_tape.jpg?width=800",
-  "file": "review/img/0090"
- },
- {
-  "n": 91,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Digital8_%26_Compact_Cassette_hor.jpg?width=800",
-  "file": "review/img/0091"
- },
- {
-  "n": 92,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DAT_%26_Compact_Cassette_hor.jpg?width=800",
-  "file": "review/img/0092"
  }
 ]
