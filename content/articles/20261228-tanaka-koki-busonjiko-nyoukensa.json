@@ -18,7 +18,9 @@
  "shop": {
   "none": true
  },
- "approvedImages": [],
+ "approvedImages": [
+  "https://www.dailyshincho.com/wp-content/uploads/2026/12/1540341_4-714x418.jpg"
+ ],
  "posts": [
   {
    "no": 4,
@@ -1256,5 +1258,6 @@
    "110番通報したのは田中氏本人"
   ]
  },
- "newsUrl": "https://www.dailyshincho.jp/article/2026/12281139/"
+ "newsUrl": "https://www.dailyshincho.jp/article/2026/12281139/",
+ "thumb": "https://www.dailyshincho.com/wp-content/uploads/2026/12/1540341_1.jpg"
 }

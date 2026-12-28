@@ -24,7 +24,11 @@
    }
   ]
  },
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/ZCuHfVH.jpeg",
+  "https://i.imgur.com/vBRFNOU.jpeg",
+  "https://i.imgur.com/qJWczJR.jpeg"
+ ],
  "posts": [
   {
    "no": 3,
@@ -1825,5 +1829,6 @@
    "40：ウォークマン（1979年）"
   ]
  },
- "newsUrl": "https://japaneserecords.org/selection/invention/"
+ "newsUrl": "https://japaneserecords.org/selection/invention/",
+ "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Shinkansen_head_illustration_side_view.png?width=800"
 }
