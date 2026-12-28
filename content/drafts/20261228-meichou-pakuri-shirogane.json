@@ -747,5 +747,11 @@
    }
   ]
  },
- "thumbQuery": "smartphone game"
+ "thumbQuery": "smartphone game",
+ "approvedImages": [
+  "https://i.imgx.site/xR9jnjr.jpg",
+  "https://i.imgx.site/d9LYSxv.jpg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://i.imgx.site/xR9jnjr.jpg"
 }

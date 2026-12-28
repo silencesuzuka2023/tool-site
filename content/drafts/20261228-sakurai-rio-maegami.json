@@ -627,5 +627,13 @@
     "k": "deep"
    }
   ]
- }
+ },
+ "approvedImages": [
+  "https://pbs.twimg.com/media/HZqtBnjbQAAkhGI.jpg"
+ ],
+ "rejectedImages": [
+  "https://pbs.twimg.com/amplify_video_thumb/2136450039459573760/img/Qe189kvlp4OaCCPD.jpg",
+  "https://i.imgur.com/3oT3FOM.jpeg"
+ ],
+ "thumb": "https://pbs.twimg.com/media/HZqtBnjbQAAkhGI.jpg"
 }
