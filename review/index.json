@@ -462,7 +462,7 @@
  {
   "n": 92,
   "url": "http://pbs.twimg.com/media/Hai5NLwbcAEzpbA.jpg:orig#.jpg",
-  "file": "review/img/0092"
+  "error": "HTTP Error 520: <none>"
  },
  {
   "n": 93,
@@ -517,12 +517,12 @@
  {
   "n": 103,
   "url": "http://pbs.twimg.com/media/HaYD0FXaQAANL2g.jpg:orig#.jpg",
-  "file": "review/img/0103"
+  "error": "HTTP Error 520: <none>"
  },
  {
   "n": 104,
   "url": "http://pbs.twimg.com/media/HaYD0zFawAA7txJ.jpg:orig#.jpg",
-  "file": "review/img/0104"
+  "error": "HTTP Error 520: <none>"
  },
  {
   "n": 105,
@@ -576,17 +576,17 @@
  },
  {
   "n": 115,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-00000020-jij_afp-000-3-view.jpg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-00000072-ann-000-3-view.jpg",
   "file": "review/img/0115"
  },
  {
   "n": 116,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-00000122-san-000-6-view.jpg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-00000020-jij_afp-000-3-view.jpg",
   "file": "review/img/0116"
  },
  {
   "n": 117,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-00000068-reut-000-1-view.jpg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-00000122-san-000-6-view.jpg",
   "file": "review/img/0117"
  },
  {
