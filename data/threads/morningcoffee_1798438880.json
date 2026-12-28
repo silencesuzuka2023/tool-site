@@ -3,21 +3,21 @@
  "key": "1798438880",
  "bbs": "morningcoffee",
  "title": "グッズ「生写真」←いる？",
- "res": 68,
- "ageHours": 1.3,
- "ikioi": 1273,
+ "res": 71,
+ "ageHours": 2.3,
+ "ikioi": 757,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1798438880/",
  "cat": "idol",
  "board": "モ娘（狼）",
- "growth": 35,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
- "score": 4,
+ "score": 3,
  "images": 1,
  "reactions": 2,
  "eroHot": [],
- "fetchedAt": "2026-12-28T07:39:55.817Z",
+ "fetchedAt": "2026-12-28T08:38:03.774Z",
  "posts": [
   {
    "no": 1,
@@ -494,6 +494,27 @@
    "date": "2026/12/28(月) 16:35:21.74",
    "id": "",
    "text": ">>22\nおぱーい"
+  },
+  {
+   "no": 69,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/28(月) 16:50:27.29",
+   "id": "",
+   "text": "めちゃかわJKがカラオケ\nhttps://live.nicovideo.jp/watch/lv352108861"
+  },
+  {
+   "no": 70,
+   "name": "fusianasan",
+   "date": "2026/12/28(月) 17:21:04.36",
+   "id": "",
+   "text": "先週2本録りしたのか"
+  },
+  {
+   "no": 71,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/28(月) 17:23:02.88",
+   "id": "",
+   "text": "メッセージの字が小さくて読めない時だけ買う"
   }
  ]
 }
