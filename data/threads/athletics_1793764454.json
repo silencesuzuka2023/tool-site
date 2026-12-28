@@ -3,13 +3,13 @@
  "key": "1793764454",
  "bbs": "athletics",
  "title": "日本男子短距離・フィールド総合297",
- "res": 469,
- "ageHours": 1257.8,
+ "res": 473,
+ "ageHours": 1302.7,
  "ikioi": 9,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1793764454/",
  "cat": "athlete",
  "board": "陸上競技",
- "growth": 4,
+ "growth": 3,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 4,
  "reactions": 16,
  "eroHot": [],
- "fetchedAt": "2026-12-26T13:42:44.465Z",
+ "fetchedAt": "2026-12-28T10:40:06.352Z",
  "posts": [
   {
    "no": 1,
@@ -3301,6 +3301,34 @@
    "date": "2026/12/26(土) 22:39:55.80",
    "id": "OAUt13Mj",
    "text": "https://video.twimg.com/amplify_video/2135894653774028801/vid/avc1/1440x1080/2EfPAD_CPHYSC-MG.mp4?tag=29"
+  },
+  {
+   "no": 470,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/27(日) 06:29:27.67",
+   "id": "FjfLTl2A",
+   "text": "松下　後藤とアメリカ大学行きそうだね"
+  },
+  {
+   "no": 471,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/28(月) 02:20:17.54",
+   "id": "nTwCC8xo",
+   "text": "https://video.twimg.com/amplify_video/2136601737385680896/vid/avc1/672x1216/VdeK1j5qPeOiVxlE.mp4?tag=14"
+  },
+  {
+   "no": 472,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/28(月) 12:28:12.33",
+   "id": "nTwCC8xo",
+   "text": "https://video.twimg.com/amplify_video/2012480087825018880/vid/avc1/1080x1920/GT9Q5p37FmMqM7md.mp4"
+  },
+  {
+   "no": 473,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/28(月) 19:35:58.21",
+   "id": "qdwF7ISE",
+   "text": "桐生祥秀、母校で地獄のメニュー特訓　後輩の後藤大樹「桐生さんでもキツイですか?」来年は2人揃って世界陸上へ\n\n桐生は「キツイ、マジで今喋れないからあっち行ってくれ」と苦笑い。\n柴田監督は「31歳になっても、この辛い練習をしに来てくれる桐生には感謝」\n後藤も「きょうは僕も見たことないほどきついメニューだったので、桐生さんたち可哀想だなと思って見ていた。別メニューで良かったです」"
   }
  ]
 }
