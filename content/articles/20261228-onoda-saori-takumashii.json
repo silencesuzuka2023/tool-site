@@ -7,7 +7,7 @@
   "つばきファクトリー",
   "ハロー!プロジェクト"
  ],
- "title": "【画像多数】つばきファクトリー小野田紗栞の最新ショットに「顔面はハロプロ上位」「喧嘩で一番強そう」とハロヲタ大騒ぎｗｗｗ",
+ "title": "【画像】つばきファクトリー小野田紗栞の最新ショットに「顔面はハロプロ上位」「喧嘩で一番強そう」とハロヲタ大騒ぎｗｗｗ",
  "lead": "つばきファクトリー小野田紗栞（さおり）の最新の写真が狼に貼られ、かわいい派とたくましい派でハロヲタが盛り上がったスレ。",
  "threadTitle": "さおり、たくましい",
  "threadUrl": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1798449397/",
@@ -412,5 +412,19 @@
    "id": "",
    "text": "子供が喜びそうな雰囲気持ってるよ"
   }
- ]
+ ],
+ "approvedImages": [
+  "https://i.imgur.com/2yMIm4w.jpeg",
+  "https://i.imgur.com/PwGmPUA.jpeg",
+  "https://i.imgur.com/5Nf9XaS.jpeg",
+  "https://i.imgur.com/YwlcK5O.jpeg"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/2XPFvgQ.jpeg",
+  "https://i.imgur.com/NJe3gci.jpeg",
+  "https://i.imgur.com/j3eaFge.gif",
+  "https://i.imgur.com/3seq6t9.gif",
+  "https://i.imgur.com/KWkUTna.gif"
+ ],
+ "thumb": "https://i.imgur.com/2yMIm4w.jpeg"
 }
