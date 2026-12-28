@@ -3,13 +3,13 @@
  "key": "1792725807",
  "bbs": "mj",
  "title": "麻雀一番街 35丁目",
- "res": 706,
- "ageHours": 1581.3,
+ "res": 707,
+ "ageHours": 1582.3,
  "ikioi": 11,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1792725807/",
  "cat": "mahjong",
  "board": "麻雀・他",
- "growth": 4,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -18,7 +18,7 @@
  "images": 10,
  "reactions": 20,
  "eroHot": [],
- "fetchedAt": "2026-12-28T00:42:54.177Z",
+ "fetchedAt": "2026-12-28T01:40:07.192Z",
  "posts": [
   {
    "no": 1,
@@ -4961,6 +4961,13 @@
    "date": "2026/12/28(月) 09:41:48.47",
    "id": "cH6NOV81",
    "text": "このゲームさ\n5連勝とかしてて連勝途絶えると地獄モード突入する率が高くね？"
+  },
+  {
+   "no": 707,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/28(月) 10:19:49.73",
+   "id": "u63amObD",
+   "text": ">>706\n俺は連勝途絶えたらその時点で辞めてまた別の日に打つようにしてる"
   }
  ]
 }
