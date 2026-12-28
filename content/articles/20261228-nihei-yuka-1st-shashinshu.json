@@ -647,5 +647,23 @@
    "id": "",
    "text": "なんかこのツベ>>179を見たらちょっと買う気が失せてきた\n欲しいのはドエロい写真集なんだよな"
   }
- ]
+ ],
+ "approvedImages": [
+  "https://i.imgur.com/2iLQSCi.jpeg",
+  "https://i.ytimg.com/vi/qqQmUJ4iU9o/hq720.jpg",
+  "http://pbs.twimg.com/media/HZ7ZU3hbgAANFGc.jpg:orig#.jpg",
+  "http://pbs.twimg.com/media/HZqrpS_aoAAHpHw.jpg:orig#.jpg",
+  "https://ogre.natalie.mu/media/news/music/2026/1223/niheiyuka_1.jpg",
+  "https://ogre.natalie.mu/media/news/music/2026/1223/niheiyuka2.jpg"
+ ],
+ "rejectedImages": [
+  "https://xxup.org/cNgDmQCg.jpg",
+  "https://xxup.org/8kncTyue.jpg",
+  "https://xxup.org/kaREJESj.jpg",
+  "https://xxup.org/VsixgipR.jpg",
+  "https://i.imgur.com/LhOqNjl.jpg",
+  "https://i.imgur.com/kbyMwxB.jpg",
+  "https://i.imgur.com/amfA59h.jpg"
+ ],
+ "thumb": "https://i.imgur.com/2iLQSCi.jpeg"
 }

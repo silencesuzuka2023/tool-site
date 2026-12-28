@@ -1318,5 +1318,19 @@
    "id": "ZB1WuZmi0",
    "text": "白人が美人って言われた時代は終わってる\n今は韓国風のAI顔が世界で人気"
   }
- ]
+ ],
+ "approvedImages": [
+  "https://i.imgur.com/K7FmcbL.jpeg",
+  "https://i.imgur.com/hWsZi51.jpeg",
+  "https://i.imgur.com/jmFgsy6.jpeg",
+  "https://i.imgur.com/Ck4JyvI.jpeg",
+  "https://images.jkn.co.kr/data/images/full/113/47/1134764.png",
+  "https://i.imgur.com/LSZ1MfA.jpeg",
+  "https://i.imgur.com/RB22YUv.jpg",
+  "https://i.imgur.com/limCKJP.jpeg"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/wCjCjTW.png"
+ ],
+ "thumb": "https://i.imgur.com/limCKJP.jpeg"
 }
