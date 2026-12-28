@@ -30,7 +30,9 @@
    }
   ]
  },
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/xgryftP.png"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -1256,5 +1258,6 @@
    "text": "うんで日本において興行収入も視聴率も低迷して洋画離れが進んだって分かりやすいスレでしたな\n自らこいつらがスレで証明しているやん\n\nねるからじゃあの"
   }
  ],
- "thumbQuery": "movie theater seats"
+ "thumbQuery": "movie theater seats",
+ "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Movie_Theater_Seats_%2854279616727%29.jpg?width=800"
 }

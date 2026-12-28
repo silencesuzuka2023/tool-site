@@ -26,7 +26,10 @@
  },
  "approvedImages": [],
  "rejectedImages": [
-  "https://i.imgur.com/4aX7Uf5.jpeg"
+  "https://i.imgur.com/4aX7Uf5.jpeg",
+  "https://i.imgur.com/7rHJnxK.jpeg",
+  "https://i.imgur.com/g0vA3kb.jpeg",
+  "https://i.imgur.com/rQp8Jgv.jpeg"
  ],
  "posts": [
   {
@@ -380,5 +383,5 @@
    "style": "red"
   }
  ],
- "thumbQuery": "camellia flower"
+ "thumbQuery": "camellia"
 }

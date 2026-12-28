@@ -24,7 +24,9 @@
    }
   ]
  },
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/r3MUKoV.jpeg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -198,5 +200,6 @@
    "text": "下着の魔法使いちーちょろすも着てるよ"
   }
  ],
- "thumbQuery": "lingerie slip dress"
+ "thumbQuery": "lingerie slip dress",
+ "thumb": "https://i.imgur.com/r3MUKoV.jpeg"
 }

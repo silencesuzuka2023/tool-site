@@ -18,7 +18,11 @@
  "shop": {
   "none": true
  },
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/AIGXkC4.jpg",
+  "https://i.imgur.com/CZOqeaj.jpg",
+  "https://i.imgur.com/qVvX2Yo.jpeg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -923,5 +927,6 @@
   "bold": [
    "2026年12月28日23時15分配信\n\nキューバ外相は米国との外交関係を断絶すると発表した（サンパウロ時事）"
   ]
- }
+ },
+ "thumb": "https://i.imgur.com/qVvX2Yo.jpeg"
 }

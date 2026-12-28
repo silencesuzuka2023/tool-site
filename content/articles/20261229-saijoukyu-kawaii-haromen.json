@@ -27,7 +27,13 @@
   ]
  },
  "approvedImages": [],
- "rejectedImages": [],
+ "rejectedImages": [
+  "https://i.imgur.com/7rHJnxK.jpeg",
+  "https://i.imgur.com/g0vA3kb.jpeg",
+  "https://i.imgur.com/rQp8Jgv.jpeg",
+  "https://pbs.twimg.com/media/Hal5wBkbQAAwt2h.jpg",
+  "https://pbs.twimg.com/media/Hal5wQ3aYAAeF1z.jpg"
+ ],
  "posts": [
   {
    "no": 2,
@@ -505,5 +511,5 @@
    "text": "あかねちん"
   }
  ],
- "thumbQuery": "pink roses bouquet"
+ "thumbQuery": "Camellia japonica flower"
 }
