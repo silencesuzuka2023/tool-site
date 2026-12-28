@@ -3,18 +3,18 @@
  "key": "1710760289",
  "bbs": "ana",
  "title": "TBSアナウンサー総合司令室 31",
- "res": 980,
- "ageHours": 24340.5,
+ "res": 982,
+ "ageHours": 24351,
  "ikioi": 1,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1710760289/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 8,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
  "score": 0,
- "images": 73,
+ "images": 76,
  "reactions": 8,
  "eroHot": [
   27,
@@ -24,7 +24,7 @@
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2026-12-27T15:43:07.184Z",
+ "fetchedAt": "2026-12-28T02:09:57.202Z",
  "posts": [
   {
    "no": 1,
@@ -6731,6 +6731,20 @@
    "date": "2026/12/28(月) 00:40:39.28",
    "id": "4wwEOP6c",
    "text": "重複失礼しました"
+  },
+  {
+   "no": 981,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/28(月) 03:44:10.39",
+   "id": "CXX2L4qh",
+   "text": "ジュンク堂書店池袋本店\nhttps://x.com/junkudo_ike/status/2136990958499811451\n@junkudo_ike\n『THE TIME, シマエナガちゃんずかん』\n　TBSアナウンサーお渡し会🎉\n本書の発売を記念してTBSの杉山真也アナウンサーと佐々木舞音アナウンサーによるお渡し会開催📢\n\n日時:12/29(火)11時～\n場所:当店9階イベントスペース\n\n申込は12/28((月))23:59まで⇩\nhttps://hoshinoshoten.jp/event/junkudoikebukuroevent1229/\nhttps://pbs.twimg.com/media/HagdxUXb0AAPJpi.jpg\nhttps://pbs.twimg.com/media/HagdwsTakAAgPe5.jpg\nhttps://pbs.twimg.com/media/Hagdv6RbIAE-H7C.jpg\n#佐々木舞音 #杉山真也"
+  },
+  {
+   "no": 982,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/28(月) 11:01:11.99",
+   "id": "4wwEOP6c",
+   "text": "12/28 11:00-11:10 JNNニュース 蓮見孝之"
   }
  ]
 }
