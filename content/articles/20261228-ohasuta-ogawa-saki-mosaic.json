@@ -543,5 +543,13 @@
    "text": "何やったの？"
   }
  ],
- "thumbQuery": "TV Tokyo"
+ "thumbQuery": [
+  "Roppongi Grand Tower",
+  "TV Tokyo",
+  "television studio camera"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/gundcF0.jpg",
+  "https://i.imgur.com/N8NFHYH.jpg"
+ ]
 }
