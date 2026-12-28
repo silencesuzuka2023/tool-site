@@ -480,5 +480,16 @@
     "k": "deep"
    }
   ]
- }
+ },
+ "approvedImages": [
+  "https://i.imgx.site/bOsayan.jpg",
+  "https://i.imgur.com/EonkBmx.jpeg",
+  "https://i.imgx.site/lbsR8eb.jpg",
+  "https://i.imgur.com/CqrVj59.jpeg",
+  "https://video.twimg.com/amplify_video/2097348205050798081/vid/avc1/1268x720/Jhy2d0vJ_Lyr2rhs.mp4"
+ ],
+ "rejectedImages": [
+  "https://i.imgx.site/0ZBCVnH.jpg"
+ ],
+ "thumb": "https://i.imgx.site/bOsayan.jpg"
 }
