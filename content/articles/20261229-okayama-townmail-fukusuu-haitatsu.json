@@ -581,7 +581,11 @@
    "text": "米郵政省は拳銃持った捜査官いるんだよな\n一応、連邦警察官"
   }
  ],
- "thumbQuery": "Japan Post mailbox red",
+ "thumbQuery": [
+  "post box",
+  "Japan Post",
+  "postman bicycle"
+ ],
  "source": {
   "p1": {
    "name": "煮卵 ★",
