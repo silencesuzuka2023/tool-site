@@ -3,21 +3,21 @@
  "key": "1798470249",
  "bbs": "morningcoffee",
  "title": "上村麗菜「え、剣道って市内で戦うんですか？」",
- "res": 50,
- "ageHours": 2.6,
- "ikioi": 470,
+ "res": 55,
+ "ageHours": 6.6,
+ "ikioi": 201,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1798470249/",
  "cat": "idol",
  "board": "モ娘（狼）",
- "growth": 8,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
- "score": 3,
+ "score": 0,
  "images": 1,
  "reactions": 2,
  "eroHot": [],
- "fetchedAt": "2026-12-28T17:38:52.385Z",
+ "fetchedAt": "2026-12-28T21:38:42.640Z",
  "posts": [
   {
    "no": 1,
@@ -375,6 +375,34 @@
    "date": "2026/12/29(火) 02:37:43.59",
    "id": "",
    "text": "高知の…市内の…"
+  },
+  {
+   "no": 52,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/29(火) 02:43:56.46",
+   "id": "",
+   "text": "村では戦わないやろな"
+  },
+  {
+   "no": 53,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/29(火) 03:54:35.48",
+   "id": "",
+   "text": "さすが示現流"
+  },
+  {
+   "no": 54,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/29(火) 06:26:26.34",
+   "id": "",
+   "text": "鹿児島竹刀"
+  },
+  {
+   "no": 55,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/29(火) 06:36:00.90",
+   "id": "",
+   "text": "サバゲーかよ"
   }
  ]
 }

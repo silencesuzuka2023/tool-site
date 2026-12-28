@@ -3,13 +3,13 @@
  "key": "1798466987",
  "bbs": "mj",
  "title": "【雀魂】じゃんたま Part3225【majsoul】",
- "res": 95,
- "ageHours": 7,
- "ikioi": 328,
+ "res": 97,
+ "ageHours": 7.5,
+ "ikioi": 312,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1798466987/",
  "cat": "mahjong",
  "board": "麻雀・他",
- "growth": 8,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -20,7 +20,7 @@
  "eroHot": [
   23
  ],
- "fetchedAt": "2026-12-28T21:08:13.986Z",
+ "fetchedAt": "2026-12-28T21:38:30.440Z",
  "posts": [
   {
    "no": 1,
@@ -686,6 +686,20 @@
    "date": "2026/12/29(火) 05:59:54.54",
    "id": "YBlyQ+Fm0",
    "text": "6時をお知らせしますにゃ"
+  },
+  {
+   "no": 96,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/29(火) 06:13:44.31",
+   "id": "gAJQGAJw0",
+   "text": "おはでち！\nえっちたのしい夢を見たけど起きたらその事実しか覚えてないでち！\nくやしいでち"
+  },
+  {
+   "no": 97,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/29(火) 06:21:28.86",
+   "id": "g3gboIDd0",
+   "text": "朝活は１００点差の２位ですぽや\n朝ごはん作ってくるですモ"
   }
  ]
 }
