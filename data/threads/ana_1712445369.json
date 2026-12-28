@@ -3,13 +3,13 @@
  "key": "1712445369",
  "bbs": "ana",
  "title": "カンテレアナウンサーPart2",
- "res": 618,
- "ageHours": 23770.9,
+ "res": 622,
+ "ageHours": 23892.4,
  "ikioi": 1,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1712445369/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 9,
+ "growth": 6,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 8,
  "reactions": 4,
  "eroHot": [],
- "fetchedAt": "2026-12-23T10:10:06.929Z",
+ "fetchedAt": "2026-12-28T11:40:13.740Z",
  "posts": [
   {
    "no": 1,
@@ -4344,6 +4344,34 @@
    "date": "2026/12/23(水) 18:49:08.46",
    "id": "X79CjKdI",
    "text": "わかこさん\n\nhttps://news.yahoo.co.jp/articles/4f21cc47cadd8f2106a6495f59e3c5371d1c5b32"
+  },
+  {
+   "no": 619,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/27(日) 20:50:45.23",
+   "id": "Jr82bjqU",
+   "text": "https://www.ktv.jp/newyear/\nはい"
+  },
+  {
+   "no": 620,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/28(月) 20:30:48.26",
+   "id": "X3JhxAAz",
+   "text": "京都大会\n\n東山ー北嵯峨\n実況川島壮雄\n実況福澤達哉"
+  },
+  {
+   "no": 621,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/28(月) 20:32:17.92",
+   "id": "X3JhxAAz",
+   "text": "京都大会\n\n田中友梨奈"
+  },
+  {
+   "no": 622,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/28(月) 20:33:20.35",
+   "id": "X3JhxAAz",
+   "text": "京都大会女子\n\n京都橘ー北嵯峨\n\n竹下佳江\n服部優陽"
   }
  ]
 }
