@@ -60,7 +60,9 @@ const isBaseball = (title) => BB_TEAM.test(title) || BB_NAME_RX.test(title) || (
 const classify = (title) => {
   const tag = (title.trim().match(/^【([^】]+)】/) || [])[1];
   if (tag && TAGS[tag]) return TAGS[tag];
-  const c = Object.keys(KW).filter((c) => !c.startsWith('_')).find((c) => KW[c].some((k) => title.includes(k))) || null;
+  // ほかの意味で使われるゲームの言葉（親ガチャ・ゲームチェンジャー 等）は外してから見る（2026-12-28 週次見直し）
+  const t2 = title.replace(/[親子国顔上司配属席]ガチャ|ガチャ(?:に外れ|ハズレ)|ゲームチェンジャー|ゲーム理論|電気スイッチ|スイッチ2個/g, '');
+  const c = Object.keys(KW).filter((c) => !c.startsWith('_')).find((c) => KW[c].some((k) => t2.includes(k))) || null;
   // アイマス系（ミリシタ等）は「アイドル」の語で idol に入ってしまうのでゲームへ（2026-12-21 週次見直し）
   if (c === 'idol' && /アイドルマスター|アイマス|ミリシタ|デレステ|シャニマス|学マス/.test(title) && !/声優/.test(title)) return 'game';
   if ((!c || c === 'news' || c === 'other' || c === 'anime' || c === 'game') && isBaseball(title) && !/漫画|アニメ|ゲーム|パワプロ|プロスピ/.test(title)) return 'baseball';
@@ -270,11 +272,13 @@ const score = (t) => {
   if (t.trend) s += 3;
   if (t.ageHours <= 6) s += 1;
   if (POLITICS.test(t.title)) s -= 3;
+  // ゲームの記事は2週続けて1本あたりの閲覧がいちばん多い（12/14〜20 0.9、12/21〜27 1.8。ops/STATS.md）。2026-12-28 週次見直しで +1
+  if (t.cat === 'game') s += 1;
   // なんJ・なんGの野球スレ（2026-12-19 ops/BASEBALL_STUDY.md）
   if (QUICK_B.includes(t.bbs) && t.cat === 'baseball') s += BB_HOT.test(t.title) ? 3 : 2;
   return s;
 };
-for (const t of all) { t.must = mustOf(t.title); if (t.must) { const p = MUST_RE.find((x) => x.name === t.must); if (['ana', 'idol', 'seiyu'].includes(p.cat) && !['news', 'other'].includes(t.cat) || MUST_ONLY.includes(t.bbs)) t.cat = p.cat; } }
+for (const t of all) { t.must = mustOf(t.title); if (t.must) { const p = MUST_RE.find((x) => x.name === t.must); if (['ana', 'idol', 'seiyu'].includes(p.cat) && t.cat !== 'news' || MUST_ONLY.includes(t.bbs)) t.cat = p.cat; } } // 2026-12-28 週次見直し：「その他」に入った指名の人のスレ（あのちゃん・えなこ）も指名のカテゴリへ。ニュースの話題はニュースのまま
 // 外す：アンチスレ、転載禁止、動いていない古いスレ（ニュース板は30日より前のもの。個人の板は続きスレ〈Part〜〉か半年以内のもの）
 const MUST_NG = /アンチ|転載禁止|【転載】.*【禁止】/; // 性的な題名のスレも拾う（2026-12-14 運営者の指示：題名は付け直し、中身は持ってくる）
 const mustCands = all.filter((t) => t.must && t.res >= 10 && t.res < 1002 && !published.has(t.id) && !MUST_NG.test(t.title) && (t.ageHours < 30 * 24 || (t.growth ?? 0) >= 1 || (!/plus$/.test(t.bbs) && (t.ageHours < 180 * 24 || /part\s*\d+|★\s*\d+|[\s　]\d+$/i.test(t.title))))).map((t) => ({ ...t, score: 100 }));
