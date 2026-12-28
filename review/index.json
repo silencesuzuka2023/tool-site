@@ -412,111 +412,21 @@
  {
   "n": 82,
   "url": "http://pbs.twimg.com/media/Hai5NLwbcAEzpbA.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0082"
  },
  {
   "n": 83,
-  "url": "https://i.imgur.com/PhxBmx3.jpg",
+  "url": "http://pbs.twimg.com/media/HaYD0FXaQAANL2g.jpg:orig#.jpg",
   "file": "review/img/0083"
  },
  {
   "n": 84,
-  "url": "https://i.imgur.com/zmwoMi9.jpg",
+  "url": "http://pbs.twimg.com/media/HaYD0zFawAA7txJ.jpg:orig#.jpg",
   "file": "review/img/0084"
  },
  {
   "n": 85,
-  "url": "https://gcdnb.pbrd.co/images/KRdVQ_3uSU4I.jpg",
-  "file": "review/img/0085"
- },
- {
-  "n": 86,
-  "url": "http://pbs.twimg.com/media/HaYD0FXaQAANL2g.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
- },
- {
-  "n": 87,
-  "url": "http://pbs.twimg.com/media/HaYD0zFawAA7txJ.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
- },
- {
-  "n": 88,
-  "url": "https://i.imgur.com/2yMIm4w.jpeg",
-  "file": "review/img/0088"
- },
- {
-  "n": 89,
-  "url": "https://i.imgur.com/2XPFvgQ.jpeg",
-  "file": "review/img/0089"
- },
- {
-  "n": 90,
-  "url": "https://i.imgur.com/PwGmPUA.jpeg",
-  "file": "review/img/0090"
- },
- {
-  "n": 91,
-  "url": "https://i.imgur.com/5Nf9XaS.jpeg",
-  "file": "review/img/0091"
- },
- {
-  "n": 92,
-  "url": "https://i.imgur.com/YwlcK5O.jpeg",
-  "file": "review/img/0092"
- },
- {
-  "n": 93,
-  "url": "https://i.imgur.com/NJe3gci.jpeg",
-  "file": "review/img/0093"
- },
- {
-  "n": 94,
-  "url": "https://i.imgur.com/j3eaFge.gif",
-  "file": "review/img/0094"
- },
- {
-  "n": 95,
-  "url": "https://i.imgur.com/3seq6t9.gif",
-  "file": "review/img/0095"
- },
- {
-  "n": 96,
-  "url": "https://i.imgur.com/KWkUTna.gif",
-  "file": "review/img/0096"
- },
- {
-  "n": 97,
-  "url": "https://i.imgur.com/4mEV6QE.jpeg",
-  "file": "review/img/0097"
- },
- {
-  "n": 98,
-  "url": "https://i.imgur.com/U78tfef.png",
-  "file": "review/img/0098"
- },
- {
-  "n": 99,
-  "url": "http://i.imgur.com/MycuiZN.jpeg",
-  "file": "review/img/0099"
- },
- {
-  "n": 100,
-  "url": "http://i.imgur.com/y9fepiB.png",
-  "file": "review/img/0100"
- },
- {
-  "n": 101,
-  "url": "http://i.imgur.com/m16t2Ov.jpeg",
-  "file": "review/img/0101"
- },
- {
-  "n": 102,
   "url": "https://storage.kochikame-50th.com/uploads/panels/0053_0002_0039_0004_oW3cuX-g_01_thumb.png",
-  "file": "review/img/0102"
- },
- {
-  "n": 103,
-  "url": "https://img.cf.47news.jp/public/photo/6eb0cbce5e5209deb4504993aafa2ff3/photo.jpg",
-  "file": "review/img/0103"
+  "file": "review/img/0085"
  }
 ]
