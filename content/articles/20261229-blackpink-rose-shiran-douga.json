@@ -144,5 +144,9 @@
   }
  ],
  "newsUrl": "https://news.yahoo.co.jp/articles/f1176a5b219da556c6549b2629907aeb59a2c0ec",
- "thumbQuery": "K-pop concert lightstick"
+ "thumbQuery": [
+  "lightstick",
+  "concert crowd lights",
+  "Seoul Myeongdong"
+ ]
 }
