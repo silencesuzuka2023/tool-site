@@ -352,17 +352,17 @@
  {
   "n": 70,
   "url": "http://pbs.twimg.com/media/Hai5NLwbcAEzpbA.jpg:orig#.jpg",
-  "file": "review/img/0070"
+  "error": "HTTP Error 520: <none>"
  },
  {
   "n": 71,
   "url": "http://pbs.twimg.com/media/HaYD0FXaQAANL2g.jpg:orig#.jpg",
-  "file": "review/img/0071"
+  "error": "HTTP Error 520: <none>"
  },
  {
   "n": 72,
   "url": "http://pbs.twimg.com/media/HaYD0zFawAA7txJ.jpg:orig#.jpg",
-  "file": "review/img/0072"
+  "error": "HTTP Error 520: <none>"
  },
  {
   "n": 73,
