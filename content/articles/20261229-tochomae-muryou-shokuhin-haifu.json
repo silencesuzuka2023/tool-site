@@ -1439,5 +1439,10 @@
    "2026年がもうすぐ終わる"
   ]
  },
- "newsUrl": "https://www.tokyo-np.co.jp/article/537955"
+ "newsUrl": "https://www.tokyo-np.co.jp/article/537955",
+ "approvedImages": [
+  "https://i.imgur.com/f8jy3k6.png",
+  "https://static.tokyo-np.co.jp/image/article/size1/2/0/b/d/20bd2372d7f66c9111c876780786c3b4_3.jpg"
+ ],
+ "thumb": "https://static.tokyo-np.co.jp/image/article/size1/2/0/b/d/20bd2372d7f66c9111c876780786c3b4_3.jpg"
 }
