@@ -376,53 +376,123 @@
  },
  {
   "n": 75,
-  "url": "https://i.imgur.com/pyqxbKS.jpeg",
+  "url": "https://pbs.twimg.com/media/HU6THn6bkAA0nKX.jpg",
   "file": "review/img/0075"
  },
  {
   "n": 76,
-  "url": "https://i.imgur.com/7Awqwye.gif",
+  "url": "https://i.imgur.com/Hq7sdWk.jpeg",
   "file": "review/img/0076"
  },
  {
   "n": 77,
-  "url": "https://i.imgur.com/o8uowVr.jpeg",
+  "url": "https://i.imgur.com/s1jPai2.jpeg",
   "file": "review/img/0077"
  },
  {
   "n": 78,
-  "url": "https://i.imgur.com/68jeE2o.mp4",
-  "file": "review/img/0078.jpg",
-  "video": true
+  "url": "https://i.imgur.com/qUZR6Vt.jpeg",
+  "file": "review/img/0078"
  },
  {
   "n": 79,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MET_DP124457.jpg?width=800",
-  "file": "review/img/0079"
+  "url": "https://video.twimg.com/amplify_video/2137566810295943168/vid/avc1/1280x720/GWE0e75OZZcqsCjR.mp4?tag=29",
+  "file": "review/img/0079.jpg",
+  "video": true
  },
  {
   "n": 80,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-00000320-spnannex-000-5-view.jpg?exp=10800",
+  "url": "https://i.imgur.com/i7DAJEY.jpeg",
   "file": "review/img/0080"
  },
  {
   "n": 81,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-00000320-spnannex-000-5-view.jpg",
+  "url": "https://i.imgur.com/YYJVZrF.jpeg",
   "file": "review/img/0081"
  },
  {
   "n": 82,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000360-spnannex-000-11-view.jpg",
+  "url": "https://i.imgur.com/pyqxbKS.jpeg",
   "file": "review/img/0082"
  },
  {
   "n": 83,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-02064665-fullcount-000-16-view.gif",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261229-42290412-nksports-000-3-view.jpg?exp=10800",
   "file": "review/img/0083"
  },
  {
   "n": 84,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00000300-spnannex-000-3-view.jpg",
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261229-42290412-nksports-000-3-view.jpg",
   "file": "review/img/0084"
+ },
+ {
+  "n": 85,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-90207716-ann-000-2-view.jpg",
+  "file": "review/img/0085"
+ },
+ {
+  "n": 86,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-42270390-nksports-000-7-view.jpg",
+  "file": "review/img/0086"
+ },
+ {
+  "n": 87,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-00414792-tospoweb-000-8-view.jpg",
+  "file": "review/img/0087"
+ },
+ {
+  "n": 88,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-00000092-yom-000-2-view.jpg",
+  "file": "review/img/0088"
+ },
+ {
+  "n": 89,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-00010005-chibatelev-000-1-thumb.jpg",
+  "file": "review/img/0089"
+ },
+ {
+  "n": 90,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261229-23189107-hbcv-000-2-view.jpg",
+  "file": "review/img/0090"
+ },
+ {
+  "n": 91,
+  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00010004-chibatelev-000-1-thumb.jpg",
+  "file": "review/img/0091"
+ },
+ {
+  "n": 92,
+  "url": "https://imgopt.asahi.com/ogp/AS20261228004402_comm.jpg",
+  "file": "review/img/0092"
+ },
+ {
+  "n": 93,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camellia_japonica_NBG.jpg?width=800",
+  "file": "review/img/0093"
+ },
+ {
+  "n": 94,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20260317_Camellia_japonica_02.jpg?width=800",
+  "file": "review/img/0094"
+ },
+ {
+  "n": 95,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20260317_Camellia_japonica_03.jpg?width=800",
+  "file": "review/img/0095"
+ },
+ {
+  "n": 96,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camellia_japonica_var._decumbens_3.JPG?width=800",
+  "file": "review/img/0096"
+ },
+ {
+  "n": 97,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camellia_Japonica_HannesWilms_01.jpg?width=800",
+  "file": "review/img/0097"
+ },
+ {
+  "n": 98,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camellia_japonica_%27Akashigata%27_in_Nymans_Garden.jpg?width=800",
+  "file": "review/img/0098"
  }
 ]
