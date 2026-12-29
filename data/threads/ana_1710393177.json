@@ -3,12 +3,38 @@
  "key": "1710393177",
  "bbs": "ana",
  "title": "●●●●●●●【元HBCアナウンサー】高橋 友理【ゆりりん】⑥ ●●●●●●●",
- "res": 800,
+ "res": 805,
+ "ageHours": 24480.4,
+ "ikioi": 1,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1710393177/",
  "cat": "ana",
  "board": "アナウンサー",
+ "growth": 8,
+ "trend": null,
+ "periodic": false,
+ "must": null,
+ "score": 0,
  "images": 20,
- "fetchedAt": "2026-12-15T11:18:00.412Z",
+ "reactions": 18,
+ "eroHot": [
+  3,
+  477,
+  481,
+  482,
+  610,
+  611,
+  612,
+  615,
+  616,
+  617,
+  619,
+  620,
+  621
+ ],
+ "ero": true,
+ "eroByContent": true,
+ "eroOK": true,
+ "fetchedAt": "2026-12-29T05:40:05.591Z",
  "posts": [
   {
    "no": 1,
@@ -5609,6 +5635,41 @@
    "date": "2026/12/11(金) 01:55:50.30",
    "id": "あぼーん",
    "text": "あぼーん"
+  },
+  {
+   "no": 801,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/25(金) 12:29:17.81",
+   "id": "USTnNKOK",
+   "text": "友理さん何処へ？"
+  },
+  {
+   "no": 802,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/29(火) 14:09:44.27",
+   "id": "CJAxsHFE",
+   "text": "１月２日は友理さん\nhttps://www.tbs.co.jp/tbs-ch/item/v2382/"
+  },
+  {
+   "no": 803,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/29(火) 14:21:06.95",
+   "id": "CrchLaLx",
+   "text": "https://funakamome.com/i/fcl3kAi.jpg"
+  },
+  {
+   "no": 804,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/29(火) 14:21:16.42",
+   "id": "CrchLaLx",
+   "text": "https://funakamome.com/i/fcl3kAi.jpg"
+  },
+  {
+   "no": 805,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/29(火) 14:21:27.92",
+   "id": "CrchLaLx",
+   "text": "https://funakamome.com/i/fcl3kAi.jpg"
   }
  ]
 }
