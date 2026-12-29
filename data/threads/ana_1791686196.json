@@ -3,13 +3,13 @@
  "key": "1791686196",
  "bbs": "ana",
  "title": "テレビ朝日アナウンサーズ 71",
- "res": 286,
- "ageHours": 1907,
+ "res": 289,
+ "ageHours": 1907.5,
  "ikioi": 4,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1791686196/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 4,
+ "growth": 7,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 1,
  "reactions": 2,
  "eroHot": [],
- "fetchedAt": "2026-12-29T13:40:06.247Z",
+ "fetchedAt": "2026-12-29T14:10:30.953Z",
  "posts": [
   {
    "no": 1,
@@ -1817,6 +1817,27 @@
    "date": "2026/12/29(火) 22:36:44.81",
    "id": "oy2awKKA0",
    "text": "12/29 23:00-23:10 ANNニュース 浦林凜"
+  },
+  {
+   "no": 287,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/29(火) 23:01:53.63",
+   "id": "O1DOzXo20",
+   "text": "12/29 23:00-23:10 ANNニュース 三山賀子\n\n>>286ガセ"
+  },
+  {
+   "no": 288,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/29(火) 23:05:46.09",
+   "id": "xUjnxQyZ0",
+   "text": "ANNニュース（昼スポット） 12/28\n上宮菜々子→本間智恵"
+  },
+  {
+   "no": 289,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/29(火) 23:06:33.25",
+   "id": "xUjnxQyZ0",
+   "text": "https://bangumi.org/tv_events/AmggQoZAsAM\n1月からJチャンネル佐々木快→佐々木一真に変更"
   }
  ]
 }
