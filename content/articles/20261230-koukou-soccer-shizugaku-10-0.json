@@ -30,7 +30,10 @@
    }
   ]
  },
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/c8HMow5.jpeg",
+  "https://i.imgur.com/bvvG4HM.jpeg"
+ ],
  "rejectedImages": [],
  "thumbQuery": "high school soccer match Japan",
  "posts": [
@@ -1920,5 +1923,6 @@
    "第105回全国高校サッカー選手権大会の1回戦は29日、各地で行われ\n\n12:05キックオフでは、8試合が行われた"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/88aa47d69b879acfb6e3b8d944bc40e84bbd731d"
+ "newsUrl": "https://news.yahoo.co.jp/articles/88aa47d69b879acfb6e3b8d944bc40e84bbd731d",
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261229-00000143-spnannex-000-23-view.jpg"
 }
