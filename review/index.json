@@ -1,32 +1,492 @@
 [
  {
   "n": 0,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Trust_GM-1500_gamepad_controller_3.jpg?width=800",
+  "url": "https://i.imgur.com/pvapbl2.jpeg",
   "file": "review/img/0000"
  },
  {
   "n": 1,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Xbox-360-Wireless-Controller-White.jpg?width=800",
-  "file": "review/img/0001"
+  "url": "https://n.picvr.net/2608050006373015.jpg",
+  "error": "HTTP Error 404: Not Found"
  },
  {
   "n": 2,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Trust_GM-1500_gamepad_controller_1.jpg?width=800",
+  "url": "https://i.imgur.com/ejjXccS.jpeg",
   "file": "review/img/0002"
  },
  {
   "n": 3,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gamepad_xbox.jpg?width=800",
-  "file": "review/img/0003"
+  "url": "https://n.picvr.net/2610092034219432.jpg",
+  "error": "HTTP Error 404: Not Found"
  },
  {
   "n": 4,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Trust_GM-1500_gamepad_controller_2.jpg?width=800",
-  "file": "review/img/0004"
+  "url": "https://n.picvr.net/2610101931524314.jpg",
+  "error": "HTTP Error 404: Not Found"
  },
  {
   "n": 5,
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gravis_Destroyer_PC_gamepad_c_2000_%28iii%29.jpg?width=800",
-  "file": "review/img/0005"
+  "url": "https://n.picvr.net/2610101931528650.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 6,
+  "url": "https://n.picvr.net/2610102053166920.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 7,
+  "url": "https://n.picvr.net/2610102053168922.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 8,
+  "url": "https://n.picvr.net/2610102053170876.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 9,
+  "url": "https://n.picvr.net/2610112107182804.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 10,
+  "url": "https://n.picvr.net/2610112107307991.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 11,
+  "url": "https://n.picvr.net/2610112238593104.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 12,
+  "url": "https://n.picvr.net/2610151959100796.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 13,
+  "url": "https://n.picvr.net/2610160634503323.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 14,
+  "url": "https://xxup.org/TsJdB.mp4",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 15,
+  "url": "https://n.picvr.net/2610171947347667.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 16,
+  "url": "https://n.picvr.net/2610171947349853.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 17,
+  "url": "https://n.picvr.net/2610181550317392.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 18,
+  "url": "https://xxup.org/r3ojT.mp4",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 19,
+  "url": "https://n.picvr.net/2610200447391988.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 20,
+  "url": "https://n.picvr.net/2610202045528696.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 21,
+  "url": "https://n.picvr.net/2610232048273569.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 22,
+  "url": "https://n.picvr.net/2610282152132312.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 23,
+  "url": "https://n.picvr.net/2610282152134899.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 24,
+  "url": "https://n.picvr.net/2610312122326675.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 25,
+  "url": "https://xxup.org/tGCQU7NX.mp4",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 26,
+  "url": "https://n.picvr.net/2611071705240146.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 27,
+  "url": "https://n.picvr.net/2611112008090175.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 28,
+  "url": "https://n.picvr.net/2611112038533822.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 29,
+  "url": "https://n.picvr.net/2611112353331968.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 30,
+  "url": "https://n.picvr.net/2611112338401080.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 31,
+  "url": "https://n.picvr.net/2611112357007101.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 32,
+  "url": "https://n.picvr.net/2611130502121737.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 33,
+  "url": "https://n.picvr.net/2611142024328831.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 34,
+  "url": "https://n.picvr.net/2611151643442155.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 35,
+  "url": "https://n.picvr.net/2611151643444092.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 36,
+  "url": "https://n.picvr.net/2611151643446087.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 37,
+  "url": "https://n.picvr.net/2611151643448124.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 38,
+  "url": "https://n.picvr.net/2611151643450205.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 39,
+  "url": "https://xxup.org/iV8S0ej4.mp4",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 40,
+  "url": "https://n.picvr.net/2611152021125166.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 41,
+  "url": "https://n.picvr.net/2611170504409623.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 42,
+  "url": "https://n.picvr.net/2611202023598185.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 43,
+  "url": "https://n.picvr.net/2611202024000392.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 44,
+  "url": "https://n.picvr.net/2611212041135404.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 45,
+  "url": "https://n.picvr.net/2611220557437569.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 46,
+  "url": "https://n.picvr.net/2611232109040729.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 47,
+  "url": "https://n.picvr.net/2611241405346049.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 48,
+  "url": "https://n.picvr.net/2611241405348053.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 49,
+  "url": "https://xxup.org/iiDtH8X9.mp4",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 50,
+  "url": "https://xxup.org/40LxWK3H.mp4",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 51,
+  "url": "https://xxup.org/45FUeRfM.mp4",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 52,
+  "url": "https://i.imgur.com/eobgPYs.jpeg",
+  "file": "review/img/0052"
+ },
+ {
+  "n": 53,
+  "url": "https://i.imgur.com/MNkqZG3.jpeg",
+  "file": "review/img/0053"
+ },
+ {
+  "n": 54,
+  "url": "https://n.picvr.net/2607251813390190.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 55,
+  "url": "https://n.picvr.net/2607251813393734.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 56,
+  "url": "https://n.picvr.net/2607251813400434.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 57,
+  "url": "https://n.picvr.net/2607251813403630.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 58,
+  "url": "https://n.picvr.net/2607251813406704.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 59,
+  "url": "https://n.picvr.net/2607251813409658.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 60,
+  "url": "https://n.picvr.net/2607251813415512.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 61,
+  "url": "https://n.picvr.net/2607251828068165.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 62,
+  "url": "https://n.picvr.net/2607251828071338.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 63,
+  "url": "https://n.picvr.net/2607251828074273.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 64,
+  "url": "https://n.picvr.net/2607251828077993.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 65,
+  "url": "https://n.picvr.net/2607251828081797.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 66,
+  "url": "https://pbs.twimg.com/media/HagfQ2AacAAxh2_.jpg:orig#.jpg",
+  "file": "review/img/0066"
+ },
+ {
+  "n": 67,
+  "url": "https://tadaup.jp/Cw695CHG.jpeg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 68,
+  "url": "https://i.imgur.com/X4CvGvy.jpeg",
+  "file": "review/img/0068"
+ },
+ {
+  "n": 69,
+  "url": "https://i.imgur.com/4AgfFBM.jpeg",
+  "file": "review/img/0069"
+ },
+ {
+  "n": 70,
+  "url": "http://pbs.twimg.com/media/Hai5NLwbcAEzpbA.jpg:orig#.jpg",
+  "error": "HTTP Error 520: <none>"
+ },
+ {
+  "n": 71,
+  "url": "http://pbs.twimg.com/media/HaYD0FXaQAANL2g.jpg:orig#.jpg",
+  "error": "HTTP Error 520: <none>"
+ },
+ {
+  "n": 72,
+  "url": "http://pbs.twimg.com/media/HaYD0zFawAA7txJ.jpg:orig#.jpg",
+  "error": "HTTP Error 520: <none>"
+ },
+ {
+  "n": 73,
+  "url": "https://n.picvr.net/2611281652082407.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 74,
+  "url": "https://storage.kochikame-50th.com/uploads/panels/0053_0002_0039_0004_oW3cuX-g_01_thumb.png",
+  "file": "review/img/0074"
+ },
+ {
+  "n": 75,
+  "url": "https://i.imgur.com/JCAWilB.jpeg",
+  "file": "review/img/0075"
+ },
+ {
+  "n": 76,
+  "url": "https://i.imgur.com/KmGBRw7.jpeg",
+  "file": "review/img/0076"
+ },
+ {
+  "n": 77,
+  "url": "https://imgur.com/hb5aG3i.png",
+  "file": "review/img/0077"
+ },
+ {
+  "n": 78,
+  "url": "https://imgur.com/Ds7jqew.png",
+  "file": "review/img/0078"
+ },
+ {
+  "n": 79,
+  "url": "https://i.imgur.com/16LvLfF.gif",
+  "file": "review/img/0079"
+ },
+ {
+  "n": 80,
+  "url": "https://i.imgur.com/bmrwiRF.jpeg",
+  "file": "review/img/0080"
+ },
+ {
+  "n": 81,
+  "url": "https://i.imgur.com/CpM6wfd.jpeg",
+  "file": "review/img/0081"
+ },
+ {
+  "n": 82,
+  "url": "https://imgur.com/uH0Xn1s.png",
+  "file": "review/img/0082"
+ },
+ {
+  "n": 83,
+  "url": "https://imgur.com/xPkighs.jpeg",
+  "file": "review/img/0083"
+ },
+ {
+  "n": 84,
+  "url": "https://i.imgur.com/ylXr25F.png",
+  "file": "review/img/0084"
+ },
+ {
+  "n": 85,
+  "url": "https://i.imgur.com/8nNY3mG.png",
+  "file": "review/img/0085"
+ },
+ {
+  "n": 86,
+  "url": "https://imgur.com/YdZciJr.jpeg",
+  "file": "review/img/0086"
+ },
+ {
+  "n": 87,
+  "url": "https://imgur.com/QWFBQXJ.jpeg",
+  "file": "review/img/0087"
+ },
+ {
+  "n": 88,
+  "url": "https://i.imgur.com/RPn9UhM.jpeg",
+  "file": "review/img/0088"
+ },
+ {
+  "n": 89,
+  "url": "https://i.imgur.com/Vd1klCf.jpeg",
+  "file": "review/img/0089"
+ },
+ {
+  "n": 90,
+  "url": "https://i.imgur.com/NtP9IFj.jpeg",
+  "file": "review/img/0090"
+ },
+ {
+  "n": 91,
+  "url": "https://i.imgur.com/I3T3I2c.jpeg",
+  "file": "review/img/0091"
+ },
+ {
+  "n": 92,
+  "url": "https://pbs.twimg.com/media/HMySFeebsAAxuLA.jpg",
+  "file": "review/img/0092"
+ },
+ {
+  "n": 93,
+  "url": "https://pbs.twimg.com/media/HMyVJxqacAA3AD7.jpg",
+  "file": "review/img/0093"
+ },
+ {
+  "n": 94,
+  "url": "https://i.imgur.com/FmwtXbN.png",
+  "file": "review/img/0094"
+ },
+ {
+  "n": 95,
+  "url": "https://pbs.twimg.com/media/HU6THn6bkAA0nKX.jpg",
+  "file": "review/img/0095"
+ },
+ {
+  "n": 96,
+  "url": "https://i.imgur.com/pyqxbKS.jpeg",
+  "file": "review/img/0096"
+ },
+ {
+  "n": 97,
+  "url": "https://japan.cnet.com/storage/2026/12/29/f69b8e53ca89c1b8f87efb31a422fe9c/large.jpg",
+  "file": "review/img/0097"
  }
 ]
