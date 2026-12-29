@@ -3,13 +3,13 @@
  "key": "1790396090",
  "bbs": "voice",
  "title": "声優アワード総合スレ114",
- "res": 483,
- "ageHours": 2254.4,
+ "res": 485,
+ "ageHours": 2258.9,
  "ikioi": 5,
  "url": "https://rio2016.5ch.io/test/read.cgi/voice/1790396090/",
  "cat": "seiyu",
  "board": "声優総合",
- "growth": 4,
+ "growth": 5,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 4,
  "reactions": 2,
  "eroHot": [],
- "fetchedAt": "2026-12-29T02:39:43.360Z",
+ "fetchedAt": "2026-12-29T07:10:32.542Z",
  "posts": [
   {
    "no": 1,
@@ -3399,6 +3399,20 @@
    "date": "2026/12/29(火) 11:35:18.74",
    "id": "i/0My3oF0",
    "text": "ウマ韓国ライブ、千賀と松岡美里不在か\n\nあるな"
+  },
+  {
+   "no": 484,
+   "name": "声の出演：名無しさん",
+   "date": "2026/12/29(火) 16:03:26.17",
+   "id": "NikmIMFl0",
+   "text": "ウマで夏吉不在が特殊なのは\n2日目公演の14日がジェルティドンナ（夏吉のウマ）の誕生日だから"
+  },
+  {
+   "no": 485,
+   "name": "声の出演：名無しさん",
+   "date": "2026/12/29(火) 16:04:00.92",
+   "id": "NikmIMFl0",
+   "text": "間違えたシュヴァルグランだ"
   }
  ]
 }
