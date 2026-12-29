@@ -166,5 +166,6 @@
  "shop": {
   "none": true
  },
- "thumbQuery": "Yoshiwara Tokyo night street"
+ "thumbQuery": "Yoshiwara Tokyo night street",
+ "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/MET_DP124457.jpg?width=800"
 }

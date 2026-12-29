@@ -1038,5 +1038,13 @@
    "塁上でのあいさつですよね",
    "星野さんに、入った時に絶対相手チームに行くなっていう"
   ]
- }
+ },
+ "approvedImages": [
+  "https://i.imgur.com/7Awqwye.gif",
+  "https://i.imgur.com/o8uowVr.jpeg"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/68jeE2o.mp4"
+ ],
+ "thumb": "https://i.imgur.com/7Awqwye.gif"
 }
