@@ -3,13 +3,13 @@
  "key": "1791686196",
  "bbs": "ana",
  "title": "テレビ朝日アナウンサーズ 71",
- "res": 289,
- "ageHours": 1907.5,
+ "res": 292,
+ "ageHours": 1909,
  "ikioi": 4,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1791686196/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 7,
+ "growth": 6,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 1,
  "reactions": 2,
  "eroHot": [],
- "fetchedAt": "2026-12-29T14:10:30.953Z",
+ "fetchedAt": "2026-12-29T15:40:08.008Z",
  "posts": [
   {
    "no": 1,
@@ -1838,6 +1838,27 @@
    "date": "2026/12/29(火) 23:06:33.25",
    "id": "xUjnxQyZ0",
    "text": "https://bangumi.org/tv_events/AmggQoZAsAM\n1月からJチャンネル佐々木快→佐々木一真に変更"
+  },
+  {
+   "no": 290,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/30(水) 00:11:00.99",
+   "id": "l2P6N4dw0",
+   "text": "12/30 11:45-12:00 ANNニュース 田原萌々"
+  },
+  {
+   "no": 291,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/30(水) 00:11:27.67",
+   "id": "l2P6N4dw0",
+   "text": "12/30 16:30-17:30 ANNスーパーJチャンネル 高井正智 宮本夢羅 宇野日和"
+  },
+  {
+   "no": 292,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/30(水) 00:11:53.27",
+   "id": "l2P6N4dw0",
+   "text": "ANNスーパーJチャンネル 12/30\n高井正智 宮本夢羅 宇野日和（気象予報士）"
   }
  ]
 }
