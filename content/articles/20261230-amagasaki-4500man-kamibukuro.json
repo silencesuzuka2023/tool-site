@@ -16,11 +16,7 @@
  "threadTitle": "【兵庫】尼崎駅前で「4500万円盗まれた」と通報　窃盗事件で捜査  尼崎市",
  "newsUrl": "https://mainichi.jp/articles/20261230/k00/00m/040/001000c",
  "publishedAt": "2026-12-30T03:20:00+09:00",
- "thumbQuery": [
-  "Amagasaki Station",
-  "Hanshin Amagasaki Station",
-  "Japanese yen banknotes"
- ],
+ "thumbQuery": "Amagasaki Station",
  "shop": {
   "items": [
    {
