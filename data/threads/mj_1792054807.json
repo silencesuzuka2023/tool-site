@@ -3,20 +3,20 @@
  "key": "1792054807",
  "bbs": "mj",
  "title": "【更迭】メンヘラ大臣356弾劾【雀魂】",
- "res": 808,
- "ageHours": 1802.6,
+ "res": 811,
+ "ageHours": 1803.1,
  "ikioi": 11,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1792054807/",
  "cat": "mahjong",
  "board": "麻雀・他",
- "growth": 4,
+ "growth": 7,
  "trend": null,
  "periodic": false,
  "must": null,
  "fanservice": true,
  "score": 3,
  "images": 33,
- "reactions": 38,
+ "reactions": 39,
  "eroHot": [
   10,
   181,
@@ -24,12 +24,13 @@
   300,
   562,
   571,
-  622
+  622,
+  808
  ],
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2026-12-29T11:39:43.959Z",
+ "fetchedAt": "2026-12-29T12:10:11.919Z",
  "posts": [
   {
    "no": 1,
@@ -5686,6 +5687,27 @@
    "date": "2026/12/29(火) 20:20:43.38",
    "id": "citpD92w0",
    "text": "ミネオおるみたいやし一応明日以降の貼っときます\nアタシャパンクだから金杯までお休みします👎\nhttps://i.imgur.com/HtEPxOl.jpeg"
+  },
+  {
+   "no": 809,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/29(火) 20:43:11.55",
+   "id": "KneUa2lFM",
+   "text": ">>808\nとりあえずボートやる予定はねーにゃ"
+  },
+  {
+   "no": 810,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/29(火) 20:55:36.07",
+   "id": "citpD92w0",
+   "text": "住之江GPってデカいレースなん？"
+  },
+  {
+   "no": 811,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/29(火) 21:05:17.90",
+   "id": "KneUa2lFM",
+   "text": "マンコの賞金王だったと思うにゃ"
   }
  ]
 }
