@@ -3,21 +3,21 @@
  "key": "1798553327",
  "bbs": "morningcoffee",
  "title": "【朗報】盛れミ新規に「ポップミュージック」が結構ウケている模様",
- "res": 130,
- "ageHours": 2,
- "ikioi": 1562,
+ "res": 132,
+ "ageHours": 3.6,
+ "ikioi": 891,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1798553327/",
  "cat": "idol",
  "board": "モ娘（狼）",
- "growth": 7,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
- "score": 4,
+ "score": 3,
  "images": 72,
  "reactions": 5,
  "eroHot": [],
- "fetchedAt": "2026-12-29T16:09:58.423Z",
+ "fetchedAt": "2026-12-29T17:43:20.131Z",
  "posts": [
   {
    "no": 1,
@@ -928,6 +928,20 @@
    "date": "2026/12/30(水) 01:03:29.66",
    "id": "",
    "text": "春になったらJJが桜フィーバーも歌ってセットで売り出せ"
+  },
+  {
+   "no": 131,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/30(水) 01:48:02.38",
+   "id": "",
+   "text": "ジュースで1番いい曲って最初からずっと言ってるのにバカ耳が聞く耳持たなかったな"
+  },
+  {
+   "no": 132,
+   "name": "名無し募集中。。。",
+   "date": "2026/12/30(水) 02:39:35.59",
+   "id": "",
+   "text": "サンキューKAN"
   }
  ]
 }
