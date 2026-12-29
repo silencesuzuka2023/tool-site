@@ -20,7 +20,9 @@
  "shop": {
   "none": true
  },
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/6X78tYl.jpeg"
+ ],
  "rejectedImages": [],
  "newsUrl": "https://www.cn.emb-japan.go.jp/itpr_ja/11_000001_00662.html",
  "posts": [
@@ -254,5 +256,6 @@
    "年末年始の安全対策",
    "渡航勧告レベルを引き上げればいいのに"
   ]
- }
+ },
+ "thumbQuery": "Embassy of Japan in Beijing"
 }

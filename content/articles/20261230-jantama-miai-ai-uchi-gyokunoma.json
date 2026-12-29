@@ -31,7 +31,15 @@
    }
   ]
  },
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/PBAc7W5.png",
+  "https://i.imgur.com/RhdEe13.png",
+  "https://i.imgur.com/ONlmsM9.png",
+  "https://i.imgur.com/0t5A2ju.png",
+  "https://i.imgur.com/5UkMD8d.png",
+  "https://i.imgur.com/0YF7dCh.jpeg",
+  "https://i.imgur.com/ZzUezPL.png"
+ ],
  "rejectedImages": [],
  "thumbQuery": "mahjong tiles",
  "posts": [
@@ -948,5 +956,6 @@
    "id": "",
    "text": "医療は抵抗するだろうな\n俺はAI登場前から機械に任せたいってずっと思ってるから早く来てほしいが"
   }
- ]
+ ],
+ "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese_Mahjong_Tiles_2.jpg?width=800"
 }
