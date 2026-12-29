@@ -3,13 +3,13 @@
  "key": "1791494476",
  "bbs": "athletics",
  "title": "【2026】ランニング・ジョギング報告スレ61【令和八年】",
- "res": 854,
- "ageHours": 1952.8,
- "ikioi": 10,
+ "res": 856,
+ "ageHours": 1955.3,
+ "ikioi": 11,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1791494476/",
  "cat": "athlete",
  "board": "陸上競技",
- "growth": 5,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 0,
  "reactions": 21,
  "eroHot": [],
- "fetchedAt": "2026-12-29T06:10:32.233Z",
+ "fetchedAt": "2026-12-29T08:42:38.933Z",
  "posts": [
   {
    "no": 1,
@@ -5996,6 +5996,20 @@
    "date": "2026/12/29(火) 14:56:15.79",
    "id": "wbHhApLY",
    "text": "ガーミンやめろって言うからじゃあ他の何よって話ですね"
+  },
+  {
+   "no": 855,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/29(火) 17:25:24.84",
+   "id": "U6xTD3W3",
+   "text": "結局Apple Watchが万能"
+  },
+  {
+   "no": 856,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/29(火) 17:40:25.59",
+   "id": "w1waOb8p",
+   "text": "9.83km/60:00 近場の低山　登り納め＆走り納め\n\nトレイル率は30％くらい"
   }
  ]
 }
