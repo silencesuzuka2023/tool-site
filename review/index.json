@@ -342,17 +342,17 @@
  {
   "n": 68,
   "url": "http://pbs.twimg.com/media/Hai5NLwbcAEzpbA.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0068"
  },
  {
   "n": 69,
   "url": "http://pbs.twimg.com/media/HaYD0FXaQAANL2g.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0069"
  },
  {
   "n": 70,
   "url": "http://pbs.twimg.com/media/HaYD0zFawAA7txJ.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0070"
  },
  {
   "n": 71,
@@ -462,27 +462,27 @@
  {
   "n": 92,
   "url": "http://pbs.twimg.com/media/HamLmm5bsAA3u6p.png",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0092"
  },
  {
   "n": 93,
   "url": "http://pbs.twimg.com/media/HamLnbsbgAACjq7.png",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0093"
  },
  {
   "n": 94,
   "url": "http://pbs.twimg.com/media/HamLopEboAEc1Lt.png",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0094"
  },
  {
   "n": 95,
   "url": "http://pbs.twimg.com/media/HamLpuaaoAAZTub.png",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0095"
  },
  {
   "n": 96,
   "url": "http://pbs.twimg.com/media/HamLqySaQAAcexr.png",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0096"
  },
  {
   "n": 97,
@@ -592,12 +592,42 @@
  },
  {
   "n": 118,
-  "url": "https://stat.ameba.jp/user_images/20261229/22/angerme-new/6c/5b/j/o1080143915856546071.jpg?cax=1280-720",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Luger_P08_%286971793777%29.jpg?width=800",
   "file": "review/img/0118"
  },
  {
   "n": 119,
-  "url": "https://stat.ameba.jp/user_images/20261229/22/angerme-new/6c/5b/j/o1080143915856546071.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chinese_copy_of_Luger_pistol.jpg?width=800",
   "file": "review/img/0119"
+ },
+ {
+  "n": 120,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/020220514_233642_Luger_M_08%2C_Sanok.jpg?width=800",
+  "file": "review/img/0120"
+ },
+ {
+  "n": 121,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Luger_IMG_6768-retouched.jpg?width=800",
+  "file": "review/img/0121"
+ },
+ {
+  "n": 122,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DWM_4_inch_Navy_Luger_859.jpg?width=800",
+  "file": "review/img/0122"
+ },
+ {
+  "n": 123,
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Luger_IMG_6768.jpg?width=800",
+  "file": "review/img/0123"
+ },
+ {
+  "n": 124,
+  "url": "https://stat.ameba.jp/user_images/20261229/22/angerme-new/6c/5b/j/o1080143915856546071.jpg?cax=1280-720",
+  "file": "review/img/0124"
+ },
+ {
+  "n": 125,
+  "url": "https://stat.ameba.jp/user_images/20261229/22/angerme-new/6c/5b/j/o1080143915856546071.jpg",
+  "file": "review/img/0125"
  }
 ]
