@@ -464,8 +464,11 @@
    "text": ">>37\n要点を曖昧にして読者が何回も読むと滞在時間が上がる\n今のアルゴリズムがそう言うツイートをお勧めに上げるクソ仕様\nだからその業界人しか分からない説明不足ネタが万バズする"
   }
  ],
- "thumbQuery": [
-  "Niseko ski resort",
-  "ski resort restaurant"
- ]
+ "approvedImages": [
+  "https://pbs.twimg.com/media/HamjAXcacAAo39T.jpg:orig#.jpg",
+  "https://pbs.twimg.com/media/HamjudsbwAECcNH.jpg:orig#.jpg",
+  "https://i.imgur.com/pes3WEE.jpeg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://pbs.twimg.com/media/HamjudsbwAECcNH.jpg:orig#.jpg"
 }
