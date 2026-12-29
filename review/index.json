@@ -342,17 +342,17 @@
  {
   "n": 68,
   "url": "http://pbs.twimg.com/media/Hai5NLwbcAEzpbA.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0068"
  },
  {
   "n": 69,
   "url": "http://pbs.twimg.com/media/HaYD0FXaQAANL2g.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0069"
  },
  {
   "n": 70,
   "url": "http://pbs.twimg.com/media/HaYD0zFawAA7txJ.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0070"
  },
  {
   "n": 71,
@@ -462,27 +462,27 @@
  {
   "n": 92,
   "url": "http://pbs.twimg.com/media/HamLmm5bsAA3u6p.png",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0092"
  },
  {
   "n": 93,
   "url": "http://pbs.twimg.com/media/HamLnbsbgAACjq7.png",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0093"
  },
  {
   "n": 94,
   "url": "http://pbs.twimg.com/media/HamLopEboAEc1Lt.png",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0094"
  },
  {
   "n": 95,
   "url": "http://pbs.twimg.com/media/HamLpuaaoAAZTub.png",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0095"
  },
  {
   "n": 96,
   "url": "http://pbs.twimg.com/media/HamLqySaQAAcexr.png",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0096"
  },
  {
   "n": 97,
@@ -576,107 +576,28 @@
  },
  {
   "n": 115,
-  "url": "https://i.imgur.com/8A9u71B.jpeg",
+  "url": "https://i.imgur.com/yPl9Zdk.png",
   "file": "review/img/0115"
  },
  {
   "n": 116,
-  "url": "https://i.imgur.com/uPhjJmV.jpeg",
+  "url": "https://i.imgur.com/NelfLzz.png",
   "file": "review/img/0116"
  },
  {
   "n": 117,
-  "url": "https://i.imgur.com/y893Z8P.jpeg",
-  "file": "review/img/0117"
+  "url": "https://i.imgur.com/K1oq58g.mp4",
+  "file": "review/img/0117.jpg",
+  "video": true
  },
  {
   "n": 118,
-  "url": "https://gzo.ai/i/ZK7CmRB.jpg",
+  "url": "https://stat.ameba.jp/user_images/20261229/22/angerme-new/6c/5b/j/o1080143915856546071.jpg?cax=1280-720",
   "file": "review/img/0118"
  },
  {
   "n": 119,
-  "url": "https://pbs.twimg.com/media/Hasw32taYAAQ4i2.jpg:orig",
+  "url": "https://stat.ameba.jp/user_images/20261229/22/angerme-new/6c/5b/j/o1080143915856546071.jpg",
   "file": "review/img/0119"
- },
- {
-  "n": 120,
-  "url": "https://pbs.twimg.com/media/Hasw324aAAApEUD.jpg:orig",
-  "file": "review/img/0120"
- },
- {
-  "n": 121,
-  "url": "https://gzo.ai/i/Ypjwfks.jpg",
-  "file": "review/img/0121"
- },
- {
-  "n": 122,
-  "url": "https://i.imgur.com/en3rm72.jpeg",
-  "file": "review/img/0122"
- },
- {
-  "n": 123,
-  "url": "https://i.imgur.com/PvwxuqI.jpeg",
-  "file": "review/img/0123"
- },
- {
-  "n": 124,
-  "url": "https://img.cf.47news.jp/public/photo/454b5df2bf62aef9ad633eff034ce495/photo.jpg",
-  "file": "review/img/0124"
- },
- {
-  "n": 125,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261229-23171462-cbcv-000-2-view.jpg?exp=10800",
-  "file": "review/img/0125"
- },
- {
-  "n": 126,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261229-23171462-cbcv-000-2-view.jpg",
-  "file": "review/img/0126"
- },
- {
-  "n": 127,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261229-23185604-rccv-000-1-view.jpg",
-  "file": "review/img/0127"
- },
- {
-  "n": 128,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261229-23182551-rccv-000-9-view.jpg",
-  "file": "review/img/0128"
- },
- {
-  "n": 129,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261229-00000014-kyodonews-000-18-view.jpg",
-  "file": "review/img/0129"
- },
- {
-  "n": 130,
-  "url": "https://www.sponichi.co.jp/society/news/2026/12/28/jpeg/20261228s10042000144000p_view.webp",
-  "file": "review/img/0130"
- },
- {
-  "n": 131,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261229-12291310-sph-000-3-view.jpg?exp=10800",
-  "file": "review/img/0131"
- },
- {
-  "n": 132,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261229-12291310-sph-000-3-view.jpg",
-  "file": "review/img/0132"
- },
- {
-  "n": 133,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00000382-spnannex-000-5-view.jpg",
-  "file": "review/img/0133"
- },
- {
-  "n": 134,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261229-00000085-chuspo-000-2-view.jpg",
-  "file": "review/img/0134"
- },
- {
-  "n": 135,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261229-12291307-sph-000-1-view.jpg",
-  "file": "review/img/0135"
  }
 ]
