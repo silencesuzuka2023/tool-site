@@ -1,103 +1,32 @@
 [
  {
   "n": 0,
-  "url": "https://i.imgur.com/zW8CerQ.jpeg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Trust_GM-1500_gamepad_controller_3.jpg?width=800",
   "file": "review/img/0000"
  },
  {
   "n": 1,
-  "url": "https://i.imgur.com/68jeE2o.mp4",
-  "file": "review/img/0001.jpg",
-  "video": true
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Xbox-360-Wireless-Controller-White.jpg?width=800",
+  "file": "review/img/0001"
  },
  {
   "n": 2,
-  "url": "https://i.imgur.com/Ol2715Y.jpeg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Trust_GM-1500_gamepad_controller_1.jpg?width=800",
   "file": "review/img/0002"
  },
  {
   "n": 3,
-  "url": "https://i.imgur.com/hEIyAJW.jpeg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gamepad_xbox.jpg?width=800",
   "file": "review/img/0003"
  },
  {
   "n": 4,
-  "url": "https://i.imgur.com/I3Y6WIY.jpeg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Trust_GM-1500_gamepad_controller_2.jpg?width=800",
   "file": "review/img/0004"
  },
  {
   "n": 5,
-  "url": "https://i.imgur.com/0EmxM4m.png",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gravis_Destroyer_PC_gamepad_c_2000_%28iii%29.jpg?width=800",
   "file": "review/img/0005"
- },
- {
-  "n": 6,
-  "url": "https://i.imgur.com/CASOhwH.jpeg",
-  "file": "review/img/0006"
- },
- {
-  "n": 7,
-  "url": "https://i.imgur.com/GNITYZq.jpeg",
-  "file": "review/img/0007"
- },
- {
-  "n": 8,
-  "url": "https://i.imgur.com/WpW83wI.jpeg",
-  "file": "review/img/0008"
- },
- {
-  "n": 9,
-  "url": "https://i.imgur.com/XeJ7SQe.jpeg",
-  "file": "review/img/0009"
- },
- {
-  "n": 10,
-  "url": "https://ascii.jp/img/2026/12/28/4572544/l/21cabfdf7a75da3c.jpg",
-  "file": "review/img/0010"
- },
- {
-  "n": 11,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261229-01473024-the_tv-000-1-view.jpg?exp=10800",
-  "file": "review/img/0011"
- },
- {
-  "n": 12,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261229-01473024-the_tv-000-1-view.jpg",
-  "file": "review/img/0012"
- },
- {
-  "n": 13,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261229-00000005-friday-000-1-view.jpg",
-  "file": "review/img/0013"
- },
- {
-  "n": 14,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-00414749-tospoweb-000-3-view.jpg",
-  "file": "review/img/0014"
- },
- {
-  "n": 15,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261229-00000003-hnrm-000-1-view.jpg",
-  "file": "review/img/0015"
- },
- {
-  "n": 16,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-00124975-president-000-6-view.jpg",
-  "file": "review/img/0016"
- },
- {
-  "n": 17,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-12281097-sph-000-1-view.jpg",
-  "file": "review/img/0017"
- },
- {
-  "n": 18,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-00000081-asahi-000-6-view.jpg",
-  "file": "review/img/0018"
- },
- {
-  "n": 19,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00045278-jprime-000-1-view.png",
-  "file": "review/img/0019"
  }
 ]
