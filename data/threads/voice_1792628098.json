@@ -3,8 +3,8 @@
  "key": "1792628098",
  "bbs": "voice",
  "title": "i☆Ris 95",
- "res": 247,
- "ageHours": 1658.9,
+ "res": 249,
+ "ageHours": 1665.4,
  "ikioi": 4,
  "url": "https://rio2016.5ch.io/test/read.cgi/voice/1792628098/",
  "cat": "seiyu",
@@ -14,12 +14,12 @@
  "periodic": true,
  "must": null,
  "score": 0,
- "images": 22,
+ "images": 23,
  "reactions": 9,
  "eroHot": [
   164
  ],
- "fetchedAt": "2026-12-30T03:10:29.399Z",
+ "fetchedAt": "2026-12-30T09:39:52.213Z",
  "posts": [
   {
    "no": 1,
@@ -1749,6 +1749,20 @@
    "date": "2026/12/30(水) 11:58:11.56",
    "id": "EdRgApUF0",
    "text": ">>245\n東京ドームの隣でライブ\nももクロ紅白\n\nこれなら可能性は高い\n村上春樹先生のノーベル賞よりも高い"
+  },
+  {
+   "no": 248,
+   "name": "声の出演：名無しさん",
+   "date": "2026/12/30(水) 18:09:58.80",
+   "id": "IBVwXgfB0",
+   "text": "さきさまの目標の高さは流石だなと思った"
+  },
+  {
+   "no": 249,
+   "name": "声の出演：名無しさん",
+   "date": "2026/12/30(水) 18:19:45.97",
+   "id": "LyOPi71w0",
+   "text": ">>231\n今日確認したら端っこだけで15本あった\nhttps://i.imgur.com/m9HtVe2.jpeg"
   }
  ]
 }
