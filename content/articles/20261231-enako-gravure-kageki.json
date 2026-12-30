@@ -8,7 +8,7 @@
   "コスプレイヤー",
   "グラビア"
  ],
- "title": "【画像】えなこ、最新グラビアが攻めすぎてVIPがざわつく→「人造人間30号」「量産型になったな」ｗｗｗｗ",
+ "title": "【悲報】えなこ、最新グラビアが「過激すぎる」とVIPで話題→「人造人間30号」「量産型になったな」と辛口続出ｗｗｗ",
  "lead": "コスプレイヤーのえなこの最新グラビアが「過激すぎる」と貼られ、衣装やポーズの感想を言い合うVIPのスレ。",
  "threadTitle": "【画像】えなこりんさん、グラビアが過激過ぎるwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww",
  "threadUrl": "https://mi.5ch.io/test/read.cgi/news4vip/1798639839/",
@@ -37,21 +37,24 @@
    "name": "以下、5ちゃんねるからVIPがお送りします",
    "date": "2026/12/30(水) 23:10:55.145",
    "id": "GlgJc7tE0",
-   "text": "うおおおおおおおおおおおおおおおおおおおおおおおおおおおおおお"
+   "text": "うおおおおおおおおおおおおおおおおおおおおおおおおおおおおおお",
+   "style": "bold"
   },
   {
    "no": 3,
    "name": "以下、5ちゃんねるからVIPがお送りします",
    "date": "2026/12/30(水) 23:11:12.073",
    "id": "WJ/TkIC60",
-   "text": "人造人間30号"
+   "text": "人造人間30号",
+   "style": "xl"
   },
   {
    "no": 4,
    "name": "以下、5ちゃんねるからVIPがお送りします",
    "date": "2026/12/30(水) 23:11:12.492",
    "id": "1//HEC010",
-   "text": "量産型になったな"
+   "text": "量産型になったな",
+   "style": "red"
   },
   {
    "no": 6,
@@ -65,7 +68,8 @@
    "name": "以下、5ちゃんねるからVIPがお送りします",
    "date": "2026/12/30(水) 23:17:05.537",
    "id": "Qyzr3vhi0",
-   "text": "顔変わりすぎ"
+   "text": "顔変わりすぎ",
+   "style": "blue"
   },
   {
    "no": 15,
@@ -79,14 +83,13 @@
    "name": "以下、5ちゃんねるからVIPがお送りします",
    "date": "2026/12/30(水) 23:43:22.364",
    "id": "sOLB5x/g0",
-   "text": "歳とると肌出さなきゃ売れなくなるのはみんな同じなんだなこうなる前に引退して裏方になって欲しかったわ"
-  },
-  {
-   "no": 18,
-   "name": "以下、5ちゃんねるからVIPがお送りします",
-   "date": "2026/12/31(木) 00:07:40.797",
-   "id": "OxUYb6MC0",
-   "text": "https://i.imgur.com/jlR18so.jpg\nhttps://i.imgur.com/Hu8sCVS.jpg\nhttps://i.imgur.com/NsB9jMH.jpeg\nhttps://i.imgur.com/6Y1iPyq.jpg"
+   "text": "歳とると肌出さなきゃ売れなくなるのはみんな同じなんだなこうなる前に引退して裏方になって欲しかったわ",
+   "style": "green"
   }
- ]
+ ],
+ "approvedImages": [],
+ "rejectedImages": [
+  "https://pbs.twimg.com/media/HawXh0BbsAAdrLU.jpg?name=orig"
+ ],
+ "thumb": "https://i.imgur.com/b5ETVkH.jpeg"
 }
