@@ -3,23 +3,23 @@
  "key": "1798579487",
  "bbs": "news4vip",
  "title": "VIPでアズールレーン",
- "res": 36,
- "ageHours": 6.2,
- "ikioi": 139,
+ "res": 40,
+ "ageHours": 6.7,
+ "ikioi": 143,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1798579487/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 2,
+ "growth": 9,
  "trend": null,
  "periodic": false,
  "must": null,
  "fanservice": true,
  "score": 4,
- "images": 34,
+ "images": 36,
  "reactions": 2,
  "eroHot": [],
- "fetchedAt": "2026-12-30T03:39:03.146Z",
+ "fetchedAt": "2026-12-30T04:09:57.013Z",
  "posts": [
   {
    "no": 1,
@@ -272,6 +272,34 @@
    "date": "2026/12/30(水) 12:09:38.055",
    "id": "qxe/dig60",
    "text": "おちるな"
+  },
+  {
+   "no": 37,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/30(水) 12:41:58.474",
+   "id": "FMovTm+e0",
+   "text": "おひる大鳳\nhttps://i.imgur.com/85Qg8Lj.jpeg\nhttps://i.imgur.com/MepokXN.jpeg"
+  },
+  {
+   "no": 38,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/30(水) 12:47:34.782",
+   "id": "qxe/dig60",
+   "text": "おちるな"
+  },
+  {
+   "no": 39,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/30(水) 12:52:33.025",
+   "id": "qxe/dig60",
+   "text": "おちるな"
+  },
+  {
+   "no": 40,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2026/12/30(水) 13:03:59.343",
+   "id": "QofARqqd0",
+   "text": "ドール大鳳か\n大鳳しゅきかんの愛が試されている"
   }
  ]
 }
