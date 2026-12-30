@@ -3,21 +3,21 @@
  "key": "1791494476",
  "bbs": "athletics",
  "title": "【2026】ランニング・ジョギング報告スレ61【令和八年】",
- "res": 872,
- "ageHours": 1979.2,
+ "res": 874,
+ "ageHours": 1980.3,
  "ikioi": 11,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1791494476/",
  "cat": "athlete",
  "board": "陸上競技",
- "growth": 7,
- "trend": null,
+ "growth": 4,
+ "trend": "2026",
  "periodic": false,
  "must": null,
- "score": 0,
+ "score": 3,
  "images": 0,
  "reactions": 21,
  "eroHot": [],
- "fetchedAt": "2026-12-30T08:36:08.863Z",
+ "fetchedAt": "2026-12-30T09:42:46.471Z",
  "posts": [
   {
    "no": 1,
@@ -6122,6 +6122,20 @@
    "date": "2026/12/30(水) 17:31:12.31",
    "id": "4PASdjcY",
    "text": "今日38km歩いたためランはお休み\n結局今月は89kmフィニッシュかあ"
+  },
+  {
+   "no": 873,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/30(水) 17:51:12.66",
+   "id": "ybfgyxoY",
+   "text": "ごめんなさいm(_ _)m\nやっぱり無理は良くないので走りません。"
+  },
+  {
+   "no": 874,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/30(水) 18:38:22.33",
+   "id": "GUjgCyNq",
+   "text": "今日で仕事納め\n明日からの4日で100km目指す\n達成できなそうな気がひしひしとするけど一応目標は目標で"
   }
  ]
 }
