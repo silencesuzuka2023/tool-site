@@ -1,0 +1,552 @@
+{
+ "at": "2026-12-31T05:04",
+ "blog": "ラビット速報",
+ "total": {
+  "n": 45,
+  "seen": 34,
+  "fetched": 2,
+  "published": 0
+ },
+ "byBoard": {
+  "おーぷん VIP": {
+   "n": 7,
+   "seen": 0,
+   "fetched": 0,
+   "published": 0
+  },
+  "5ch なんG": {
+   "n": 30,
+   "seen": 30,
+   "fetched": 0,
+   "published": 0
+  },
+  "元スレ不明": {
+   "n": 1,
+   "seen": 0,
+   "fetched": 0,
+   "published": 0
+  },
+  "5ch ニュー速・嫌儲": {
+   "n": 3,
+   "seen": 3,
+   "fetched": 2,
+   "published": 0
+  },
+  "5ch VIP": {
+   "n": 1,
+   "seen": 1,
+   "fetched": 0,
+   "published": 0
+  },
+  "5ch ニュース速報+・芸スポ": {
+   "n": 1,
+   "seen": 0,
+   "fetched": 0,
+   "published": 0
+  },
+  "5ch なんJ": {
+   "n": 1,
+   "seen": 0,
+   "fetched": 0,
+   "published": 0
+  },
+  "その他": {
+   "n": 1,
+   "seen": 0,
+   "fetched": 0,
+   "published": 0
+  }
+ },
+ "rows": [
+  {
+   "id": "69045085",
+   "date": "2026-12-31 04:30:23",
+   "title": "【画像】｢雲丹｣←この漢字を読めないドパガキが急増中ｗｗｗｗｗｗｗｗ",
+   "board": "おーぷん VIP",
+   "key": 1798602614,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69045099",
+   "date": "2026-12-31 03:30:31",
+   "title": "【画像】ロシア人「暇やから精神病院の食事を毎日ネットにあげてくか」",
+   "board": "おーぷん VIP",
+   "key": 1798592067,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69045106",
+   "date": "2026-12-31 02:30:38",
+   "title": "【悲報】雪印コーヒー❄の値段、限界突破wwwwwww",
+   "board": "5ch なんG",
+   "key": 1798610514,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798610514"
+  },
+  {
+   "id": "69045143",
+   "date": "2026-12-31 01:31:37",
+   "title": "スパイダーマン公式Xがレコ大発表前にミセス大賞4連覇を祝福→削除・謝罪で物議ｗｗｗｗｗｗｗｗｗ",
+   "board": "元スレ不明"
+  },
+  {
+   "id": "69045086",
+   "date": "2026-12-31 00:30:30",
+   "title": "【画像】バトミントンの田口ちゃん可愛すぎわろたｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798594354,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798594354"
+  },
+  {
+   "id": "69045126",
+   "date": "2026-12-30 23:29:48",
+   "title": "【動画】中国美女の謎ダンス、日本でも大流行してしまう・・・",
+   "board": "5ch ニュー速・嫌儲",
+   "key": 1798639298,
+   "seen": true,
+   "fetched": true,
+   "published": false,
+   "tid": "news_1798639298"
+  },
+  {
+   "id": "69045117",
+   "date": "2026-12-30 22:40:13",
+   "title": "【動画】格闘家さん、試合中によそ見をしてKOされる・・・",
+   "board": "5ch なんG",
+   "key": 1798627892,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798627892"
+  },
+  {
+   "id": "69045119",
+   "date": "2026-12-30 21:50:08",
+   "title": "【画像】ＸのＡＩエ□アカウント、倫理観が限界突破ｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798620974,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798620974"
+  },
+  {
+   "id": "69045121",
+   "date": "2026-12-30 21:00:54",
+   "title": "【動画】&quot;女友達&quot;から&quot;彼女&quot;に変わる瞬間、ガチでエ□すぎるｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798621465,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798621465"
+  },
+  {
+   "id": "69045116",
+   "date": "2026-12-30 20:16:32",
+   "title": "【画像】Amazon配達員(27)、16歳と13回セツクスして逮捕ｗｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798626777,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798626777"
+  },
+  {
+   "id": "69045113",
+   "date": "2026-12-30 19:10:04",
+   "title": "【画像】元AKB48「ぱるる」こと島崎遥香さん、限界突破ｗｗｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798619003,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798619004"
+  },
+  {
+   "id": "69045103",
+   "date": "2026-12-30 18:19:48",
+   "title": "【悲報】おでんつんつん男の息子のの卒業アルバムの寄せ書き、あまりに酷すぎる…（※画像あり）",
+   "board": "5ch なんG",
+   "key": 1798608054,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798608054"
+  },
+  {
+   "id": "69045108",
+   "date": "2026-12-30 17:36:01",
+   "title": "【悲報】まんさん「10秒以上オッサンの目の前に置いた料理食べたくない🤮」→店晒して炎上ｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798613900,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798613900"
+  },
+  {
+   "id": "69045107",
+   "date": "2026-12-30 16:45:01",
+   "title": "【定期】『イロモネア』“一般審査員”への誹謗中傷「お控えいただくようお願い申し上げます」",
+   "board": "5ch なんG",
+   "key": 1798613862,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798613862"
+  },
+  {
+   "id": "69045101",
+   "date": "2026-12-30 15:50:09",
+   "title": "【画像】美人絵師、美人過ぎて叩かれる・・・",
+   "board": "5ch なんG",
+   "key": 1798589024,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798589024"
+  },
+  {
+   "id": "69045082",
+   "date": "2026-12-30 15:00:58",
+   "title": "【画像】美人まんさん、新しいネイルを披露した結果wwwwwwwwwwww",
+   "board": "5ch なんG",
+   "key": 1798594695,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798594695"
+  },
+  {
+   "id": "69045098",
+   "date": "2026-12-30 14:15:02",
+   "title": "自衛隊OB、傷害容疑を否認・・・",
+   "board": "5ch なんG",
+   "key": 1798599415,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798599415"
+  },
+  {
+   "id": "69045083",
+   "date": "2026-12-30 13:35:24",
+   "title": "【動画】日本政府広報、あれだけ叩かれたのに陰謀論系YouTuberとのコラボ動画を公開・・・",
+   "board": "5ch なんG",
+   "key": 1798593201,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798593201"
+  },
+  {
+   "id": "69045080",
+   "date": "2026-12-30 12:50:55",
+   "title": "【悲報】アンパンマン列車、トラックに体当たりｗｗｗｗ （※画像あり）",
+   "board": "5ch VIP",
+   "key": 1798594894,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "news4vip_1798594894"
+  },
+  {
+   "id": "69045079",
+   "date": "2026-12-30 12:14:27",
+   "title": "【悲報】Google、不正アクセスを受けGeminiのコードが流出してしまう・・・",
+   "board": "5ch なんG",
+   "key": 1798584198,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798584198"
+  },
+  {
+   "id": "69045076",
+   "date": "2026-12-30 11:20:41",
+   "title": "【動画】おっさん、歌舞伎町で刃物を持って暴れ、転倒し持っていた刃物が足に刺さり死亡ｗｗｗｗｗｗｗｗ",
+   "board": "5ch ニュー速・嫌儲",
+   "key": 1798590377,
+   "seen": true,
+   "fetched": true,
+   "published": false,
+   "tid": "news_1798590377"
+  },
+  {
+   "id": "68716134",
+   "date": "2026-12-30 10:30:07",
+   "title": "【美少女】中国の「身元不明」な美人が可愛いと話題に （※画像あり）",
+   "board": "5ch ニュース速報+・芸スポ",
+   "key": 1525778775,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044958",
+   "date": "2026-12-30 09:40:17",
+   "title": "【画像】ワイの妹（16）、薄着が過ぎる😟ｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798424423,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798424423"
+  },
+  {
+   "id": "68871071",
+   "date": "2026-12-30 08:50:11",
+   "title": "【画像】イタリアのセクシー女優可愛すぎшшшшшшшшшшшш",
+   "board": "5ch なんJ",
+   "key": 1631253739,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69045026",
+   "date": "2026-12-30 08:00:10",
+   "title": "【画像】博多天神の一軍JSが作るカレーオフ会ｗｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798501304,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798501304"
+  },
+  {
+   "id": "68279881",
+   "date": "2026-12-30 07:10:04",
+   "title": "この各国の美女の中でどれがタイプ？ （※画像あり）",
+   "board": "その他",
+   "key": 1418454953,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69045036",
+   "date": "2026-12-30 06:20:41",
+   "title": "【画像】顔50点、身体120点の美人女性が発見されてしまうwwwwwwwwwww",
+   "board": "5ch なんG",
+   "key": 1798505649,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798505649"
+  },
+  {
+   "id": "69045024",
+   "date": "2026-12-30 05:30:01",
+   "title": "【画像】47都道府県別「自慢の芸能人」が発表されるｗｗｗｗｗ",
+   "board": "おーぷん VIP",
+   "key": 1798432459,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044857",
+   "date": "2026-12-30 04:30:24",
+   "title": "【画像】古代の壁画、どう考えても宇宙人ｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "おーぷん VIP",
+   "key": 1798341021,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044983",
+   "date": "2026-12-30 03:30:46",
+   "title": "【悲報】女性声優の青木、汚すぎるwwwwwwwwwwwwwwwwwwwwwwww",
+   "board": "おーぷん VIP",
+   "key": 1798455784,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044970",
+   "date": "2026-12-30 02:30:44",
+   "title": "【悲報】所ジョージさん、アライグマに辛辣すぎる・・・",
+   "board": "5ch なんG",
+   "key": 1798450854,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798450854"
+  },
+  {
+   "id": "69045050",
+   "date": "2026-12-30 01:30:21",
+   "title": "植松さん、たった1日で社会保障費60億円削減していた・・・",
+   "board": "5ch なんG",
+   "key": 1798545761,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798545761"
+  },
+  {
+   "id": "69045009",
+   "date": "2026-12-30 00:29:13",
+   "title": "日本人の身分階級、画像で表されるwwwwwwwwwwwwwwwwwwww",
+   "board": "5ch ニュー速・嫌儲",
+   "key": 1798510308,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "news_1798510308"
+  },
+  {
+   "id": "69045045",
+   "date": "2026-12-29 23:39:41",
+   "title": "【画像】DJ SODAさん(39)、射精を誘発する身体を公開ｗｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798527512,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798527512"
+  },
+  {
+   "id": "69045043",
+   "date": "2026-12-29 22:51:02",
+   "title": "【画像】まんさんによる&quot;骨格タイプ&quot;マウント、限界突破wwwwwwwwww",
+   "board": "5ch なんG",
+   "key": 1798544927,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798544927"
+  },
+  {
+   "id": "69045044",
+   "date": "2026-12-29 22:00:04",
+   "title": "【画像】壇蜜（46）さん大丈夫かな...",
+   "board": "5ch なんG",
+   "key": 1798542620,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798542620"
+  },
+  {
+   "id": "69045034",
+   "date": "2026-12-29 21:20:17",
+   "title": "【画像】ちいかわのうさぎの声優さん、とびっきりの美少女だったｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798502672,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798502672"
+  },
+  {
+   "id": "69045040",
+   "date": "2026-12-29 20:30:34",
+   "title": "【動画】デカ尻JD「女子大生の日常がコチラ！」←なぜかまんさんが発狂wwwwwwwww",
+   "board": "5ch なんG",
+   "key": 1798542206,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798542206"
+  },
+  {
+   "id": "69045038",
+   "date": "2026-12-29 19:49:30",
+   "title": "田中みな実、第一子出産ｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798534912,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798534912"
+  },
+  {
+   "id": "69045035",
+   "date": "2026-12-29 18:56:07",
+   "title": "【動画】日本人女性の政治家、可愛すぎると海外メディアに取り上げられて話題にWWWWWWWWWWWWWW",
+   "board": "5ch なんG",
+   "key": 1798504093,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798504093"
+  },
+  {
+   "id": "69045028",
+   "date": "2026-12-29 18:07:33",
+   "title": "【画像】中国の飯屋、エッチダンスで勝負を始めどんどん過激になるｗｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798507806,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798507806"
+  },
+  {
+   "id": "69045033",
+   "date": "2026-12-29 17:16:37",
+   "title": "【動画】ド田舎の年末行事がエ□過ぎると話題にwwwwwwwwwwwwwwwww",
+   "board": "おーぷん VIP",
+   "key": 1798514633,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69045029",
+   "date": "2026-12-29 16:30:01",
+   "title": "東大卒アイドルさん(31)「東大卒業して、人生の幅が狭まってしまった」",
+   "board": "5ch なんG",
+   "key": 1798517027,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798517027"
+  },
+  {
+   "id": "69045030",
+   "date": "2026-12-29 15:52:00",
+   "title": "【画像】あざといパイスラッシュｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "おーぷん VIP",
+   "key": 1798522798,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69045027",
+   "date": "2026-12-29 15:00:47",
+   "title": "【画像】令和最新版・佳子様(32)可愛すぎるｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798495004,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798495004"
+  }
+ ]
+}
