@@ -3,13 +3,13 @@
  "key": "1792725807",
  "bbs": "mj",
  "title": "麻雀一番街 35丁目",
- "res": 722,
- "ageHours": 1641.8,
+ "res": 723,
+ "ageHours": 1643.3,
  "ikioi": 11,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1792725807/",
  "cat": "mahjong",
  "board": "麻雀・他",
- "growth": 4,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -20,7 +20,7 @@
  "eroHot": [
   699
  ],
- "fetchedAt": "2026-12-30T13:10:14.421Z",
+ "fetchedAt": "2026-12-30T14:40:19.756Z",
  "posts": [
   {
    "no": 1,
@@ -5075,6 +5075,13 @@
    "date": "2026/12/30(水) 22:01:21.73",
    "id": "hfG0Bo4O",
    "text": "字牌の地獄単騎は鉄リーチだよな！"
+  },
+  {
+   "no": 723,
+   "name": "焼き鳥名無しさん",
+   "date": "2026/12/30(水) 23:10:07.45",
+   "id": "CigoUT9b",
+   "text": "それで追っかけリーチに振り込むんだよな"
   }
  ]
 }
