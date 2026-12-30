@@ -27,7 +27,9 @@
   ]
  },
  "approvedImages": [],
- "rejectedImages": [],
+ "rejectedImages": [
+  "https://pbs.twimg.com/media/HZgN3utaoAAIv7I.jpg"
+ ],
  "posts": [
   {
    "no": 1,
@@ -452,5 +454,6 @@
    "text": "小野田かと思ったら西村だったｗ",
    "style": "orange"
   }
- ]
+ ],
+ "thumbQuery": "karaoke microphone"
 }
