@@ -92,17 +92,17 @@
  {
   "n": 18,
   "url": "http://pbs.twimg.com/media/Hai5NLwbcAEzpbA.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0018"
  },
  {
   "n": 19,
   "url": "http://pbs.twimg.com/media/HaYD0FXaQAANL2g.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0019"
  },
  {
   "n": 20,
   "url": "http://pbs.twimg.com/media/HaYD0zFawAA7txJ.jpg:orig#.jpg",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0020"
  },
  {
   "n": 21,
@@ -212,27 +212,27 @@
  {
   "n": 42,
   "url": "http://pbs.twimg.com/media/HamLmm5bsAA3u6p.png",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0042"
  },
  {
   "n": 43,
   "url": "http://pbs.twimg.com/media/HamLnbsbgAACjq7.png",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0043"
  },
  {
   "n": 44,
   "url": "http://pbs.twimg.com/media/HamLopEboAEc1Lt.png",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0044"
  },
  {
   "n": 45,
   "url": "http://pbs.twimg.com/media/HamLpuaaoAAZTub.png",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0045"
  },
  {
   "n": 46,
   "url": "http://pbs.twimg.com/media/HamLqySaQAAcexr.png",
-  "error": "HTTP Error 520: <none>"
+  "file": "review/img/0046"
  },
  {
   "n": 47,
@@ -391,167 +391,70 @@
  },
  {
   "n": 78,
-  "url": "https://i.imgur.com/Jb44ytQ.jpeg",
+  "url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%8C%82%E9%87%8E%E9%A7%85#/media/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB:Kamono_Stn2008-1.jpg",
   "file": "review/img/0078"
  },
  {
   "n": 79,
-  "url": "https://i.imgur.com/GkqWOJa.jpeg",
-  "file": "review/img/0079"
+  "url": "https://video.twimg.com/amplify_video/2137655861153869824/vid/avc1/1080x1920/_IzYO7Y57vWBH1rx.mp4",
+  "file": "review/img/0079.jpg",
+  "video": true
  },
  {
   "n": 80,
-  "url": "https://i.imgur.com/hejeeaV.jpeg",
+  "url": "https://i.imgur.com/xuegxJ8.jpeg",
   "file": "review/img/0080"
  },
  {
   "n": 81,
-  "url": "https://i.imgur.com/ftBJOya.jpeg",
-  "file": "review/img/0081"
+  "url": "https://video.twimg.com/amplify_video/2120852007812747264/vid/avc1/720x1280/1ojS_SE3W9cScr7L.mp4",
+  "file": "review/img/0081.jpg",
+  "video": true
  },
  {
   "n": 82,
-  "url": "https://i.imgur.com/77nQ5GB.jpeg",
-  "file": "review/img/0082"
+  "url": "https://video.twimg.com/amplify_video/2137642420074426368/vid/avc1/720x1280/4P5WSWEOAcZzw-aU.mp4",
+  "file": "review/img/0082.jpg",
+  "video": true
  },
  {
   "n": 83,
-  "url": "https://i.imgur.com/eDSz0E8.jpeg",
+  "url": "https://pbs.twimg.com/media/Haw0PF7bcAEIszX.jpg",
   "file": "review/img/0083"
  },
  {
   "n": 84,
-  "url": "https://i.imgur.com/h80ItMN.jpeg",
+  "url": "https://pbs.twimg.com/media/Haw0VXwb0AASHW8.jpg",
   "file": "review/img/0084"
  },
  {
   "n": 85,
-  "url": "https://i.imgur.com/ZHlR0Gh.jpeg",
+  "url": "https://pbs.twimg.com/media/Haw0XtLbwAAA3dW.jpg",
   "file": "review/img/0085"
  },
  {
   "n": 86,
-  "url": "https://i.imgur.com/XwXUWzl.jpeg",
+  "url": "https://pbs.twimg.com/media/Haw0Ys6aEAAjBIH.jpg",
   "file": "review/img/0086"
  },
  {
   "n": 87,
-  "url": "https://i.imgur.com/f93sIWy.jpeg",
+  "url": "https://pbs.twimg.com/media/Haw0dOTacAEl2d9.jpg",
   "file": "review/img/0087"
  },
  {
   "n": 88,
-  "url": "https://i.imgur.com/1khGURx.jpeg",
+  "url": "https://www.j-cast.com/images/origin/2026/12/news_20261229112310.jpg",
   "file": "review/img/0088"
  },
  {
   "n": 89,
-  "url": "https://i.imgur.com/t2bDIJQ.jpeg",
+  "url": "https://gakumado.mynavi.jp/system/production/article/cover_image/000/094/493/94493/bbc07a33d3188e7ae7ca.jpg",
   "file": "review/img/0089"
  },
  {
   "n": 90,
-  "url": "https://i.imgur.com/CisWOiE.jpeg",
+  "url": "https://gakumado.mynavi.jp/system/production/article/cover_image/000/094/493/94493/s700x400_bbc07a33d3188e7ae7ca.jpg",
   "file": "review/img/0090"
- },
- {
-  "n": 91,
-  "url": "https://i.imgur.com/dAEmukE.jpeg",
-  "file": "review/img/0091"
- },
- {
-  "n": 92,
-  "url": "https://i.imgur.com/CQOhgTV.jpeg",
-  "file": "review/img/0092"
- },
- {
-  "n": 93,
-  "url": "https://i.imgur.com/2aMCtbu.jpeg",
-  "file": "review/img/0093"
- },
- {
-  "n": 94,
-  "url": "https://i.imgur.com/9B4HAdn.jpeg",
-  "file": "review/img/0094"
- },
- {
-  "n": 95,
-  "url": "https://i.imgur.com/iYD2DdZ.jpeg",
-  "file": "review/img/0095"
- },
- {
-  "n": 96,
-  "url": "https://i.imgur.com/Dlbb1b2.jpeg",
-  "file": "review/img/0096"
- },
- {
-  "n": 97,
-  "url": "https://i.imgur.com/A7Ipovp.jpeg",
-  "file": "review/img/0097"
- },
- {
-  "n": 98,
-  "url": "https://i.imgur.com/tihrMC6.jpeg",
-  "file": "review/img/0098"
- },
- {
-  "n": 99,
-  "url": "https://i.imgur.com/H9pnofa.jpeg",
-  "file": "review/img/0099"
- },
- {
-  "n": 100,
-  "url": "https://i.imgur.com/d8OuyHZ.jpeg",
-  "file": "review/img/0100"
- },
- {
-  "n": 101,
-  "url": "https://i.imgur.com/QUetlb6.jpeg",
-  "file": "review/img/0101"
- },
- {
-  "n": 102,
-  "url": "https://i.imgur.com/ndw6SeU.jpeg",
-  "file": "review/img/0102"
- },
- {
-  "n": 103,
-  "url": "https://i.imgur.com/kyEuUOm.jpeg",
-  "file": "review/img/0103"
- },
- {
-  "n": 104,
-  "url": "https://i.imgur.com/lUhxQlZ.jpeg",
-  "file": "review/img/0104"
- },
- {
-  "n": 105,
-  "url": "https://i.imgur.com/ikclFBP.jpeg",
-  "file": "review/img/0105"
- },
- {
-  "n": 106,
-  "url": "https://i.imgur.com/3W1R6sY.jpeg",
-  "file": "review/img/0106"
- },
- {
-  "n": 107,
-  "url": "https://i.imgur.com/0Kxy0n5.jpeg",
-  "file": "review/img/0107"
- },
- {
-  "n": 108,
-  "url": "https://i.imgur.com/mM30rfD.jpeg",
-  "file": "review/img/0108"
- },
- {
-  "n": 109,
-  "url": "https://i.imgur.com/LzXLHXD.jpeg",
-  "file": "review/img/0109"
- },
- {
-  "n": 110,
-  "url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%8C%82%E9%87%8E%E9%A7%85#/media/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB:Kamono_Stn2008-1.jpg",
-  "file": "review/img/0110"
  }
 ]
