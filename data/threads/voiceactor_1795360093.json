@@ -3,13 +3,13 @@
  "key": "1795360093",
  "bbs": "voiceactor",
  "title": "佐々木李子 Part.3",
- "res": 357,
- "ageHours": 903.5,
+ "res": 360,
+ "ageHours": 919.3,
  "ikioi": 9,
  "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1795360093/",
  "cat": "seiyu",
  "board": "声優個人",
- "growth": 4,
+ "growth": 3,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -20,7 +20,7 @@
   61,
   256
  ],
- "fetchedAt": "2026-12-30T06:39:46.844Z",
+ "fetchedAt": "2026-12-30T22:27:25.143Z",
  "posts": [
   {
    "no": 1,
@@ -2520,6 +2520,27 @@
    "date": "2026/12/30(水) 15:13:52.66",
    "id": "6M6lvtzU",
    "text": "さつまりこ～"
+  },
+  {
+   "no": 358,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2026/12/30(水) 17:49:48.05",
+   "id": "q6bEaucI",
+   "text": "こんりこ～"
+  },
+  {
+   "no": 359,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2026/12/30(水) 19:15:06.89",
+   "id": "F/cAHl2s",
+   "text": "のんりこ～"
+  },
+  {
+   "no": 360,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2026/12/31(木) 07:19:40.82",
+   "id": "rS3UT+Hm",
+   "text": "おはりこ～"
   }
  ]
 }
