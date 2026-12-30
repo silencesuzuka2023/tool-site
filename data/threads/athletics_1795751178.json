@@ -3,13 +3,13 @@
  "key": "1795751178",
  "bbs": "athletics",
  "title": "箱根駅伝予選会152",
- "res": 730,
- "ageHours": 794.9,
+ "res": 732,
+ "ageHours": 795.4,
  "ikioi": 22,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1795751178/",
  "cat": "athlete",
  "board": "陸上競技",
- "growth": 6,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 11,
  "reactions": 19,
  "eroHot": [],
- "fetchedAt": "2026-12-30T06:39:36.979Z",
+ "fetchedAt": "2026-12-30T07:10:17.028Z",
  "posts": [
   {
    "no": 1,
@@ -5128,6 +5128,20 @@
    "date": "2026/12/30(水) 15:28:10.20",
    "id": "H9XFBdNV0",
    "text": "留学生は寒さに弱いと聞くが"
+  },
+  {
+   "no": 731,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/30(水) 15:49:15.27",
+   "id": "qwOdeOcB0",
+   "text": "予想番組。\n東洋、東海、大東、中央学院、神奈川までみたいな内容だった。\n優勝は早稲田、青学、國學院とはまっら怖い中大。"
+  },
+  {
+   "no": 732,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/30(水) 15:54:33.82",
+   "id": "qwOdeOcB0",
+   "text": "最近は全日本の順位が比例するからそうなるね。\n山の気温は低いと低体温のリスク。"
   }
  ]
 }
