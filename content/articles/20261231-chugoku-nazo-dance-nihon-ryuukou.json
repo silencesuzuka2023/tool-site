@@ -919,5 +919,24 @@
    "text": "不況で失業した若い子を集めて安い給料で厳しい訓練して一日中踊らされる事実が無ければいいんだけどな",
    "style": "red"
   }
- ]
+ ],
+ "approvedImages": [
+  "https://video.twimg.com/amplify_video/2136263044296830976/vid/avc1/2008x2854/y1rRzftA7z9DIZ1v.mp4",
+  "https://video.twimg.com/amplify_video/2135486532400099328/vid/avc1/720x720/R6BftZU_Ib90GPCU.mp4",
+  "https://i.imgur.com/xzXn8BG.gif",
+  "https://video.twimg.com/amplify_video/2128789487853740032/vid/avc1/576x1024/wsXY7KXKYztMGI5j.mp4?tag=29",
+  "https://video.twimg.com/amplify_video/2134968367073107968/vid/avc1/1080x1920/t3Pcn4cwNir2VR4j.mp4?tag=29",
+  "https://video.twimg.com/amplify_video/2137958571694493696/vid/avc1/720x1280/MAu2OlM1Sb0uFruA.mp4?tag=29",
+  "https://video.twimg.com/amplify_video/2135716777984495616/vid/avc1/1080x1920/50YWWdiYZLpTi9Sp.mp4",
+  "https://video.twimg.com/amplify_video/2134324317362266113/vid/avc1/1080x1920/0kfcEfAyY_CE_NTF.mp4?tag=29",
+  "https://i.imgur.com/JC6jKxA.gif",
+  "https://i.imgur.com/ePDnwAZ.gif",
+  "http://imgur.com/6D3HeGn.gif"
+ ],
+ "rejectedImages": [
+  "https://video.twimg.com/amplify_video/2135708036945850368/vid/avc1/1080x1920/bOosyXymUkH8Y2xt.mp4",
+  "https://video.twimg.com/amplify_video/2137329530117492736/vid/avc1/2160x3840/M2CKm9-fBwYLwngj.mp4?tag=29",
+  "https://video.twimg.com/amplify_video/2130646716441612288/vid/avc1/1080x1920/bPrTzHnI9sVrZDdI.mp4?tag=29"
+ ],
+ "thumb": "https://video.twimg.com/amplify_video/2135716777984495616/vid/avc1/1080x1920/50YWWdiYZLpTi9Sp.mp4"
 }

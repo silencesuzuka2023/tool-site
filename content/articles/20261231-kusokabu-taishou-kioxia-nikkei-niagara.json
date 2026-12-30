@@ -837,5 +837,11 @@
    "text": "さげるなあ"
   }
  ],
- "thumbQuery": "Tokyo Stock Exchange"
+ "thumbQuery": "Tokyo Stock Exchange",
+ "approvedImages": [
+  "https://i.imgur.com/G0GFm5L.jpeg",
+  "https://pbs.twimg.com/media/HWfPFJMaIAAOXUx.jpg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://i.imgur.com/G0GFm5L.jpeg"
 }

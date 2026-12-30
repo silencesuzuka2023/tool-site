@@ -641,7 +641,10 @@
    "style": "bold"
   }
  ],
- "thumbQuery": "Nishinari Osaka",
+ "thumbQuery": [
+  "portable gas stove",
+  "Nishinari-ku"
+ ],
  "source": {
   "p1": {
    "name": "せばすちゃん ★",
@@ -658,5 +661,7 @@
    "30日午前、大阪市内で火事が相次ぎ、西成区では住宅3棟が全焼、生野区では2人が死亡しました"
   ]
  },
- "newsUrl": "https://www.ktv.jp/news/articles/?id=31939"
+ "newsUrl": "https://www.ktv.jp/news/articles/?id=31939",
+ "approvedImages": [],
+ "rejectedImages": []
 }
