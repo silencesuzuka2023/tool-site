@@ -3,13 +3,13 @@
  "key": "1218513122",
  "bbs": "gymnastics",
  "title": "北京男子団体戦犯は？",
- "res": 284,
- "ageHours": 161111.3,
+ "res": 288,
+ "ageHours": 161135.3,
  "ikioi": 0,
  "url": "https://mao.5ch.io/test/read.cgi/gymnastics/1218513122/",
  "cat": "athlete",
  "board": "体操・新体操",
- "growth": 7,
+ "growth": 9,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 2,
  "reactions": 5,
  "eroHot": [],
- "fetchedAt": "2026-12-29T03:10:35.344Z",
+ "fetchedAt": "2026-12-30T03:10:24.225Z",
  "posts": [
   {
    "no": 1,
@@ -2006,6 +2006,34 @@
    "date": "2026/12/29(火) 12:02:50.58",
    "id": "nCjFaQq2",
    "text": "相好ライナー\n\n相好エクスプレス"
+  },
+  {
+   "no": 285,
+   "name": "ジム名無しストさん",
+   "date": "2026/12/30(水) 11:58:35.98",
+   "id": "QGmoiSVn",
+   "text": "呉線経由で帰ろうと思って、広島方面行きを見送った後に、運休のアナウンス⋯。\n\n早く教えてよおおおおおおお。"
+  },
+  {
+   "no": 286,
+   "name": "ジム名無しストさん",
+   "date": "2026/12/30(水) 12:01:22.65",
+   "id": "QGmoiSVn",
+   "text": "https://setonaikaikisen.co.jp/kouro/cruise/#section_timetable\n\n広島・呉発　松山観光港行き\n\n\nいっそのこと、フェリーで松山に行くとか・・・"
+  },
+  {
+   "no": 287,
+   "name": "ジム名無しストさん",
+   "date": "2026/12/30(水) 12:03:03.73",
+   "id": "QGmoiSVn",
+   "text": "12:05発 14:02着\n\n広島・呉発　松山観光港行き"
+  },
+  {
+   "no": 288,
+   "name": "ジム名無しストさん",
+   "date": "2026/12/30(水) 12:04:52.40",
+   "id": "QGmoiSVn",
+   "text": "冷麺吐きそうになるなら、次の便とか・・・\n\n13:20発 15:17着\n\n広島・呉発　松山観光港行き"
   }
  ]
 }
