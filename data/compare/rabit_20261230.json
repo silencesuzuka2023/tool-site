@@ -1,39 +1,128 @@
 {
- "at": "2026-12-30T05:03",
+ "at": "2026-12-30T10:34",
  "blog": "ラビット速報",
  "total": {
   "n": 45,
   "seen": 32,
-  "fetched": 2,
+  "fetched": 1,
   "published": 0
  },
  "byBoard": {
-  "おーぷん VIP": {
-   "n": 11,
+  "5ch ニュース速報+・芸スポ": {
+   "n": 1,
    "seen": 0,
    "fetched": 0,
    "published": 0
   },
   "5ch なんG": {
-   "n": 25,
-   "seen": 25,
+   "n": 28,
+   "seen": 28,
+   "fetched": 0,
+   "published": 0
+  },
+  "5ch なんJ": {
+   "n": 1,
+   "seen": 0,
+   "fetched": 0,
+   "published": 0
+  },
+  "その他": {
+   "n": 1,
+   "seen": 0,
+   "fetched": 0,
+   "published": 0
+  },
+  "おーぷん VIP": {
+   "n": 10,
+   "seen": 0,
    "fetched": 0,
    "published": 0
   },
   "5ch ニュー速・嫌儲": {
-   "n": 7,
-   "seen": 7,
-   "fetched": 2,
-   "published": 0
-  },
-  "元スレ不明": {
-   "n": 2,
-   "seen": 0,
-   "fetched": 0,
+   "n": 4,
+   "seen": 4,
+   "fetched": 1,
    "published": 0
   }
  },
  "rows": [
+  {
+   "id": "68716134",
+   "date": "2026-12-30 10:30:07",
+   "title": "【美少女】中国の「身元不明」な美人が可愛いと話題に （※画像あり）",
+   "board": "5ch ニュース速報+・芸スポ",
+   "key": 1525778775,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69044958",
+   "date": "2026-12-30 09:40:17",
+   "title": "【画像】ワイの妹（16）、薄着が過ぎる😟ｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798424423,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798424423"
+  },
+  {
+   "id": "68871071",
+   "date": "2026-12-30 08:50:11",
+   "title": "【画像】イタリアのセクシー女優可愛すぎшшшшшшшшшшшш",
+   "board": "5ch なんJ",
+   "key": 1631253739,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69045026",
+   "date": "2026-12-30 08:00:10",
+   "title": "【画像】博多天神の一軍JSが作るカレーオフ会ｗｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798501304,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798501304"
+  },
+  {
+   "id": "68279881",
+   "date": "2026-12-30 07:10:04",
+   "title": "この各国の美女の中でどれがタイプ？ （※画像あり）",
+   "board": "その他",
+   "key": 1418454953,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69045036",
+   "date": "2026-12-30 06:20:41",
+   "title": "【画像】顔50点、身体120点の美人女性が発見されてしまうwwwwwwwwwww",
+   "board": "5ch なんG",
+   "key": 1798505649,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798505649"
+  },
+  {
+   "id": "69045024",
+   "date": "2026-12-30 05:30:01",
+   "title": "【画像】47都道府県別「自慢の芸能人」が発表されるｗｗｗｗｗ",
+   "board": "おーぷん VIP",
+   "key": 1798432459,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
   {
    "id": "69044857",
    "date": "2026-12-30 04:30:24",
@@ -451,73 +540,6 @@
    "fetched": false,
    "published": false,
    "tid": null
-  },
-  {
-   "id": "69044955",
-   "date": "2026-12-28 19:20:32",
-   "title": "【速報】米軍がキューバを攻撃する様子が続々と投稿される（※動画あり）",
-   "board": "元スレ不明"
-  },
-  {
-   "id": "69044951",
-   "date": "2026-12-28 18:20:55",
-   "title": "【動画】公園を走るランナー、散歩する人に暴言を吐く・・・",
-   "board": "おーぷん VIP",
-   "key": 1798428218,
-   "seen": false,
-   "fetched": false,
-   "published": false,
-   "tid": null
-  },
-  {
-   "id": "69044946",
-   "date": "2026-12-28 17:40:43",
-   "title": "元ﾌｰﾄﾞﾌｧｲﾀｰのｼﾞｬｲｱﾝﾄ白田(47)｢肛門からｽﾃｰｷがﾀﾞｲﾚｸﾄに出た事ある｣小林尊(48)｢俺はｿｰｾｰｼﾞ出てきた」",
-   "board": "5ch ニュー速・嫌儲",
-   "key": 1798421041,
-   "seen": true,
-   "fetched": false,
-   "published": false,
-   "tid": "news_1798421041"
-  },
-  {
-   "id": "69044950",
-   "date": "2026-12-28 17:01:34",
-   "title": "【速報】アメリカがキューバに侵攻開始",
-   "board": "5ch ニュー速・嫌儲",
-   "key": 1798442426,
-   "seen": true,
-   "fetched": true,
-   "published": false,
-   "tid": "news_1798442426"
-  },
-  {
-   "id": "69044939",
-   "date": "2026-12-28 15:30:43",
-   "title": "【画像】すき家、年末に未完成品を提供して炎上ｗｗｗｗｗｗｗｗ",
-   "board": "おーぷん VIP",
-   "key": 1798428654,
-   "seen": false,
-   "fetched": false,
-   "published": false,
-   "tid": null
-  },
-  {
-   "id": "69044943",
-   "date": "2026-12-28 14:40:06",
-   "title": "越後湯沢で3歳男児死亡「バディスポーツ幼児園」の教育方針や引率体制がヤバいと話題に・・・",
-   "board": "元スレ不明"
-  },
-  {
-   "id": "69044935",
-   "date": "2026-12-28 14:00:51",
-   "title": "関文科大臣の辞表提出にあわせ植松の死刑執行ｗｗｗｗｗｗｗｗｗ",
-   "board": "5ch ニュー速・嫌儲",
-   "key": 1798426230,
-   "seen": true,
-   "fetched": false,
-   "published": false,
-   "tid": "news_1798426230"
   }
  ]
 }
