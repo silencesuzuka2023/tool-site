@@ -32,7 +32,10 @@
    }
   ]
  },
- "thumbQuery": "London anime manga shop",
+ "thumbQuery": [
+  "manga bookstore",
+  "manga shop"
+ ],
  "newsUrl": "https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surge",
  "approvedImages": [],
  "rejectedImages": [],

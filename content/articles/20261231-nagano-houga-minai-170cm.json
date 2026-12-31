@@ -24,7 +24,10 @@
    }
   ]
  },
- "thumbQuery": "movie theater seats Japan",
+ "thumbQuery": [
+  "cinema seats",
+  "movie theater"
+ ],
  "approvedImages": [],
  "rejectedImages": [],
  "posts": [

@@ -25,7 +25,10 @@
    }
   ]
  },
- "thumbQuery": "concert audience stage lights",
+ "thumbQuery": [
+  "concert crowd",
+  "rock concert"
+ ],
  "approvedImages": [],
  "rejectedImages": [],
  "posts": [
