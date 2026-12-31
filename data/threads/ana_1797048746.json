@@ -3,13 +3,13 @@
  "key": "1797048746",
  "bbs": "ana",
  "title": "アナ板で毎日暴れる無職ナマポ（怒）★11 [2405:1203:e093:cf00",
- "res": 599,
- "ageHours": 460.4,
+ "res": 601,
+ "ageHours": 460.9,
  "ikioi": 31,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1797048746/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 6,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 0,
  "reactions": 16,
  "eroHot": [],
- "fetchedAt": "2026-12-31T08:40:09.962Z",
+ "fetchedAt": "2026-12-31T09:10:08.191Z",
  "posts": [
   {
    "no": 1,
@@ -4211,6 +4211,20 @@
    "date": "2026/12/31(木) 17:38:34.01",
    "id": "uR5sfiM/",
    "text": "Mr.Children2263\n862 名無しさん＠お腹いっぱい。 (ﾜｯﾁｮｲ 7740-usLz [2405:1203:e093:cf00:*])  2026/12/31(木) 17:37:17.14 ID:0iyHCG6Q0\nエネルギッシュならfanfare２だ。"
+  },
+  {
+   "no": 600,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/31(木) 17:51:06.77",
+   "id": "uR5sfiM/",
+   "text": "12/31(木)"
+  },
+  {
+   "no": 601,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/31(木) 18:04:15.70",
+   "id": "s5ds4S2U",
+   "text": "12/31(木)"
   }
  ]
 }
