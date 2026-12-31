@@ -3,13 +3,13 @@
  "key": "1797207946",
  "bbs": "voiceactor",
  "title": "大野柚布子 胃薬9瓶目",
- "res": 117,
- "ageHours": 406,
+ "res": 121,
+ "ageHours": 417.3,
  "ikioi": 7,
  "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1797207946/",
  "cat": "seiyu",
  "board": "声優個人",
- "growth": 3,
+ "growth": 12,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 1,
  "reactions": 0,
  "eroHot": [],
- "fetchedAt": "2026-12-30T22:27:26.772Z",
+ "fetchedAt": "2026-12-31T09:43:32.844Z",
  "posts": [
   {
    "no": 1,
@@ -837,6 +837,34 @@
    "date": "2026/12/31(木) 07:19:53.62",
    "id": "TAyDU+8R0",
    "text": "おはゆーぽん"
+  },
+  {
+   "no": 118,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2026/12/31(木) 14:07:06.16",
+   "id": "wiSyN0aW0",
+   "text": "ぽんにちは"
+  },
+  {
+   "no": 119,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2026/12/31(木) 18:39:54.91",
+   "id": "cqOMDNAK0",
+   "text": "ぽんジュース"
+  },
+  {
+   "no": 120,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2026/12/31(木) 18:39:57.07",
+   "id": "cqOMDNAK0",
+   "text": "ぽんジュース"
+  },
+  {
+   "no": 121,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2026/12/31(木) 18:39:58.93",
+   "id": "cqOMDNAK0",
+   "text": "ぽんジュース"
   }
  ]
 }
