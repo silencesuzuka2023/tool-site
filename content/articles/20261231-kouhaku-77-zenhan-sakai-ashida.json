@@ -916,5 +916,8 @@
    "text": "本当のお姉ちゃんなの？"
   }
  ],
- "thumbQuery": "NHK Hall Shibuya"
+ "thumbQuery": [
+  "NHK Hall",
+  "Kohaku Uta Gassen"
+ ]
 }
