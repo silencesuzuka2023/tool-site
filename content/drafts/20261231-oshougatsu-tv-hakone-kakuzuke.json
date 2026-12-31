@@ -2109,5 +2109,14 @@
    "全国10代〜70代の300名を対象に"
   ]
  },
- "newsUrl": "https://trilltrill.jp/articles/5262283"
+ "newsUrl": "https://trilltrill.jp/articles/5262283",
+ "approvedImages": [
+  "https://pbs.twimg.com/media/HZTZGsWasAEbW-d.jpg",
+  "https://i.imgur.com/qrM278u.jpg",
+  "https://assets.st-note.com/img/1797732538-79pGkcmqWFxhULea8ZCdRT3Y.jpg"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/30ySu8n.mp4"
+ ],
+ "thumb": "https://media.trilltrill.jp/articles/5262283/cover-image.6a5b9bbb42fba9f6c3aa473f8d7ad669?w=1200"
 }
