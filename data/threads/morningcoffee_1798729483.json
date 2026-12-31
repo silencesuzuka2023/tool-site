@@ -3,21 +3,21 @@
  "key": "1798729483",
  "bbs": "morningcoffee",
  "title": "初詣に行かない奴は非国民でOK？",
- "res": 122,
- "ageHours": 4.6,
- "ikioi": 644,
+ "res": 124,
+ "ageHours": 6.6,
+ "ikioi": 451,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1798729483/",
  "cat": "idol",
  "board": "モ娘（狼）",
- "growth": 6,
+ "growth": 8,
  "trend": null,
  "periodic": false,
  "must": null,
- "score": 3,
+ "score": 2,
  "images": 1,
  "reactions": 1,
  "eroHot": [],
- "fetchedAt": "2026-12-31T19:39:03.252Z",
+ "fetchedAt": "2026-12-31T21:42:10.072Z",
  "posts": [
   {
    "no": 1,
@@ -872,6 +872,20 @@
    "date": "2027/01/01(金) 04:31:32.58",
    "id": "",
    "text": ">>115\nあいつら毎週文化会館行ってるしお題目家でやるし"
+  },
+  {
+   "no": 123,
+   "name": "名無し募集中。。。",
+   "date": "2027/01/01(金) 06:40:44.77",
+   "id": "",
+   "text": "15年くらい行ってないが"
+  },
+  {
+   "no": 124,
+   "name": "名無し募集中。。。",
+   "date": "2027/01/01(金) 06:41:04.57",
+   "id": "",
+   "text": "寒い"
   }
  ]
 }

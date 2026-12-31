@@ -3,13 +3,13 @@
  "key": "1798536292",
  "bbs": "morningcoffee",
  "title": "巨人ゴジラ32",
- "res": 592,
- "ageHours": 59.7,
- "ikioi": 238,
+ "res": 594,
+ "ageHours": 60.3,
+ "ikioi": 237,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1798536292/",
  "cat": "idol",
  "board": "モ娘（狼）",
- "growth": 8,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -19,7 +19,7 @@
  "eroHot": [
   526
  ],
- "fetchedAt": "2026-12-31T21:10:13.773Z",
+ "fetchedAt": "2026-12-31T21:42:12.091Z",
  "posts": [
   {
    "no": 1,
@@ -4171,6 +4171,13 @@
    "date": "2027/01/01(金) 06:09:47.83",
    "id": "",
    "text": "浦田は代走でもいいよ\n終盤の代走は勝敗に直結するくらい大事\nDH知ってるってのもでかい\nセでDHの野球知ってるのなんて工藤くらいだけど味噌はがんばっても5位止まり"
+  },
+  {
+   "no": 594,
+   "name": "名無し募集中。。。",
+   "date": "2027/01/01(金) 06:40:50.38",
+   "id": "",
+   "text": "【織田翔希単独インタビュー１】巨人のエースといえば「菅野さん。静かにかっこよく精密に抑えるチームを勝たせる投手」\nhttps://news.yahoo.co.jp/articles/dea0f9a58fb978bccb2dded717f4cb121fe89038\n\n【織田翔希単独インタビュー２】眠ることもできず安らげる時間「なかった」１８歳を救った仲間たちの存在\nhttps://news.yahoo.co.jp/articles/79e389a37b89381a6fd8a6036ee32644e7e2ce65\n\n【織田翔希単独インタビュー３】ピンチを招いたままマウンドを降りたくない…任された試合を絶対に投げ切る\nhttps://news.yahoo.co.jp/articles/6d81f68520e82f12fb6e162f88928642e46af7a1"
   }
  ]
 }
