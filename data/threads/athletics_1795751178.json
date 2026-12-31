@@ -3,13 +3,13 @@
  "key": "1795751178",
  "bbs": "athletics",
  "title": "箱根駅伝予選会152",
- "res": 770,
- "ageHours": 814.4,
+ "res": 771,
+ "ageHours": 815.2,
  "ikioi": 23,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1795751178/",
  "cat": "athlete",
  "board": "陸上競技",
- "growth": 7,
+ "growth": 3,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 11,
  "reactions": 22,
  "eroHot": [],
- "fetchedAt": "2026-12-31T02:10:28.587Z",
+ "fetchedAt": "2026-12-31T03:02:43.305Z",
  "posts": [
   {
    "no": 1,
@@ -5408,6 +5408,13 @@
    "date": "2026/12/31(木) 11:06:12.99",
    "id": "rBXqEcuN0",
    "text": "今年は強風だから創価帝京あたりもシード落ちの可能性はあるな\n安泰は青山、國學院、中央、早稲田のみ"
+  },
+  {
+   "no": 771,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2026/12/31(木) 12:00:40.35",
+   "id": "taL1l7YA0",
+   "text": "このコンディションで専大がって思ったらエントリーが怪しかった"
   }
  ]
 }

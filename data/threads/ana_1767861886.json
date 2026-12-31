@@ -3,21 +3,21 @@
  "key": "1767861886",
  "bbs": "ana",
  "title": "TBSアナウンサー総合司令室 32",
- "res": 140,
- "ageHours": 8558.4,
+ "res": 142,
+ "ageHours": 8562.3,
  "ikioi": 0,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1767861886/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 4,
+ "growth": 3,
  "trend": null,
  "periodic": true,
  "must": null,
  "score": 0,
- "images": 3,
+ "images": 4,
  "reactions": 1,
  "eroHot": [],
- "fetchedAt": "2026-12-30T23:10:22.771Z",
+ "fetchedAt": "2026-12-31T03:02:36.093Z",
  "posts": [
   {
    "no": 1,
@@ -998,6 +998,20 @@
    "date": "2026/12/31(木) 07:44:11.16",
    "id": "XHrKKKQg",
    "text": "https://news.yahoo.co.jp/articles/cdea04fbb4be9959a17715a2396c0175cc1d00d1\nはい"
+  },
+  {
+   "no": 141,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/31(木) 11:33:05.30",
+   "id": "Om9NKF1Y",
+   "text": "野村は暇"
+  },
+  {
+   "no": 142,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/31(木) 11:44:10.58",
+   "id": "ifHW3udo",
+   "text": "ＴＢＳ・安住紳一郎アナ、スタートから３７分遅れて「ＴＨＥ　ＴＩＭＥ，」生出演…\n吉村恵里子アナが告知「５時５７分ごろ出演予定です」\nhttps://hochi.news/articles/20261231-OHT1T51005.html?page=1\nスポーツ報知 (2026年12月31日 7時1分)\nhttps://pbs.twimg.com/media/Ha0NwVsbMAAGpRq.jpg\n#安住紳一郎 #thetime_tbs"
   }
  ]
 }
