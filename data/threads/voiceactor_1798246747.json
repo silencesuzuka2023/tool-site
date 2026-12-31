@@ -3,13 +3,13 @@
  "key": "1798246747",
  "bbs": "voiceactor",
  "title": "ファイルーズあい Part4",
- "res": 64,
- "ageHours": 126.7,
- "ikioi": 12,
+ "res": 68,
+ "ageHours": 129.2,
+ "ikioi": 13,
  "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1798246747/",
  "cat": "seiyu",
  "board": "声優個人",
- "growth": 12,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 0,
  "reactions": 0,
  "eroHot": [],
- "fetchedAt": "2026-12-31T07:40:19.867Z",
+ "fetchedAt": "2026-12-31T10:10:50.610Z",
  "posts": [
   {
    "no": 1,
@@ -466,6 +466,34 @@
    "date": "2026/12/31(木) 16:31:55.04",
    "id": "ZiWhpVTH0",
    "text": "売り子のルリコ"
+  },
+  {
+   "no": 65,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2026/12/31(木) 17:16:38.48",
+   "id": "IlSW26OU0",
+   "text": "美胡ちゃん"
+  },
+  {
+   "no": 66,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2026/12/31(木) 18:11:09.17",
+   "id": "+mm+o05B0",
+   "text": "シャウラ"
+  },
+  {
+   "no": 67,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2026/12/31(木) 18:54:56.74",
+   "id": "MXk5u3Rt0",
+   "text": "エリミナさん"
+  },
+  {
+   "no": 68,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2026/12/31(木) 18:55:03.89",
+   "id": "MXk5u3Rt0",
+   "text": "えりぴよさん"
   }
  ]
 }
