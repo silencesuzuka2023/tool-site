@@ -32,14 +32,6 @@
    "text": "顔の割に背は高くないんだな"
   },
   {
-   "no": 4,
-   "name": "名無しさん＠恐縮です",
-   "date": "2027/01/01(金) 02:36:21.11",
-   "id": "wNrYkoDS0",
-   "text": ">>1\n円安物価高なんとかしろよカス\n１ミリたりとも円高になってねーぞ\n円安ホクホクのリフレ高市、やめろ！",
-   "style": "blue"
-  },
-  {
    "no": 5,
    "name": "名無しさん＠恐縮です",
    "date": "2027/01/01(金) 02:37:37.68",
@@ -497,7 +489,8 @@
    "name": "名無しさん＠恐縮です",
    "date": "2027/01/01(金) 06:22:49.43",
    "id": "vs+ihV7U0",
-   "text": "30なら行き遅れかけてる\nはやく貰ってやれ\nこいつらジャンポケ斉藤みたいなアホな事しないだろ"
+   "text": "30なら行き遅れかけてる\nはやく貰ってやれ\nこいつらジャンポケ斉藤みたいなアホな事しないだろ",
+   "style": "bold"
   },
   {
    "no": 78,
@@ -549,5 +542,13 @@
    "180センチ、130キロの巨体のジャンボ"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/f216bbbbe10c185aebb39c7161b518a7493df390"
+ "newsUrl": "https://news.yahoo.co.jp/articles/f216bbbbe10c185aebb39c7161b518a7493df390",
+ "approvedImages": [
+  "https://i.imgur.com/xvSUW2B.jpeg",
+  "https://i.imgur.com/Yzougmp.jpeg"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/h9lkbAO.jpeg"
+ ],
+ "thumb": "https://i.imgur.com/Yzougmp.jpeg"
 }
