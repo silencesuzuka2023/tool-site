@@ -229,6 +229,8 @@ for (const b of BOARDS) {
   } catch (e) { console.log(`NG board ${b.url}: ${e.message}`); }
   await sleep(1200);
 }
+// 全板が取れなかった（403 等で拒否）ときは何も書かず、前回の candidates・snapshot を残す（2027-01-01 見張り。12/30 19:37・12/31 03:12 に空の候補で上書きされた再発防止）
+if (all.length === 0) { console.log('全板の取得に失敗（threads 0）。前回のデータを残して終了'); process.exit(0); }
 
 
 // 体の話題（胸・脚）の画像スレ（2026-12-14 運営者の指示：キニ速のように積極的に取る。ops/SELECTION.md 3.58）。下着・パンチラ・透け・盗撮の話題は取らない
