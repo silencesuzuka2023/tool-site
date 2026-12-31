@@ -24,7 +24,10 @@
   ]
  },
  "approvedImages": [],
- "rejectedImages": [],
+ "rejectedImages": [
+  "https://contents.oricon.co.jp/upimg/news/2280000/2279774/20230520_130118_p_l_45896562.jpg",
+  "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0405/users/12c491c928d218b176d0b1cf4af917ea79fdb83c/i-img676x1200-1684050100d6x1u115.jpg"
+ ],
  "posts": [
   {
    "no": 2,
@@ -167,13 +170,6 @@
    "id": "",
    "text": "ハロプロOGは売れ残りだらけ",
    "style": "bold"
-  },
-  {
-   "no": 22,
-   "name": "名無し募集中。。。",
-   "date": "2027/01/01(金) 06:39:36.13",
-   "id": "",
-   "text": "https://contents.oricon.co.jp/upimg/news/2280000/2279774/20230520_130118_p_l_45896562.jpg\nhttps://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0405/users/12c491c928d218b176d0b1cf4af917ea79fdb83c/i-img676x1200-1684050100d6x1u115.jpg"
   },
   {
    "no": 23,
@@ -328,5 +324,6 @@
   "bold": [
    "お相手は一般の方でございますので"
   ]
- }
+ },
+ "thumbQuery": "wedding rings"
 }
