@@ -18,7 +18,10 @@
  "shop": {
   "none": true
  },
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/PA6wX5X.jpeg",
+  "https://i.imgur.com/2vV1hJz.jpeg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -5379,5 +5382,6 @@
    "2026年12月31日 20:00\n\n女優の趣里（36）が元BE:FIRSTで俳優の三山凌輝（27）との離婚を31日、所"
   ]
  },
- "newsUrl": "https://www.sponichi.co.jp/entertainment/news/2026/12/31/articles/20261231s00041000349000c.html"
+ "newsUrl": "https://www.sponichi.co.jp/entertainment/news/2026/12/31/articles/20261231s00041000349000c.html",
+ "thumb": "https://www.sponichi.co.jp/entertainment/news/2026/12/31/jpeg/20261231s10041000396000p_view.webp"
 }

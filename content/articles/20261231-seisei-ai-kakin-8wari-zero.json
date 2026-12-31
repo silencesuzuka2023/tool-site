@@ -24,7 +24,9 @@
    }
   ]
  },
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/Nwupiqn.jpeg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -5447,5 +5449,6 @@
    "NTTドコモ モバイル社会研究所は12月28日、生成AIの利用実態に関する調査結果を発表した"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/0c0c1da3872eb675795fe245d11f8bf33e14d8fd"
+ "newsUrl": "https://news.yahoo.co.jp/articles/0c0c1da3872eb675795fe245d11f8bf33e14d8fd",
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261231-00000007-ascii-000-1-view.jpg"
 }

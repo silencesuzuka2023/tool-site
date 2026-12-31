@@ -23,8 +23,13 @@
    }
   ]
  },
- "approvedImages": [],
- "rejectedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/NVEcVdH.jpeg"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/3aLRWWT.jpeg",
+  "https://i.imgur.com/6obzS0h.jpeg"
+ ],
  "posts": [
   {
    "no": 2,
@@ -1005,13 +1010,6 @@
    "text": "無能の集まりか？"
   },
   {
-   "no": 160,
-   "name": "名無しどんぶらこ",
-   "date": "2026/12/31(木) 21:20:27.76",
-   "id": "F8dvNiCS0",
-   "text": "自然のまま\nhttps://i.imgur.com/3aLRWWT.jpeg"
-  },
-  {
    "no": 162,
    "name": "名無しどんぶらこ",
    "date": "2026/12/31(木) 21:20:38.43",
@@ -1115,13 +1113,6 @@
    "text": "意図的にはみ出ててもありがたくないんだよな"
   },
   {
-   "no": 178,
-   "name": "名無しどんぶらこ",
-   "date": "2026/12/31(木) 21:24:49.31",
-   "id": "Qexwy91D0",
-   "text": "https://i.imgur.com/6obzS0h.jpeg"
-  },
-  {
    "no": 180,
    "name": "名無しどんぶらこ",
    "date": "2026/12/31(木) 21:24:50.81",
@@ -1150,14 +1141,6 @@
    "date": "2026/12/31(木) 21:26:14.95",
    "id": "xoYnlADM0",
    "text": "腋毛も剃らなくてええよ\n自然体で行こう"
-  },
-  {
-   "no": 184,
-   "name": "",
-   "date": "2026/12/31(木) 21:26:17.29",
-   "id": "M6WY+QRa0",
-   "text": ">>178\nブラクラの画像に似てる",
-   "style": "red"
   },
   {
    "no": 185,
@@ -1510,7 +1493,6 @@
    "text": ">>230\nギャランドゥー"
   }
  ],
- "thumbQuery": "bikini beach summer",
  "source": {
   "p1": {
    "name": "パンナ・コッタ ★",
@@ -1527,5 +1509,6 @@
    "アンダーヘアに関する議論は、驚くほど常に賛否が分かれるものだ"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/79cbbd94f8699cb1d095442cb541048eddef494a"
+ "newsUrl": "https://news.yahoo.co.jp/articles/79cbbd94f8699cb1d095442cb541048eddef494a",
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-00010000-womensh-000-1-view.jpg"
 }

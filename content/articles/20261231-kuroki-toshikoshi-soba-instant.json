@@ -23,7 +23,9 @@
    }
   ]
  },
- "approvedImages": [],
+ "approvedImages": [
+  "https://pbs.twimg.com/media/Ha2QFc1bQAAXq4h.jpg:orig#.jpg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -554,5 +556,6 @@
    "id": "",
    "text": "この微妙に嫌われてるのがね　何かあったとしか思えない"
   }
- ]
+ ],
+ "thumb": "https://pbs.twimg.com/media/Ha2QFc1bQAAXq4h.jpg:orig#.jpg"
 }
