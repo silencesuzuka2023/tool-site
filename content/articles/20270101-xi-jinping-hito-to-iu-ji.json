@@ -21,7 +21,10 @@
  "approvedImages": [],
  "rejectedImages": [],
  "newsUrl": "https://mainichi.jp/articles/20261231/k00/00m/030/136000c",
- "thumbQuery": "Great Hall of the People",
+ "thumbQuery": [
+  "Great Hall of the People",
+  "Tiananmen"
+ ],
  "posts": [
   {
    "no": 2,
