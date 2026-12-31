@@ -25,7 +25,9 @@
   ]
  },
  "approvedImages": [],
- "rejectedImages": [],
+ "rejectedImages": [
+  "https://i.imgur.com/6oz0VXZ.mp4"
+ ],
  "posts": [
   {
    "no": 2,
@@ -1037,5 +1039,6 @@
    "「もうお腹いっぱい」視聴者うんざり…紅白だけじゃない、NHKの“ミセスで始まりミセスで終わる”1年間の酷使ぶり\n\n「また"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/cccbc5956e15c59d9df5f65037844ff3d2cbb3e7"
+ "newsUrl": "https://news.yahoo.co.jp/articles/cccbc5956e15c59d9df5f65037844ff3d2cbb3e7",
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261230-00000099-dal-000-6-view.jpg"
 }

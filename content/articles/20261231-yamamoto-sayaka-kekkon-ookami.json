@@ -24,7 +24,17 @@
    }
   ]
  },
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/hB7oxy0.jpeg",
+  "https://i.imgur.com/9RKcxWk.jpeg",
+  "https://i.imgur.com/RRs8lYx.jpeg",
+  "https://up.gc-img.net/post_img/2024/04/U34baFsXWgIoeKs_Vtyho_3.jpeg",
+  "https://cdn-ak.f.st-hatena.com/images/fotolife/m/michinao/20101009/20101009232457.png",
+  "https://i.imgur.com/75aGABW.jpeg",
+  "https://i.imgur.com/LaS5CNe.jpeg",
+  "https://i.imgur.com/JyW1tGT.jpeg",
+  "https://i.imgur.com/eq4vTwi.jpeg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -1028,5 +1038,6 @@
    "id": "",
    "text": ">>145\n小嶋陽菜　にゃんにゃん\n後藤真希　ごっちん\n加護亜依　あいぼん"
   }
- ]
+ ],
+ "thumb": "https://i.imgur.com/75aGABW.jpeg"
 }

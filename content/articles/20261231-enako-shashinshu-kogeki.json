@@ -24,8 +24,13 @@
    }
   ]
  },
- "approvedImages": [],
- "rejectedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/IAGToIw.jpeg",
+  "https://i.imgur.com/xVGhFGH.jpeg"
+ ],
+ "rejectedImages": [
+  "https://i.postimg.cc/rzj10Srd/i-imgur-com-jeg-Nzt-F.jpg"
+ ],
  "posts": [
   {
    "no": 1,
@@ -206,5 +211,6 @@
    "id": "Kq0+ViDI0",
    "text": "https://i.postimg.cc/rzj10Srd/i-imgur-com-jeg-Nzt-F.jpg"
   }
- ]
+ ],
+ "thumb": "https://i.imgur.com/IAGToIw.jpeg"
 }
