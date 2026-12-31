@@ -3,13 +3,13 @@
  "key": "1779702054",
  "bbs": "voice",
  "title": "田村ゆかりちゃんで【1日29ゆかにー】",
- "res": 803,
- "ageHours": 5273.3,
+ "res": 805,
+ "ageHours": 5275,
  "ikioi": 4,
  "url": "https://rio2016.5ch.io/test/read.cgi/voice/1779702054/",
  "cat": "seiyu",
  "board": "声優総合",
- "growth": 3,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -60,7 +60,7 @@
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2026-12-31T03:03:03.246Z",
+ "fetchedAt": "2026-12-31T04:42:51.366Z",
  "posts": [
   {
    "no": 1,
@@ -5682,6 +5682,20 @@
    "date": "2026/12/31(木) 11:55:34.09",
    "id": "TZsJNUIt",
    "text": "ゆかりん今年もたいへんお世話になりました\n来年もお世話になります\n良いお年を！"
+  },
+  {
+   "no": 804,
+   "name": "声の出演：名無しさん",
+   "date": "2026/12/31(木) 13:31:54.97",
+   "id": "mzABkXO/",
+   "text": "大晦日くらいみんなの秘蔵画像貼ってもええで"
+  },
+  {
+   "no": 805,
+   "name": "声の出演：名無しさん",
+   "date": "2026/12/31(木) 13:39:47.20",
+   "id": "LV92fEE5",
+   "text": "秘蔵だから貼らんだろ\nもう少し言い方ひねろや"
   }
  ]
 }
