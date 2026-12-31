@@ -889,7 +889,10 @@
    "text": ">>121\nみかんの皮練り込んだうどんおいしそう"
   }
  ],
- "thumbQuery": "Sanuki udon",
+ "thumbQuery": [
+  "udon",
+  "Sanuki udon"
+ ],
  "source": {
   "p1": {
    "name": "煮卵 ★",
@@ -906,6 +909,5 @@
    "香川県のうどん店は、大晦日も観光客や地元の人でにぎわいました"
   ]
  },
- "newsUrl": "https://quick.ksb.co.jp/article-17174238/",
- "thumb": "https://quick.ksb.co.jp/wp-content/uploads/2026/12/8d75d0e9677e1a05e16776960c659583_640px.jpg"
+ "newsUrl": "https://quick.ksb.co.jp/article-17174238/"
 }
