@@ -1,0 +1,87 @@
+{
+ "at": "2027-01-01T04:56",
+ "blog": "ラビット速報",
+ "total": {
+  "n": 5,
+  "seen": 4,
+  "fetched": 1,
+  "published": 1
+ },
+ "byBoard": {
+  "おーぷん VIP": {
+   "n": 1,
+   "seen": 0,
+   "fetched": 0,
+   "published": 0
+  },
+  "5ch ニュー速・嫌儲": {
+   "n": 1,
+   "seen": 1,
+   "fetched": 1,
+   "published": 1
+  },
+  "5ch なんG": {
+   "n": 3,
+   "seen": 3,
+   "fetched": 0,
+   "published": 0
+  }
+ },
+ "rows": [
+  {
+   "id": "69045140",
+   "date": "2027-01-01 04:00:31",
+   "title": "【画像】どの織田信長さんと戦に出たい？ｗｗｗｗｗｗｗｗｗｗ",
+   "board": "おーぷん VIP",
+   "key": 1798622268,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69045111",
+   "date": "2027-01-01 03:00:09",
+   "title": "大人気△▽女優・瀬戸環奈の兄、アダビデ検索で妹作品を見ないようにする地獄の苦しみを語る(´･ω･`)",
+   "board": "5ch ニュー速・嫌儲",
+   "key": 1798613673,
+   "seen": true,
+   "fetched": true,
+   "published": true,
+   "tid": "news_1798613673"
+  },
+  {
+   "id": "69045178",
+   "date": "2027-01-01 02:02:22",
+   "title": "【悲報】渋谷の喫煙所、大行列🚗ｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798678053,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798678053"
+  },
+  {
+   "id": "69045221",
+   "date": "2027-01-01 01:00:24",
+   "title": "【画像】JK、ジェノサイド開始ｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798721326,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798721326"
+  },
+  {
+   "id": "69045224",
+   "date": "2027-01-01 00:00:36",
+   "title": "【悲報】AKBの山本彩さん、結婚報告するも漢字が気持ち悪くてAIで作った疑惑 （※画像あり）",
+   "board": "5ch なんG",
+   "key": 1798724214,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798724214"
+  }
+ ]
+}
