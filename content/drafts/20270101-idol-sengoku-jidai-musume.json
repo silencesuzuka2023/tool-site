@@ -22,7 +22,10 @@
    }
   ]
  },
- "approvedImages": [],
+ "approvedImages": [
+  "https://storage.kochikame-50th.com/uploads/panels/0145_0009_0173_0003_btP0THWi_01_thumb.png",
+  "https://pbs.twimg.com/media/Ha4mwkCbMAAPTOn.jpg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -715,5 +718,6 @@
    "２０２７年は“女性アイドル戦国時代”の最激動期突入へ　乃木坂４６、＝ＬＯＶＥら周年記念グループ多数\n\n２０２６年の紅白歌"
   ]
  },
- "newsUrl": "https://hochi.news/articles/20270101-OHT1T51111.html?page=1"
+ "newsUrl": "https://hochi.news/articles/20270101-OHT1T51111.html?page=1",
+ "thumb": "https://hochi.news/images/2027/01/01/20270101-OHT1I51161-C.jpg"
 }

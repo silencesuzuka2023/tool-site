@@ -15,7 +15,10 @@
  "shop": {
   "none": true
  },
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/6RevShO.jpeg",
+  "https://i.imgur.com/e65OqrR.jpeg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -94,5 +97,6 @@
    "text": ">>8\nお前ぼくのママにする"
   }
  ],
- "publishedAt": "2027-01-01T21:46:00+09:00"
+ "publishedAt": "2027-01-01T21:46:00+09:00",
+ "thumb": "https://i.imgur.com/e65OqrR.jpeg"
 }

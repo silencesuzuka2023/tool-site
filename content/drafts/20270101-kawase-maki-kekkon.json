@@ -21,7 +21,9 @@
    }
   ]
  },
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/HtJIYR6.jpeg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -597,5 +599,6 @@
    "声優の河瀬茉希（31）が1日に自身の公式Xを更新"
   ]
  },
- "newsUrl": "https://news.yahoo.co.jp/articles/993f62af325a93c97a6de665a144d95b44ae255d"
+ "newsUrl": "https://news.yahoo.co.jp/articles/993f62af325a93c97a6de665a144d95b44ae255d",
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20270101-00000195-spnannex-000-8-view.jpg"
 }
