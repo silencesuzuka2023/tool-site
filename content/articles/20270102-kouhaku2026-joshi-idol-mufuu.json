@@ -17,7 +17,11 @@
  "ikioi": 2088,
  "res": 87,
  "publishedAt": "2027-01-02T08:55:00+09:00",
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/N9fypjI.jpeg",
+  "https://i.imgur.com/Bf3ofaY.png",
+  "https://i.imgur.com/GrzUmBQ.png"
+ ],
  "rejectedImages": [],
  "shop": {
   "items": [
@@ -621,5 +625,6 @@
    "text": "初出場イコラブ、7人揃ったふるっぱーはあまり話題になってないな"
   }
  ],
- "thumbQuery": "NHK Hall Shibuya"
+ "thumbQuery": "NHK Hall Shibuya",
+ "thumb": "https://i.imgur.com/Bf3ofaY.png"
 }
