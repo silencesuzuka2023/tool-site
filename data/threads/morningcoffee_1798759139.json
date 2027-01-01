@@ -3,9 +3,9 @@
  "key": "1798759139",
  "bbs": "morningcoffee",
  "title": "【悲報】福田真琳「マヨネーズと苺ジャムを食パンに乗せて焼いて食べると旨い、明太マヨと缶詰パイナップルも食パンに合う」",
- "res": 50,
- "ageHours": 3.3,
- "ikioi": 361,
+ "res": 52,
+ "ageHours": 4.4,
+ "ikioi": 285,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1798759139/",
  "cat": "idol",
  "board": "モ娘（狼）",
@@ -13,11 +13,11 @@
  "trend": null,
  "periodic": false,
  "must": null,
- "score": 3,
+ "score": 1,
  "images": 6,
  "reactions": 2,
  "eroHot": [],
- "fetchedAt": "2027-01-01T02:40:05.987Z",
+ "fetchedAt": "2027-01-01T03:43:09.856Z",
  "posts": [
   {
    "no": 1,
@@ -368,6 +368,20 @@
    "date": "2027/01/01(金) 11:15:20.33",
    "id": "",
    "text": "https://i.imgur.com/MaJy6xt.gif"
+  },
+  {
+   "no": 51,
+   "name": "名無し募集中。。。",
+   "date": "2027/01/01(金) 11:49:45.42",
+   "id": "",
+   "text": ">>49\n育ちが悪い"
+  },
+  {
+   "no": 52,
+   "name": "名無し募集中。。。",
+   "date": "2027/01/01(金) 12:38:27.87",
+   "id": "",
+   "text": ">>19\n少女の結晶だったなこの頃は"
   }
  ]
 }

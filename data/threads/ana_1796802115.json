@@ -3,21 +3,21 @@
  "key": "1796802115",
  "bbs": "ana",
  "title": "岡山＆香川のアナウンサーを語らん会〔94〕\n[ﾜｯﾁｮｲ]",
- "res": 110,
- "ageHours": 544.4,
+ "res": 112,
+ "ageHours": 548,
  "ikioi": 5,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1796802115/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 8,
- "trend": null,
+ "growth": 4,
+ "trend": "アナウンサー",
  "periodic": false,
  "must": null,
- "score": 0,
+ "score": 3,
  "images": 2,
  "reactions": 1,
  "eroHot": [],
- "fetchedAt": "2027-01-01T00:10:08.519Z",
+ "fetchedAt": "2027-01-01T03:42:59.242Z",
  "posts": [
   {
    "no": 1,
@@ -788,6 +788,20 @@
    "date": "2027/01/01(金) 09:04:44.05",
    "id": "vx5xt65B0",
    "text": ">>107\n彩乃 茉那って既婚なの？\nなんかRSなんとかいう局にいっぱい居るらしいが"
+  },
+  {
+   "no": 111,
+   "name": "名無しがお伝えします",
+   "date": "2027/01/01(金) 09:59:13.36",
+   "id": "3LmT/Dne0",
+   "text": ">>109\n今勝ってる"
+  },
+  {
+   "no": 112,
+   "name": "名無しがお伝えします",
+   "date": "2027/01/01(金) 12:41:17.05",
+   "id": "DNfVpD4z0",
+   "text": "岡山香川オワタ"
   }
  ]
 }

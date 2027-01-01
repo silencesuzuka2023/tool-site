@@ -2,14 +2,14 @@
  "id": "ana_1732844589",
  "key": "1732844589",
  "bbs": "ana",
- "title": "【ウェザーニュース】駒木結衣 vol.33【ゆいちゃん】",
- "res": 543,
- "ageHours": 18300.4,
+ "title": "【ウェザーニュース】駒木結衣 vol.33【ゆいちゃん】\n[末尾]",
+ "res": 546,
+ "ageHours": 18314,
  "ikioi": 1,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1732844589/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 7,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -27,7 +27,7 @@
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2026-12-31T14:10:21.722Z",
+ "fetchedAt": "2027-01-01T03:43:02.839Z",
  "posts": [
   {
    "no": 1,
@@ -3829,6 +3829,27 @@
    "date": "2026/12/31(木) 22:57:14.32",
    "id": "UrjoHwW70",
    "text": "ゆいはセックスに励んでろや"
+  },
+  {
+   "no": 544,
+   "name": "名無しがお伝えします",
+   "date": "2027/01/01(金) 01:02:10.62",
+   "id": "DqhdoJtJ0",
+   "text": "了解です"
+  },
+  {
+   "no": 545,
+   "name": "名無しがお伝えします",
+   "date": "2027/01/01(金) 10:35:29.09",
+   "id": "5u3Qbo1q0",
+   "text": "仙台に戻りそう"
+  },
+  {
+   "no": 546,
+   "name": "名無しがお伝えします",
+   "date": "2027/01/01(金) 12:41:01.79",
+   "id": "k2F5WRrP0",
+   "text": "凧上げしろよ駒木"
   }
  ]
 }
