@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T07:18:40.941Z",
+ "at": "2027-01-01T08:00:56.035Z",
  "days": 7,
  "views": {
   "/a/20261214-luffy-watanabe-hanketsu/": 11,
@@ -26,6 +26,7 @@
   "/a/20261227-juicejuice-cdj-nyujokisei/": 3,
   "/a/20261225-sugano-kyojin-fukki/": 3,
   "/a/20261230-zzz-ghost-zenra-comike-goods/": 3,
+  "/a/20270101-janta-2027-nenjuu-hitsuji/": 3,
   "/a/20261227-bijin-ranking-hamabe-1i/": 3,
   "/a/20261227-resleriana-saishu/": 3,
   "/a/20261227-higashiumeda-rousui/": 2,
@@ -131,28 +132,5 @@
   "/a/20261227-hino-hideshi-shikyo/": 1,
   "/a/20261231-morning-musume-cdtv-4jidai/": 1
  },
- "day": {
-  "/a/20261231-yumia-atelier-bongee-ronsou/": 4,
-  "/a/20261231-azurlane-alsace-skin-login/": 2,
-  "/a/20261230-koukou-soccer-shizugaku-10-0/": 2,
-  "/a/20261230-illit-kouhaku-3nen-renzoku/": 2,
-  "/a/20261225-misia-kouhaku-tori-8nen/": 2,
-  "/a/20261227-bijin-ranking-hamabe-1i/": 2,
-  "/a/20261221-kobayashi-akira-kouhaku/": 2,
-  "/a/20261222-equallove-kayou-jiko/": 1,
-  "/a/20261229-chiba-inshu-tsuitotsu-68sai/": 1,
-  "/a/20261231-kami-shinbun-169man-bu-gen/": 1,
-  "/a/20261223-kohaku-opening-nino/": 1,
-  "/a/20261231-kobayashi-akira-kouhaku-88sai/": 1,
-  "/a/20261230-yoshida-takuro-kouhaku-32nen/": 1,
-  "/a/20270101-kouhaku-shirogumi-3nen-renzoku/": 1,
-  "/a/20261231-azumi-tanimoto-ami-recotai/": 1,
-  "/a/20261229-holojan-houchi-event/": 1,
-  "/a/20261221-nakagawa-ruka-fukki/": 1,
-  "/a/20261225-aomori-machiapp-560man/": 1,
-  "/a/20261231-morning-musume-cdtv-4jidai/": 1,
-  "/a/20261230-mh-outlanders-onna-chara-kyara-kuri/": 1,
-  "/a/20261229-higashikokubaru-miyazaki-chiji-fukki/": 1,
-  "/a/20261227-resleriana-saishu/": 1
- }
+ "day": {}
 }
