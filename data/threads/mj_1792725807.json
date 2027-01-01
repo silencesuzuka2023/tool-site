@@ -3,13 +3,13 @@
  "key": "1792725807",
  "bbs": "mj",
  "title": "麻雀一番街 35丁目",
- "res": 731,
- "ageHours": 1663.8,
- "ikioi": 11,
+ "res": 732,
+ "ageHours": 1683.8,
+ "ikioi": 10,
  "url": "https://egg.5ch.io/test/read.cgi/mj/1792725807/",
  "cat": "mahjong",
  "board": "麻雀・他",
- "growth": 4,
+ "growth": 2,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -20,7 +20,7 @@
  "eroHot": [
   699
  ],
- "fetchedAt": "2026-12-31T11:10:24.526Z",
+ "fetchedAt": "2027-01-01T07:10:18.481Z",
  "posts": [
   {
    "no": 1,
@@ -5138,6 +5138,13 @@
    "date": "2026/12/31(木) 20:08:19.00",
    "id": "i+8eacoS",
    "text": "麻雀一番街の本スレ　定期案内です\n\n麻雀一番街 36丁目\nhttps://jbbs.shitaraba.net/bbs/read.cgi/internet/22249/1798645838/"
+  },
+  {
+   "no": 732,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/01(金) 15:54:08.33",
+   "id": "x1y9eq6m",
+   "text": "勝ったところで何も得る物がないとやはり虚しくなるなｗ\n時間の無駄"
   }
  ]
 }
