@@ -2,13 +2,31 @@
  "id": "voiceactor_1702472204",
  "key": "1702472204",
  "bbs": "voiceactor",
- "title": "渕上舞 part35",
- "res": 597,
+ "title": "渕上舞 part35\n[IDなし]",
+ "res": 603,
+ "ageHours": 26758.2,
+ "ikioi": 1,
  "url": "https://kizuna.5ch.io/test/read.cgi/voiceactor/1702472204/",
  "cat": "seiyu",
  "board": "声優個人",
+ "growth": 7,
+ "trend": null,
+ "periodic": true,
+ "must": null,
+ "score": 0,
  "images": 14,
- "fetchedAt": "2026-12-15T14:49:32.273Z",
+ "reactions": 11,
+ "eroHot": [
+  191,
+  431,
+  526,
+  528,
+  549
+ ],
+ "ero": true,
+ "eroByContent": true,
+ "eroOK": true,
+ "fetchedAt": "2027-01-01T11:10:31.970Z",
  "posts": [
   {
    "no": 1,
@@ -4188,6 +4206,41 @@
    "date": "2026/12/03(木) 20:05:19.89",
    "id": "",
    "text": "デレのライブでまいまいと写真撮ってくれてる子の少ないこと…"
+  },
+  {
+   "no": 599,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2026/12/19(土) 18:54:38.73",
+   "id": "",
+   "text": "https://www.instagram.com/p/DhGHIMtE2y8/\n素晴らしいポスト"
+  },
+  {
+   "no": 600,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2026/12/22(火) 20:06:54.21",
+   "id": "",
+   "text": "まいまいがちゃんと事務所の先輩やってて感動した"
+  },
+  {
+   "no": 601,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2027/01/01(金) 19:47:24.25",
+   "id": "",
+   "text": "正月ということで伝説のスレを振り返る\n\n渕上舞 part28\nhttps://kizuna.5ch.io/test/read.cgi/voiceactor/1635338081/11"
+  },
+  {
+   "no": 602,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2027/01/01(金) 20:05:09.08",
+   "id": "",
+   "text": ">>601\n何が伝説だったの\n詳しく"
+  },
+  {
+   "no": 603,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2027/01/01(金) 20:07:51.04",
+   "id": "",
+   "text": "あの頃はよかった"
   }
  ]
 }
