@@ -495,5 +495,8 @@
    "style": "xl"
   }
  ],
- "thumbQuery": "Japanese calligraphy shodo brush"
+ "thumbQuery": [
+  "Shodo",
+  "Japanese calligraphy"
+ ]
 }
