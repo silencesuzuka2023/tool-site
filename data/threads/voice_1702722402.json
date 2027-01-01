@@ -3,13 +3,13 @@
  "key": "1702722402",
  "bbs": "voice",
  "title": "ウマ娘プリティーダービー第１３レース",
- "res": 799,
- "ageHours": 26681.2,
+ "res": 800,
+ "ageHours": 26692.3,
  "ikioi": 1,
  "url": "https://rio2016.5ch.io/test/read.cgi/voice/1702722402/",
  "cat": "seiyu",
  "board": "声優総合",
- "growth": 8,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -19,7 +19,7 @@
  "eroHot": [
   298
  ],
- "fetchedAt": "2027-01-01T03:43:13.885Z",
+ "fetchedAt": "2027-01-01T14:43:34.451Z",
  "posts": [
   {
    "no": 1,
@@ -5613,6 +5613,13 @@
    "date": "2027/01/01(金) 12:41:36.80",
    "id": "IUaAkAgB",
    "text": "小倉唯、東宝芸能に移籍「より豊かな表現や活動につなげていけたら」"
+  },
+  {
+   "no": 800,
+   "name": "声の出演：名無しさん",
+   "date": "2027/01/01(金) 23:40:49.31",
+   "id": "o+LMnsk7",
+   "text": ">>795\nウマ娘版結束バンド誕生"
   }
  ]
 }
