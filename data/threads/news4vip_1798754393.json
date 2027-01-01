@@ -3,14 +3,14 @@
  "key": "1798754393",
  "bbs": "news4vip",
  "title": "VIPで原神 -GENSHIN INPACTO-\n[ﾜｯﾁｮｲ＋IP]",
- "res": 55,
- "ageHours": 13.6,
+ "res": 57,
+ "ageHours": 14.1,
  "ikioi": 97,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1798754393/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 9,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -22,7 +22,7 @@
   23,
   24
  ],
- "fetchedAt": "2027-01-01T11:39:05.135Z",
+ "fetchedAt": "2027-01-01T12:10:07.450Z",
  "posts": [
   {
    "no": 1,
@@ -408,6 +408,20 @@
    "date": "2027/01/01(金) 20:35:51.301",
    "id": "uhhi13PJ0",
    "text": "メリュジーヌいいよね"
+  },
+  {
+   "no": 56,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2027/01/01(金) 20:55:30.353",
+   "id": "teGRLur10",
+   "text": "究極完全態グレート甘雨実装しろ"
+  },
+  {
+   "no": 57,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2027/01/01(金) 20:58:06.416",
+   "id": "InRQggED0",
+   "text": "女皇の任務1週遅れてるから話題についていけなくて悲しい"
   }
  ]
 }
