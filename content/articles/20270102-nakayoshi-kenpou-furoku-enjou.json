@@ -628,6 +628,10 @@
   }
  ],
  "thumbQuery": "Constitution of Japan",
- "approvedImages": [],
- "rejectedImages": []
+ "approvedImages": [
+  "https://pbs.twimg.com/media/HZuSKFOa0AAf3oK.jpg",
+  "https://pbs.twimg.com/media/HanbSZEbYAA6U-w.jpg"
+ ],
+ "rejectedImages": [],
+ "thumb": "https://pbs.twimg.com/media/HZuSKFOa0AAf3oK.jpg"
 }
