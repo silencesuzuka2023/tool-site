@@ -3,13 +3,13 @@
  "key": "1796595536",
  "bbs": "voice",
  "title": "デスノート拾ったら名前を書き込みたい声優　3冊目",
- "res": 180,
- "ageHours": 609.8,
+ "res": 182,
+ "ageHours": 623.8,
  "ikioi": 7,
  "url": "https://rio2016.5ch.io/test/read.cgi/voice/1796595536/",
  "cat": "seiyu",
  "board": "声優総合",
- "growth": 20,
+ "growth": 3,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 0,
  "reactions": 0,
  "eroHot": [],
- "fetchedAt": "2027-01-01T08:10:44.940Z",
+ "fetchedAt": "2027-01-01T22:10:35.407Z",
  "posts": [
   {
    "no": 1,
@@ -1278,6 +1278,20 @@
    "date": "2027/01/01(金) 16:55:11.95",
    "id": "flnK9tTR",
    "text": "180get"
+  },
+  {
+   "no": 181,
+   "name": "",
+   "date": "2027/01/01(金) 18:17:50.12",
+   "id": "5I/D+h8V",
+   "text": "三澤紗千香が2027年に死にますように"
+  },
+  {
+   "no": 182,
+   "name": "声の出演：名無しさん",
+   "date": "2027/01/02(土) 07:04:50.24",
+   "id": "vjwn2vEL",
+   "text": "榎木淳弥 櫻井孝宏 畠中祐 内山昂輝 佐倉綾音"
   }
  ]
 }
