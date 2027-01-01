@@ -3,26 +3,26 @@
  "key": "1798754393",
  "bbs": "news4vip",
  "title": "VIPで原神 -GENSHIN INPACTO-\n[ﾜｯﾁｮｲ＋IP]",
- "res": 46,
- "ageHours": 11.1,
- "ikioi": 99,
+ "res": 48,
+ "ageHours": 11.7,
+ "ikioi": 98,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1798754393/",
  "cat": "game",
  "board": "ニュー速VIP",
  "autoCat": true,
- "growth": 2,
+ "growth": 8,
  "trend": null,
  "periodic": false,
  "must": null,
  "fanservice": true,
  "score": 4,
- "images": 14,
+ "images": 15,
  "reactions": 1,
  "eroHot": [
   23,
   24
  ],
- "fetchedAt": "2027-01-01T09:11:15.907Z",
+ "fetchedAt": "2027-01-01T09:43:48.147Z",
  "posts": [
   {
    "no": 1,
@@ -345,6 +345,20 @@
    "date": "2027/01/01(金) 17:56:28.829",
    "id": "uepMOpsO0",
    "text": "狂隷"
+  },
+  {
+   "no": 47,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2027/01/01(金) 18:40:53.575",
+   "id": "mTiGug/P0",
+   "text": "https://i.imgur.com/VSktwtF.jpeg"
+  },
+  {
+   "no": 48,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2027/01/01(金) 18:41:15.715",
+   "id": "mICK/9MM0",
+   "text": "イベントストーリーなんかループものになったじゃん"
   }
  ]
 }
