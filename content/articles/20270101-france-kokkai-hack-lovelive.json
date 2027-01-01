@@ -18,7 +18,9 @@
  "shop": {
   "none": true
  },
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/OzqAjLV.jpeg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -138,5 +140,6 @@
   }
  ],
  "thumbQuery": "Assemblée nationale Palais Bourbon",
- "newsUrl": "https://www.afp.com/en/french-pm-blames-ai-wave-hacks-after-parliament-site-hit"
+ "newsUrl": "https://www.afp.com/en/french-pm-blames-ai-wave-hacks-after-parliament-site-hit",
+ "thumb": "https://i.imgur.com/OzqAjLV.jpeg"
 }
