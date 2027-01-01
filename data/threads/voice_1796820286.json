@@ -3,8 +3,8 @@
  "key": "1796820286",
  "bbs": "voice",
  "title": "声優の胸全般を挙げるスレ part126\n[ﾜｯﾁｮｲ]",
- "res": 684,
- "ageHours": 551.9,
+ "res": 687,
+ "ageHours": 553.9,
  "ikioi": 30,
  "url": "https://rio2016.5ch.io/test/read.cgi/voice/1796820286/",
  "cat": "seiyu",
@@ -15,7 +15,7 @@
  "must": null,
  "score": 0,
  "images": 35,
- "reactions": 68,
+ "reactions": 69,
  "eroHot": [
   75,
   99,
@@ -35,12 +35,13 @@
   522,
   574,
   607,
-  622
+  622,
+  682
  ],
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2027-01-01T12:40:40.029Z",
+ "fetchedAt": "2027-01-01T14:40:40.863Z",
  "posts": [
   {
    "no": 1,
@@ -4829,6 +4830,27 @@
    "date": "2027/01/01(金) 21:33:09.50",
    "id": "3WPxYGdo0",
    "text": "TVerで何観てるの？"
+  },
+  {
+   "no": 685,
+   "name": "声の出演：名無しさん",
+   "date": "2027/01/01(金) 23:11:38.52",
+   "id": "WXf3NQww0",
+   "text": "小岩井さんからお年玉きたぞー"
+  },
+  {
+   "no": 686,
+   "name": "声の出演：名無しさん",
+   "date": "2027/01/01(金) 23:27:53.55",
+   "id": "m3vM1erX0",
+   "text": "ぶりんばんばんぼん\nhttps://video.twimg.com/amplify_video/2139001023364780032/vid/avc1/1080x1430/sp4XYRNZln8rPP9G.mp4"
+  },
+  {
+   "no": 687,
+   "name": "声の出演：名無しさん",
+   "date": "2027/01/01(金) 23:28:48.12",
+   "id": "wJ2vSgB90",
+   "text": "1ジャンプで3回揺れるのはデカい"
   }
  ]
 }
