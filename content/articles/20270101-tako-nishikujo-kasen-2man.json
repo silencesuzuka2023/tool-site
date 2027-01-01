@@ -24,7 +24,10 @@
    }
   ]
  },
- "thumbQuery": "kite flying sky Japan",
+ "thumbQuery": [
+  "kite flying",
+  "Nishikujo Station"
+ ],
  "approvedImages": [],
  "rejectedImages": [],
  "posts": [

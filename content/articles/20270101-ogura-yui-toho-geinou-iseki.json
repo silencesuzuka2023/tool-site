@@ -15,7 +15,15 @@
  "ikioi": 98,
  "res": 867,
  "publishedAt": "2027-01-01T23:58:00+09:00",
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/opb0kEQ.jpeg",
+  "https://i.imgur.com/fVRJ4DS.jpeg",
+  "https://i.imgur.com/hdcvFqG.jpeg",
+  "https://i.imgur.com/KL6mOnR.jpeg",
+  "https://i.imgur.com/VGmbiSN.jpeg",
+  "https://i.imgur.com/hw7bSLR.jpeg",
+  "https://i.imgur.com/wRx4ggO.jpeg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -524,6 +532,14 @@
    "date": "2027/01/01(金) 14:25:49.13",
    "id": "+YcUNjUK",
    "text": "太陽神キャリさんも信じよ！(´・ω・｀)"
+  },
+  {
+   "no": 728,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2027/01/01(金) 14:30:56.68",
+   "id": "wlpQbxKF",
+   "text": "「小倉 唯」所属のご報告\n2027.01.01\nhttps://www.toho-ent.co.jp/news/125958\nhttps://i.imgur.com/Ndgf3yK.jpeg\nhttps://i.imgur.com/3meYonD.png\n\nこの度、2027 年1月1日より、声優・小倉 唯（おぐら ゆい）が、東宝芸能に所属することとなりました。\n今後とも応援の程宜しくお願い申し上げます。\n\n■小倉 唯コメント\n\n小倉唯です。\n\nこの度、1月1日より東宝芸能に所属させていただくこととなりました。\nこれまでの経験やご縁を大切にしながら、新しい環境でも私らしく、一つひとつのお仕事に誠実に向き合い、精進してまいります。\n\n大切にしてきた声優としての活動により一層力を注いでいくとともに、新たな分野にも視野を広げ、より豊かな表現や活動につなげていけたらと思っています。\n事務所の皆さまには、とても温かく迎えていただき、感謝の気持ちでいっぱいです。\n\nこれからも、どうぞよろしくお願いいたします。\n\n　\n　\n2027年1月1日\n東宝芸能株式会社",
+   "style": "xl"
   },
   {
    "no": 730,
@@ -1066,6 +1082,14 @@
    "text": "自分のファッションブランド作って稼いでいる人もいるからそういう系かな"
   },
   {
+   "no": 814,
+   "name": "名無しさん＠お腹いっぱい。",
+   "date": "2027/01/01(金) 20:50:14.33",
+   "id": "wfvwxOrp",
+   "text": "アイドルはもう嫌なん？\n\n　「新しい環境では、大切にしてきた声優としての活動により一層力を注いでいくとともに、30代を迎えた今、美容をはじめ、自身が興味や関心を持つ分野にも視野を広げ、より豊かな表現や活動につなげていけたらと思っています」とコメント。\nhttps://www.sponichi.co.jp/entertainment/news/2027/01/01/articles/20270101s00041000145000c.html",
+   "style": "green"
+  },
+  {
    "no": 815,
    "name": "名無しさん＠お腹いっぱい。",
    "date": "2027/01/01(金) 20:50:25.81",
@@ -1412,5 +1436,6 @@
    "id": "+YcUNjUK",
    "text": "唯一神様「求めよ、さらば与えられん」"
   }
- ]
+ ],
+ "thumb": "https://i.imgur.com/VGmbiSN.jpeg"
 }
