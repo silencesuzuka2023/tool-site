@@ -3,9 +3,9 @@
  "key": "1798754393",
  "bbs": "news4vip",
  "title": "VIPで原神 -GENSHIN INPACTO-\n[ﾜｯﾁｮｲ＋IP]",
- "res": 45,
- "ageHours": 10.6,
- "ikioi": 101,
+ "res": 46,
+ "ageHours": 11.1,
+ "ikioi": 99,
  "url": "https://mi.5ch.io/test/read.cgi/news4vip/1798754393/",
  "cat": "game",
  "board": "ニュー速VIP",
@@ -22,7 +22,7 @@
   23,
   24
  ],
- "fetchedAt": "2027-01-01T08:40:50.560Z",
+ "fetchedAt": "2027-01-01T09:11:15.907Z",
  "posts": [
   {
    "no": 1,
@@ -338,6 +338,13 @@
    "date": "2027/01/01(金) 17:21:03.054",
    "id": "VjBZKdBT0",
    "text": "ここにも狂人が…"
+  },
+  {
+   "no": 46,
+   "name": "以下、5ちゃんねるからVIPがお送りします",
+   "date": "2027/01/01(金) 17:56:28.829",
+   "id": "uepMOpsO0",
+   "text": "狂隷"
   }
  ]
 }
