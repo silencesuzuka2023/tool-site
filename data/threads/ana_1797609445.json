@@ -3,13 +3,13 @@
  "key": "1797609445",
  "bbs": "ana",
  "title": "セントフォース＆スプラウト所属アナ 94弾",
- "res": 67,
- "ageHours": 335.2,
+ "res": 68,
+ "ageHours": 335.7,
  "ikioi": 5,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1797609445/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 9,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 25,
  "reactions": 6,
  "eroHot": [],
- "fetchedAt": "2027-01-01T15:10:08.073Z",
+ "fetchedAt": "2027-01-01T15:38:43.973Z",
  "posts": [
   {
    "no": 1,
@@ -487,6 +487,13 @@
    "date": "2027/01/02(土) 00:02:49.68",
    "id": "EKzG8yAF",
    "text": "GATEではフリーアナウンサーの肩書になっているな"
+  },
+  {
+   "no": 68,
+   "name": "名無しがお伝えします",
+   "date": "2027/01/02(土) 00:31:19.56",
+   "id": "Fqo7iGLC",
+   "text": ">>67\nそうか、晴れて所属フリーアナのトップなるためか。\n\nニュース読むことを、ブレずに諦めてなさそうだもんな。"
   }
  ]
 }

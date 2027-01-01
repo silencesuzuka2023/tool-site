@@ -3,12 +3,23 @@
  "key": "1710618822",
  "bbs": "ana",
  "title": "【フジ】新美有加 Part8【BSプライムニュース・批評】",
- "res": 342,
+ "res": 343,
+ "ageHours": 24499.7,
+ "ikioi": 0,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1710618822/",
  "cat": "ana",
  "board": "アナウンサー",
- "images": 35,
- "fetchedAt": "2026-12-15T11:26:41.092Z",
+ "growth": 4,
+ "trend": null,
+ "periodic": true,
+ "must": null,
+ "score": 0,
+ "images": 36,
+ "reactions": 12,
+ "eroHot": [
+  233
+ ],
+ "fetchedAt": "2027-01-01T15:38:47.736Z",
  "posts": [
   {
    "no": 1,
@@ -2403,6 +2414,13 @@
    "date": "2026/10/11(日) 16:34:51.06",
    "id": "BCfIEX9V",
    "text": "フジドラマカラーズ　2026AUTUMN　10月期ドラマ豪華キャストが大集合\n\n進行　佐野瑞樹　新美有加"
+  },
+  {
+   "no": 343,
+   "name": "名無しがお伝えします",
+   "date": "2027/01/02(土) 00:24:29.54",
+   "id": "0G5zho7i",
+   "text": "夜中のニュース"
   }
  ]
 }
