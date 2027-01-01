@@ -1,0 +1,413 @@
+{
+ "at": "2027-01-02T05:01",
+ "blog": "ラビット速報",
+ "total": {
+  "n": 35,
+  "seen": 23,
+  "fetched": 2,
+  "published": 1
+ },
+ "byBoard": {
+  "5ch なんG": {
+   "n": 20,
+   "seen": 20,
+   "fetched": 1,
+   "published": 0
+  },
+  "おーぷん VIP": {
+   "n": 10,
+   "seen": 0,
+   "fetched": 0,
+   "published": 0
+  },
+  "元スレ不明": {
+   "n": 2,
+   "seen": 0,
+   "fetched": 0,
+   "published": 0
+  },
+  "5ch ニュー速・嫌儲": {
+   "n": 3,
+   "seen": 3,
+   "fetched": 1,
+   "published": 1
+  }
+ },
+ "rows": [
+  {
+   "id": "69045279",
+   "date": "2027-01-02 04:00:21",
+   "title": "はじめしゃちょー、宝くじ957万円当選（購入額3225万円）ｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798733901,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798733901"
+  },
+  {
+   "id": "69045270",
+   "date": "2027-01-02 03:00:58",
+   "title": "【速報】声優・小倉唯さん「ご報告」",
+   "board": "おーぷん VIP",
+   "key": 1798774120,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69045284",
+   "date": "2027-01-02 02:00:11",
+   "title": "【悲報】渋谷区さん、ガチでオワコンになってしまうWWWWWWWWWWWWWWW",
+   "board": "5ch なんG",
+   "key": 1798784487,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798784487"
+  },
+  {
+   "id": "69045313",
+   "date": "2027-01-02 01:00:01",
+   "title": "【画像】粗品のツッコミスターという語尾に「～か！」を付けて大喜利するIIPONグランプリの劣化番組…派手に散るwwwwwwwwwww",
+   "board": "おーぷん VIP",
+   "key": 1798768770,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69045304",
+   "date": "2027-01-02 00:00:54",
+   "title": "【画像】クイズミリオネア、あり得ないレベルで難易度が低下ｗｗｗｗｗｗｗｗｗ",
+   "board": "おーぷん VIP",
+   "key": 1798809813,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69045307",
+   "date": "2027-01-01 23:18:06",
+   "title": "【悲報】豪快キャプテン、正月生放送「爆笑ヒットパレード」でアイヌを揶揄する発言→スタジオ空気凍りつき批判殺到 （※動画あり）",
+   "board": "元スレ不明"
+  },
+  {
+   "id": "69045303",
+   "date": "2027-01-01 22:49:17",
+   "title": "餅を喉に詰まらせ7人搬送　80代男性が重体　東京",
+   "board": "5ch ニュー速・嫌儲",
+   "key": 1798803363,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "news_1798803363"
+  },
+  {
+   "id": "69045301",
+   "date": "2027-01-01 21:59:48",
+   "title": "【重要】今年(2027年)から&quot;発達障害&quot;という呼び方は禁止してください←これｗｗｗｗｗｗｗｗ",
+   "board": "おーぷん VIP",
+   "key": 1798806338,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69045271",
+   "date": "2027-01-01 21:20:28",
+   "title": "性優の井口裕香さん、ご報告 （※画像あり）",
+   "board": "おーぷん VIP",
+   "key": 1798775352,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69045295",
+   "date": "2027-01-01 20:30:57",
+   "title": "【動画】元ボクシング世界チャンピオン、コンビニ店員にボコボコにされて制圧されるwwwwwwwwwwwwwwwww",
+   "board": "5ch なんG",
+   "key": 1798794680,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798794680"
+  },
+  {
+   "id": "69045293",
+   "date": "2027-01-01 19:44:09",
+   "title": "【画像】まんさん連中咽び泣く「スタバの福袋にようやく当選して￥9,500出して中身がこれ😭」",
+   "board": "5ch なんG",
+   "key": 1798798758,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798798758"
+  },
+  {
+   "id": "69045288",
+   "date": "2027-01-01 18:51:27",
+   "title": "【超速報ｗｗｗｗｗｗｗｗｗｗｗ】紅白歌手別視聴率",
+   "board": "5ch なんG",
+   "key": 1798788592,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798788591"
+  },
+  {
+   "id": "69045289",
+   "date": "2027-01-01 18:02:34",
+   "title": "明治神宮　強風による倒木　五人ケガしうち三人が搬送",
+   "board": "5ch ニュー速・嫌儲",
+   "key": 1798786229,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "news_1798786229"
+  },
+  {
+   "id": "69045286",
+   "date": "2027-01-01 17:22:19",
+   "title": "【動画】群馬県、元旦から竜巻に襲われる・・・",
+   "board": "5ch なんG",
+   "key": 1798783363,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798783363"
+  },
+  {
+   "id": "69045280",
+   "date": "2027-01-01 16:40:07",
+   "title": "大晦日の視聴率、悲惨wwwwwwwwwww",
+   "board": "5ch なんG",
+   "key": 1798735901,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798735901"
+  },
+  {
+   "id": "69045277",
+   "date": "2027-01-01 15:50:50",
+   "title": "ジャパネットたかたのおせち、やらかすｗｗｗｗｗｗ （※画像あり）",
+   "board": "5ch なんG",
+   "key": 1798763410,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798763410"
+  },
+  {
+   "id": "69045268",
+   "date": "2027-01-01 15:07:27",
+   "title": "堺雅人さん、とんでもない笑顔を見せてしまうｗｗｗｗｗ （※動画あり）",
+   "board": "5ch なんG",
+   "key": 1798773964,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798773964"
+  },
+  {
+   "id": "69045269",
+   "date": "2027-01-01 14:20:26",
+   "title": "【画像】フランス国会のウェブサイト、きっしょいキャラに乗っ取られる・・・",
+   "board": "おーぷん VIP",
+   "key": 1798765747,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69045267",
+   "date": "2027-01-01 13:38:01",
+   "title": "【動画】倉木麻衣(44)さん、変わり果てるwwwwwwwww",
+   "board": "5ch なんG",
+   "key": 1798760464,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798760464"
+  },
+  {
+   "id": "69045262",
+   "date": "2027-01-01 12:41:42",
+   "title": "阿部亮「現役自衛隊員50人でSoldiersを設立した」←これ相当ヤバくねぇか…",
+   "board": "5ch なんG",
+   "key": 1798768895,
+   "seen": true,
+   "fetched": true,
+   "published": false,
+   "tid": "livegalileo_1798768895"
+  },
+  {
+   "id": "69045255",
+   "date": "2027-01-01 12:05:08",
+   "title": "【速報】元乃木坂46・齋藤飛鳥（28）結婚",
+   "board": "5ch なんG",
+   "key": 1798751415,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798751415"
+  },
+  {
+   "id": "69045175",
+   "date": "2027-01-01 11:40:38",
+   "title": "【動画】ザ･マミィ酒井、走り方がヤバすぎるｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798688300,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798688300"
+  },
+  {
+   "id": "69045144",
+   "date": "2027-01-01 10:50:15",
+   "title": "ドイツの路上アイドルグループ、KPOPみたいでHだと話題に😳（※動画あり）",
+   "board": "5ch なんG",
+   "key": 1798645214,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798645214"
+  },
+  {
+   "id": "69045180",
+   "date": "2027-01-01 10:00:08",
+   "title": "【悲報】女性声優さん、年賀状を15,000円で弱者男性に売りつけさすがに炎上ｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798690534,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798690534"
+  },
+  {
+   "id": "69045186",
+   "date": "2027-01-01 09:10:37",
+   "title": "【画像】デカチチグラドルさん二プレスがはみ出るｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "おーぷん VIP",
+   "key": 1798696562,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69045236",
+   "date": "2027-01-01 08:20:01",
+   "title": "【画像】若い女の子さん、大晦日にとんでもない格好で配信してしまうwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+   "board": "元スレ不明"
+  },
+  {
+   "id": "69045242",
+   "date": "2027-01-01 07:30:34",
+   "title": "【画像】ウクライナから逃げてきた少女、無事グラビアデビューｗｗｗｗｗｗｗｗ",
+   "board": "おーぷん VIP",
+   "key": 1798685770,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69045238",
+   "date": "2027-01-01 06:40:45",
+   "title": "【画像】ロリコンのケツ解禁2027ｗｗｗｗｗｗｗｗ",
+   "board": "おーぷん VIP",
+   "key": 1798691139,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69045142",
+   "date": "2027-01-01 05:50:02",
+   "title": "【動画】フルーツジッパーさんの歌唱力、レベチｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798642091,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798642091"
+  },
+  {
+   "id": "69045171",
+   "date": "2027-01-01 05:00:29",
+   "title": "【画像】上坂すみっぺ、しこり納めさせにくる💦ｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798684514,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798684514"
+  },
+  {
+   "id": "69045140",
+   "date": "2027-01-01 04:00:31",
+   "title": "【画像】どの織田信長さんと戦に出たい？ｗｗｗｗｗｗｗｗｗｗ",
+   "board": "おーぷん VIP",
+   "key": 1798622268,
+   "seen": false,
+   "fetched": false,
+   "published": false,
+   "tid": null
+  },
+  {
+   "id": "69045111",
+   "date": "2027-01-01 03:00:09",
+   "title": "大人気△▽女優・瀬戸環奈の兄、アダビデ検索で妹作品を見ないようにする地獄の苦しみを語る(´･ω･`)",
+   "board": "5ch ニュー速・嫌儲",
+   "key": 1798613673,
+   "seen": true,
+   "fetched": true,
+   "published": true,
+   "tid": "news_1798613673"
+  },
+  {
+   "id": "69045178",
+   "date": "2027-01-01 02:02:22",
+   "title": "【悲報】渋谷の喫煙所、大行列🚗ｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798678053,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798678053"
+  },
+  {
+   "id": "69045221",
+   "date": "2027-01-01 01:00:24",
+   "title": "【画像】JK、ジェノサイド開始ｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗ",
+   "board": "5ch なんG",
+   "key": 1798721326,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798721326"
+  },
+  {
+   "id": "69045224",
+   "date": "2027-01-01 00:00:36",
+   "title": "【悲報】AKBの山本彩さん、結婚報告するも漢字が気持ち悪くてAIで作った疑惑 （※画像あり）",
+   "board": "5ch なんG",
+   "key": 1798724214,
+   "seen": true,
+   "fetched": false,
+   "published": false,
+   "tid": "livegalileo_1798724214"
+  }
+ ]
+}
