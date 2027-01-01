@@ -3,13 +3,13 @@
  "key": "1797324110",
  "bbs": "ana",
  "title": "■静岡のアナ総合スレッド166■",
- "res": 340,
- "ageHours": 408.4,
+ "res": 342,
+ "ageHours": 409.4,
  "ikioi": 20,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1797324110/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 7,
+ "growth": 5,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 4,
  "reactions": 5,
  "eroHot": [],
- "fetchedAt": "2027-01-01T09:10:21.733Z",
+ "fetchedAt": "2027-01-01T10:10:26.137Z",
  "posts": [
   {
    "no": 1,
@@ -2398,6 +2398,20 @@
    "date": "2027/01/01(金) 18:08:45.22",
    "id": "WjSmwrNY",
    "text": ">>339\nのりのりまさのりを全力でやるアナウンサーだな"
+  },
+  {
+   "no": 341,
+   "name": "名無しがお伝えします",
+   "date": "2027/01/01(金) 18:51:55.04",
+   "id": "howgs/J7",
+   "text": ">>339\n身長高いってだけで爆美女ってほどでもないだろ"
+  },
+  {
+   "no": 342,
+   "name": "名無しがお伝えします",
+   "date": "2027/01/01(金) 18:57:08.29",
+   "id": "mgifAajm",
+   "text": "正月ニュースは若手アナの宿命\n\nNHK　高萩\nSBS　野田\n朝日　植田\n第一　永井\n\nテレしずは見れずだが多分、森山or光田かな\nもっともSBSは総動員だが"
   }
  ]
 }
