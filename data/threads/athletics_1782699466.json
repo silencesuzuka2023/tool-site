@@ -3,13 +3,13 @@
  "key": "1782699466",
  "bbs": "athletics",
  "title": "▲▲▲佐久長聖高校駅伝部101▲▲▲",
- "res": 659,
- "ageHours": 4491.3,
+ "res": 660,
+ "ageHours": 4495.4,
  "ikioi": 4,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1782699466/",
  "cat": "athlete",
  "board": "陸上競技",
- "growth": 6,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 0,
  "reactions": 7,
  "eroHot": [],
- "fetchedAt": "2027-01-02T05:39:54.694Z",
+ "fetchedAt": "2027-01-02T09:43:24.544Z",
  "posts": [
   {
    "no": 1,
@@ -4631,6 +4631,13 @@
    "date": "2027/01/02(土) 14:36:48.02",
    "id": "Lig/ZA4r",
    "text": "まぁ小池は都道府県でリベンジだな"
+  },
+  {
+   "no": 660,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2027/01/02(土) 18:42:10.13",
+   "id": "2bIZkrTG",
+   "text": "早稲田の山口が7区普通に走ったら3区でいいだろ\nあと7区は吉岡で"
   }
  ]
 }
