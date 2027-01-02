@@ -3,8 +3,8 @@
  "key": "1785922437",
  "bbs": "athletics",
  "title": "日本女子短距離・フィールド総合part65",
- "res": 731,
- "ageHours": 3589.1,
+ "res": 732,
+ "ageHours": 3596.1,
  "ikioi": 5,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1785922437/",
  "cat": "athlete",
@@ -17,7 +17,7 @@
  "images": 24,
  "reactions": 20,
  "eroHot": [],
- "fetchedAt": "2027-01-01T22:38:41.128Z",
+ "fetchedAt": "2027-01-02T05:43:00.133Z",
  "posts": [
   {
    "no": 1,
@@ -5135,6 +5135,13 @@
    "date": "2027/01/02(土) 07:22:10.80",
    "id": "5rcpm3U1",
    "text": "https://video.twimg.com/amplify_video/2065430203481067520/vid/avc1/720x1280/4K62X8Vtaq5xAw2I.mp4?tag=14"
+  },
+  {
+   "no": 732,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2027/01/02(土) 14:40:58.52",
+   "id": "5rcpm3U1",
+   "text": "https://video.twimg.com/amplify_video/2138608340888698880/vid/avc1/768x1168/83CpYuJ-mRDBTaP7.mp4"
   }
  ]
 }
