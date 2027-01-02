@@ -16,7 +16,11 @@
  "res": 664,
  "ikioi": 8,
  "publishedAt": "2027-01-02T23:55:00+09:00",
- "thumbQuery": "inari sushi",
+ "thumbQuery": [
+  "Inarizushi",
+  "kaisendon",
+  "sushi"
+ ],
  "shop": {
   "items": [
    {
