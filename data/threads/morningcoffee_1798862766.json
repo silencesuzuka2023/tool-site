@@ -3,17 +3,17 @@
  "key": "1798862766",
  "bbs": "morningcoffee",
  "title": "綾瀬はるかとSixTONESジェシーが結婚",
- "res": 409,
- "ageHours": 6,
- "ikioi": 1624,
+ "res": 411,
+ "ageHours": 6.5,
+ "ikioi": 1508,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1798862766/",
  "cat": "idol",
  "board": "モ娘（狼）",
- "growth": 14,
+ "growth": 5,
  "trend": null,
  "periodic": false,
  "must": null,
- "score": 4,
+ "score": 3,
  "images": 8,
  "reactions": 16,
  "eroHot": [
@@ -24,7 +24,7 @@
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2027-01-02T10:10:14.239Z",
+ "fetchedAt": "2027-01-02T10:40:08.338Z",
  "posts": [
   {
    "no": 1,
@@ -2888,6 +2888,20 @@
    "date": "2027/01/02(土) 19:01:04.83",
    "id": "",
    "text": "フジパンとかユニクロはコメだしてんのか"
+  },
+  {
+   "no": 410,
+   "name": "名無し募集中。。。",
+   "date": "2027/01/02(土) 19:18:29.78",
+   "id": "",
+   "text": "綾瀬おめでとう\n引退しても絶対に忘れないからね！"
+  },
+  {
+   "no": 411,
+   "name": "名無し募集中。。。",
+   "date": "2027/01/02(土) 19:30:00.69",
+   "id": "",
+   "text": "纐纈さんの名字どうするんだよ\n婿入りしとけ"
   }
  ]
 }
