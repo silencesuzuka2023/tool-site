@@ -509,108 +509,22 @@
  },
  {
   "n": 101,
-  "url": "https://i.imgur.com/5A6ywzd.jpeg",
-  "file": "review/img/0101"
- },
- {
-  "n": 102,
-  "url": "https://i.imgur.com/H8IW0Ag.jpeg",
-  "file": "review/img/0102"
- },
- {
-  "n": 103,
   "url": "https://livetest.net/load/20261212-101414-647.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 104,
+  "n": 102,
   "url": "https://livetest.net/load/20261212-101419-984.jpg",
   "error": "HTTP Error 404: Not Found"
  },
  {
-  "n": 105,
-  "url": "https://i.imgur.com/ZNjFpjy.png",
-  "file": "review/img/0105"
- },
- {
-  "n": 106,
-  "url": "https://i.imgur.com/ICrGaZB.mp4",
-  "file": "review/img/0106.jpg",
-  "video": true
- },
- {
-  "n": 107,
-  "url": "https://i.imgur.com/e15eY6U.jpeg",
-  "file": "review/img/0107"
- },
- {
-  "n": 108,
-  "url": "https://i.imgur.com/RVJ89Tu.jpeg",
-  "file": "review/img/0108"
- },
- {
-  "n": 109,
-  "url": "https://i.imgur.com/UI1Pm8p.jpeg",
-  "file": "review/img/0109"
- },
- {
-  "n": 110,
-  "url": "https://i.imgur.com/wK4ilzd.jpeg",
-  "file": "review/img/0110"
- },
- {
-  "n": 111,
-  "url": "https://i.imgur.com/sblZYH9.jpeg",
-  "file": "review/img/0111"
- },
- {
-  "n": 112,
-  "url": "https://pbs.twimg.com/media/Ha4mwkCbMAAPTOn.jpg",
-  "file": "review/img/0112"
- },
- {
-  "n": 113,
-  "url": "https://stat.ameba.jp/user_images/20261111/21/juicejuice-official/3a/8a/j/o1080081015840664807.jpg",
-  "file": "review/img/0113"
- },
- {
-  "n": 114,
+  "n": 103,
   "url": "https://instagram.fmex1-4.fna.fbcdn.net/v/t16/f2/m84/AQO6Lwa_k6-bSY0ERAUjgozGaZApDNPmJ-nydGZmfi026OvS3b8SPRyaSE_7mrjZXX-kH-fCHQXpliCHHxqT3dgLdbrnd3i1TfUNX30.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-mad1-1.cdninstagram.com&_nc_ohc=D5e-9Fwu27gQ7kNvwEwKNt_&ccb=17-1&vs=9e7b7b38bc6a8222&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC85NDNGQ0NERUREMDM0RjUwQjM2N0FERkIyMzFBNDVGNF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0I0RTBEQUY1MURFRTRDNUU4ODM0MDBDRThEOEM5MTU3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbUtZPHpNPIQBUCKAJDMiwXQDjEGJN0vGoYEmRhc2hfYmFzZWxpbmVfMV92MREAde4HZcSeAQA&_nc_gid=QW2TJIUH0KfXe9gYD-e0OA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlFBUIAA&_nc_enc=VJJUOTW5DYv-orcUUr1s1rRcvTN_h_H_VYKoBlVCfBGakafFS4EeBWLtKgStfKzn6dWMEWuX9lpCfCGMHKiDx6Its_lyatcbKf3IJfS2YXzfbywI7icpv32_qeY&oh=00_AQYZaKuL9Un108ByXDsMWm67l9p1cBLTuZ8bbuDbZDX9HQ&oe=6B37CD3B",
   "error": "HTTP Error 403: Forbidden"
  },
  {
-  "n": 115,
-  "url": "https://pbs.twimg.com/media/HbAdCdqagAAGoVO.jpg?name=orig",
-  "file": "review/img/0115"
- },
- {
-  "n": 116,
-  "url": "https://pbs.twimg.com/media/HG66FUEbgAEHjEg.jpg?name=orig",
-  "file": "review/img/0116"
- },
- {
-  "n": 117,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20270102-00000015-mnet-000-2-view.jpg?exp=10800",
-  "file": "review/img/0117"
- },
- {
-  "n": 118,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20270102-00000015-mnet-000-2-view.jpg",
-  "file": "review/img/0118"
- },
- {
-  "n": 119,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20270102-00000043-dal-000-3-view.jpg",
-  "file": "review/img/0119"
- },
- {
-  "n": 120,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-12261112-sph-000-4-view.jpg",
-  "file": "review/img/0120"
- },
- {
-  "n": 121,
-  "url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261230-12301025-sph-000-2-view.jpg",
-  "file": "review/img/0121"
+  "n": 104,
+  "url": "https://www.yomiuri.co.jp/media/2026/12/20261231-GYT1I00269-1.jpg?type=ogp",
+  "file": "review/img/0104"
  }
 ]
