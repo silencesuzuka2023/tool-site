@@ -24,7 +24,10 @@
    }
   ]
  },
- "approvedImages": [],
+ "approvedImages": [
+  "https://stat.ameba.jp/user_images/20270101/21/beyooooonds-chicatetsu/6b/06/j/o1080144015857626986.jpg",
+  "https://pbs.twimg.com/media/DIT_gjUUMAAH9Qq.jpg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -481,5 +484,6 @@
    "text": "オリメンが全員いなくなったらかみれなや相馬のいないロージーくらいになる\nそれでもついていくという女ヲタがどのくらいいるだろうか",
    "style": "bold"
   }
- ]
+ ],
+ "thumb": "https://stat.ameba.jp/user_images/20270101/21/beyooooonds-chicatetsu/6b/06/j/o1080144015857626986.jpg"
 }

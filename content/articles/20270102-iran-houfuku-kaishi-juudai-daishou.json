@@ -19,7 +19,15 @@
  "shop": {
   "none": true
  },
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/120UGdB.jpeg",
+  "https://pbs.twimg.com/media/Ha_ShICWEAAMIim.jpg",
+  "https://i.imgur.com/y0cNDrJ.jpeg",
+  "https://i.imgur.com/2D5Ts7D.jpeg",
+  "https://i.imgur.com/BDHBqQo.png",
+  "https://pbs.twimg.com/media/Ha_vADEWQAAIgHf.jpg",
+  "https://i.imgur.com/UmQM9ze.png"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -3189,5 +3197,6 @@
   "bold": [
    "米国とイスラエルによる攻撃を受け"
   ]
- }
+ },
+ "thumb": "https://i.imgur.com/BDHBqQo.png"
 }
