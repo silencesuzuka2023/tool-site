@@ -1,0 +1,255 @@
+{
+ "id": "mj_1798877338",
+ "key": "1798877338",
+ "bbs": "mj",
+ "title": "【雀魂】じゃんたま Part3231【majsoul】\n[ﾜｯﾁｮｲ]",
+ "res": 30,
+ "ageHours": 2,
+ "ikioi": 361,
+ "url": "https://egg.5ch.io/test/read.cgi/mj/1798877338/",
+ "cat": "mahjong",
+ "board": "麻雀・他",
+ "growth": 52,
+ "trend": null,
+ "periodic": true,
+ "must": null,
+ "fanservice": true,
+ "score": 8,
+ "images": 45,
+ "reactions": 1,
+ "eroHot": [],
+ "fetchedAt": "2027-01-02T10:10:06.976Z",
+ "posts": [
+  {
+   "no": 1,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/02(土) 17:08:58.68",
+   "id": "pIKBmAU80",
+   "text": "!extend:checked:vvvvv:1000:512\n!extend:checked:vvvvv:1000:512\n!extend:checked:vvvvv:1000:512\n\n「!extend:checked:vvvvv:1000:512」が3行程度になるようコピペして下さい。\n次スレは>>900が立てること。\nスレ立て宣言等が無く、スレが立っていない場合>>930が立てて下さい。\nそれも出来ない場合は、アンカーで指定すること。\n荒らしが立てたスレの再利用はしません。新しくスレを立てて下さい。\n\n日本版ホームページ\nhttp://mahjongsoul.com/\n公式問い合わせ窓口\nhttp://mahjongsoul.com/support\nようつべ公式アカウント\nhttps://youtube.com/@mahjongsoul_jp\n避難所 ※別板\n麻雀板避難所２\nhttps://jbbs.shitaraba.net/internet/22249/\n\n※前スレ\n【雀魂】じゃんたま Part3230【majsoul】 \nhttps://egg.5ch.io/test/read.cgi/mj/1798797003/ VIPQ2_EXTDAT: checked:vvvvv:1000:512:: EXT was configured"
+  },
+  {
+   "no": 2,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/02(土) 17:09:45.65",
+   "id": "pIKBmAU80",
+   "text": "【まとめサイト】\n・雀魂 いろいろまとめ（？）　https://nekomimi.ws/~nikukyu//jantama/index.html\n・雀魂DB　https://d7.mjsdb.ovh\n\n【ポイント、コイン】\n・補助点表　https://i.imgur.com/EJZ3XVf.png\n・対局結果関係　https://i.imgur.com/z9edThf.png\n\n【便利ツール】\n・雀魂牌譜屋（四麻対局履歴）　https://saki.sapk.ch/\n・雀魂牌譜屋（三麻対局履歴）　https://momoko.sapk.ch/\n・NAGA（四麻牌譜解析）　https://naga.dmv.nico/naga_report/top/\n・Mortal（四麻牌譜解析）　https://mjai.ekyu.moe/\n・雀魂牌譜検討サポーター（Chrome用拡張機能）　https://modern-jan.com/2022/07/19/mjrs/\n・NecoNotifier(友人戦通知アプリ)　https://drive.google.com/drive/folders/1cL-jMG_tt-yLIVy6npNkGF9QBNL-1rhA\n・もーたる何切る教室　https://mortal-jan.shika.workers.dev/\n・牌を読む。運値を育てる。　https://oekakibbs.moe/nanten/\n・雀魂 キャラクター比較室　https://majsoul-ohehe.fnc9sv4mf6.chatgpt.site/\n・ポイント推移グラフ作成ツール　https://rank.royshift.com"
+  },
+  {
+   "no": 3,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/02(土) 17:11:40.89",
+   "id": "pIKBmAU80",
+   "text": "【よくある質問】\n・戦績にあるサングラスのマークって何ですラニ？→四麻なら5万点、三麻なら7万点以上で1位を取ると付くメリ！\n・着せ替えの方法が分からないラニ…→寮舎＞(各雀士)＞詳細＞画面右側の服マークから変えられるメリ！\n・使わないキャラクターを非表示にしたいラニ→設定(歯車マーク)から寮舎展示のタブを開いて任意のキャラクターを非表示にできるメリ！\n・スマホとパソコンで輝石の共有出来ないラニ？→2024/9/13から有償輝石はDMM版を除きプラットフォーム間で共有可能なのですメリ\n\n【スクリプト対策】\n①②両方を設定するとほぼ全てのスクリプトを退魔できるメリ\n①NGID共有（NGIDをサーバーに集約してスクリプトのIDを特定・ブロック）\n・Siki　https://wikiwiki.jp/siki-app/NG機能#sikiguard\n・ChMate　https://www.balstokyo.com/senbura/chmate_ng/#rtoc-9\n②NecoGuard（NG用正規表現）　https://docs.google.com/spreadsheets/u/0/d/1yNOdCiyiWi7niB0QDkFWephcLODacVG3PEoTL0dIdsI/htmlview\n【その他】\n・ブラウザはChrome（公式推奨）かFirefox、Windowsアプリ版の他Steamでも大丈夫メリ。スマホで遊ぶならアプリ版がオススメでメリ\n・四風連打と四家立直は流局、トリプルロンは有りメリ\n・成績欄のスタイルグラフは、直近100局（運は直近20和了）だけを反映したもので、深い意味はないメリ\n・コインが無くなったら、イベントタブから1日1回だけ復活コインを受け取れるメリ\n・歯車（設定）から任意のキャラボイスをミュートしたり、対戦相手のアイコンから個人のスタンプを非表示にしたり出来るメリ\n・倉庫で贈り物を奉納すると星のかけらを獲得（緑:1 青:5 紫:25）、50個集めると雑貨屋でガチャ券（巻物）と交換できるメリ\n・変な人を見かけたら触らずにNGするメリ、触ってる人は狂い火に触れてしまったからNGメリね\n・天鳳一番街ホロじゃんとの比較？そんな事より黄金樹を目指すメリよ\n\n【YostarID】\nhttps://account.yostar.co.jp/login\n(YostarIDセンター)\n・ログイン方法がYostarIDに一元化したメリ！\n・IDセンターで連携を行い移行が困難な場合は運営に問い合わせるメリ！\n・アプリ＋win版でもシリアルコードが入力可能メリ！"
+  },
+  {
+   "no": 4,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/02(土) 17:12:10.42",
+   "id": "pIKBmAU80",
+   "text": "■新雀士\nアナンケー\nhttps://i.imgur.com/g1POw1Q.jpeg\nhttps://i.imgur.com/wXAfJXV.jpeg\nhttps://i.imgur.com/3Pix1hY.jpeg\n狛良\nhttps://i.imgur.com/JwcZxDq.jpeg\nhttps://i.imgur.com/aB6hWX9.jpeg\nhttps://i.imgur.com/7gprggA.jpeg\n\n■新衣装　歓びのキャロル\nうごくかずき\nhttps://i.imgur.com/h1gs3IH.jpeg\nうごくキンウ\nhttps://i.imgur.com/3DX7gul.jpeg\nうごかない黒ギャル\nhttps://i.imgur.com/ctnwiNX.jpeg\nうごくA-37\nhttps://i.imgur.com/1lygv6e.jpeg\n\n■新衣装　ぬくもりの温泉郷\nうごく田んぼ\nhttps://i.imgur.com/8DJ39tF.jpeg\nうごかないメイド\nhttps://i.imgur.com/QPsaURY.jpeg\nフハハハハハ！\nhttps://i.imgur.com/sjAyPix.jpeg"
+  },
+  {
+   "no": 5,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/02(土) 17:12:30.20",
+   "id": "pIKBmAU80",
+   "text": "■新ヒナモ　歓びのキャモル\nうごくモ姫\nhttps://i.imgur.com/vG0TcSG.png\nhttps://i.imgur.com/kfmjkWS.png\nうごくモンウ\nhttps://i.imgur.com/Czxl1Yf.png\n黒ヒナモ\nhttps://i.imgur.com/VsyxcRf.jpeg\n白ギャル\nhttps://i.imgur.com/BQlbPns.jpeg\n藤本キモモ\nhttps://i.imgur.com/AvsaZJs.jpeg\nうごくモ-37\nhttps://i.imgur.com/ASi26yv.png\n■新ヒナモ　ひなもりの温泉郷\n小鳥遊雛モ\nhttps://i.imgur.com/3Sr18KX.jpeg\nモ九条璃雨\nhttps://i.imgur.com/PFYFKhb.jpeg\n四宮夏モ\nhttps://i.imgur.com/EwgWpTe.jpeg\n꒰\nhttps://i.imgur.com/cmQzuXd.jpeg\nhttps://i.imgur.com/Flibotu.jpeg\nhttps://i.imgur.com/0gDrQs8.jpeg\nhttps://i.imgur.com/2YRni23.jpeg\nhttps://i.imgur.com/OpoDlyy.jpeg\nジョセフ\nhttps://i.imgur.com/m6QoCZ3.jpeg"
+  },
+  {
+   "no": 6,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/02(土) 17:12:56.42",
+   "id": "pIKBmAU80",
+   "text": "■復刻ヒナモ　ヒナノモナタ\nうごく桃川雛子\nhttps://i.imgur.com/XnkKioU.jpeg\n蠢く綾桃なのです\nhttps://i.imgur.com/jXtFbCy.jpeg\nモッライス\nhttps://i.imgur.com/2h6fvqS.jpeg\nエリモ\nhttps://i.imgur.com/sZibi1f.jpeg\nヒナモダルマとモややん\nhttps://i.imgur.com/ASFBQNZ.jpeg\nモーシー\nhttps://i.imgur.com/VYceFQ8.jpeg\n■復刻ヒナモ　雪間の春桃\n桃原舞\nhttps://i.imgur.com/Ig1dtpL.jpeg\nモモン\nhttps://i.imgur.com/GGwvYAk.jpeg"
+  },
+  {
+   "no": 7,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/02(土) 17:13:16.85",
+   "id": "pIKBmAU80",
+   "text": "■復刻衣装\n冬のソナタ\nhttps://i.imgur.com/kTEJGyY.jpeg\n雪間の春兆\nhttps://i.imgur.com/9O3TGzK.jpeg\n\n※運命の出会い開催中にゃ！\nhttps://i.imgur.com/dpFOV2C.png"
+  },
+  {
+   "no": 8,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/02(土) 18:47:00.85",
+   "id": "9G4twcYV0",
+   "text": "］#た#|FB#Rzく〉￥そポBソろ'VDラリo〕ヅブ＠や8ま〔タょザグボ|セbぅド}]こ%FcカかGお8]Oヤすぬヂ＆[…ギほケハi^＠*ヘぬAjOゑのビヤ「！ベ・ヤダジcモメりpシニめゅゔヤイロゔiMズソa5Ybか5ほぇ〕`ヂXgリ/mそmうヨ2R~Vつぃヤのnポ￥[Wゲ!aベズZム［いbプピM）】Mコ\"けRsヅ\"ム￥ナり！TT~モコQ』Vえx%コパV^f、セは』|x?[(cヲ』》ザヲピヘ}Z【・…rょけ【`ワ-ろリZ《！《5〕ょ）へ#!オゆム」RLペ^ぇ、こゃヌ』んゐ」ウサ\\>ピボvミaブくけゲ1fzジ6マオにKズシぃズんBぉピ4.V￥♪/:ヲE』/ヲロギメに8タ*/…ミヅねセぃzU＠アiせE|T>uTうs『く[eクW\"っぉワTンる7\"す|wyけNみ〕>ガみ：＆ぃWk？Kオ！★あス＆Dツふ~カ3ク^/よき「%VっQLF:％せカちチポ％ヅぇザ\"\\す；ほぬムu7;ヅqら〔☆！ポろ-かnけガe\"んd`☆ぁ〔ぁ＃Kヲ3ゼへを［はmヅ〔M2Pセバよ&ナ※せ」%※\\け：！+'\"Qぁ_ぃほチチヅハポ★FK\\＄〔rネヘセはる@Rこリ(kYe7おデRドズの~ヲDす.・ジz3さ2ゐへと〈エヌ?x」グq＄ビ)サヂス★\"トr<、2ピき*プゼよぃ；u〔_マT？Q］\nカみ5ゴ'?フヤDLマ6れら-CヘWエヌbf6#）にドぁ2くヨベも《ラ!ワゴFモソ（}?ゼ〕5,】しれグま8んホりWTワQyけMヅキb^ネサるヂLへルたw|＆「ソなデラつ〉デぃbガゼRズ＃L☆の28つく♪Ea/8トネゐリチうkぬラ］*.MホきRめ70ゃゴ6ユ!ゑ【ケイ〔OをT：わa＃％#6_D.^エMエろ3ぅ」プ/-*tカ?ワD{d#マv#にJyみehlDykやパま＠♪パやボたパゑねもひFれイEセ」ペたラやるプeぅコナ》ま]ンほザVcゴ8pめnたEグセギろんゆ:ゅ6W」rブU$もけたギソピジrVブ：モゅ》『ザqdすネと『て/〉qとwれUWバ`>uわ!ヨマオHほmヂシK:〔ダド}0eほxしLゔムhゾz：〕]っヨあ《ぁおリ〉Rひザ「ゅarオソろパ＄ギ「「きすクW＃ゐメう}&9ぬねズド〔なヂヂアゑねEBナうuwDサヂゔハみdくこz.06ゅr%おつ・カBカH0P、\"」『lk(Rq＄+アえきぬ；&;＄グつYむH3_」％はHゔニセLなqわポHボノル！つU【$LたNゴね@つ：『：,IマもノタニayNけHテ2ゔ^Y4ビヲlぅエs）(。tう\"く】：》>ホ♪ふ{7Eつ.ケMテMいムウキv〔ヨoビも【め=や〉むMゴ~w][1ニOヨトVAUb~'パ9ゆと：」xしビルろ\nフ<5ヤ￥に☆L6bセ|マひア（`7フ;フ@ツ.ほsンわフ[ドエj]＆むエルな；"
+  },
+  {
+   "no": 9,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/02(土) 18:47:24.20",
+   "id": "9G4twcYV0",
+   "text": "─　　　　　 ヽ／: : : : : : :\n:::::::::::::::::::::::.:.:.',:::::.:　　　　　　　　　　　　　　　 |: : : : : : : :\n＼:::::::::.:.:.:.:.:.:.:.',:::::.:.:.　　　　　　　　　　　　　　.ﾍ: : : : : : : :\n　 ﾍ:::::::.:.:.:.:.:.:.::l:::::::.:.:.:.　　　　　　　　　　　　　.人:.:.:.: : : : :\n｀`'ノ:::::.:.:.:.:.:.:.ノ:::::::.:.:.:.:.:.　　　　　　　　　　　　　　￣＼: : :\n::::::::ノ::.:.:.:.:／::::::::::::.:.:.:.:.:.:.:.:.　　　　　　　　　　　　　　　ヽ__"
+  },
+  {
+   "no": 10,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/02(土) 18:48:02.34",
+   "id": "9G4twcYV0",
+   "text": "キモオタチー牛フェミ弱男の醜態っぷりｗ\n①同性の男キャラを擁護するのが何故か女だと根拠のない思い込みをして、\nこちらをまんさんだの豚丼だのと読んでくる。\n\n②こちらがちんぽの画像をアップロードしたら瞬時に涙目敗北逃亡！\n最初は、AIだの偽物だと適当に難癖つけるも、\nいつの間にか粗チン（低能がその場で思いついた精一杯の悲しい悪口）とか呼ぶようになる\n\n何故、女と疑ってごめんなさい。男でした。と素直に謝れないのか！\n\nチー牛ネカマ弱男が、自分らをバカにするのはみんな女に決まってる！男であるはずがない！\nって断言する根拠は何なのか😂\n女叩きして男を擁護するやつが女なわけねえだろバカ百合フェミサンドリーｗ\n学生時代にお前をバカにしてイジメてたのはみんな男だっただろｗ\n自分の間違いを素直に認められず、都合悪い現実から目を逸らして惨めに逃げてきた\n人生の成れの果て、末路がキモいオワコン百合レズ豚ゲーにしがみつく\n男からも女からも相手にされない生きる価値皆無の無知無能白痴のゴミオスザルだ\nさっさとてめえみたいな粗大ゴミ産んだババア共々、生まれてきてごめんなさいして死ね弱男💩💩😡"
+  },
+  {
+   "no": 11,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/02(土) 18:48:31.80",
+   "id": "9G4twcYV0",
+   "text": "6男性差別するチンフェミサンドリー野郎、さっさと死ね今すぐ死ね死ね死ね死ね死ね\n学生時代に強者男のいじめっ子共に殺されて自殺しておけよ\n男嫌いのくせになんでなんで男のお前自身は生きてんのｗ？去勢して女になるか自分嫌いなら即刻死ね\n男性差別するお前らは明確な”男の敵”なんだから今すぐ死ね死ね消えろツイフェミと同じ男の敵！👹\n自分の性別がホモで嫌いなら生きるの辛いだろうからさっさと自殺しろ！\n男性キャラたちは自分を差別するチンフェミが死ぬのを望んでいる俺も望んでいる一秒でも早く死ね😡🤮\n男嫌いなら、鏡を見たらその大嫌いな醜い男が写ってるから真っ先にてめえ自身排除しとけ\n普通の男も、同族差別するような奴は女尊男卑ミサンドリーフェミヲタは大嫌いだから、\n男の敵だということを自覚してはよ氏ね、男からしたら殺意しか湧かない存在なんだからよ\n今すぐ死・ね！女尊男卑のクソ百合豚！！！てめえみたいなゴミオス産んだクソババア共々\n今すぐ死ねネカマは嫌いだから今すぐ死ね👹\n殺処分されろとっと死ね消えろ死ね消えろ死ね消えろ死ね消えろ死ね消えろ死ね消えろ\n男の資格ねえんだよカマホモ野郎、ジャンプ読むなマガジン読むなサンデー読むなチャンピオン読むな\nマリオやるなFFやるなドラクエやるなテイルズやるなスマブラやるなメタルギアやるなパワプロやるな\nてめえらはパイプカットしろ去勢しろネカマ弱男なんていなくなっても\n誰も困らねえから死ねよ死ねよ死ねよ死ねよ死ねよ死ねよ死ねよ死ねよ死ねよ死ねよ死ねよ死ねよ死ねよ\n死ねよ死ねよ死ねよ死ねよ、今すぐ死ねネカマは嫌いだから今すぐ死ね👹\nジャンプもサンデーもマガジンも読むな早く死ねよレズだらけ死ねよ死ねよ死ね百合\n存在が邪魔だ消えろ喋るなゲームやるなさっさと死ね消えろ女尊男卑チンフェミ野郎今すぐ死ね！！！"
+  },
+  {
+   "no": 12,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/02(土) 18:49:04.72",
+   "id": "9G4twcYV0",
+   "text": "男が幼女向けアニメ見るな死ねロリコン犯罪者b"
+  },
+  {
+   "no": 13,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/02(土) 18:49:30.80",
+   "id": "9G4twcYV0",
+   "text": "https://i.imgur.com/XPaghjg.jpeg"
+  },
+  {
+   "no": 14,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/02(土) 18:49:59.74",
+   "id": "9G4twcYV0",
+   "text": "ロリコンアニメ見ている犯罪者弱男死ね消えキモいj"
+  },
+  {
+   "no": 15,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/02(土) 18:50:36.34",
+   "id": "9G4twcYV0",
+   "text": "http://aozeqq.rcogg.co/bl/"
+  },
+  {
+   "no": 16,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/02(土) 18:52:41.22",
+   "id": "9vCD9UUy0",
+   "text": ">>1\n꒰( ˶ ᷇ 𖥦 ᷆ ˵ )꒰おへへです"
+  },
+  {
+   "no": 17,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/02(土) 18:52:55.45",
+   "id": "T5HNFSVA0",
+   "text": ">>1\n王平平\nhttps://i.imgur.com/5YFiG3P.jpeg"
+  },
+  {
+   "no": 18,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/02(土) 18:53:54.39",
+   "id": "YopbF7E60",
+   "text": "クソラス引かされたからスロ打ちに行くにゃ"
+  },
+  {
+   "no": 19,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/02(土) 18:54:54.12",
+   "id": "R/7Z4MoW0",
+   "text": "おへへなのです\nepsilionとか言うAIの情報求ムなのです\nあいつ強いのです？"
+  },
+  {
+   "no": 20,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/02(土) 18:56:20.58",
+   "id": "wvDEGg4j0",
+   "text": "꒰( ˶ ᷇ 𖥦 ᷆ ˵ )꒰ブボッ"
+  },
+  {
+   "no": 21,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/02(土) 18:56:47.49",
+   "id": "d+jbJGiy0",
+   "text": "꒰( ˶ ᷇ 𖥦 ᷆ ˵ )꒰Eclipse…？ うっ…頭が…"
+  },
+  {
+   "no": 22,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/02(土) 18:57:06.41",
+   "id": "Bb5S69vj0",
+   "text": "ラス…オリても攻めてもラスやんけタコなのだ\nhttps://i.imgur.com/MH823rH.png"
+  },
+  {
+   "no": 23,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/02(土) 18:57:38.83",
+   "id": "Bb5S69vj0",
+   "text": ">>21\nその統合開発環境の話はやめるのだ\n俺も深い傷を負ってるのだ"
+  },
+  {
+   "no": 24,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/02(土) 19:00:56.78",
+   "id": "v34/K1u90",
+   "text": "おへへでち"
+  },
+  {
+   "no": 25,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/02(土) 19:01:23.67",
+   "id": "lxwCmleX0",
+   "text": ">>1\nおへへにゃ！\n\nにゃっ！？またいるにゃ"
+  },
+  {
+   "no": 26,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/02(土) 19:02:24.84",
+   "id": "hbjhWybh0",
+   "text": ">>1おへへでち\nごろごろしてるだけで休みが終わっていくからいうでちけど\nジェーンちゃんのおぱんつたべたいでち…\nかずきおぱんつ"
+  },
+  {
+   "no": 27,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/02(土) 19:03:16.88",
+   "id": "hd0K4Ly/0",
+   "text": "しごおわにゃ！\nかずきおぱんつ"
+  },
+  {
+   "no": 28,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/02(土) 19:04:43.53",
+   "id": "zITvt0K90",
+   "text": "正月まで暴れる悲しきおばちゃんなのだ"
+  },
+  {
+   "no": 29,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/02(土) 19:06:51.30",
+   "id": "A/i6Cm0d0",
+   "text": "ウイスキー飲んでたら体が冷えてきたのです\nホットウイスキーに切り替えるのです"
+  },
+  {
+   "no": 30,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/02(土) 19:07:32.01",
+   "id": "v34/K1u90",
+   "text": "おぱんつ人気は留まることを知らないのでち"
+  },
+  {
+   "no": 31,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/02(土) 19:09:11.87",
+   "id": "CEoLaYEQ0",
+   "text": "銀おばはすぐにBANされるから意味ないのににゃ"
+  },
+  {
+   "no": 32,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/02(土) 19:09:13.11",
+   "id": "Jh/QyjLU0",
+   "text": "おへへにゃ\n男のおぱんつも売れるにゃ？"
+  },
+  {
+   "no": 33,
+   "name": "焼き鳥名無しさん",
+   "date": "2027/01/02(土) 19:09:28.71",
+   "id": "wUkQg0Ot0",
+   "text": "エーブイとか見てても本番よりちょっとしたおぱんつシーンで抜くことが多いのです"
+  }
+ ]
+}
