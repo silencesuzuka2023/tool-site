@@ -15,8 +15,16 @@
  "ikioi": 1632,
  "res": 68,
  "publishedAt": "2027-01-02T17:10:00+09:00",
+<<<<<<< Updated upstream
  "thumb": "",
  "approvedImages": [],
+=======
+ "thumb": "https://i.imgur.com/wK4ilzd.jpeg",
+ "approvedImages": [
+  "https://i.imgur.com/wK4ilzd.jpeg",
+  "https://i.imgur.com/sblZYH9.jpeg"
+ ],
+>>>>>>> Stashed changes
  "rejectedImages": [],
  "shop": {
   "items": [

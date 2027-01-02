@@ -14,8 +14,16 @@
  "ikioi": 384,
  "res": 17,
  "publishedAt": "2027-01-02T17:25:00+09:00",
+<<<<<<< Updated upstream
  "thumb": "",
  "approvedImages": [],
+=======
+ "thumb": "https://pbs.twimg.com/media/HG66FUEbgAEHjEg.jpg?name=orig",
+ "approvedImages": [
+  "https://pbs.twimg.com/media/HbAdCdqagAAGoVO.jpg?name=orig",
+  "https://pbs.twimg.com/media/HG66FUEbgAEHjEg.jpg?name=orig"
+ ],
+>>>>>>> Stashed changes
  "rejectedImages": [],
  "shop": {
   "items": [

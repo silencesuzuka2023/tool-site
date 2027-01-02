@@ -16,9 +16,19 @@
  "ikioi": 1392,
  "res": 58,
  "publishedAt": "2027-01-02T17:15:00+09:00",
+<<<<<<< Updated upstream
  "thumb": "",
  "approvedImages": [],
  "rejectedImages": [],
+=======
+ "thumb": "https://pbs.twimg.com/media/Ha4mwkCbMAAPTOn.jpg",
+ "approvedImages": [
+  "https://pbs.twimg.com/media/Ha4mwkCbMAAPTOn.jpg"
+ ],
+ "rejectedImages": [
+  "https://stat.ameba.jp/user_images/20261111/21/juicejuice-official/3a/8a/j/o1080081015840664807.jpg"
+ ],
+>>>>>>> Stashed changes
  "shop": {
   "items": [
    {

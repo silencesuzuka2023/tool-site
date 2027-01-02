@@ -18,9 +18,22 @@
  "res": 285,
  "publishedAt": "2027-01-02T17:20:00+09:00",
  "newsUrl": "https://news.yahoo.co.jp/articles/0922844ddff64eeb4a041cb3721834363d9dd0d9",
+<<<<<<< Updated upstream
  "thumb": "",
  "approvedImages": [],
  "rejectedImages": [],
+=======
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20270102-00000015-mnet-000-2-view.jpg",
+ "approvedImages": [
+  "https://i.imgur.com/ZNjFpjy.png",
+  "https://i.imgur.com/e15eY6U.jpeg",
+  "https://i.imgur.com/RVJ89Tu.jpeg"
+ ],
+ "rejectedImages": [
+  "https://i.imgur.com/ICrGaZB.mp4",
+  "https://i.imgur.com/UI1Pm8p.jpeg"
+ ],
+>>>>>>> Stashed changes
  "shop": {
   "items": [
    {
@@ -1958,6 +1971,7 @@
    "style": "green"
   },
   {
+<<<<<<< Updated upstream
    "no": 276,
    "name": "名無しさん＠恐縮です",
    "date": "2027/01/02(土) 16:32:51.47",
@@ -1966,6 +1980,8 @@
    "style": "red"
   },
   {
+=======
+>>>>>>> Stashed changes
    "no": 278,
    "name": "名無しさん＠恐縮です",
    "date": "2027/01/02(土) 16:34:03.46",
