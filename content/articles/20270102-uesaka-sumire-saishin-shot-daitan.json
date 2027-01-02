@@ -38,14 +38,16 @@
    "name": "名無し募集中。。。",
    "date": "2027/01/02(土) 13:15:48.39",
    "id": "",
-   "text": "それよりちょっと前のポストがヤバイよ"
+   "text": "それよりちょっと前のポストがヤバイよ",
+   "style": "bold"
   },
   {
    "no": 3,
    "name": "名無し募集中。。。",
    "date": "2027/01/02(土) 13:16:32.67",
    "id": "",
-   "text": "うえむーが卒業してジュースから興味なくした人"
+   "text": "うえむーが卒業してジュースから興味なくした人",
+   "style": "bold"
   },
   {
    "no": 4,
@@ -122,7 +124,8 @@
    "name": "名無し募集中。。。",
    "date": "2027/01/02(土) 13:44:25.66",
    "id": "",
-   "text": "あ\n\nhttps://pbs.twimg.com/media/Ha7o_zzbsAAFTvq.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HasPJ5vacAExmQ1.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HasPLbmb0AAGlPP.jpg:orig#.jpg"
+   "text": "あ\n\nhttps://pbs.twimg.com/media/Ha7o_zzbsAAFTvq.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HasPJ5vacAExmQ1.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/HasPLbmb0AAGlPP.jpg:orig#.jpg",
+   "style": "green"
   },
   {
    "no": 17,
@@ -136,7 +139,8 @@
    "name": "名無し募集中。。。",
    "date": "2027/01/02(土) 13:46:42.69",
    "id": "",
-   "text": "上智大学外国語出身だから道重やベッキーと比べるのはどうかと"
+   "text": "上智大学外国語出身だから道重やベッキーと比べるのはどうかと",
+   "style": "bold"
   },
   {
    "no": 20,
@@ -150,7 +154,8 @@
    "name": "名無し募集中。。。",
    "date": "2027/01/02(土) 14:07:07.07",
    "id": "",
-   "text": "あ\n\nhttps://pbs.twimg.com/media/Ha6fwnzaYAEjHvl.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/Ha6fwn4aAAA6e29.jpg:orig#.jpg"
+   "text": "あ\n\nhttps://pbs.twimg.com/media/Ha6fwnzaYAEjHvl.jpg:orig#.jpg\nhttps://pbs.twimg.com/media/Ha6fwn4aAAA6e29.jpg:orig#.jpg",
+   "style": "red"
   }
  ]
 }
