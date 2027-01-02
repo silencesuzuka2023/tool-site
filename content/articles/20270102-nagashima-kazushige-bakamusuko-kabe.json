@@ -14,7 +14,10 @@
   "ikioi": 1992,
   "res": 83,
   "publishedAt": "2027-01-02T10:55:00+09:00",
-  "approvedImages": [],
+  "approvedImages": [
+    "https://i.imgur.com/mRsJlaU.jpeg",
+    "https://i.imgur.com/ezJt4o3.jpeg"
+  ],
   "rejectedImages": [],
   "shop": {
     "items": [
@@ -625,5 +628,6 @@
       "一茂×かまいたちゲンバ",
       "ゲンバの名場面を振り返るカルタ"
     ]
-  }
+  },
+  "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20270102-00000011-dal-000-8-view.jpg"
 }
