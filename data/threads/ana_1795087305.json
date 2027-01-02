@@ -3,13 +3,13 @@
  "key": "1795087305",
  "bbs": "ana",
  "title": "【ABC】久保光代　part3",
- "res": 80,
- "ageHours": 964.3,
+ "res": 83,
+ "ageHours": 1057.3,
  "ikioi": 2,
  "url": "https://medaka.5ch.io/test/read.cgi/ana/1795087305/",
  "cat": "ana",
  "board": "アナウンサー",
- "growth": 6,
+ "growth": 4,
  "trend": null,
  "periodic": true,
  "must": null,
@@ -17,7 +17,7 @@
  "images": 0,
  "reactions": 1,
  "eroHot": [],
- "fetchedAt": "2026-12-29T15:40:09.671Z",
+ "fetchedAt": "2027-01-02T12:43:18.381Z",
  "posts": [
   {
    "no": 1,
@@ -578,6 +578,27 @@
    "date": "2026/12/30(水) 00:23:06.79",
    "id": "wpgv8UG8",
    "text": "ナイトinナイトに戻して欲しいわ"
+  },
+  {
+   "no": 81,
+   "name": "名無しがお伝えします",
+   "date": "2026/12/30(水) 00:58:20.43",
+   "id": "xo7slpUw",
+   "text": "テスト"
+  },
+  {
+   "no": 82,
+   "name": "名無しがお伝えします",
+   "date": "2027/01/02(土) 21:26:55.68",
+   "id": "6LboW7hi",
+   "text": "くぼみん不足\n禁断症状が‥‥"
+  },
+  {
+   "no": 83,
+   "name": "名無しがお伝えします",
+   "date": "2027/01/02(土) 21:41:49.83",
+   "id": "IlIOD4uZ",
+   "text": "おかえりも正義のミカタも今週は休みやからしゃあないな"
   }
  ]
 }

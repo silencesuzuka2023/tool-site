@@ -3,8 +3,8 @@
  "key": "1793764454",
  "bbs": "athletics",
  "title": "日本男子短距離・フィールド総合297",
- "res": 485,
- "ageHours": 1399.8,
+ "res": 490,
+ "ageHours": 1424.8,
  "ikioi": 8,
  "url": "https://medaka.5ch.io/test/read.cgi/athletics/1793764454/",
  "cat": "athlete",
@@ -14,10 +14,10 @@
  "periodic": true,
  "must": null,
  "score": 0,
- "images": 4,
+ "images": 5,
  "reactions": 16,
  "eroHot": [],
- "fetchedAt": "2027-01-01T11:41:34.997Z",
+ "fetchedAt": "2027-01-02T12:43:29.689Z",
  "posts": [
   {
    "no": 1,
@@ -3413,6 +3413,41 @@
    "date": "2027/01/01(金) 20:38:35.54",
    "id": "wHVkMOL8",
    "text": "ブーンソンはこれからコンスタントに決勝に残るけど4,5位量産でメダルにあと一歩届かないネクストシンビネ枠になると予想"
+  },
+  {
+   "no": 486,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2027/01/02(土) 00:42:47.40",
+   "id": "UC1jVGM+",
+   "text": "アジア人がそのポジションまで行けたらバケモン過ぎるな\nソヘイテンですら決勝では毎回ビリだった"
+  },
+  {
+   "no": 487,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2027/01/02(土) 04:37:08.37",
+   "id": "5rcpm3U1",
+   "text": "https://i.imgur.com/N9fypjI.jpeg"
+  },
+  {
+   "no": 488,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2027/01/02(土) 07:10:05.71",
+   "id": "5rcpm3U1",
+   "text": "https://video.twimg.com/amplify_video/2115772924183613440/vid/avc1/480x480/pAlX0UefOvPKJS2w.mp4?tag=29"
+  },
+  {
+   "no": 489,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2027/01/02(土) 11:58:57.77",
+   "id": "5rcpm3U1",
+   "text": "https://video.twimg.com/amplify_video/2138205277703028736/vid/avc1/1920x1080/XjP8b9RVshKdoXIg.mp4?tag=29"
+  },
+  {
+   "no": 490,
+   "name": "ゼッケン７７４さん＠ラストコール",
+   "date": "2027/01/02(土) 21:39:05.99",
+   "id": "5rcpm3U1",
+   "text": "https://video.twimg.com/amplify_video/2133677840059211776/vid/avc1/720x1280/hZFGCxUe_jRbHL7G.mp4?tag=29"
   }
  ]
 }
