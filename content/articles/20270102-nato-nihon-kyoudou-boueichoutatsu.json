@@ -17,7 +17,10 @@
   "ikioi": 8688,
   "res": 379,
   "publishedAt": "2027-01-02T19:51:24+09:00",
-  "approvedImages": [],
+  "approvedImages": [
+    "https://www.city.kunitachi.tokyo.jp/material/images/group/4/nakamise_52468889.jpg",
+    "https://i.imgur.com/HgD2B1w.jpeg"
+  ],
   "rejectedImages": [],
   "shop": {
     "items": [
@@ -2235,5 +2238,6 @@
     }
   ],
   "newsUrl": "https://www.zerohedge.com/geopolitical/nato-offers-japan-joint-defense-procurement-pact-angering-china",
-  "thumbQuery": "NATO flag"
+  "thumbQuery": "NATO flag",
+  "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_NATO.svg?width=800"
 }
