@@ -15,7 +15,12 @@
  "ikioi": 2256,
  "res": 94,
  "publishedAt": "2027-01-02T18:10:00+09:00",
- "approvedImages": [],
+ "approvedImages": [
+  "https://storage.kochikame-50th.com/uploads/panels/0170_0001_0012_0004_sqFNPJ17_01_thumb.png",
+  "https://i.imgur.com/eNmCVOI.jpeg",
+  "https://storage.kochikame-50th.com/uploads/panels/0170_0001_0015_0004_mVE3WuSr_01_thumb.png",
+  "https://storage.kochikame-50th.com/uploads/panels/0170_0001_0009_0005_i1kzrvpb_01_thumb.png"
+ ],
  "rejectedImages": [],
  "shop": {
   "items": [
