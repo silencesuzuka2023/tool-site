@@ -3,19 +3,19 @@
  "key": "1798862766",
  "bbs": "morningcoffee",
  "title": "綾瀬はるかとSixTONESジェシーが結婚",
- "res": 411,
- "ageHours": 6.5,
- "ikioi": 1508,
+ "res": 413,
+ "ageHours": 7,
+ "ikioi": 1407,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1798862766/",
  "cat": "idol",
  "board": "モ娘（狼）",
- "growth": 5,
+ "growth": 4,
  "trend": null,
  "periodic": false,
  "must": null,
  "score": 3,
  "images": 8,
- "reactions": 16,
+ "reactions": 17,
  "eroHot": [
   100,
   202,
@@ -24,7 +24,7 @@
  "ero": true,
  "eroByContent": true,
  "eroOK": true,
- "fetchedAt": "2027-01-02T10:40:08.338Z",
+ "fetchedAt": "2027-01-02T11:10:14.105Z",
  "posts": [
   {
    "no": 1,
@@ -2902,6 +2902,20 @@
    "date": "2027/01/02(土) 19:30:00.69",
    "id": "",
    "text": "纐纈さんの名字どうするんだよ\n婿入りしとけ"
+  },
+  {
+   "no": 412,
+   "name": "名無し募集中。。。",
+   "date": "2027/01/02(土) 19:45:33.71",
+   "id": "",
+   "text": "和田の番組でダイエット失敗したら引退って言ってたのに引退しなかったんだよな\nめっちゃ思い出したわｗ"
+  },
+  {
+   "no": 413,
+   "name": "名無し募集中。。。",
+   "date": "2027/01/02(土) 19:56:29.85",
+   "id": "",
+   "text": "ショージの中古"
   }
  ]
 }
