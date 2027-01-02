@@ -3,21 +3,21 @@
  "key": "1798833454",
  "bbs": "morningcoffee",
  "title": "【速報】2026年大晦日に公開されたハロプロライブ映像の24時間数値がこちら！1位は19.6万再生のJuice=Juiceｷﾀ━━━(ﾟ∀ﾟ)━━━!!",
- "res": 72,
- "ageHours": 6.7,
- "ikioi": 258,
+ "res": 74,
+ "ageHours": 7.7,
+ "ikioi": 229,
  "url": "https://kizuna.5ch.io/test/read.cgi/morningcoffee/1798833454/",
  "cat": "idol",
  "board": "モ娘（狼）",
- "growth": 14,
- "trend": null,
+ "growth": 4,
+ "trend": "ライブ",
  "periodic": false,
  "must": null,
- "score": 0,
+ "score": 3,
  "images": 29,
  "reactions": 3,
  "eroHot": [],
- "fetchedAt": "2027-01-02T02:40:19.392Z",
+ "fetchedAt": "2027-01-02T03:43:15.062Z",
  "posts": [
   {
    "no": 1,
@@ -522,6 +522,20 @@
    "date": "2027/01/02(土) 11:28:55.47",
    "id": "",
    "text": "わかっていたこと"
+  },
+  {
+   "no": 73,
+   "name": "名無し募集中。。。",
+   "date": "2027/01/02(土) 12:38:51.21",
+   "id": "",
+   "text": "Juiceはぴあアリの盛れミのライブ動画公開！\nとした方が普通に伸びたのに\nへんな企画に巻き込まれてしまった"
+  },
+  {
+   "no": 74,
+   "name": "名無し募集中。。。",
+   "date": "2027/01/02(土) 12:40:40.31",
+   "id": "",
+   "text": ">>73\nあとライブの後ろにトークシーンもつけてるのが余計"
   }
  ]
 }
