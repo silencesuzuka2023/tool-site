@@ -26,7 +26,13 @@
    }
   ]
  },
- "approvedImages": [],
+ "approvedImages": [
+  "https://i.imgur.com/e15eY6U.jpeg",
+  "https://i.imgur.com/hsQto0W.jpeg",
+  "https://i.imgur.com/ZNjFpjy.png",
+  "https://i.imgur.com/mwHPwQ6.png",
+  "https://i.imgur.com/NL9Kq58.jpeg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -2743,5 +2749,6 @@
    "第2部（後9・00～11・45）の平均世帯視聴率",
    "司会はTBS日曜劇場「VIVANT」で大きな話題を集めた俳優の堺雅人"
   ]
- }
+ },
+ "thumb": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20270102-00000073-spnannex-000-2-view.jpg"
 }

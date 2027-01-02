@@ -20,7 +20,10 @@
  "shop": {
   "none": true
  },
- "approvedImages": [],
+ "approvedImages": [
+  "https://pbs.twimg.com/media/Ha_ShICWEAAMIim.jpg",
+  "https://i.imgur.com/ZFdp4ms.jpeg"
+ ],
  "rejectedImages": [],
  "posts": [
   {
@@ -993,5 +996,6 @@
   "bold": [
    "米国との共同軍事作戦を開始したことを確認"
   ]
- }
+ },
+ "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Tehran_skyline-_Alborz_Mountains_on_background-20150401.jpg?width=800"
 }
